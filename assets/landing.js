@@ -13,6 +13,7 @@
         notesStatus: document.getElementById("notes-status"),
         start: document.getElementById("start-session"),
         notesDownload: document.getElementById("download-notes"),
+        notesFileType: document.getElementById("notes-file-type"),
         notesUnavailable: document.getElementById("notes-unavailable"),
         help: document.getElementById("chapter-help"),
         error: document.getElementById("selection-error")
@@ -135,8 +136,10 @@
             (quizAvailable ? "is-ready" : notesAvailable ? "is-notes" : "is-upcoming");
         elements.notesStatus.textContent = notesAvailable ? "Chapter notes available" : "Notes not attached yet";
         if (notesAvailable) {
-            elements.notesDownload.href = chapter.notesFile;
-            elements.notesDownload.setAttribute("download", chapter.notesFile.split("/").pop());
+            const fileName = chapter.notesFile.split("/").pop();
+            elements.notesDownload.href = chapter.notesFile.split("/").map(encodeURIComponent).join("/");
+            elements.notesDownload.setAttribute("download", fileName);
+            elements.notesFileType.textContent = "(" + fileName.split(".").pop().toUpperCase() + ")";
             elements.notesDownload.hidden = false;
             elements.notesUnavailable.hidden = true;
         } else {
@@ -167,6 +170,7 @@
     function showNotesUnavailable() {
         elements.notesDownload.hidden = true;
         elements.notesDownload.removeAttribute("href");
+        elements.notesFileType.textContent = "";
         elements.notesUnavailable.hidden = false;
     }
 

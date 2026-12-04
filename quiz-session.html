@@ -24,7 +24,8 @@
             </a>
             <div class="session-header-actions">
                 <a class="home-link" href="index.html"><span aria-hidden="true">←</span> Change chapter</a>
-                <a class="button button-secondary session-notes" id="header-notes" href="" download hidden>Download notes <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary session-notes" id="header-notes" href="" download hidden><span data-notes-label>Download notes</span> <span data-notes-type></span> <span aria-hidden="true">↓</span></a>
+                <button class="button button-secondary session-notes-unavailable" id="header-notes-unavailable" type="button" disabled hidden>Notes Coming Soon</button>
                 <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
                     <span class="theme-icon" data-theme-icon aria-hidden="true">☾</span>
                     <span class="theme-label" data-theme-label>Dark mode</span>
@@ -74,6 +75,8 @@
                 <div><strong>One at a time</strong><span>instant feedback</span></div>
             </div>
             <button class="button button-primary start-button" id="start-quiz" type="button">Start the quiz <span aria-hidden="true">→</span></button>
+            <a class="button button-secondary session-intro-notes" id="intro-notes" href="" download hidden><span data-notes-label>Download Chapter Notes</span> <span data-notes-type></span> <span aria-hidden="true">↓</span></a>
+            <button class="button button-secondary session-notes-unavailable" id="intro-notes-unavailable" type="button" disabled hidden>Notes Coming Soon</button>
             <p class="shuffle-note"><span aria-hidden="true">⤨</span> Questions are shuffled for every attempt</p>
         </section>
 
@@ -127,7 +130,7 @@
             <div class="results-actions">
                 <button class="button button-primary" id="retake-quiz" type="button">Retake quiz <span aria-hidden="true">↻</span></button>
                 <a class="button button-secondary" href="index.html">Change chapter</a>
-                <a class="button button-secondary session-notes" id="results-notes" href="" download hidden>Download notes <span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary session-notes" id="results-notes" href="" download hidden><span data-notes-label>Download notes</span> <span data-notes-type></span> <span aria-hidden="true">↓</span></a>
             </div>
             <div class="review-heading">
                 <div><p class="eyebrow">LOOK BACK & LEARN</p><h3>Answer review</h3></div>

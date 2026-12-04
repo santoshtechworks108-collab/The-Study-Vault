@@ -13,8 +13,7 @@ quiz_session/
 ├── quizzes.json                       # Content registry for classes, subjects, and chapters
 ├── content/
 │   └── class6_SocialQuiz.md            # Class 6 Social Science source quiz
-├── notes/
-│   └── class8-linear-equations.txt     # Example downloadable chapter notes
+├── notes/                              # Downloadable study files referenced by quizzes.json
 └── assets/
     ├── Santosh_TechWorks_Developer_Icon_512.png
     ├── platform.css
@@ -41,9 +40,23 @@ Open <http://localhost:8000>.
 3. Add a chapter with a unique `id`, `title`, and optional `description`.
 4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. Use the existing `content/class6_SocialQuiz.md` structure: numbered bold questions, A–D options, and a numbered `### Answer Key`.
 5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
-6. To add downloadable notes, place a `.md`, `.pdf`, or `.txt` file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
+6. To add downloadable notes, place the file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready. The download controls URL-encode each path segment, so filenames containing spaces or Unicode characters work on GitHub Pages.
 
 The registry currently includes Classes 6–10 and all four subjects for each class. Chapters without quiz or notes files remain visible as upcoming entries with unavailable actions. The Class 8 examples demonstrate both notes availability and a chapter with no notes.
+
+## Available chapter notes
+
+| Class | Subject | Chapter or resource | File |
+|---|---|---|---|
+| Class 6 | Mathematics | Perimeter and Area | `notes/Class_6_Mathematics_Perimeter_and_Area_Test.pdf` |
+| Class 6 | Social Science | India's Cultural Roots | `notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf` |
+| Class 7 | English | Admission Test: English Practice Set | `notes/Class 7 Admission Test English Practice Set.pdf` |
+| Class 7 | Mathematics | Admission Test: Maths Practice Set | `notes/Class 7 Admission Test Maths Practice Set.pdf` |
+| Class 8 | Mathematics | Mathematics Practice Set 1 | `notes/Class 8 Mathematics – Practice Set 1.pdf` |
+| Class 8 | Mathematics | Quadrilaterals | `notes/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf` |
+| Class 8 | Mathematics | Ganita Prakash: Chapters 1 to 7 | `notes/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf` |
+| Class 8 | Science | Chapter 5: Exploring Forces | `notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf` |
+| Class 8 | Science | Light and Spherical Mirrors | `notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf` |
 
 Example:
 

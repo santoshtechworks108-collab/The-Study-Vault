@@ -44,6 +44,9 @@
         review: document.getElementById("review-list"),
         retake: document.getElementById("retake-quiz"),
         headerNotes: document.getElementById("header-notes"),
+        headerNotesUnavailable: document.getElementById("header-notes-unavailable"),
+        introNotes: document.getElementById("intro-notes"),
+        introNotesUnavailable: document.getElementById("intro-notes-unavailable"),
         resultsNotes: document.getElementById("results-notes")
     };
 
@@ -146,15 +149,20 @@
         return { grade: grade, subject: subject, chapter: chapter, start: params.get("start") === "1" };
     }
 
-    function setNotesLink(link, path) {
+    function setNotesLink(link, unavailable, path) {
         if (!path) {
             link.hidden = true;
             link.removeAttribute("href");
+            unavailable.hidden = false;
             return;
         }
-        link.href = path;
-        link.setAttribute("download", path.split("/").pop());
+        const fileName = path.split("/").pop();
+        link.href = path.split("/").map(encodeURIComponent).join("/");
+        link.setAttribute("download", fileName);
+        const fileType = "(" + fileName.split(".").pop().toUpperCase() + ")";
+        link.querySelector("[data-notes-type]").textContent = fileType;
         link.hidden = false;
+        unavailable.hidden = true;
     }
 
     async function loadQuiz() {
@@ -178,8 +186,18 @@
             elements.introTitle.textContent = "A fresh challenge in " + chapterTitle;
             elements.introQuestionCount.textContent = String(questions.length);
             document.title = chapterTitle + " Quiz | Santosh TechWorks";
-            setNotesLink(elements.headerNotes, selection.chapter.notesFile);
-            setNotesLink(elements.resultsNotes, selection.chapter.notesFile);
+            setNotesLink(elements.headerNotes, elements.headerNotesUnavailable, selection.chapter.notesFile);
+            setNotesLink(elements.introNotes, elements.introNotesUnavailable, selection.chapter.notesFile);
+            if (selection.chapter.notesFile) {
+                elements.resultsNotes.href = selection.chapter.notesFile.split("/").map(encodeURIComponent).join("/");
+                elements.resultsNotes.setAttribute("download", selection.chapter.notesFile.split("/").pop());
+                elements.resultsNotes.querySelector("[data-notes-type]").textContent =
+                    "(" + selection.chapter.notesFile.split(".").pop().toUpperCase() + ")";
+                elements.resultsNotes.hidden = false;
+            } else {
+                elements.resultsNotes.hidden = true;
+                elements.resultsNotes.removeAttribute("href");
+            }
 
             elements.loading.hidden = true;
             if (autoStart) startQuiz();

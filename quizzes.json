@@ -14,6 +14,13 @@
               "description": "Explore early cities, river systems, settlements, and the foundations of Indian civilisation.",
               "quizFile": "content/class6_SocialQuiz.md",
               "notesFile": null
+            },
+            {
+              "id": "indias-cultural-roots",
+              "title": "India's Cultural Roots",
+              "description": "Class 6 Social Science Chapter 7 notes and practice questions.",
+              "quizFile": null,
+              "notesFile": "notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf"
             }
           ]
         },
@@ -27,6 +34,13 @@
               "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
               "quizFile": null,
               "notesFile": null
+            },
+            {
+              "id": "perimeter-and-area",
+              "title": "Perimeter and Area",
+              "description": "Class 6 Mathematics test covering mensuration and geometry.",
+              "quizFile": null,
+              "notesFile": "notes/Class_6_Mathematics_Perimeter_and_Area_Test.pdf"
             }
           ]
         },
@@ -46,9 +60,33 @@
       "id": "class-7",
       "name": "Class 7",
       "subjects": [
-        { "id": "mathematics", "name": "Mathematics", "chapters": [] },
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "admission-test-maths-practice-set",
+              "title": "Admission Test: Maths Practice Set",
+              "description": "Class 7 admission practice covering Class 5 and 6 Mathematics.",
+              "quizFile": null,
+              "notesFile": "notes/Class 7 Admission Test Maths Practice Set.pdf"
+            }
+          ]
+        },
         { "id": "science", "name": "Science", "chapters": [] },
-        { "id": "english", "name": "English", "chapters": [] },
+        {
+          "id": "english",
+          "name": "English",
+          "chapters": [
+            {
+              "id": "admission-test-english-practice-set",
+              "title": "Admission Test: English Practice Set",
+              "description": "Class 7 admission practice covering Class 5 and 6 English grammar, comprehension, vocabulary, and writing.",
+              "quizFile": null,
+              "notesFile": "notes/Class 7 Admission Test English Practice Set.pdf"
+            }
+          ]
+        },
         { "id": "social-science", "name": "Social Science", "chapters": [] }
       ]
     },
@@ -63,9 +101,30 @@
             {
               "id": "linear-equations",
               "title": "Linear Equations in One Variable",
-              "description": "Sample notes are available for this chapter. Add its quiz file when the question set is ready.",
+              "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
               "quizFile": null,
-              "notesFile": "notes/class8-linear-equations.txt"
+              "notesFile": null
+            },
+            {
+              "id": "mathematics-practice-set-1",
+              "title": "Mathematics Practice Set 1",
+              "description": "Comprehensive Class 8 practice covering algebra, geometry, numbers, and proportional reasoning.",
+              "quizFile": null,
+              "notesFile": "notes/Class 8 Mathematics – Practice Set 1.pdf"
+            },
+            {
+              "id": "quadrilaterals",
+              "title": "Quadrilaterals",
+              "description": "Class 8 Mathematics chapter test paper on quadrilaterals.",
+              "quizFile": null,
+              "notesFile": "notes/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf"
+            },
+            {
+              "id": "ganita-prakash-chapters-1-to-7",
+              "title": "Ganita Prakash: Chapters 1 to 7",
+              "description": "Comprehensive NCERT Ganita Prakash Class 8 Mathematics practice worksheet.",
+              "quizFile": null,
+              "notesFile": "notes/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf"
             }
           ]
         },
@@ -85,7 +144,22 @@
         {
           "id": "science",
           "name": "Science",
-          "chapters": []
+          "chapters": [
+            {
+              "id": "exploring-forces",
+              "title": "Chapter 5: Exploring Forces",
+              "description": "Class 8 Science notes and question bank on exploring forces.",
+              "quizFile": null,
+              "notesFile": "notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf"
+            },
+            {
+              "id": "light-and-spherical-mirrors",
+              "title": "Light and Spherical Mirrors",
+              "description": "Class 8 Physics study guide on light and spherical mirrors.",
+              "quizFile": null,
+              "notesFile": "notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf"
+            }
+          ]
         },
         {
           "id": "english",
