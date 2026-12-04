@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/platform.css">
+    <script src="assets/theme.js" defer></script>
     <script src="assets/landing.js" defer></script>
 </head>
 <body>
@@ -21,7 +22,13 @@
                 <img src="assets/Santosh_TechWorks_Developer_Icon_512.png" alt="" width="44" height="44">
                 <span>Santosh <strong>TechWorks</strong></span>
             </a>
-            <span class="header-note"><span aria-hidden="true">✦</span> Learn at your pace</span>
+            <div class="header-actions">
+                <span class="header-note"><span aria-hidden="true">✦</span> Learn at your pace</span>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+                    <span class="theme-icon" data-theme-icon aria-hidden="true">☾</span>
+                    <span class="theme-label" data-theme-label>Dark mode</span>
+                </button>
+            </div>
         </div>
     </header>
 

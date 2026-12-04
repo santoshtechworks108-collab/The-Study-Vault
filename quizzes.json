@@ -29,7 +29,27 @@
               "notesFile": null
             }
           ]
+        },
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": []
+        },
+        {
+          "id": "english",
+          "name": "English",
+          "chapters": []
         }
+      ]
+    },
+    {
+      "id": "class-7",
+      "name": "Class 7",
+      "subjects": [
+        { "id": "mathematics", "name": "Mathematics", "chapters": [] },
+        { "id": "science", "name": "Science", "chapters": [] },
+        { "id": "english", "name": "English", "chapters": [] },
+        { "id": "social-science", "name": "Social Science", "chapters": [] }
       ]
     },
     {
@@ -61,7 +81,37 @@
               "notesFile": null
             }
           ]
+        },
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": []
+        },
+        {
+          "id": "english",
+          "name": "English",
+          "chapters": []
         }
+      ]
+    },
+    {
+      "id": "class-9",
+      "name": "Class 9",
+      "subjects": [
+        { "id": "mathematics", "name": "Mathematics", "chapters": [] },
+        { "id": "science", "name": "Science", "chapters": [] },
+        { "id": "english", "name": "English", "chapters": [] },
+        { "id": "social-science", "name": "Social Science", "chapters": [] }
+      ]
+    },
+    {
+      "id": "class-10",
+      "name": "Class 10",
+      "subjects": [
+        { "id": "mathematics", "name": "Mathematics", "chapters": [] },
+        { "id": "science", "name": "Science", "chapters": [] },
+        { "id": "english", "name": "English", "chapters": [] },
+        { "id": "social-science", "name": "Social Science", "chapters": [] }
       ]
     }
   ]

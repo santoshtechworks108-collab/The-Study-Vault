@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/quiz-session.css">
+    <script src="assets/theme.js" defer></script>
     <script src="assets/quiz-session.js" defer></script>
 </head>
 <body>
@@ -24,6 +25,10 @@
             <div class="session-header-actions">
                 <a class="home-link" href="index.html"><span aria-hidden="true">←</span> Change chapter</a>
                 <a class="button button-secondary session-notes" id="header-notes" href="" download hidden>Download notes <span aria-hidden="true">↓</span></a>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+                    <span class="theme-icon" data-theme-icon aria-hidden="true">☾</span>
+                    <span class="theme-label" data-theme-label>Dark mode</span>
+                </button>
             </div>
         </div>
     </header>

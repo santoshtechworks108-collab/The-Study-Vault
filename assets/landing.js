@@ -107,15 +107,19 @@
         elements.error.hidden = true;
         if (!chapter) {
             elements.chapterSubject.textContent = subject ? grade.name + " · " + subject.name : "Choose a subject";
-            elements.chapterTitle.textContent = "Your chapter will appear here";
-            elements.chapterDescription.textContent = "Select a chapter to see its quiz and notes.";
-            elements.readiness.textContent = "CHOOSE A CHAPTER";
-            elements.readiness.className = "readiness-pill";
-            elements.questionCount.textContent = "— questions";
+            elements.chapterTitle.textContent = subject ? "More chapters coming soon" : "Your chapter will appear here";
+            elements.chapterDescription.textContent = subject
+                ? "There are no chapters listed for " + subject.name + " in " + grade.name + " yet."
+                : "Select a chapter to see its quiz and notes.";
+            elements.readiness.textContent = subject ? "COMING SOON" : "CHOOSE A CHAPTER";
+            elements.readiness.className = subject ? "readiness-pill is-upcoming" : "readiness-pill";
+            elements.questionCount.textContent = subject ? "No chapters available" : "— questions";
             elements.notesStatus.textContent = "No notes attached";
             elements.start.disabled = true;
             showNotesUnavailable();
-            elements.help.textContent = "Choose a chapter above to continue.";
+            elements.help.textContent = subject
+                ? "Add a chapter to the registry to make it available here."
+                : "Choose a chapter above to continue.";
             return;
         }
 

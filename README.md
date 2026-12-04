@@ -2,6 +2,8 @@
 
 A lightweight, static study and quiz site for chapter-based school learning. It is designed for GitHub Pages and uses relative paths throughout.
 
+The landing page includes class filters for Classes 6–10 and subject filters for Mathematics, Science, English, and Social Science. A theme toggle switches between light and dark mode and remembers the selection across the landing and quiz pages.
+
 ## Project structure
 
 ```text
@@ -41,7 +43,7 @@ Open <http://localhost:8000>.
 5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
 6. To add downloadable notes, place a `.md`, `.pdf`, or `.txt` file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
 
-Chapters without quiz or notes files remain visible as upcoming entries with unavailable actions. The Class 8 examples in the registry demonstrate both notes availability and a chapter with no notes.
+The registry currently includes Classes 6–10 and all four subjects for each class. Chapters without quiz or notes files remain visible as upcoming entries with unavailable actions. The Class 8 examples demonstrate both notes availability and a chapter with no notes.
 
 Example:
 
