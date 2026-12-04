@@ -13,14 +13,16 @@
               "title": "The Beginnings of Indian Civilisation",
               "description": "Explore early cities, river systems, settlements, and the foundations of Indian civilisation.",
               "quizFile": "content/class6_SocialQuiz.md",
-              "notesFile": null
+              "notesFile": null,
+              "practiceFile": null
             },
             {
               "id": "indias-cultural-roots",
               "title": "India's Cultural Roots",
               "description": "Class 6 Social Science Chapter 7 notes and practice questions.",
               "quizFile": null,
-              "notesFile": "notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf"
+              "notesFile": "notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf",
+              "practiceFile": null
             }
           ]
         },
@@ -33,14 +35,16 @@
               "title": "Patterns in Mathematics",
               "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
               "quizFile": null,
-              "notesFile": null
+              "notesFile": null,
+              "practiceFile": null
             },
             {
               "id": "perimeter-and-area",
               "title": "Perimeter and Area",
               "description": "Class 6 Mathematics test covering mensuration and geometry.",
               "quizFile": null,
-              "notesFile": "notes/Class_6_Mathematics_Perimeter_and_Area_Test.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class_6_Mathematics_Perimeter_and_Area_Test.pdf"
             }
           ]
         },
@@ -69,7 +73,8 @@
               "title": "Admission Test: Maths Practice Set",
               "description": "Class 7 admission practice covering Class 5 and 6 Mathematics.",
               "quizFile": null,
-              "notesFile": "notes/Class 7 Admission Test Maths Practice Set.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class 7 Admission Test Maths Practice Set.pdf"
             }
           ]
         },
@@ -83,7 +88,8 @@
               "title": "Admission Test: English Practice Set",
               "description": "Class 7 admission practice covering Class 5 and 6 English grammar, comprehension, vocabulary, and writing.",
               "quizFile": null,
-              "notesFile": "notes/Class 7 Admission Test English Practice Set.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class 7 Admission Test English Practice Set.pdf"
             }
           ]
         },
@@ -103,28 +109,32 @@
               "title": "Linear Equations in One Variable",
               "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
               "quizFile": null,
-              "notesFile": null
+              "notesFile": null,
+              "practiceFile": null
             },
             {
               "id": "mathematics-practice-set-1",
               "title": "Mathematics Practice Set 1",
               "description": "Comprehensive Class 8 practice covering algebra, geometry, numbers, and proportional reasoning.",
               "quizFile": null,
-              "notesFile": "notes/Class 8 Mathematics – Practice Set 1.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class 8 Mathematics – Practice Set 1.pdf"
             },
             {
               "id": "quadrilaterals",
               "title": "Quadrilaterals",
               "description": "Class 8 Mathematics chapter test paper on quadrilaterals.",
               "quizFile": null,
-              "notesFile": "notes/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf"
             },
             {
               "id": "ganita-prakash-chapters-1-to-7",
               "title": "Ganita Prakash: Chapters 1 to 7",
               "description": "Comprehensive NCERT Ganita Prakash Class 8 Mathematics practice worksheet.",
               "quizFile": null,
-              "notesFile": "notes/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf"
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf"
             }
           ]
         },
@@ -137,7 +147,8 @@
               "title": "Resources",
               "description": "A sample chapter entry without attached notes or a quiz yet.",
               "quizFile": null,
-              "notesFile": null
+              "notesFile": null,
+              "practiceFile": null
             }
           ]
         },
@@ -150,14 +161,32 @@
               "title": "Chapter 5: Exploring Forces",
               "description": "Class 8 Science notes and question bank on exploring forces.",
               "quizFile": null,
-              "notesFile": "notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf"
+              "notesFile": "notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf",
+              "practiceFile": null
             },
             {
               "id": "light-and-spherical-mirrors",
               "title": "Light and Spherical Mirrors",
               "description": "Class 8 Physics study guide on light and spherical mirrors.",
               "quizFile": null,
-              "notesFile": "notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf"
+              "notesFile": "notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf",
+              "practiceFile": null
+            },
+            {
+              "id": "chemical-reactions",
+              "title": "Chemical Reactions",
+              "description": "Class 8 Science exam-ready quiz with 65 multiple-choice questions.",
+              "quizFile": "content/Class_8_Chemical_Reactions_65_MCQs.md",
+              "notesFile": null,
+              "practiceFile": null
+            },
+            {
+              "id": "blood-circulation-and-heart",
+              "title": "Blood Circulation and Function of the Heart",
+              "description": "Class 8 Science exam practice with 35 multiple-choice questions.",
+              "quizFile": "content/Class_8_Blood_Circulation_Heart_Exam.md",
+              "notesFile": null,
+              "practiceFile": null
             }
           ]
         },

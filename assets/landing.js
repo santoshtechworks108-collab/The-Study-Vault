@@ -11,10 +11,14 @@
         readiness: document.getElementById("chapter-readiness"),
         questionCount: document.getElementById("question-count"),
         notesStatus: document.getElementById("notes-status"),
+        practiceStatus: document.getElementById("practice-status"),
         start: document.getElementById("start-session"),
         notesDownload: document.getElementById("download-notes"),
         notesFileType: document.getElementById("notes-file-type"),
         notesUnavailable: document.getElementById("notes-unavailable"),
+        practiceDownload: document.getElementById("download-practice"),
+        practiceFileType: document.getElementById("practice-file-type"),
+        practiceUnavailable: document.getElementById("practice-unavailable"),
         help: document.getElementById("chapter-help"),
         error: document.getElementById("selection-error")
     };
@@ -111,13 +115,15 @@
             elements.chapterTitle.textContent = subject ? "More chapters coming soon" : "Your chapter will appear here";
             elements.chapterDescription.textContent = subject
                 ? "There are no chapters listed for " + subject.name + " in " + grade.name + " yet."
-                : "Select a chapter to see its quiz and notes.";
+                : "Select a chapter to see its quiz, notes, and practice set.";
             elements.readiness.textContent = subject ? "COMING SOON" : "CHOOSE A CHAPTER";
             elements.readiness.className = subject ? "readiness-pill is-upcoming" : "readiness-pill";
             elements.questionCount.textContent = subject ? "No chapters available" : "— questions";
             elements.notesStatus.textContent = "No notes attached";
+            elements.practiceStatus.textContent = "No practice set attached";
             elements.start.disabled = true;
-            showNotesUnavailable();
+            setResourceDownload(elements.notesDownload, elements.notesUnavailable, elements.notesFileType, null);
+            setResourceDownload(elements.practiceDownload, elements.practiceUnavailable, elements.practiceFileType, null);
             elements.help.textContent = subject
                 ? "Add a chapter to the registry to make it available here."
                 : "Choose a chapter above to continue.";
@@ -129,28 +135,26 @@
         elements.chapterDescription.textContent = chapter.description || "Choose how you’d like to study this chapter.";
         const quizAvailable = Boolean(chapter.quizFile);
         const notesAvailable = Boolean(chapter.notesFile);
-        elements.readiness.textContent = quizAvailable && notesAvailable
-            ? "QUIZ + NOTES"
-            : quizAvailable ? "QUIZ READY" : notesAvailable ? "NOTES READY" : "COMING SOON";
+        const practiceAvailable = Boolean(chapter.practiceFile);
+        const availableResources = [];
+        if (quizAvailable) availableResources.push("QUIZ");
+        if (notesAvailable) availableResources.push("NOTES");
+        if (practiceAvailable) availableResources.push("PRACTICE");
+        elements.readiness.textContent = availableResources.length ? availableResources.join(" + ") : "COMING SOON";
         elements.readiness.className = "readiness-pill " +
-            (quizAvailable ? "is-ready" : notesAvailable ? "is-notes" : "is-upcoming");
+            (quizAvailable ? "is-ready" : notesAvailable || practiceAvailable ? "is-notes" : "is-upcoming");
         elements.notesStatus.textContent = notesAvailable ? "Chapter notes available" : "Notes not attached yet";
-        if (notesAvailable) {
-            const fileName = chapter.notesFile.split("/").pop();
-            elements.notesDownload.href = chapter.notesFile.split("/").map(encodeURIComponent).join("/");
-            elements.notesDownload.setAttribute("download", fileName);
-            elements.notesFileType.textContent = "(" + fileName.split(".").pop().toUpperCase() + ")";
-            elements.notesDownload.hidden = false;
-            elements.notesUnavailable.hidden = true;
-        } else {
-            showNotesUnavailable();
-        }
+        elements.practiceStatus.textContent = practiceAvailable ? "Practice set available" : "No practice set attached";
+        setResourceDownload(elements.notesDownload, elements.notesUnavailable, elements.notesFileType, chapter.notesFile);
+        setResourceDownload(elements.practiceDownload, elements.practiceUnavailable, elements.practiceFileType, chapter.practiceFile);
         elements.start.disabled = !quizAvailable;
         elements.questionCount.textContent = quizAvailable ? "Loading question count…" : "Quiz not available yet";
         elements.help.textContent = quizAvailable
             ? "A fresh question order and 60-minute timer start when you begin."
-            : notesAvailable ? "Notes are ready to download; the quiz will be added later."
-                : "This chapter is listed as an example and is not ready yet.";
+            : notesAvailable && practiceAvailable ? "Chapter notes and a practice set are ready; the quiz will be added later."
+                : notesAvailable ? "Chapter notes are ready to download; the quiz will be added later."
+                    : practiceAvailable ? "The practice set is ready to download; the quiz will be added later."
+                        : "This chapter is listed as an example and is not ready yet.";
 
         if (quizAvailable) {
             getQuestionCount(chapter.quizFile).then(function (count) {
@@ -167,19 +171,31 @@
         }
     }
 
-    function showNotesUnavailable() {
-        elements.notesDownload.hidden = true;
-        elements.notesDownload.removeAttribute("href");
-        elements.notesFileType.textContent = "";
-        elements.notesUnavailable.hidden = false;
+    function setResourceDownload(link, unavailable, fileType, path) {
+        if (!path) {
+            link.hidden = true;
+            link.removeAttribute("href");
+            fileType.textContent = "";
+            unavailable.hidden = false;
+            return;
+        }
+        const fileName = path.split("/").pop();
+        link.href = path.split("/").map(encodeURIComponent).join("/");
+        link.setAttribute("download", fileName);
+        fileType.textContent = "(" + fileName.split(".").pop().toUpperCase() + ")";
+        link.hidden = false;
+        unavailable.hidden = true;
     }
 
     async function getQuestionCount(path) {
         const response = await fetch(path);
         if (!response.ok) throw new Error("Quiz file returned HTTP " + response.status + ".");
         const markdown = await response.text();
-        const questionSection = markdown.split(/^###\s+Answer Key\s*$/im)[0];
-        const count = (questionSection.match(/^\s*\d+\.\s+\*\*.+\*\*\s*$/gm) || []).length;
+        const questionSection = markdown.split(/^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/im)[0];
+        const boldNumberedCount = (questionSection.match(/^\s*\*\*\d+\.\*\*\s+.+$/gm) || []).length;
+        const boldQuestionCount = (questionSection.match(/^\s*\d+\.\s+\*\*.+\*\*\s*$/gm) || []).length;
+        const plainQuestionCount = (questionSection.match(/^\s*\d+\.\s+.+$/gm) || []).length;
+        const count = boldNumberedCount || boldQuestionCount || plainQuestionCount;
         if (!count) throw new Error("No numbered questions were found.");
         return count;
     }

@@ -125,7 +125,7 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid
 .button-secondary { border-color: var(--border); background: #fff; color: var(--text); }
 .button-secondary:hover:not(:disabled) { border-color: var(--primary); }
 .button:disabled { opacity: .48; cursor: not-allowed; }
-.notes-unavailable { border-color: #e2e8f0; background: #f1f5f9; color: #64748b; }
+.notes-unavailable, .practice-unavailable { border-color: #e2e8f0; background: #f1f5f9; color: #64748b; }
 .chapter-help { margin: .75rem 0 0; color: var(--muted); font-size: .7rem; }
 .selection-error { padding: .8rem 1rem; border-radius: 10px; background: var(--red-soft); color: #991b1b; font-size: .85rem; }
 
@@ -149,7 +149,7 @@ html[data-theme="dark"] .readiness-pill.is-notes { background: #25244a; color: #
 html[data-theme="dark"] .readiness-pill.is-upcoming { background: #263246; color: #cbd5e1; }
 html[data-theme="dark"] .button-secondary { background: var(--surface); }
 html[data-theme="dark"] .button-secondary:hover:not(:disabled) { background: #202b3d; }
-html[data-theme="dark"] .notes-unavailable { border-color: var(--border); background: var(--surface-muted); color: var(--muted); }
+html[data-theme="dark"] .notes-unavailable, html[data-theme="dark"] .practice-unavailable { border-color: var(--border); background: var(--surface-muted); color: var(--muted); }
 html[data-theme="dark"] .selection-error { color: #fecaca; }
 
 @media (max-width: 780px) {

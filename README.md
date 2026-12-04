@@ -14,6 +14,7 @@ quiz_session/
 ├── content/
 │   └── class6_SocialQuiz.md            # Class 6 Social Science source quiz
 ├── notes/                              # Downloadable study files referenced by quizzes.json
+│   └── practice_set/                    # Downloadable practice sets and worksheets
 └── assets/
     ├── Santosh_TechWorks_Developer_Icon_512.png
     ├── platform.css
@@ -38,25 +39,31 @@ Open <http://localhost:8000>.
 1. Add a class object to `quizzes.json` with a unique `id` and display `name`.
 2. Add subjects under that class. Each subject has an `id`, `name`, and `chapters` array.
 3. Add a chapter with a unique `id`, `title`, and optional `description`.
-4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. Use the existing `content/class6_SocialQuiz.md` structure: numbered bold questions, A–D options, and a numbered `### Answer Key`.
+4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. The parser supports numbered bold questions with `* A)` options and numbered answer keys, as well as `**N.**` or `N.` question headings with `A.` options and answer-key tables.
 5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
-6. To add downloadable notes, place the file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready. The download controls URL-encode each path segment, so filenames containing spaces or Unicode characters work on GitHub Pages.
+6. To add downloadable notes, place the file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
+7. To add a practice set or worksheet, set `practiceFile` to its relative path. The chapter card shows Quiz, Notes, and Practice as separate actions, with a disabled unavailable state for missing resources. Download controls URL-encode each path segment, so filenames containing spaces or Unicode characters work on GitHub Pages.
 
-The registry currently includes Classes 6–10 and all four subjects for each class. Chapters without quiz or notes files remain visible as upcoming entries with unavailable actions. The Class 8 examples demonstrate both notes availability and a chapter with no notes.
+The registry currently includes Classes 6–10 and all four subjects for each class. Chapters without quiz, notes, or practice files remain visible as upcoming entries with unavailable actions.
 
 ## Available chapter notes
 
 | Class | Subject | Chapter or resource | File |
 |---|---|---|---|
-| Class 6 | Mathematics | Perimeter and Area | `notes/Class_6_Mathematics_Perimeter_and_Area_Test.pdf` |
 | Class 6 | Social Science | India's Cultural Roots | `notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf` |
-| Class 7 | English | Admission Test: English Practice Set | `notes/Class 7 Admission Test English Practice Set.pdf` |
-| Class 7 | Mathematics | Admission Test: Maths Practice Set | `notes/Class 7 Admission Test Maths Practice Set.pdf` |
-| Class 8 | Mathematics | Mathematics Practice Set 1 | `notes/Class 8 Mathematics – Practice Set 1.pdf` |
-| Class 8 | Mathematics | Quadrilaterals | `notes/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf` |
-| Class 8 | Mathematics | Ganita Prakash: Chapters 1 to 7 | `notes/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf` |
 | Class 8 | Science | Chapter 5: Exploring Forces | `notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf` |
 | Class 8 | Science | Light and Spherical Mirrors | `notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf` |
+
+## Available practice sets and worksheets
+
+| Class | Subject | Practice set | File |
+|---|---|---|---|
+| Class 6 | Mathematics | Perimeter and Area Test | `notes/practice_set/Class_6_Mathematics_Perimeter_and_Area_Test.pdf` |
+| Class 7 | English | Admission Test Practice Set | `notes/practice_set/Class 7 Admission Test English Practice Set.pdf` |
+| Class 7 | Mathematics | Admission Test Practice Set | `notes/practice_set/Class 7 Admission Test Maths Practice Set.pdf` |
+| Class 8 | Mathematics | Mathematics Practice Set 1 | `notes/practice_set/Class 8 Mathematics – Practice Set 1.pdf` |
+| Class 8 | Mathematics | Quadrilaterals Question Paper | `notes/practice_set/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf` |
+| Class 8 | Mathematics | Ganita Prakash: Chapters 1 to 7 Worksheet | `notes/practice_set/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf` |
 
 Example:
 
@@ -66,7 +73,8 @@ Example:
   "title": "A New Chapter",
   "description": "Short chapter summary.",
   "quizFile": "content/new-chapter.md",
-  "notesFile": "notes/new-chapter.pdf"
+  "notesFile": "notes/new-chapter-notes.pdf",
+  "practiceFile": "notes/practice_set/new-chapter-practice.pdf"
 }
 ```
 

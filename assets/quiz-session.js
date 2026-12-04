@@ -64,37 +64,78 @@
     function parseQuiz(markdown) {
         const questionsByNumber = new Map();
         const answerKey = new Map();
+        const answerExplanations = new Map();
         let currentQuestion = null;
         let inAnswerKey = false;
+        const lines = markdown.split(/\r?\n/);
 
-        markdown.split(/\r?\n/).forEach(function (line) {
-            if (/^###\s+Answer Key\s*$/i.test(line.trim())) {
+        function hasFollowingOptions(startIndex) {
+            for (let index = startIndex + 1; index < lines.length; index += 1) {
+                if (/^\s*(?:\*\s*)?[A-D][.)]\s+/.test(lines[index])) return true;
+                if (/^\s*\*?\*?\d+\.\*?\*?/.test(lines[index]) ||
+                    /^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/i.test(lines[index].trim())) return false;
+            }
+            return false;
+        }
+
+        lines.forEach(function (line, lineIndex) {
+            if (/^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/i.test(line.trim())) {
                 inAnswerKey = true;
                 currentQuestion = null;
                 return;
             }
             if (inAnswerKey) {
                 const keyEntry = line.match(/^\s*(\d+)\.\s+\*\*([A-D])\*\*/);
-                if (keyEntry) answerKey.set(Number(keyEntry[1]), keyEntry[2]);
+                if (keyEntry) {
+                    answerKey.set(Number(keyEntry[1]), keyEntry[2]);
+                    return;
+                }
+                const tableEntries = /(?:^|\s)(\d+)\s+([A-D])(?=\s|$)/g;
+                const matches = [];
+                let tableEntry;
+                while ((tableEntry = tableEntries.exec(line)) !== null) {
+                    answerKey.set(Number(tableEntry[1]), tableEntry[2]);
+                    matches.push(tableEntry);
+                }
+                if (matches.length === 1) {
+                    const explanation = line.slice(matches[0].index + matches[0][0].length).trim();
+                    if (explanation) answerExplanations.set(Number(matches[0][1]), explanation);
+                }
                 return;
             }
-            const questionMatch = line.match(/^\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
+            const standardQuestion = line.match(/^\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
+            const boldNumberQuestion = line.match(/^\s*\*\*(\d+)\.\*\*\s*(.+?)\s*$/);
+            const plainQuestion = line.match(/^\s*(\d+)\.\s+(.+?)\s*$/);
+            if (plainQuestion && !standardQuestion && !boldNumberQuestion && !hasFollowingOptions(lineIndex)) return;
+            const questionMatch = standardQuestion || boldNumberQuestion || plainQuestion;
             if (questionMatch) {
                 const number = Number(questionMatch[1]);
                 if (questionsByNumber.has(number)) throw new Error("Question numbers must be unique (duplicate " + number + ").");
-                currentQuestion = { number: number, text: questionMatch[2].trim(), options: [], explanation: "" };
+                const text = standardQuestion ? standardQuestion[2] : questionMatch[2];
+                currentQuestion = {
+                    number: number,
+                    text: text.trim().replace(/\\\s*$/, ""),
+                    options: [],
+                    explanation: ""
+                };
                 questionsByNumber.set(number, currentQuestion);
                 return;
             }
             if (!currentQuestion) return;
 
-            const optionMatch = line.match(/^\s*\*\s*([A-D])\)\s*(.*?)\s*$/);
+            const optionMatch = line.match(/^\s*(?:\*\s*)?([A-D])[.)]\s*(.*?)\s*$/);
             if (optionMatch) {
-                currentQuestion.options.push({ letter: optionMatch[1], text: optionMatch[2] });
+                currentQuestion.options.push({
+                    letter: optionMatch[1],
+                    text: optionMatch[2].replace(/\\\s*$/, "").trim()
+                });
                 return;
             }
             const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);
             if (explanationMatch) currentQuestion.explanation = explanationMatch[1].trim();
+            else if (!currentQuestion.options.length && line.trim() && !/^#{1,6}\s/.test(line.trim())) {
+                currentQuestion.text += " " + line.trim().replace(/\\\s*$/, "");
+            }
         });
 
         const parsed = Array.from(questionsByNumber.values()).sort(function (a, b) { return a.number - b.number; });
@@ -109,7 +150,8 @@
                 return option.letter === question.correctLetter;
             });
             question.correctText = correctOption.text;
-            question.explanation = question.explanation || "Key takeaway: " + correctOption.text;
+            question.explanation = question.explanation || answerExplanations.get(question.number) ||
+                "Key takeaway: " + correctOption.text;
         });
         return parsed;
     }
