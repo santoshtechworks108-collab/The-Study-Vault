@@ -1,0 +1,22 @@
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Dependencies, logs, and generated output
+node_modules/
+*.log
+coverage/
+dist/
+build/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Keep web content, image assets, quiz Markdown, and notes tracked.

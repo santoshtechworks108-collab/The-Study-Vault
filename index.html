@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8fafc">
+    <meta name="description" content="Explore chapter quizzes and study notes for school students with Santosh TechWorks.">
+    <title>StudySpace | Santosh TechWorks</title>
+    <link rel="icon" type="image/png" href="assets/Santosh_TechWorks_Developer_Icon_512.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/platform.css">
+    <script src="assets/landing.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#study-picker">Skip to chapter selection</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Santosh TechWorks StudySpace home">
+                <img src="assets/Santosh_TechWorks_Developer_Icon_512.png" alt="" width="44" height="44">
+                <span>Santosh <strong>TechWorks</strong></span>
+            </a>
+            <span class="header-note"><span aria-hidden="true">✦</span> Learn at your pace</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL STUDY SPACE</p>
+                    <h1>Small steps.<br><span>Big discoveries.</span></h1>
+                    <p class="hero-description">Pick a class, find your chapter, and turn what you’ve learned into knowledge that sticks. Take a quick quiz or download notes for your next study session.</p>
+                    <a class="hero-link" href="#study-picker">Find your chapter <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="hero-illustration">
+                        <div class="book-cover"><span>LEARN</span><strong>One page<br>at a time.</strong><i>✦</i></div>
+                        <div class="floating-note note-top">Curiosity<br>starts here</div>
+                        <div class="floating-note note-bottom"><span>✎</span> Keep exploring</div>
+                        <span class="spark spark-a">✦</span>
+                        <span class="spark spark-b">✳</span>
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <span><strong>01</strong> Choose a chapter</span>
+                    <span class="hero-divider"></span>
+                    <span><strong>02</strong> Learn your way</span>
+                    <span class="hero-divider"></span>
+                    <span><strong>03</strong> Grow with every try</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="study-section" id="study-picker">
+            <div class="section-heading">
+                <p class="eyebrow">LET’S GET STARTED</p>
+                <h2>What are you studying today?</h2>
+                <p>Choose your class, subject, and chapter to find your quiz and notes.</p>
+            </div>
+
+            <div class="study-layout">
+                <div class="picker-card">
+                    <div class="picker-step">
+                        <span class="step-number">01</span>
+                        <label for="class-select">Your class</label>
+                        <select id="class-select" aria-describedby="class-hint"></select>
+                        <span class="field-hint" id="class-hint">Choose your grade</span>
+                    </div>
+                    <div class="picker-step">
+                        <span class="step-number">02</span>
+                        <label for="subject-select">Your subject</label>
+                        <select id="subject-select" disabled></select>
+                        <span class="field-hint">Subjects update with your class</span>
+                    </div>
+                    <div class="picker-step">
+                        <span class="step-number">03</span>
+                        <label for="chapter-select">Your chapter</label>
+                        <select id="chapter-select" disabled></select>
+                        <span class="field-hint">Pick a chapter to see what’s ready</span>
+                    </div>
+                </div>
+
+                <aside class="chapter-card" aria-live="polite" aria-labelledby="selected-chapter">
+                    <div class="chapter-card-top">
+                        <span class="chapter-icon" aria-hidden="true">✎</span>
+                        <span id="chapter-readiness" class="readiness-pill">Loading chapters</span>
+                    </div>
+                    <p class="chapter-kicker" id="chapter-subject">Choose a subject</p>
+                    <h3 id="selected-chapter">Your chapter will appear here</h3>
+                    <p id="chapter-description" class="chapter-description">Select a chapter to see its quiz and notes.</p>
+                    <div class="chapter-facts">
+                        <div><span class="fact-icon" aria-hidden="true">☷</span><span id="question-count">— questions</span></div>
+                        <div><span class="fact-icon" aria-hidden="true">↓</span><span id="notes-status">Checking notes…</span></div>
+                    </div>
+                    <div class="chapter-actions">
+                        <button class="button button-primary" id="start-session" type="button" disabled>Start Quiz Session <span aria-hidden="true">→</span></button>
+                        <a class="button button-secondary notes-download" id="download-notes" href="" download hidden>Download Chapter Notes <span aria-hidden="true">↓</span></a>
+                        <button class="button notes-unavailable" id="notes-unavailable" type="button" disabled>Notes not available yet</button>
+                    </div>
+                    <p class="chapter-help" id="chapter-help">Choose a chapter above to continue.</p>
+                </aside>
+            </div>
+            <p class="selection-error" id="selection-error" role="alert" hidden></p>
+        </section>
+
+        <section class="promise-strip" aria-label="StudySpace features">
+            <div><span>⏱</span><p><strong>Focused sessions</strong><br>One clear question at a time</p></div>
+            <div><span>↻</span><p><strong>Fresh every try</strong><br>Questions shuffle each attempt</p></div>
+            <div><span>✦</span><p><strong>Made for learners</strong><br>Simple, friendly, and accessible</p></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="index.html">
+                <img src="assets/Santosh_TechWorks_Developer_Icon_512.png" alt="" width="32" height="32">
+                <span>Santosh <strong>TechWorks</strong></span>
+            </a>
+            <p>Keep asking questions. Keep finding answers.</p>
+            <span>© 2026 Santosh TechWorks</span>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+CLASS 8 MATHEMATICS
+Linear Equations in One Variable — sample study notes
+
+An equation says that two expressions have the same value. A variable is a letter,
+such as x, that stands for a number.
+
+To solve an equation, keep it balanced: perform the same operation on both sides.
+Use inverse operations to isolate the variable. Addition and subtraction undo each
+other; multiplication and division undo each other.
+
+Example:
+  3x + 5 = 20
+  3x = 20 - 5
+  3x = 15
+  x = 15 / 3
+  x = 5
+
+Check by substituting the answer into the original equation:
+  3(5) + 5 = 20
+
+This is a sample notes entry. Replace or expand it with your chapter's complete notes.

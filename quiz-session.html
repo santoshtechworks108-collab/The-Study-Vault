@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8fafc">
+    <meta name="description" content="Take a chapter quiz with Santosh TechWorks StudySpace.">
+    <title>Quiz Session | Santosh TechWorks</title>
+    <link rel="icon" type="image/png" href="assets/Santosh_TechWorks_Developer_Icon_512.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/quiz-session.css">
+    <script src="assets/quiz-session.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to quiz</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Santosh TechWorks home">
+                <img src="assets/Santosh_TechWorks_Developer_Icon_512.png" alt="" width="44" height="44">
+                <span>Santosh <strong>TechWorks</strong></span>
+            </a>
+            <div class="session-header-actions">
+                <a class="home-link" href="index.html"><span aria-hidden="true">←</span> Change chapter</a>
+                <a class="button button-secondary session-notes" id="header-notes" href="" download hidden>Download notes <span aria-hidden="true">↓</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="page-shell">
+        <section class="quiz-heading" aria-labelledby="chapter-title">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="session-subject">KNOWLEDGE CHECK</span></p>
+            <div class="heading-row">
+                <div>
+                    <p class="class-label" id="class-label">CLASS</p>
+                    <h1 id="chapter-title">Loading chapter…</h1>
+                    <p class="heading-description" id="chapter-description">Test what you know, one question at a time.</p>
+                </div>
+                <div class="timer-card" id="timer-card" aria-label="Quiz countdown timer">
+                    <span class="timer-icon" aria-hidden="true">◷</span>
+                    <div>
+                        <span class="timer-label" id="timer-label">TIME LIMIT</span>
+                        <time id="quiz-timer" class="timer-value" aria-live="off">01:00:00</time>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="loading-state" class="state-card" role="status">
+            <span class="loader" aria-hidden="true"></span>
+            <p>Loading your quiz questions…</p>
+        </div>
+        <div id="error-state" class="state-card error-state" role="alert" hidden>
+            <span class="state-icon" aria-hidden="true">!</span>
+            <h2>We couldn’t load the quiz</h2>
+            <p id="error-message">Please refresh the page and try again.</p>
+            <button class="button button-primary" id="retry-load" type="button">Try again</button>
+        </div>
+
+        <section id="intro-panel" class="content-card intro-panel" hidden aria-labelledby="intro-title">
+            <div class="intro-icon" aria-hidden="true">🏺</div>
+            <p class="eyebrow">READY WHEN YOU ARE</p>
+            <h2 id="intro-title">Ready to explore this chapter?</h2>
+            <p class="intro-copy">Take your time and think carefully. Your one-hour timer starts when you begin, and you’ll get instant feedback as you go.</p>
+            <div class="quiz-facts">
+                <div><strong id="intro-question-count">40</strong><span>questions</span></div>
+                <div><strong>60</strong><span>minutes</span></div>
+                <div><strong>One at a time</strong><span>instant feedback</span></div>
+            </div>
+            <button class="button button-primary start-button" id="start-quiz" type="button">Start the quiz <span aria-hidden="true">→</span></button>
+            <p class="shuffle-note"><span aria-hidden="true">⤨</span> Questions are shuffled for every attempt</p>
+        </section>
+
+        <section id="quiz-panel" hidden aria-label="Quiz questions">
+            <div class="quiz-toolbar">
+                <div class="progress-copy">
+                    <span id="question-counter">Question 1 of 40</span>
+                    <span id="answered-counter">0 answered</span>
+                </div>
+                <div class="progress-track" role="progressbar" id="quiz-progress" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <article class="content-card question-card" aria-labelledby="question-text">
+                <div class="question-topline">
+                    <span class="question-number" id="question-number">01</span>
+                    <span class="topic-tag">CHOOSE ONE ANSWER</span>
+                </div>
+                <h2 id="question-text" tabindex="-1"></h2>
+                <div class="options-list" id="options-list" role="group" aria-label="Answer options"></div>
+                <div id="feedback" class="feedback" role="status" aria-live="polite" hidden>
+                    <span id="feedback-icon" class="feedback-icon" aria-hidden="true"></span>
+                    <div>
+                        <strong id="feedback-title"></strong>
+                        <p id="feedback-copy"></p>
+                    </div>
+                </div>
+                <div class="question-nav">
+                    <button class="button button-secondary" id="previous-question" type="button">← Previous</button>
+                    <button class="button button-text" id="finish-quiz" type="button">Finish quiz</button>
+                    <button class="button button-primary" id="next-question" type="button">Next question <span aria-hidden="true">→</span></button>
+                </div>
+            </article>
+            <p class="quiz-note">Your progress is saved for this attempt while this page stays open.</p>
+        </section>
+
+        <section id="results-panel" class="content-card results-panel" hidden aria-labelledby="results-title">
+            <div class="result-hero">
+                <div class="result-medal" aria-hidden="true">✦</div>
+                <p class="eyebrow" id="result-eyebrow">QUIZ COMPLETE</p>
+                <h2 id="results-title">Your results are in</h2>
+                <p id="performance-message" class="performance-message"></p>
+                <div class="score-display"><strong id="score-value">0/40</strong><span id="score-percentage">0%</span></div>
+            </div>
+            <div class="result-stats">
+                <div><span class="stat-icon" aria-hidden="true">✓</span><strong id="correct-count">0</strong><span>Correct</span></div>
+                <div><span class="stat-icon incorrect-icon" aria-hidden="true">×</span><strong id="incorrect-count">0</strong><span>Incorrect / skipped</span></div>
+                <div><span class="stat-icon time-icon" aria-hidden="true">◷</span><strong id="time-taken">00:00:00</strong><span>Time taken</span></div>
+            </div>
+            <div class="results-actions">
+                <button class="button button-primary" id="retake-quiz" type="button">Retake quiz <span aria-hidden="true">↻</span></button>
+                <a class="button button-secondary" href="index.html">Change chapter</a>
+                <a class="button button-secondary session-notes" id="results-notes" href="" download hidden>Download notes <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="review-heading">
+                <div><p class="eyebrow">LOOK BACK & LEARN</p><h3>Answer review</h3></div>
+                <p>Compare your answers with the answer key.</p>
+            </div>
+            <ol class="review-list" id="review-list"></ol>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <img src="assets/Santosh_TechWorks_Developer_Icon_512.png" alt="" width="28" height="28">
+        <span>Made for curious minds · Santosh TechWorks</span>
+    </footer>
+</body>
+</html>

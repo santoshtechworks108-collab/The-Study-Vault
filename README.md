@@ -1,0 +1,74 @@
+# Santosh TechWorks StudySpace
+
+A lightweight, static study and quiz site for chapter-based school learning. It is designed for GitHub Pages and uses relative paths throughout.
+
+## Project structure
+
+```text
+quiz_session/
+├── index.html                         # Landing page and class/subject/chapter picker
+├── quiz-session.html                  # Reusable one-question-at-a-time quiz
+├── quizzes.json                       # Content registry for classes, subjects, and chapters
+├── content/
+│   └── class6_SocialQuiz.md            # Class 6 Social Science source quiz
+├── notes/
+│   └── class8-linear-equations.txt     # Example downloadable chapter notes
+└── assets/
+    ├── Santosh_TechWorks_Developer_Icon_512.png
+    ├── platform.css
+    ├── landing.js
+    ├── quiz-session.css
+    └── quiz-session.js
+```
+
+## Run locally
+
+The browser fetches `quizzes.json` and the Markdown source, so serve the folder over HTTP rather than opening the page as a `file://` URL:
+
+```powershell
+cd E:\quiz_session
+python -m http.server 8000
+```
+
+Open <http://localhost:8000>.
+
+## Add a class, subject, chapter, or quiz
+
+1. Add a class object to `quizzes.json` with a unique `id` and display `name`.
+2. Add subjects under that class. Each subject has an `id`, `name`, and `chapters` array.
+3. Add a chapter with a unique `id`, `title`, and optional `description`.
+4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. Use the existing `content/class6_SocialQuiz.md` structure: numbered bold questions, A–D options, and a numbered `### Answer Key`.
+5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
+6. To add downloadable notes, place a `.md`, `.pdf`, or `.txt` file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
+
+Chapters without quiz or notes files remain visible as upcoming entries with unavailable actions. The Class 8 examples in the registry demonstrate both notes availability and a chapter with no notes.
+
+Example:
+
+```json
+{
+  "id": "new-chapter",
+  "title": "A New Chapter",
+  "description": "Short chapter summary.",
+  "quizFile": "content/new-chapter.md",
+  "notesFile": "notes/new-chapter.pdf"
+}
+```
+
+The class and subject selectors are populated from the registry; no UI code changes are needed when adding content that follows this structure.
+
+## Quiz behavior
+
+- Starting a quiz from the landing page shuffles the questions and starts a 60-minute countdown.
+- Correct and incorrect answers receive immediate feedback; the source can optionally include `Explanation:` or `Key takeaway:` lines below a question's options. If no explanation is present, the correct answer is shown as the takeaway.
+- Submission shows the score, percentage, time taken, performance message, and a complete answer review.
+- Retaking shuffles the questions again and resets the timer.
+
+## Publish with GitHub Pages
+
+1. Push the `main` branch to the GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Select **main** and **/(root)**, then click **Save**.
+
+The site will be served at `https://theuniquedawg29-cloud.github.io/Quiz-Session/`.

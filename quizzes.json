@@ -1,0 +1,68 @@
+{
+  "classes": [
+    {
+      "id": "class-6",
+      "name": "Class 6",
+      "subjects": [
+        {
+          "id": "social-science",
+          "name": "Social Science",
+          "chapters": [
+            {
+              "id": "beginnings-of-indian-civilisation",
+              "title": "The Beginnings of Indian Civilisation",
+              "description": "Explore early cities, river systems, settlements, and the foundations of Indian civilisation.",
+              "quizFile": "content/class6_SocialQuiz.md",
+              "notesFile": null
+            }
+          ]
+        },
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "patterns-in-mathematics",
+              "title": "Patterns in Mathematics",
+              "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
+              "quizFile": null,
+              "notesFile": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class-8",
+      "name": "Class 8",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "linear-equations",
+              "title": "Linear Equations in One Variable",
+              "description": "Sample notes are available for this chapter. Add its quiz file when the question set is ready.",
+              "quizFile": null,
+              "notesFile": "notes/class8-linear-equations.txt"
+            }
+          ]
+        },
+        {
+          "id": "social-science",
+          "name": "Social Science",
+          "chapters": [
+            {
+              "id": "resources",
+              "title": "Resources",
+              "description": "A sample chapter entry without attached notes or a quiz yet.",
+              "quizFile": null,
+              "notesFile": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

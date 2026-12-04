@@ -1,0 +1,389 @@
+(function () {
+    "use strict";
+
+    const TIME_LIMIT_SECONDS = 60 * 60;
+    const elements = {
+        loading: document.getElementById("loading-state"),
+        error: document.getElementById("error-state"),
+        errorMessage: document.getElementById("error-message"),
+        retryLoad: document.getElementById("retry-load"),
+        intro: document.getElementById("intro-panel"),
+        classLabel: document.getElementById("class-label"),
+        subjectLabel: document.getElementById("session-subject"),
+        chapterTitle: document.getElementById("chapter-title"),
+        chapterDescription: document.getElementById("chapter-description"),
+        introTitle: document.getElementById("intro-title"),
+        introQuestionCount: document.getElementById("intro-question-count"),
+        start: document.getElementById("start-quiz"),
+        quiz: document.getElementById("quiz-panel"),
+        timer: document.getElementById("quiz-timer"),
+        timerCard: document.getElementById("timer-card"),
+        timerLabel: document.getElementById("timer-label"),
+        counter: document.getElementById("question-counter"),
+        answeredCounter: document.getElementById("answered-counter"),
+        progress: document.getElementById("quiz-progress"),
+        progressFill: document.getElementById("progress-fill"),
+        questionNumber: document.getElementById("question-number"),
+        questionText: document.getElementById("question-text"),
+        options: document.getElementById("options-list"),
+        feedback: document.getElementById("feedback"),
+        feedbackIcon: document.getElementById("feedback-icon"),
+        feedbackTitle: document.getElementById("feedback-title"),
+        feedbackCopy: document.getElementById("feedback-copy"),
+        previous: document.getElementById("previous-question"),
+        next: document.getElementById("next-question"),
+        finish: document.getElementById("finish-quiz"),
+        results: document.getElementById("results-panel"),
+        resultEyebrow: document.getElementById("result-eyebrow"),
+        performance: document.getElementById("performance-message"),
+        score: document.getElementById("score-value"),
+        percentage: document.getElementById("score-percentage"),
+        correctCount: document.getElementById("correct-count"),
+        incorrectCount: document.getElementById("incorrect-count"),
+        timeTaken: document.getElementById("time-taken"),
+        review: document.getElementById("review-list"),
+        retake: document.getElementById("retake-quiz"),
+        headerNotes: document.getElementById("header-notes"),
+        resultsNotes: document.getElementById("results-notes")
+    };
+
+    let questionBank = [];
+    let questions = [];
+    let currentIndex = 0;
+    let answers = new Map();
+    let remainingSeconds = TIME_LIMIT_SECONDS;
+    let startedAt = 0;
+    let deadlineAt = 0;
+    let timerId = null;
+    let quizFinished = false;
+    let autoStart = false;
+
+    function parseQuiz(markdown) {
+        const questionsByNumber = new Map();
+        const answerKey = new Map();
+        let currentQuestion = null;
+        let inAnswerKey = false;
+
+        markdown.split(/\r?\n/).forEach(function (line) {
+            if (/^###\s+Answer Key\s*$/i.test(line.trim())) {
+                inAnswerKey = true;
+                currentQuestion = null;
+                return;
+            }
+            if (inAnswerKey) {
+                const keyEntry = line.match(/^\s*(\d+)\.\s+\*\*([A-D])\*\*/);
+                if (keyEntry) answerKey.set(Number(keyEntry[1]), keyEntry[2]);
+                return;
+            }
+            const questionMatch = line.match(/^\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
+            if (questionMatch) {
+                const number = Number(questionMatch[1]);
+                if (questionsByNumber.has(number)) throw new Error("Question numbers must be unique (duplicate " + number + ").");
+                currentQuestion = { number: number, text: questionMatch[2].trim(), options: [], explanation: "" };
+                questionsByNumber.set(number, currentQuestion);
+                return;
+            }
+            if (!currentQuestion) return;
+
+            const optionMatch = line.match(/^\s*\*\s*([A-D])\)\s*(.*?)\s*$/);
+            if (optionMatch) {
+                currentQuestion.options.push({ letter: optionMatch[1], text: optionMatch[2] });
+                return;
+            }
+            const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);
+            if (explanationMatch) currentQuestion.explanation = explanationMatch[1].trim();
+        });
+
+        const parsed = Array.from(questionsByNumber.values()).sort(function (a, b) { return a.number - b.number; });
+        if (!parsed.length) throw new Error("No numbered multiple-choice questions were found.");
+        parsed.forEach(function (question) {
+            question.correctLetter = answerKey.get(question.number);
+            if (question.options.length < 2 || !question.correctLetter ||
+                !question.options.some(function (option) { return option.letter === question.correctLetter; })) {
+                throw new Error("Question " + question.number + " is missing options or a valid answer-key entry.");
+            }
+            const correctOption = question.options.find(function (option) {
+                return option.letter === question.correctLetter;
+            });
+            question.correctText = correctOption.text;
+            question.explanation = question.explanation || "Key takeaway: " + correctOption.text;
+        });
+        return parsed;
+    }
+
+    function shuffle(items) {
+        const shuffled = items.slice();
+        for (let index = shuffled.length - 1; index > 0; index -= 1) {
+            const swapIndex = Math.floor(Math.random() * (index + 1));
+            const temporary = shuffled[index];
+            shuffled[index] = shuffled[swapIndex];
+            shuffled[swapIndex] = temporary;
+        }
+        return shuffled;
+    }
+
+    async function fetchJson(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(path + " returned HTTP " + response.status + ".");
+        return response.json();
+    }
+
+    async function fetchText(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(path + " returned HTTP " + response.status + ".");
+        return response.text();
+    }
+
+    function resolveChapter(registry) {
+        const params = new URLSearchParams(window.location.search);
+        const grade = registry.classes.find(function (item) { return item.id === params.get("class"); });
+        const subject = grade && grade.subjects.find(function (item) { return item.id === params.get("subject"); });
+        const chapter = subject && subject.chapters.find(function (item) { return item.id === params.get("chapter"); });
+        if (!grade || !subject || !chapter) {
+            throw new Error("Choose a class, subject, and chapter from the StudySpace home page.");
+        }
+        if (!chapter.quizFile) throw new Error("A quiz has not been added for this chapter yet. Please choose another chapter.");
+        return { grade: grade, subject: subject, chapter: chapter, start: params.get("start") === "1" };
+    }
+
+    function setNotesLink(link, path) {
+        if (!path) {
+            link.hidden = true;
+            link.removeAttribute("href");
+            return;
+        }
+        link.href = path;
+        link.setAttribute("download", path.split("/").pop());
+        link.hidden = false;
+    }
+
+    async function loadQuiz() {
+        elements.loading.hidden = false;
+        elements.error.hidden = true;
+        elements.intro.hidden = true;
+        elements.quiz.hidden = true;
+        try {
+            const registry = await fetchJson("quizzes.json");
+            const selection = resolveChapter(registry);
+            const markdown = await fetchText(selection.chapter.quizFile);
+            questionBank = parseQuiz(markdown);
+            questions = shuffle(questionBank);
+            autoStart = selection.start;
+
+            const chapterTitle = selection.chapter.title;
+            elements.classLabel.textContent = selection.grade.name.toUpperCase();
+            elements.subjectLabel.textContent = selection.subject.name.toUpperCase() + " · CHAPTER QUIZ";
+            elements.chapterTitle.textContent = chapterTitle;
+            elements.chapterDescription.textContent = selection.chapter.description || "Test what you know, one question at a time.";
+            elements.introTitle.textContent = "A fresh challenge in " + chapterTitle;
+            elements.introQuestionCount.textContent = String(questions.length);
+            document.title = chapterTitle + " Quiz | Santosh TechWorks";
+            setNotesLink(elements.headerNotes, selection.chapter.notesFile);
+            setNotesLink(elements.resultsNotes, selection.chapter.notesFile);
+
+            elements.loading.hidden = true;
+            if (autoStart) startQuiz();
+            else elements.intro.hidden = false;
+        } catch (error) {
+            elements.loading.hidden = true;
+            elements.error.hidden = false;
+            elements.errorMessage.textContent = error.message || "Please refresh the page and try again.";
+        }
+    }
+
+    function formatTime(seconds) {
+        const hours = Math.floor(seconds / 3600);
+        const minutes = Math.floor((seconds % 3600) / 60);
+        const remainder = seconds % 60;
+        return [hours, minutes, remainder].map(function (value) {
+            return String(value).padStart(2, "0");
+        }).join(":");
+    }
+
+    function updateTimer() {
+        remainingSeconds = Math.max(0, Math.ceil((deadlineAt - Date.now()) / 1000));
+        elements.timer.textContent = formatTime(remainingSeconds);
+        const warning = remainingSeconds <= 5 * 60 && remainingSeconds > 0;
+        elements.timerCard.classList.toggle("is-warning", warning);
+        elements.timerLabel.textContent = warning ? "TIME RUNNING LOW" : "TIME LIMIT";
+        if (remainingSeconds <= 0) finishQuiz(true);
+    }
+
+    function startQuiz() {
+        if (!questions.length || quizFinished) return;
+        currentIndex = 0;
+        answers = new Map();
+        remainingSeconds = TIME_LIMIT_SECONDS;
+        startedAt = Date.now();
+        deadlineAt = startedAt + TIME_LIMIT_SECONDS * 1000;
+        elements.intro.hidden = true;
+        elements.results.hidden = true;
+        elements.quiz.hidden = false;
+        updateTimer();
+        timerId = window.setInterval(updateTimer, 1000);
+        renderQuestion();
+        elements.questionText.focus();
+    }
+
+    function renderQuestion() {
+        const question = questions[currentIndex];
+        const selected = answers.get(question.number);
+        elements.counter.textContent = "Question " + (currentIndex + 1) + " of " + questions.length;
+        elements.answeredCounter.textContent = answers.size + " answered";
+        elements.questionNumber.textContent = String(currentIndex + 1).padStart(2, "0");
+        elements.questionText.textContent = question.text;
+        const progress = Math.round(((currentIndex + 1) / questions.length) * 100);
+        elements.progressFill.style.width = progress + "%";
+        elements.progress.setAttribute("aria-valuenow", String(progress));
+        elements.progress.setAttribute("aria-valuetext", "Question " + (currentIndex + 1) + " of " + questions.length);
+        elements.previous.disabled = currentIndex === 0;
+        elements.next.innerHTML = currentIndex === questions.length - 1
+            ? "Finish quiz <span aria-hidden=\"true\">✓</span>"
+            : "Next question <span aria-hidden=\"true\">→</span>";
+        elements.options.replaceChildren();
+
+        question.options.forEach(function (option) {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "option";
+            button.disabled = Boolean(selected);
+            button.setAttribute("aria-pressed", selected === option.letter ? "true" : "false");
+            if (selected && option.letter === question.correctLetter) button.classList.add("is-correct");
+            if (selected === option.letter && selected !== question.correctLetter) button.classList.add("is-incorrect");
+            const letter = document.createElement("span");
+            letter.className = "option-letter";
+            letter.textContent = option.letter;
+            const text = document.createElement("span");
+            text.className = "option-text";
+            text.textContent = option.text;
+            button.append(letter, text);
+            button.addEventListener("click", function () { selectAnswer(question, option); });
+            elements.options.appendChild(button);
+        });
+        if (selected) showFeedback(question, selected);
+        else elements.feedback.hidden = true;
+    }
+
+    function selectAnswer(question, option) {
+        if (answers.has(question.number) || quizFinished) return;
+        answers.set(question.number, option.letter);
+        showFeedback(question, option.letter);
+        renderQuestion();
+    }
+
+    function showFeedback(question, selectedLetter) {
+        const correct = selectedLetter === question.correctLetter;
+        elements.feedback.hidden = false;
+        elements.feedback.className = "feedback " + (correct ? "is-correct" : "is-incorrect");
+        elements.feedbackIcon.textContent = correct ? "✓" : "!";
+        elements.feedbackTitle.textContent = correct ? "That’s right!" : "Not quite — the answer is " + question.correctLetter + ".";
+        elements.feedbackCopy.textContent = question.explanation;
+    }
+
+    function moveQuestion(offset) {
+        if (offset > 0 && currentIndex === questions.length - 1) {
+            finishQuiz(false);
+            return;
+        }
+        currentIndex = Math.max(0, Math.min(questions.length - 1, currentIndex + offset));
+        renderQuestion();
+        elements.questionText.focus();
+    }
+
+    function finishQuiz(timedOut) {
+        if (quizFinished) return;
+        if (!timedOut && answers.size < questions.length &&
+            !window.confirm("You have " + (questions.length - answers.size) + " unanswered question(s). Finish and submit anyway?")) return;
+        quizFinished = true;
+        window.clearInterval(timerId);
+        timerId = null;
+        const elapsed = Math.min(TIME_LIMIT_SECONDS, Math.max(0, Math.floor((Date.now() - startedAt) / 1000)));
+        const correct = questions.reduce(function (total, question) {
+            return total + (answers.get(question.number) === question.correctLetter ? 1 : 0);
+        }, 0);
+        const percentage = Math.round((correct / questions.length) * 100);
+
+        elements.quiz.hidden = true;
+        elements.intro.hidden = true;
+        elements.results.hidden = false;
+        elements.resultEyebrow.textContent = timedOut ? "TIME IS UP" : "QUIZ COMPLETE";
+        elements.score.textContent = correct + "/" + questions.length;
+        elements.percentage.textContent = percentage + "%";
+        elements.correctCount.textContent = String(correct);
+        elements.incorrectCount.textContent = String(questions.length - correct);
+        elements.timeTaken.textContent = formatTime(elapsed);
+        elements.performance.textContent = performanceMessage(percentage);
+        renderReview();
+        elements.results.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function performanceMessage(percentage) {
+        if (percentage >= 90) return "Outstanding work — you’ve mastered this chapter!";
+        if (percentage >= 75) return "Great job! You have a strong understanding of the topic.";
+        if (percentage >= 50) return "Good effort. Review the answers below to strengthen your knowledge.";
+        return "Keep learning — the answer review is a great place to start your next revision.";
+    }
+
+    function renderReview() {
+        elements.review.replaceChildren();
+        questions.forEach(function (question, index) {
+            const selectedLetter = answers.get(question.number);
+            const selectedOption = question.options.find(function (option) { return option.letter === selectedLetter; });
+            const correct = selectedLetter === question.correctLetter;
+            const item = document.createElement("li");
+            item.className = "review-item " + (correct ? "review-correct" : "review-incorrect");
+            const title = document.createElement("p");
+            title.className = "review-question";
+            const number = document.createElement("span");
+            number.className = "review-index";
+            number.textContent = String(index + 1).padStart(2, "0") + ".";
+            const prompt = document.createElement("span");
+            prompt.textContent = question.text;
+            title.append(number, prompt);
+            item.appendChild(title);
+
+            const yourAnswer = document.createElement("p");
+            yourAnswer.className = "review-answer";
+            const yourLabel = document.createElement("span");
+            yourLabel.textContent = "Your answer:";
+            const yourValue = document.createElement("strong");
+            yourValue.className = correct ? "answer-correct" : "answer-incorrect";
+            yourValue.textContent = selectedOption ? selectedOption.letter + ") " + selectedOption.text : "Not answered";
+            yourAnswer.append(yourLabel, yourValue);
+
+            const correctAnswer = document.createElement("p");
+            correctAnswer.className = "review-answer";
+            const correctLabel = document.createElement("span");
+            correctLabel.textContent = "Correct answer:";
+            const correctValue = document.createElement("strong");
+            correctValue.className = "answer-correct";
+            correctValue.textContent = question.correctLetter + ") " + question.correctText;
+            correctAnswer.append(correctLabel, correctValue);
+            item.append(yourAnswer, correctAnswer);
+            elements.review.appendChild(item);
+        });
+    }
+
+    elements.start.addEventListener("click", startQuiz);
+    elements.retryLoad.addEventListener("click", loadQuiz);
+    elements.previous.addEventListener("click", function () { moveQuestion(-1); });
+    elements.next.addEventListener("click", function () { moveQuestion(1); });
+    elements.finish.addEventListener("click", function () { finishQuiz(false); });
+    elements.retake.addEventListener("click", function () {
+        questions = shuffle(questionBank);
+        answers = new Map();
+        currentIndex = 0;
+        remainingSeconds = TIME_LIMIT_SECONDS;
+        quizFinished = false;
+        window.clearInterval(timerId);
+        timerId = null;
+        elements.timerCard.classList.remove("is-warning");
+        elements.timerLabel.textContent = "TIME LIMIT";
+        elements.timer.textContent = formatTime(TIME_LIMIT_SECONDS);
+        elements.results.hidden = true;
+        elements.intro.hidden = false;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    loadQuiz();
+}());

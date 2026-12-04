@@ -1,0 +1,202 @@
+(function () {
+    "use strict";
+
+    const elements = {
+        classSelect: document.getElementById("class-select"),
+        subjectSelect: document.getElementById("subject-select"),
+        chapterSelect: document.getElementById("chapter-select"),
+        chapterSubject: document.getElementById("chapter-subject"),
+        chapterTitle: document.getElementById("selected-chapter"),
+        chapterDescription: document.getElementById("chapter-description"),
+        readiness: document.getElementById("chapter-readiness"),
+        questionCount: document.getElementById("question-count"),
+        notesStatus: document.getElementById("notes-status"),
+        start: document.getElementById("start-session"),
+        notesDownload: document.getElementById("download-notes"),
+        notesUnavailable: document.getElementById("notes-unavailable"),
+        help: document.getElementById("chapter-help"),
+        error: document.getElementById("selection-error")
+    };
+
+    let registry = null;
+    let chapterRequestId = 0;
+
+    async function loadRegistry() {
+        try {
+            const response = await fetch("quizzes.json");
+            if (!response.ok) throw new Error("Content registry returned HTTP " + response.status + ".");
+            registry = await response.json();
+            if (!Array.isArray(registry.classes) || registry.classes.length === 0) {
+                throw new Error("The content registry does not contain any classes.");
+            }
+            fillSelect(elements.classSelect, registry.classes, "Choose a class");
+            elements.classSelect.disabled = false;
+            elements.classSelect.value = registry.classes[0].id;
+            updateSubjects();
+        } catch (error) {
+            showError("We couldn’t load the study library. " + (error.message || "Try refreshing the page."));
+            elements.start.disabled = true;
+        }
+    }
+
+    function fillSelect(select, items, placeholder) {
+        select.replaceChildren();
+        const prompt = document.createElement("option");
+        prompt.value = "";
+        prompt.textContent = placeholder;
+        select.appendChild(prompt);
+        items.forEach(function (item) {
+            const option = document.createElement("option");
+            option.value = item.id;
+            option.textContent = item.name || item.title;
+            select.appendChild(option);
+        });
+    }
+
+    function selectedClass() {
+        return registry.classes.find(function (item) { return item.id === elements.classSelect.value; });
+    }
+
+    function selectedSubject() {
+        const grade = selectedClass();
+        return grade && grade.subjects.find(function (item) { return item.id === elements.subjectSelect.value; });
+    }
+
+    function selectedChapter() {
+        const subject = selectedSubject();
+        return subject && subject.chapters.find(function (item) { return item.id === elements.chapterSelect.value; });
+    }
+
+    function updateSubjects() {
+        const grade = selectedClass();
+        const subjects = grade ? grade.subjects : [];
+        fillSelect(elements.subjectSelect, subjects, subjects.length ? "Choose a subject" : "No subjects added");
+        elements.subjectSelect.disabled = subjects.length === 0;
+        if (subjects.length) {
+            elements.subjectSelect.value = subjects[0].id;
+            updateChapters();
+        } else {
+            fillSelect(elements.chapterSelect, [], "No chapters added");
+            elements.chapterSelect.disabled = true;
+            renderChapter(null, null, null);
+        }
+    }
+
+    function updateChapters() {
+        const subject = selectedSubject();
+        const chapters = subject ? subject.chapters : [];
+        fillSelect(elements.chapterSelect, chapters, chapters.length ? "Choose a chapter" : "No chapters added");
+        elements.chapterSelect.disabled = chapters.length === 0;
+        if (chapters.length) {
+            elements.chapterSelect.value = chapters[0].id;
+            updateChapterDetails();
+        } else {
+            renderChapter(null, selectedClass(), subject);
+        }
+    }
+
+    function updateChapterDetails() {
+        const chapter = selectedChapter();
+        const subject = selectedSubject();
+        const grade = selectedClass();
+        renderChapter(chapter, grade, subject);
+    }
+
+    function renderChapter(chapter, grade, subject) {
+        const requestId = ++chapterRequestId;
+        elements.error.hidden = true;
+        if (!chapter) {
+            elements.chapterSubject.textContent = subject ? grade.name + " · " + subject.name : "Choose a subject";
+            elements.chapterTitle.textContent = "Your chapter will appear here";
+            elements.chapterDescription.textContent = "Select a chapter to see its quiz and notes.";
+            elements.readiness.textContent = "CHOOSE A CHAPTER";
+            elements.readiness.className = "readiness-pill";
+            elements.questionCount.textContent = "— questions";
+            elements.notesStatus.textContent = "No notes attached";
+            elements.start.disabled = true;
+            showNotesUnavailable();
+            elements.help.textContent = "Choose a chapter above to continue.";
+            return;
+        }
+
+        elements.chapterSubject.textContent = grade.name + " · " + subject.name;
+        elements.chapterTitle.textContent = chapter.title;
+        elements.chapterDescription.textContent = chapter.description || "Choose how you’d like to study this chapter.";
+        const quizAvailable = Boolean(chapter.quizFile);
+        const notesAvailable = Boolean(chapter.notesFile);
+        elements.readiness.textContent = quizAvailable && notesAvailable
+            ? "QUIZ + NOTES"
+            : quizAvailable ? "QUIZ READY" : notesAvailable ? "NOTES READY" : "COMING SOON";
+        elements.readiness.className = "readiness-pill " +
+            (quizAvailable ? "is-ready" : notesAvailable ? "is-notes" : "is-upcoming");
+        elements.notesStatus.textContent = notesAvailable ? "Chapter notes available" : "Notes not attached yet";
+        if (notesAvailable) {
+            elements.notesDownload.href = chapter.notesFile;
+            elements.notesDownload.setAttribute("download", chapter.notesFile.split("/").pop());
+            elements.notesDownload.hidden = false;
+            elements.notesUnavailable.hidden = true;
+        } else {
+            showNotesUnavailable();
+        }
+        elements.start.disabled = !quizAvailable;
+        elements.questionCount.textContent = quizAvailable ? "Loading question count…" : "Quiz not available yet";
+        elements.help.textContent = quizAvailable
+            ? "A fresh question order and 60-minute timer start when you begin."
+            : notesAvailable ? "Notes are ready to download; the quiz will be added later."
+                : "This chapter is listed as an example and is not ready yet.";
+
+        if (quizAvailable) {
+            getQuestionCount(chapter.quizFile).then(function (count) {
+                if (requestId !== chapterRequestId) return;
+                elements.questionCount.textContent = count + (count === 1 ? " question" : " questions");
+                elements.start.disabled = false;
+            }).catch(function (error) {
+                if (requestId !== chapterRequestId) return;
+                elements.questionCount.textContent = "Question count unavailable";
+                elements.start.disabled = true;
+                showError("Unable to read this quiz file. " + (error.message || "Check its path and Markdown format."));
+                elements.help.textContent = "The quiz could not be loaded. Please check the source file.";
+            });
+        }
+    }
+
+    function showNotesUnavailable() {
+        elements.notesDownload.hidden = true;
+        elements.notesDownload.removeAttribute("href");
+        elements.notesUnavailable.hidden = false;
+    }
+
+    async function getQuestionCount(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error("Quiz file returned HTTP " + response.status + ".");
+        const markdown = await response.text();
+        const questionSection = markdown.split(/^###\s+Answer Key\s*$/im)[0];
+        const count = (questionSection.match(/^\s*\d+\.\s+\*\*.+\*\*\s*$/gm) || []).length;
+        if (!count) throw new Error("No numbered questions were found.");
+        return count;
+    }
+
+    function showError(message) {
+        elements.error.textContent = message;
+        elements.error.hidden = false;
+    }
+
+    elements.classSelect.addEventListener("change", updateSubjects);
+    elements.subjectSelect.addEventListener("change", updateChapters);
+    elements.chapterSelect.addEventListener("change", updateChapterDetails);
+    elements.start.addEventListener("click", function () {
+        const grade = selectedClass();
+        const subject = selectedSubject();
+        const chapter = selectedChapter();
+        if (!chapter || !chapter.quizFile || elements.start.disabled) return;
+        const params = new URLSearchParams({
+            class: grade.id,
+            subject: subject.id,
+            chapter: chapter.id,
+            start: "1"
+        });
+        window.location.href = "quiz-session.html?" + params.toString();
+    });
+
+    loadRegistry();
+}());
