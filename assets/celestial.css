@@ -1,0 +1,79 @@
+/* Santosh TechWorks – StudySpace celestial layer (loads after platform.css) */
+html[data-theme="light"]{background:linear-gradient(180deg,#e8ecff 0%,#f6f3ff 55%,#fff1f6 100%) fixed}
+html[data-theme="dark"]{background:radial-gradient(ellipse at 20% 0%,#16204a 0%,#0b1220 55%,#05080f 100%) fixed}
+body{background:transparent}
+main,.site-footer,.presents-bar{position:relative;z-index:1}
+#celestial{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero-sky{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero-inner{z-index:1}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero{background:linear-gradient(180deg,#0a1226,#13203f)}
+
+/* Branding: drifts left to right */
+.presents-bar{overflow:hidden;height:46px;display:flex;align-items:center;
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(90deg,transparent,var(--primary-soft),transparent);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.presents-text{position:absolute;left:0;white-space:nowrap;font:700 .9rem/1 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--text);
+  animation:drift 18s linear infinite;will-change:transform}
+.presents-text strong{color:var(--primary-strong)}
+.presents-text em{font-family:"Playfair Display",Georgia,serif;font-style:italic;text-transform:none;
+  letter-spacing:.02em;font-size:1.12rem;color:var(--primary-strong)}
+.presents-bar:hover .presents-text{animation-play-state:paused}
+@keyframes drift{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}
+
+/* Cursor glow */
+.cursor-glow{position:fixed;left:0;top:0;width:380px;height:380px;margin:-190px 0 0 -190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.16),transparent 65%);
+  pointer-events:none;z-index:0;opacity:0;transition:opacity .3s;display:none}
+.has-fine-pointer .cursor-glow{display:block}
+
+/* Translucent surfaces */
+.site-header{background:color-mix(in srgb,var(--surface) 78%,transparent)}
+.picker-card{background:color-mix(in srgb,var(--surface) 80%,transparent)}
+.promise-strip{background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.chapter-card{background:linear-gradient(150deg,rgba(255,254,250,.88),rgba(255,248,233,.84))}
+html[data-theme="dark"] .chapter-card{background:linear-gradient(150deg,rgba(33,31,26,.85),rgba(23,29,43,.85))}
+.picker-card,.chapter-card{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.picker-card,.chapter-card,.promise-strip>div{transition:transform .15s ease-out,box-shadow .3s,border-color .3s,background .25s}
+.picker-card:hover,.chapter-card:hover{box-shadow:0 20px 60px rgba(245,158,11,.18)}
+
+/* Scroll reveal (class added by JS only) */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Picker interactions */
+.picker-step{transition:transform .25s}
+.picker-step:focus-within{transform:translateX(6px)}
+.step-number{transition:background .3s,color .3s,box-shadow .3s}
+.picker-step.done .step-number{background:var(--primary);color:#1c1917;box-shadow:0 0 16px rgba(245,158,11,.55)}
+.picker-step select{transition:box-shadow .25s,border-color .25s}
+.picker-step select:hover:not(:disabled){border-color:var(--primary)}
+.picker-step select:focus{box-shadow:0 0 0 4px var(--primary-soft)}
+
+/* Chapter card pulse + ripple */
+.chapter-card.pop{animation:pop .55s ease}
+@keyframes pop{0%{box-shadow:0 0 0 0 rgba(245,158,11,.55)}100%{box-shadow:0 0 0 26px rgba(245,158,11,0)}}
+.button{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .6s linear;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+
+/* Hero motion (uses `translate` so existing rotations are kept) */
+.book-cover{animation:bob 5s ease-in-out infinite}
+.note-top{animation:bob 6s ease-in-out infinite reverse}
+.note-bottom{animation:bob 7s ease-in-out infinite}
+.spark{animation:twinkle 2.6s ease-in-out infinite}.spark-b{animation-delay:1.2s}
+@keyframes bob{50%{translate:0 -12px}}
+@keyframes twinkle{50%{opacity:.35;scale:.7}}
+.hero-illustration{transition:transform .2s ease-out}
+.orbit-one{animation:spin 40s linear infinite}
+.orbit-two{animation:spin 60s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (max-width:560px){.presents-bar{height:40px}.presents-text{font-size:.72rem;animation-duration:14s}}
+
+@media (prefers-reduced-motion:reduce){
+  .presents-text{animation:none;position:static;padding-left:1rem}
+  .reveal{opacity:1;transform:none;transition:none}
+} 
