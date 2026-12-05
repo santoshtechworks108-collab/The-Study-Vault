@@ -19,8 +19,8 @@
             {
               "id": "indias-cultural-roots",
               "title": "India's Cultural Roots",
-              "description": "Class 6 Social Science Chapter 7 notes and practice questions.",
-              "quizFile": null,
+              "description": "Class 6 Social Science Chapter 7 MCQs and notes on India's cultural roots.",
+              "quizFile": "content/class6_chapter7_IntroductionToIndia'sCulturalRoots.md",
               "notesFile": "notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf",
               "practiceFile": null
             }
@@ -93,20 +93,7 @@
             }
           ]
         },
-        {
-          "id": "social-science",
-          "name": "Social Science",
-          "chapters": [
-            {
-              "id": "introduction-to-indias-cultural-roots",
-              "title": "Introduction to India's Cultural Roots",
-              "description": "Class 7 Social Science MCQ practice on India's diverse cultural traditions and philosophies.",
-              "quizFile": "content/class7_IntroductionToIndia'sCulturalRoots.md",
-              "notesFile": null,
-              "practiceFile": null
-            }
-          ]
-        }
+        { "id": "social-science", "name": "Social Science", "chapters": [] }
       ]
     },
     {

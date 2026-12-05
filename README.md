@@ -13,7 +13,7 @@ quiz_session/
 ├── quizzes.json                       # Content registry for classes, subjects, and chapters
 ├── content/
 │   ├── class6_SocialQuiz.md            # Class 6 Social Science source quiz
-│   ├── class7_IntroductionToIndia'sCulturalRoots.md # Class 7 Social Science source quiz
+│   ├── class6_chapter7_IntroductionToIndia'sCulturalRoots.md # Class 6 Social Science source quiz
 │   └── Class8_Hydrogen_mcq             # Class 8 Chemistry source quiz
 ├── notes/                              # Downloadable study files referenced by quizzes.json
 │   └── practice_set/                    # Downloadable practice sets and worksheets
@@ -60,6 +60,12 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Class 8 | Science | Light and Spherical Mirrors | `notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf` |
 | Class 8 | Chemistry | Hydrogen | `notes/Class_8_Chemistry_Chapter_Hydrogen_Notes.pdf` |
 
+## Available Class 6 Social Science quizzes
+
+| Chapter | Quiz source |
+|---|---|
+| India's Cultural Roots | `content/class6_chapter7_IntroductionToIndia'sCulturalRoots.md` |
+
 ## Available Class 8 Science quizzes
 
 | Chapter | Quiz source |
@@ -67,12 +73,6 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Chapter 8: Nature of Matter | `content/nature_of_matter_class8.md` |
 | Chapter 9: Solutes, Solvents and Solutions | `content/world_of_solute_solvent_and_mixtures_class8.md` |
 | Chapter 10: Light, Mirrors and Lenses | `content/Class8_mirror_and_lenses.md` |
-
-## Available Class 7 Social Science quizzes
-
-| Chapter | Quiz source |
-|---|---|
-| Introduction to India's Cultural Roots | `content/class7_IntroductionToIndia'sCulturalRoots.md` |
 
 ## Available practice sets and worksheets
 
