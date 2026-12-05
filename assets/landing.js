@@ -1,6 +1,8 @@
 (function () {
     "use strict";
 
+    const QUIZ_SET_SIZE = 10;
+
     const elements = {
         classSelect: document.getElementById("class-select"),
         subjectSelect: document.getElementById("subject-select"),
@@ -150,7 +152,8 @@
         elements.start.disabled = !quizAvailable;
         elements.questionCount.textContent = quizAvailable ? "Loading question count…" : "Quiz not available yet";
         elements.help.textContent = quizAvailable
-            ? "A fresh question order and 60-minute timer start when you begin."
+            ? "Questions are grouped into sets of " + QUIZ_SET_SIZE + ". " +
+                (subject.id === "science" ? "Science gets 70" : "Other subjects get 40") + " seconds per question."
             : notesAvailable && practiceAvailable ? "Chapter notes and a practice set are ready; the quiz will be added later."
                 : notesAvailable ? "Chapter notes are ready to download; the quiz will be added later."
                     : practiceAvailable ? "The practice set is ready to download; the quiz will be added later."
@@ -159,7 +162,9 @@
         if (quizAvailable) {
             getQuestionCount(chapter.quizFile).then(function (count) {
                 if (requestId !== chapterRequestId) return;
-                elements.questionCount.textContent = count + (count === 1 ? " question" : " questions");
+                const setCount = Math.ceil(count / QUIZ_SET_SIZE);
+                elements.questionCount.textContent = count + (count === 1 ? " question" : " questions") +
+                    " · " + setCount + (setCount === 1 ? " quiz set" : " quiz sets");
                 elements.start.disabled = false;
             }).catch(function (error) {
                 if (requestId !== chapterRequestId) return;
@@ -219,7 +224,6 @@
             class: grade.id,
             subject: subject.id,
             chapter: chapter.id,
-            start: "1"
         });
         window.location.href = "quiz-session.html?" + params.toString();
     });

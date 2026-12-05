@@ -93,7 +93,20 @@
             }
           ]
         },
-        { "id": "social-science", "name": "Social Science", "chapters": [] }
+        {
+          "id": "social-science",
+          "name": "Social Science",
+          "chapters": [
+            {
+              "id": "introduction-to-indias-cultural-roots",
+              "title": "Introduction to India's Cultural Roots",
+              "description": "Class 7 Social Science MCQ practice on India's diverse cultural traditions and philosophies.",
+              "quizFile": "content/class7_IntroductionToIndia'sCulturalRoots.md",
+              "notesFile": null,
+              "practiceFile": null
+            }
+          ]
+        }
       ]
     },
     {

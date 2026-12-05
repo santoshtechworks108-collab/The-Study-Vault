@@ -2,7 +2,7 @@
 
 A lightweight, static study and quiz site for chapter-based school learning. It is designed for GitHub Pages and uses relative paths throughout.
 
-The landing page includes class filters for Classes 6–10 and subject filters for Mathematics, Science, English, and Social Science. A theme toggle switches between light and dark mode and remembers the selection across the landing and quiz pages.
+The landing page includes class filters for Classes 6–10 and subject filters for Mathematics, Science, English, and Social Science. The landing and quiz pages share an interactive celestial backdrop that respects reduced-motion preferences. A theme toggle switches between light and dark mode and remembers the selection across both pages.
 
 ## Project structure
 
@@ -13,6 +13,7 @@ quiz_session/
 ├── quizzes.json                       # Content registry for classes, subjects, and chapters
 ├── content/
 │   ├── class6_SocialQuiz.md            # Class 6 Social Science source quiz
+│   ├── class7_IntroductionToIndia'sCulturalRoots.md # Class 7 Social Science source quiz
 │   └── Class8_Hydrogen_mcq             # Class 8 Chemistry source quiz
 ├── notes/                              # Downloadable study files referenced by quizzes.json
 │   └── practice_set/                    # Downloadable practice sets and worksheets
@@ -67,6 +68,12 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Chapter 9: Solutes, Solvents and Solutions | `content/world_of_solute_solvent_and_mixtures_class8.md` |
 | Chapter 10: Light, Mirrors and Lenses | `content/Class8_mirror_and_lenses.md` |
 
+## Available Class 7 Social Science quizzes
+
+| Chapter | Quiz source |
+|---|---|
+| Introduction to India's Cultural Roots | `content/class7_IntroductionToIndia'sCulturalRoots.md` |
+
 ## Available practice sets and worksheets
 
 | Class | Subject | Practice set | File |
@@ -104,10 +111,11 @@ The class and subject selectors are populated from the registry; no UI code chan
 
 ## Quiz behavior
 
-- Starting a quiz from the landing page shuffles the questions and starts a 60-minute countdown.
+- Quiz questions are grouped in source order into sets of up to 10, labeled Quiz Set 1, Quiz Set 2, and so on. Learners choose a set before starting.
+- Each Science question has 70 seconds; questions in every other subject have 40 seconds. The countdown appears at the top right and runs separately for each question. On timeout, that question is marked unanswered and the next question starts automatically.
 - Correct and incorrect answers receive immediate feedback; the source can optionally include `Explanation:` or `Key takeaway:` lines below a question's options. If no explanation is present, the correct answer is shown as the takeaway.
 - Submission shows the score, percentage, time taken, performance message, and a complete answer review.
-- Retaking shuffles the questions again and resets the timer.
+- Questions shuffle within the selected set on each attempt. Retaking repeats that set and resets its timer; learners can return to the set list to choose another.
 
 ## Publish with GitHub Pages
 

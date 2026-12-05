@@ -1,12 +1,17 @@
 (function () {
     "use strict";
 
-    const TIME_LIMIT_SECONDS = 60 * 60;
+    const QUIZ_SET_SIZE = 10;
+    const DEFAULT_SECONDS_PER_QUESTION = 40;
+    const SCIENCE_SECONDS_PER_QUESTION = 70;
     const elements = {
         loading: document.getElementById("loading-state"),
         error: document.getElementById("error-state"),
         errorMessage: document.getElementById("error-message"),
         retryLoad: document.getElementById("retry-load"),
+        setPanel: document.getElementById("quiz-set-panel"),
+        setList: document.getElementById("quiz-set-list"),
+        setCount: document.getElementById("quiz-set-count"),
         intro: document.getElementById("intro-panel"),
         classLabel: document.getElementById("class-label"),
         subjectLabel: document.getElementById("session-subject"),
@@ -14,7 +19,10 @@
         chapterDescription: document.getElementById("chapter-description"),
         introTitle: document.getElementById("intro-title"),
         introQuestionCount: document.getElementById("intro-question-count"),
+        introTimeLimit: document.getElementById("intro-time-limit"),
         start: document.getElementById("start-quiz"),
+        backToQuizSets: document.getElementById("back-to-quiz-sets"),
+        resultsBackToQuizSets: document.getElementById("results-back-to-quiz-sets"),
         quiz: document.getElementById("quiz-panel"),
         timer: document.getElementById("quiz-timer"),
         timerCard: document.getElementById("timer-card"),
@@ -51,15 +59,19 @@
     };
 
     let questionBank = [];
+    let quizSets = [];
     let questions = [];
+    let selectedSetIndex = -1;
+    let secondsPerQuestion = DEFAULT_SECONDS_PER_QUESTION;
     let currentIndex = 0;
     let answers = new Map();
-    let remainingSeconds = TIME_LIMIT_SECONDS;
+    let questionTimeRemaining = new Map();
+    let expiredQuestions = new Set();
+    let remainingSeconds = 0;
     let startedAt = 0;
     let deadlineAt = 0;
     let timerId = null;
     let quizFinished = false;
-    let autoStart = false;
 
     function parseQuiz(markdown) {
         const questionsByNumber = new Map();
@@ -201,7 +213,7 @@
             throw new Error("Choose a class, subject, and chapter from the StudySpace home page.");
         }
         if (!chapter.quizFile) throw new Error("A quiz has not been added for this chapter yet. Please choose another chapter.");
-        return { grade: grade, subject: subject, chapter: chapter, start: params.get("start") === "1" };
+        return { grade: grade, subject: subject, chapter: chapter };
     }
 
     function setNotesLink(link, unavailable, path) {
@@ -223,24 +235,30 @@
     async function loadQuiz() {
         elements.loading.hidden = false;
         elements.error.hidden = true;
+        elements.setPanel.hidden = true;
         elements.intro.hidden = true;
         elements.quiz.hidden = true;
+        elements.timerCard.hidden = true;
         try {
             const registry = await fetchJson("quizzes.json");
             const selection = resolveChapter(registry);
             const markdown = await fetchText(selection.chapter.quizFile);
             questionBank = parseQuiz(markdown);
-            questions = shuffle(questionBank);
-            autoStart = selection.start;
+            quizSets = splitIntoQuizSets(questionBank);
+            secondsPerQuestion = selection.subject.id === "science"
+                ? SCIENCE_SECONDS_PER_QUESTION
+                : DEFAULT_SECONDS_PER_QUESTION;
+            selectedSetIndex = -1;
 
             const chapterTitle = selection.chapter.title;
             elements.classLabel.textContent = selection.grade.name.toUpperCase();
             elements.subjectLabel.textContent = selection.subject.name.toUpperCase() + " · CHAPTER QUIZ";
             elements.chapterTitle.textContent = chapterTitle;
             elements.chapterDescription.textContent = selection.chapter.description || "Test what you know, one question at a time.";
-            elements.introTitle.textContent = "A fresh challenge in " + chapterTitle;
-            elements.introQuestionCount.textContent = String(questions.length);
+            elements.timerLabel.textContent = "TIME PER QUESTION";
+            elements.timerCard.classList.remove("is-warning");
             document.title = chapterTitle + " Quiz | Santosh TechWorks";
+            renderQuizSets();
             setNotesLink(elements.headerNotes, elements.headerNotesUnavailable, selection.chapter.notesFile);
             setNotesLink(elements.introNotes, elements.introNotesUnavailable, selection.chapter.notesFile);
             if (selection.chapter.notesFile) {
@@ -255,13 +273,91 @@
             }
 
             elements.loading.hidden = true;
-            if (autoStart) startQuiz();
-            else elements.intro.hidden = false;
+            elements.setPanel.hidden = false;
         } catch (error) {
             elements.loading.hidden = true;
             elements.error.hidden = false;
             elements.errorMessage.textContent = error.message || "Please refresh the page and try again.";
         }
+    }
+
+    function splitIntoQuizSets(items) {
+        const sets = [];
+        for (let index = 0; index < items.length; index += QUIZ_SET_SIZE) {
+            sets.push(items.slice(index, index + QUIZ_SET_SIZE));
+        }
+        return sets;
+    }
+
+    function renderQuizSets() {
+        elements.setList.replaceChildren();
+        elements.setCount.textContent = quizSets.length + (quizSets.length === 1 ? " quiz set" : " quiz sets");
+        quizSets.forEach(function (set, index) {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "quiz-set-choice";
+            const number = document.createElement("span");
+            number.className = "quiz-set-number";
+            number.setAttribute("aria-hidden", "true");
+            number.textContent = String(index + 1).padStart(2, "0");
+            const content = document.createElement("span");
+            content.className = "quiz-set-content";
+            const title = document.createElement("strong");
+            title.className = "quiz-set-title";
+            title.textContent = "Quiz Set " + (index + 1);
+            const metadata = document.createElement("span");
+            metadata.className = "quiz-set-meta";
+            const questionCount = document.createElement("span");
+            questionCount.textContent = set.length + (set.length === 1 ? " question" : " questions");
+            const timePerQuestion = document.createElement("span");
+            timePerQuestion.textContent = secondsPerQuestion + " sec each";
+            metadata.append(questionCount, timePerQuestion);
+            content.append(title, metadata);
+            const arrow = document.createElement("span");
+            arrow.className = "quiz-set-arrow";
+            arrow.setAttribute("aria-hidden", "true");
+            arrow.textContent = "→";
+            button.setAttribute("aria-label", title.textContent + ", " + set.length + " questions, " +
+                secondsPerQuestion + " seconds per question");
+            button.append(number, content, arrow);
+            button.addEventListener("click", function () { selectQuizSet(index); });
+            elements.setList.appendChild(button);
+        });
+    }
+
+    function selectQuizSet(index) {
+        const set = quizSets[index];
+        if (!set) return;
+        selectedSetIndex = index;
+        questions = shuffle(set);
+        answers = new Map();
+        questionTimeRemaining = new Map();
+        expiredQuestions = new Set();
+        remainingSeconds = secondsPerQuestion;
+        quizFinished = false;
+        elements.introTitle.textContent = "Quiz Set " + (index + 1);
+        elements.introQuestionCount.textContent = String(questions.length);
+        elements.introTimeLimit.textContent = secondsPerQuestion + " sec / question";
+        elements.timer.textContent = formatCountdown(secondsPerQuestion);
+        elements.timerLabel.textContent = "TIME PER QUESTION";
+        elements.timerCard.classList.remove("is-warning");
+        elements.timerCard.hidden = false;
+        elements.setPanel.hidden = true;
+        elements.results.hidden = true;
+        elements.quiz.hidden = true;
+        elements.intro.hidden = false;
+    }
+
+    function backToQuizSets() {
+        window.clearInterval(timerId);
+        timerId = null;
+        deadlineAt = 0;
+        elements.timerCard.hidden = true;
+        elements.intro.hidden = true;
+        elements.quiz.hidden = true;
+        elements.results.hidden = true;
+        elements.setPanel.hidden = false;
+        window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function formatTime(seconds) {
@@ -273,28 +369,74 @@
         }).join(":");
     }
 
+    function formatCountdown(seconds) {
+        const minutes = Math.floor(seconds / 60);
+        const remainder = seconds % 60;
+        return [minutes, remainder].map(function (value) {
+            return String(value).padStart(2, "0");
+        }).join(":");
+    }
+
     function updateTimer() {
         remainingSeconds = Math.max(0, Math.ceil((deadlineAt - Date.now()) / 1000));
-        elements.timer.textContent = formatTime(remainingSeconds);
-        const warning = remainingSeconds <= 5 * 60 && remainingSeconds > 0;
+        elements.timer.textContent = formatCountdown(remainingSeconds);
+        const currentQuestion = questions[currentIndex];
+        if (currentQuestion) questionTimeRemaining.set(currentQuestion.number, remainingSeconds);
+        const warning = remainingSeconds <= 10 && remainingSeconds > 0;
         elements.timerCard.classList.toggle("is-warning", warning);
-        elements.timerLabel.textContent = warning ? "TIME RUNNING LOW" : "TIME LIMIT";
-        if (remainingSeconds <= 0) finishQuiz(true);
+        elements.timerLabel.textContent = "TIME LEFT";
+        if (remainingSeconds <= 0) timeOutQuestion();
+    }
+
+    function startQuestionTimer() {
+        window.clearInterval(timerId);
+        timerId = null;
+        const question = questions[currentIndex];
+        if (!questionTimeRemaining.has(question.number)) {
+            questionTimeRemaining.set(question.number, secondsPerQuestion);
+        }
+        remainingSeconds = questionTimeRemaining.get(question.number);
+        elements.timer.textContent = formatCountdown(remainingSeconds);
+        elements.timerCard.classList.remove("is-warning");
+        if (remainingSeconds <= 0) {
+            deadlineAt = 0;
+            elements.timerLabel.textContent = "TIME UP";
+            return;
+        }
+        elements.timerLabel.textContent = "TIME LEFT";
+        deadlineAt = Date.now() + remainingSeconds * 1000;
+        timerId = window.setInterval(updateTimer, 1000);
+    }
+
+    function timeOutQuestion() {
+        window.clearInterval(timerId);
+        timerId = null;
+        deadlineAt = 0;
+        const question = questions[currentIndex];
+        questionTimeRemaining.set(question.number, 0);
+        if (!answers.has(question.number)) expiredQuestions.add(question.number);
+        if (currentIndex === questions.length - 1) {
+            finishQuiz(true);
+            return;
+        }
+        currentIndex += 1;
+        renderQuestion();
+        elements.questionText.focus();
+        startQuestionTimer();
     }
 
     function startQuiz() {
         if (!questions.length || quizFinished) return;
         currentIndex = 0;
         answers = new Map();
-        remainingSeconds = TIME_LIMIT_SECONDS;
+        questionTimeRemaining = new Map();
+        expiredQuestions = new Set();
         startedAt = Date.now();
-        deadlineAt = startedAt + TIME_LIMIT_SECONDS * 1000;
         elements.intro.hidden = true;
         elements.results.hidden = true;
         elements.quiz.hidden = false;
-        updateTimer();
-        timerId = window.setInterval(updateTimer, 1000);
         renderQuestion();
+        startQuestionTimer();
         elements.questionText.focus();
     }
 
@@ -315,11 +457,12 @@
             : "Next question <span aria-hidden=\"true\">→</span>";
         elements.options.replaceChildren();
 
+        const expired = expiredQuestions.has(question.number);
         question.options.forEach(function (option) {
             const button = document.createElement("button");
             button.type = "button";
             button.className = "option";
-            button.disabled = Boolean(selected);
+            button.disabled = Boolean(selected) || expired;
             button.setAttribute("aria-pressed", selected === option.letter ? "true" : "false");
             if (selected && option.letter === question.correctLetter) button.classList.add("is-correct");
             if (selected === option.letter && selected !== question.correctLetter) button.classList.add("is-incorrect");
@@ -333,12 +476,17 @@
             button.addEventListener("click", function () { selectAnswer(question, option); });
             elements.options.appendChild(button);
         });
-        if (selected) showFeedback(question, selected);
+        if (expired) showTimeoutFeedback();
+        else if (selected) showFeedback(question, selected);
         else elements.feedback.hidden = true;
     }
 
     function selectAnswer(question, option) {
-        if (answers.has(question.number) || quizFinished) return;
+        if (answers.has(question.number) || expiredQuestions.has(question.number) || quizFinished) return;
+        if (deadlineAt && Date.now() >= deadlineAt) {
+            timeOutQuestion();
+            return;
+        }
         answers.set(question.number, option.letter);
         showFeedback(question, option.letter);
         renderQuestion();
@@ -353,24 +501,47 @@
         elements.feedbackCopy.textContent = question.explanation;
     }
 
+    function showTimeoutFeedback() {
+        elements.feedback.hidden = false;
+        elements.feedback.className = "feedback is-incorrect";
+        elements.feedbackIcon.textContent = "◷";
+        elements.feedbackTitle.textContent = "Time ran out";
+        elements.feedbackCopy.textContent = "This question was left unanswered and cannot be changed.";
+    }
+
     function moveQuestion(offset) {
+        if (deadlineAt && Date.now() >= deadlineAt) {
+            timeOutQuestion();
+            return;
+        }
         if (offset > 0 && currentIndex === questions.length - 1) {
             finishQuiz(false);
             return;
         }
-        currentIndex = Math.max(0, Math.min(questions.length - 1, currentIndex + offset));
+        const nextIndex = Math.max(0, Math.min(questions.length - 1, currentIndex + offset));
+        if (nextIndex === currentIndex) return;
+        if (remainingSeconds > 0) {
+            questionTimeRemaining.set(questions[currentIndex].number,
+                Math.max(0, Math.ceil((deadlineAt - Date.now()) / 1000)));
+        }
+        currentIndex = nextIndex;
         renderQuestion();
+        startQuestionTimer();
         elements.questionText.focus();
     }
 
     function finishQuiz(timedOut) {
         if (quizFinished) return;
+        if (!timedOut && deadlineAt && Date.now() >= deadlineAt) {
+            timeOutQuestion();
+            return;
+        }
         if (!timedOut && answers.size < questions.length &&
             !window.confirm("You have " + (questions.length - answers.size) + " unanswered question(s). Finish and submit anyway?")) return;
         quizFinished = true;
         window.clearInterval(timerId);
         timerId = null;
-        const elapsed = Math.min(TIME_LIMIT_SECONDS, Math.max(0, Math.floor((Date.now() - startedAt) / 1000)));
+        const elapsed = Math.max(0, Math.floor((Date.now() - startedAt) / 1000));
         const correct = questions.reduce(function (total, question) {
             return total + (answers.get(question.number) === question.correctLetter ? 1 : 0);
         }, 0);
@@ -442,17 +613,22 @@
     elements.previous.addEventListener("click", function () { moveQuestion(-1); });
     elements.next.addEventListener("click", function () { moveQuestion(1); });
     elements.finish.addEventListener("click", function () { finishQuiz(false); });
+    elements.backToQuizSets.addEventListener("click", backToQuizSets);
+    elements.resultsBackToQuizSets.addEventListener("click", backToQuizSets);
     elements.retake.addEventListener("click", function () {
-        questions = shuffle(questionBank);
+        questions = shuffle(quizSets[selectedSetIndex]);
         answers = new Map();
+        questionTimeRemaining = new Map();
+        expiredQuestions = new Set();
         currentIndex = 0;
-        remainingSeconds = TIME_LIMIT_SECONDS;
+        remainingSeconds = secondsPerQuestion;
         quizFinished = false;
         window.clearInterval(timerId);
         timerId = null;
         elements.timerCard.classList.remove("is-warning");
-        elements.timerLabel.textContent = "TIME LIMIT";
-        elements.timer.textContent = formatTime(TIME_LIMIT_SECONDS);
+        elements.timerLabel.textContent = "TIME PER QUESTION";
+        elements.timer.textContent = formatCountdown(secondsPerQuestion);
+        elements.introQuestionCount.textContent = String(questions.length);
         elements.results.hidden = true;
         elements.intro.hidden = false;
         window.scrollTo({ top: 0, behavior: "smooth" });

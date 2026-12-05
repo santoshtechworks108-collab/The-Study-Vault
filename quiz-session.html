@@ -11,10 +11,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/quiz-session.css">
+    <link rel="stylesheet" href="assets/celestial.css">
     <script src="assets/theme.js" defer></script>
     <script src="assets/quiz-session.js" defer></script>
+    <script src="assets/celestial.js" defer></script>
 </head>
 <body>
+    <canvas id="celestial" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to quiz</a>
     <header class="site-header">
         <div class="header-inner">
@@ -43,11 +47,11 @@
                     <h1 id="chapter-title">Loading chapter…</h1>
                     <p class="heading-description" id="chapter-description">Test what you know, one question at a time.</p>
                 </div>
-                <div class="timer-card" id="timer-card" aria-label="Quiz countdown timer">
+                <div class="timer-card" id="timer-card" aria-label="Time remaining for this question" hidden>
                     <span class="timer-icon" aria-hidden="true">◷</span>
                     <div>
-                        <span class="timer-label" id="timer-label">TIME LIMIT</span>
-                        <time id="quiz-timer" class="timer-value" aria-live="off">01:00:00</time>
+                        <span class="timer-label" id="timer-label">TIME PER QUESTION</span>
+                        <time id="quiz-timer" class="timer-value" aria-live="off">00:40</time>
                     </div>
                 </div>
             </div>
@@ -64,20 +68,33 @@
             <button class="button button-primary" id="retry-load" type="button">Try again</button>
         </div>
 
+        <section id="quiz-set-panel" class="content-card quiz-set-panel" hidden aria-labelledby="quiz-sets-title">
+            <div class="quiz-set-panel-heading">
+                <div>
+                    <p class="eyebrow">CHOOSE YOUR SESSION</p>
+                    <h2 id="quiz-sets-title">Choose a quiz set</h2>
+                    <p class="quiz-set-copy">Each set has up to 10 questions and a timer for every question.</p>
+                </div>
+                <span class="quiz-set-count" id="quiz-set-count"></span>
+            </div>
+            <div class="quiz-set-list" id="quiz-set-list"></div>
+        </section>
+
         <section id="intro-panel" class="content-card intro-panel" hidden aria-labelledby="intro-title">
             <div class="intro-icon" aria-hidden="true">🏺</div>
             <p class="eyebrow">READY WHEN YOU ARE</p>
             <h2 id="intro-title">Ready to explore this chapter?</h2>
-            <p class="intro-copy">Take your time and think carefully. Your one-hour timer starts when you begin, and you’ll get instant feedback as you go.</p>
+            <p class="intro-copy">Your timer starts when you begin. Answer each question before time runs out to continue.</p>
             <div class="quiz-facts">
-                <div><strong id="intro-question-count">40</strong><span>questions</span></div>
-                <div><strong>60</strong><span>minutes</span></div>
+                <div><strong id="intro-question-count">10</strong><span>questions</span></div>
+                <div><strong id="intro-time-limit">40 sec / question</strong><span>per question</span></div>
                 <div><strong>One at a time</strong><span>instant feedback</span></div>
             </div>
             <button class="button button-primary start-button" id="start-quiz" type="button">Start the quiz <span aria-hidden="true">→</span></button>
+            <button class="button button-secondary" id="back-to-quiz-sets" type="button">All quiz sets</button>
             <a class="button button-secondary session-intro-notes" id="intro-notes" href="" download hidden><span data-notes-label>Download Chapter Notes</span> <span data-notes-type></span> <span aria-hidden="true">↓</span></a>
             <button class="button button-secondary session-notes-unavailable" id="intro-notes-unavailable" type="button" disabled hidden>Notes Coming Soon</button>
-            <p class="shuffle-note"><span aria-hidden="true">⤨</span> Questions are shuffled for every attempt</p>
+            <p class="shuffle-note"><span aria-hidden="true">⤨</span> Questions are shuffled within this set on every attempt</p>
         </section>
 
         <section id="quiz-panel" hidden aria-label="Quiz questions">
@@ -129,6 +146,7 @@
             </div>
             <div class="results-actions">
                 <button class="button button-primary" id="retake-quiz" type="button">Retake quiz <span aria-hidden="true">↻</span></button>
+                <button class="button button-secondary" id="results-back-to-quiz-sets" type="button">All quiz sets</button>
                 <a class="button button-secondary" href="index.html">Change chapter</a>
                 <a class="button button-secondary session-notes" id="results-notes" href="" download hidden><span data-notes-label>Download notes</span> <span data-notes-type></span> <span aria-hidden="true">↓</span></a>
             </div>
