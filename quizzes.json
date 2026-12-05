@@ -191,6 +191,20 @@
           ]
         },
         {
+          "id": "chemistry",
+          "name": "Chemistry",
+          "chapters": [
+            {
+              "id": "hydrogen",
+              "title": "Hydrogen",
+              "description": "Class 8 Chemistry multiple-choice quiz and chapter notes on hydrogen.",
+              "quizFile": "content/Class8_Hydrogen_mcq",
+              "notesFile": "notes/Class_8_Chemistry_Chapter_Hydrogen_Notes.pdf",
+              "practiceFile": null
+            }
+          ]
+        },
+        {
           "id": "english",
           "name": "English",
           "chapters": []

@@ -12,7 +12,8 @@ quiz_session/
 ├── quiz-session.html                  # Reusable one-question-at-a-time quiz
 ├── quizzes.json                       # Content registry for classes, subjects, and chapters
 ├── content/
-│   └── class6_SocialQuiz.md            # Class 6 Social Science source quiz
+│   ├── class6_SocialQuiz.md            # Class 6 Social Science source quiz
+│   └── Class8_Hydrogen_mcq             # Class 8 Chemistry source quiz
 ├── notes/                              # Downloadable study files referenced by quizzes.json
 │   └── practice_set/                    # Downloadable practice sets and worksheets
 └── assets/
@@ -39,12 +40,12 @@ Open <http://localhost:8000>.
 1. Add a class object to `quizzes.json` with a unique `id` and display `name`.
 2. Add subjects under that class. Each subject has an `id`, `name`, and `chapters` array.
 3. Add a chapter with a unique `id`, `title`, and optional `description`.
-4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. The parser supports numbered bold questions with `* A)` options and numbered answer keys, as well as `**N.**` or `N.` question headings with `A.` options and answer-key tables.
+4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. The parser supports numbered bold questions with `* A)` options and numbered answer keys, as well as `**N.**`, `N.`, or `### N.` question headings with `A.` options and answer-key tables or inline `**Answer: B) ...**` answers.
 5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
 6. To add downloadable notes, place the file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
 7. To add a practice set or worksheet, set `practiceFile` to its relative path. The chapter card shows Quiz, Notes, and Practice as separate actions, with a disabled unavailable state for missing resources. Download controls URL-encode each path segment, so filenames containing spaces or Unicode characters work on GitHub Pages.
 
-The registry currently includes Classes 6–10 and all four subjects for each class. Chapters without quiz, notes, or practice files remain visible as upcoming entries with unavailable actions.
+The registry currently includes Classes 6–10, all four core subjects, and Chemistry for Class 8. Chapters without quiz, notes, or practice files remain visible as upcoming entries with unavailable actions.
 
 ## Available chapter notes
 
@@ -53,6 +54,7 @@ The registry currently includes Classes 6–10 and all four subjects for each cl
 | Class 6 | Social Science | India's Cultural Roots | `notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf` |
 | Class 8 | Science | Chapter 5: Exploring Forces | `notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf` |
 | Class 8 | Science | Light and Spherical Mirrors | `notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf` |
+| Class 8 | Chemistry | Hydrogen | `notes/Class_8_Chemistry_Chapter_Hydrogen_Notes.pdf` |
 
 ## Available practice sets and worksheets
 

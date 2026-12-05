@@ -103,9 +103,9 @@
                 }
                 return;
             }
-            const standardQuestion = line.match(/^\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
-            const boldNumberQuestion = line.match(/^\s*\*\*(\d+)\.\*\*\s*(.+?)\s*$/);
-            const plainQuestion = line.match(/^\s*(\d+)\.\s+(.+?)\s*$/);
+            const standardQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
+            const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(\d+)\.\*\*\s*(.+?)\s*$/);
+            const plainQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+(.+?)\s*$/);
             if (plainQuestion && !standardQuestion && !boldNumberQuestion && !hasFollowingOptions(lineIndex)) return;
             const questionMatch = standardQuestion || boldNumberQuestion || plainQuestion;
             if (questionMatch) {
@@ -129,6 +129,11 @@
                     letter: optionMatch[1],
                     text: optionMatch[2].replace(/\\\s*$/, "").trim()
                 });
+                return;
+            }
+            const inlineAnswer = line.match(/^\s*\*\*Answer:\s*([A-D])(?:[.)])/i);
+            if (inlineAnswer) {
+                answerKey.set(currentQuestion.number, inlineAnswer[1].toUpperCase());
                 return;
             }
             const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);

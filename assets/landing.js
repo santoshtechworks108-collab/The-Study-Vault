@@ -194,8 +194,9 @@
         const questionSection = markdown.split(/^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/im)[0];
         const boldNumberedCount = (questionSection.match(/^\s*\*\*\d+\.\*\*\s+.+$/gm) || []).length;
         const boldQuestionCount = (questionSection.match(/^\s*\d+\.\s+\*\*.+\*\*\s*$/gm) || []).length;
+        const headingQuestionCount = (questionSection.match(/^\s*#{1,6}\s*\d+\.\s+.+$/gm) || []).length;
         const plainQuestionCount = (questionSection.match(/^\s*\d+\.\s+.+$/gm) || []).length;
-        const count = boldNumberedCount || boldQuestionCount || plainQuestionCount;
+        const count = boldNumberedCount || boldQuestionCount || headingQuestionCount || plainQuestionCount;
         if (!count) throw new Error("No numbered questions were found.");
         return count;
     }
