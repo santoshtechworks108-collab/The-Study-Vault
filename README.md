@@ -40,7 +40,7 @@ Open <http://localhost:8000>.
 1. Add a class object to `quizzes.json` with a unique `id` and display `name`.
 2. Add subjects under that class. Each subject has an `id`, `name`, and `chapters` array.
 3. Add a chapter with a unique `id`, `title`, and optional `description`.
-4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. The parser supports numbered bold questions with `* A)` options and numbered answer keys, as well as `**N.**`, `N.`, or `### N.` question headings with `A.` options and answer-key tables or inline `**Answer: B) ...**` answers.
+4. Put the chapter's multiple-choice Markdown file under `content/` and set `quizFile` to its relative path. The parser supports numbered bold questions with `* A)` options and numbered answer keys, as well as `**N.**`, `N.`, or `### N.` question headings with `A.` options and answer-key tables (including headings such as `# Answer Key – Chapter Name`) or inline `**Answer: B) ...**` answers.
 5. To make the quiz available, provide `quizFile`; the landing page reads the source to display its question count. The session parser validates that each question has options and a matching answer-key entry.
 6. To add downloadable notes, place the file in the project and set `notesFile` to its relative path. Use `null` when notes are not ready.
 7. To add a practice set or worksheet, set `practiceFile` to its relative path. The chapter card shows Quiz, Notes, and Practice as separate actions, with a disabled unavailable state for missing resources. Download controls URL-encode each path segment, so filenames containing spaces or Unicode characters work on GitHub Pages.
@@ -53,8 +53,19 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 |---|---|---|---|
 | Class 6 | Social Science | India's Cultural Roots | `notes/Class_6_Social_Science_Chapter_7_Indias_Cultural_Roots.pdf` |
 | Class 8 | Science | Chapter 5: Exploring Forces | `notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf` |
+| Class 8 | Science | Chapter 8: Nature of Matter | `notes/Class_8_Science_Chapter_8_Nature_of_Matter_Notes.pdf` |
+| Class 8 | Science | Chapter 9: Solutes, Solvents and Solutions | `notes/Class_8_Science_Chapter_9_Solutes_Solvents_Solutions_Notes.pdf` |
+| Class 8 | Science | Chapter 10: Light, Mirrors and Lenses | `notes/Class_8_Science_Chapter_10_Light_Mirrors_Lenses_Notes.pdf` |
 | Class 8 | Science | Light and Spherical Mirrors | `notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf` |
 | Class 8 | Chemistry | Hydrogen | `notes/Class_8_Chemistry_Chapter_Hydrogen_Notes.pdf` |
+
+## Available Class 8 Science quizzes
+
+| Chapter | Quiz source |
+|---|---|
+| Chapter 8: Nature of Matter | `content/nature_of_matter_class8.md` |
+| Chapter 9: Solutes, Solvents and Solutions | `content/world_of_solute_solvent_and_mixtures_class8.md` |
+| Chapter 10: Light, Mirrors and Lenses | `content/Class8_mirror_and_lenses.md` |
 
 ## Available practice sets and worksheets
 
@@ -64,8 +75,17 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Class 7 | English | Admission Test Practice Set | `notes/practice_set/Class 7 Admission Test English Practice Set.pdf` |
 | Class 7 | Mathematics | Admission Test Practice Set | `notes/practice_set/Class 7 Admission Test Maths Practice Set.pdf` |
 | Class 8 | Mathematics | Mathematics Practice Set 1 | `notes/practice_set/Class 8 Mathematics – Practice Set 1.pdf` |
+| Class 8 | Mathematics | Compound Interest Practice Set 1 | `notes/practice_set/Class_8_Mathematics_Compound_Interest_Practice_Set_1.pdf` |
+| Class 8 | Mathematics | Circumference and Area Practice Set 2 | `notes/practice_set/Class_8_Mathematics_Circumference_and_Area_Practice_Set_2.pdf` |
 | Class 8 | Mathematics | Quadrilaterals Question Paper | `notes/practice_set/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf` |
 | Class 8 | Mathematics | Ganita Prakash: Chapters 1 to 7 Worksheet | `notes/practice_set/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf` |
+
+## Available Class 8 Mathematics quizzes
+
+| Chapter | Quiz source |
+|---|---|
+| Compound Interest | `content/compound_interest_class8.md` |
+| Circumference and Area | `content/circumferrence_and_Area_class_8.md` |
 
 Example:
 

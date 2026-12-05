@@ -68,18 +68,19 @@
         let currentQuestion = null;
         let inAnswerKey = false;
         const lines = markdown.split(/\r?\n/);
+        const answerKeyHeading = /^#{0,6}\s*Answer Key(?:\s+with Explanations)?(?:\s*[-–—:]\s*.+)?\s*$/i;
 
         function hasFollowingOptions(startIndex) {
             for (let index = startIndex + 1; index < lines.length; index += 1) {
                 if (/^\s*(?:\*\s*)?[A-D][.)]\s+/.test(lines[index])) return true;
                 if (/^\s*\*?\*?\d+\.\*?\*?/.test(lines[index]) ||
-                    /^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/i.test(lines[index].trim())) return false;
+                    answerKeyHeading.test(lines[index].trim())) return false;
             }
             return false;
         }
 
         lines.forEach(function (line, lineIndex) {
-            if (/^#{0,6}\s*Answer Key(?:\s+with Explanations)?\s*$/i.test(line.trim())) {
+            if (answerKeyHeading.test(line.trim())) {
                 inAnswerKey = true;
                 currentQuestion = null;
                 return;
@@ -90,12 +91,18 @@
                     answerKey.set(Number(keyEntry[1]), keyEntry[2]);
                     return;
                 }
-                const tableEntries = /(?:^|\s)(\d+)\s+([A-D])(?=\s|$)/g;
                 const matches = [];
+                const tableEntries = /\|\s*(\d+)\s*\|\s*([A-D])\s*(?=\||$)/g;
                 let tableEntry;
                 while ((tableEntry = tableEntries.exec(line)) !== null) {
                     answerKey.set(Number(tableEntry[1]), tableEntry[2]);
                     matches.push(tableEntry);
+                }
+                const plainEntries = /(?:^|\s)(\d+)\s+([A-D])(?=\s|$)/g;
+                let plainEntry;
+                while ((plainEntry = plainEntries.exec(line)) !== null) {
+                    answerKey.set(Number(plainEntry[1]), plainEntry[2]);
+                    matches.push(plainEntry);
                 }
                 if (matches.length === 1) {
                     const explanation = line.slice(matches[0].index + matches[0][0].length).trim();
@@ -105,9 +112,10 @@
             }
             const standardQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
             const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(\d+)\.\*\*\s*(.+?)\s*$/);
+            const fullyBoldQuestion = line.match(/^\s*#{0,6}\s*\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
             const plainQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+(.+?)\s*$/);
-            if (plainQuestion && !standardQuestion && !boldNumberQuestion && !hasFollowingOptions(lineIndex)) return;
-            const questionMatch = standardQuestion || boldNumberQuestion || plainQuestion;
+            if (plainQuestion && !standardQuestion && !boldNumberQuestion && !fullyBoldQuestion && !hasFollowingOptions(lineIndex)) return;
+            const questionMatch = standardQuestion || boldNumberQuestion || fullyBoldQuestion || plainQuestion;
             if (questionMatch) {
                 const number = Number(questionMatch[1]);
                 if (questionsByNumber.has(number)) throw new Error("Question numbers must be unique (duplicate " + number + ").");

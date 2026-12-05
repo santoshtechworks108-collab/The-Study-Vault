@@ -105,6 +105,22 @@
           "name": "Mathematics",
           "chapters": [
             {
+              "id": "compound-interest",
+              "title": "Compound Interest",
+              "description": "Class 8 Mathematics compound interest quiz and Practice Set 1.",
+              "quizFile": "content/compound_interest_class8.md",
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class_8_Mathematics_Compound_Interest_Practice_Set_1.pdf"
+            },
+            {
+              "id": "circumference-and-area",
+              "title": "Circumference and Area",
+              "description": "Class 8 Mathematics circumference and area quiz and Practice Set 2.",
+              "quizFile": "content/circumferrence_and_Area_class_8.md",
+              "notesFile": null,
+              "practiceFile": "notes/practice_set/Class_8_Mathematics_Circumference_and_Area_Practice_Set_2.pdf"
+            },
+            {
               "id": "linear-equations",
               "title": "Linear Equations in One Variable",
               "description": "A sample chapter entry. Add a quiz Markdown file and optional notes to make it available.",
@@ -162,6 +178,30 @@
               "description": "Class 8 Science notes and question bank on exploring forces.",
               "quizFile": null,
               "notesFile": "notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf",
+              "practiceFile": null
+            },
+            {
+              "id": "nature-of-matter",
+              "title": "Chapter 8: Nature of Matter",
+              "description": "Class 8 Science MCQ practice on elements, compounds, mixtures, and separation methods.",
+              "quizFile": "content/nature_of_matter_class8.md",
+              "notesFile": "notes/Class_8_Science_Chapter_8_Nature_of_Matter_Notes.pdf",
+              "practiceFile": null
+            },
+            {
+              "id": "solutes-solvents-solutions",
+              "title": "Chapter 9: Solutes, Solvents and Solutions",
+              "description": "Class 8 Science MCQ practice on solutions, solubility, concentration, and density.",
+              "quizFile": "content/world_of_solute_solvent_and_mixtures_class8.md",
+              "notesFile": "notes/Class_8_Science_Chapter_9_Solutes_Solvents_Solutions_Notes.pdf",
+              "practiceFile": null
+            },
+            {
+              "id": "light-mirrors-lenses",
+              "title": "Chapter 10: Light, Mirrors and Lenses",
+              "description": "Class 8 Science MCQ practice on reflection, mirrors, lenses, and image formation.",
+              "quizFile": "content/Class8_mirror_and_lenses.md",
+              "notesFile": "notes/Class_8_Science_Chapter_10_Light_Mirrors_Lenses_Notes.pdf",
               "practiceFile": null
             },
             {
