@@ -172,7 +172,7 @@
       if (glow) { glow.style.opacity = 1; glow.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }
       if (heroArt) heroArt.style.transform = `perspective(900px) rotate(3deg) rotateY(${tx * 12}deg) rotateX(${-ty * 12}deg)`;
     }, { passive: true });
-    document.querySelectorAll('.picker-card,.chapter-card,.promise-strip>div').forEach(el => {
+    document.querySelectorAll('.picker-card,.chapter-card,.promise-strip>div,.quiz-set-choice').forEach(el => {
       el.addEventListener('pointermove', e => {
         const r = el.getBoundingClientRect();
         const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
@@ -201,7 +201,7 @@
 
   /* Button ripple */
   document.addEventListener('click', e => {
-    const b = e.target.closest('.button');
+    const b = e.target.closest('.button,.quiz-set-choice');
     if (!b || b.disabled) return;
     const r = b.getBoundingClientRect(), size = Math.max(r.width, r.height);
     const s = document.createElement('span');

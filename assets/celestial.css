@@ -76,4 +76,25 @@ html[data-theme="dark"] .chapter-card{background:linear-gradient(150deg,rgba(33,
 @media (prefers-reduced-motion:reduce){
   .presents-text{animation:none;position:static;padding-left:1rem}
   .reveal{opacity:1;transform:none;transition:none}
-} 
+}
+
+/* Quiz session celestial surfaces */
+.quiz-set-panel,.intro-panel,.question-card,.results-panel,.state-card{
+  background:color-mix(in srgb,var(--surface) 82%,transparent);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)
+}
+.quiz-set-choice{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,
+    color-mix(in srgb,var(--surface) 88%,transparent),
+    color-mix(in srgb,var(--primary-soft) 46%,var(--surface)));
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)
+}
+html[data-theme="dark"] .quiz-set-choice{
+  border-color:rgba(129,140,248,.22);
+  background:linear-gradient(145deg,rgba(24,33,58,.84),rgba(17,27,46,.78))
+}
+html[data-theme="dark"] .quiz-set-choice:hover{
+  border-color:rgba(245,158,11,.72);
+  background:linear-gradient(145deg,rgba(37,43,68,.92),rgba(28,37,59,.9))
+}
