@@ -41,10 +41,18 @@
             {
               "id": "perimeter-and-area",
               "title": "Perimeter and Area",
-              "description": "Class 6 Mathematics test covering mensuration and geometry.",
-              "quizFile": null,
+              "description": "Class 6 Mathematics MCQs on area, perimeter, rectangles, squares, and triangles.",
+              "quizFile": "content/class6_math_perimeter_and_area.md",
               "notesFile": null,
               "practiceFile": "notes/practice_set/Class_6_Mathematics_Perimeter_and_Area_Test.pdf"
+            },
+            {
+              "id": "data-handling",
+              "title": "Data Handling",
+              "description": "Class 6 Mathematics MCQs on reading and interpreting data with bar graphs.",
+              "quizFile": "content/class6_math_data_handling.md",
+              "notesFile": null,
+              "practiceFile": null
             }
           ]
         },

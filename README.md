@@ -14,6 +14,8 @@ quiz_session/
 ├── content/
 │   ├── class6_SocialQuiz.md            # Class 6 Social Science source quiz
 │   ├── class6_chapter7_IntroductionToIndia'sCulturalRoots.md # Class 6 Social Science source quiz
+│   ├── class6_math_perimeter_and_area.md # Class 6 Mathematics quiz
+│   ├── class6_math_data_handling.md     # Class 6 Mathematics quiz
 │   └── Class8_Hydrogen_mcq             # Class 8 Chemistry source quiz
 ├── notes/                              # Downloadable study files referenced by quizzes.json
 │   └── practice_set/                    # Downloadable practice sets and worksheets
@@ -65,6 +67,13 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Chapter | Quiz source |
 |---|---|
 | India's Cultural Roots | `content/class6_chapter7_IntroductionToIndia'sCulturalRoots.md` |
+
+## Available Class 6 Mathematics quizzes
+
+| Chapter | Quiz source |
+|---|---|
+| Perimeter and Area | `content/class6_math_perimeter_and_area.md` |
+| Data Handling | `content/class6_math_data_handling.md` |
 
 ## Available Class 8 Science quizzes
 
