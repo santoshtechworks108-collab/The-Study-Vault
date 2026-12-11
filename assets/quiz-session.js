@@ -158,8 +158,11 @@
             }
             const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);
             if (explanationMatch) currentQuestion.explanation = explanationMatch[1].trim();
-            else if (!currentQuestion.options.length && line.trim() && !/^#{1,6}\s/.test(line.trim())) {
-                currentQuestion.text += " " + line.trim().replace(/\\\s*$/, "");
+            else if (!currentQuestion.options.length && !/^#{1,6}\s/.test(line.trim())) {
+                const trimmedLine = line.trim().replace(/\\\s*$/, "");
+                if (trimmedLine || currentQuestion.text) {
+                    currentQuestion.text = currentQuestion.text ? currentQuestion.text + "\n" + trimmedLine : trimmedLine;
+                }
             }
         });
 
@@ -440,13 +443,171 @@
         elements.questionText.focus();
     }
 
+    function parseInlineMarkdown(text) {
+        const regex = /(\*\*|__|`|\*|_)(.*?)\1/g;
+        const tokens = [];
+        let lastIndex = 0;
+        let match;
+        while ((match = regex.exec(text)) !== null) {
+            if (match.index > lastIndex) {
+                tokens.push({ type: "text", value: text.slice(lastIndex, match.index) });
+            }
+            const delim = match[1];
+            const content = match[2];
+            let type = "text";
+            if (delim === "**" || delim === "__") type = "bold";
+            else if (delim === "*" || delim === "_") type = "italic";
+            else if (delim === "`") type = "code";
+            tokens.push({ type: type, value: content });
+            lastIndex = regex.lastIndex;
+        }
+        if (lastIndex < text.length) {
+            tokens.push({ type: "text", value: text.slice(lastIndex) });
+        }
+        return tokens;
+    }
+
+    function appendFormattedText(parent, text) {
+        if (!text) return;
+        const tokens = parseInlineMarkdown(text);
+        tokens.forEach(function (token) {
+            if (token.type === "text") {
+                parent.appendChild(document.createTextNode(token.value));
+            } else if (token.type === "bold") {
+                const strong = document.createElement("strong");
+                strong.textContent = token.value;
+                parent.appendChild(strong);
+            } else if (token.type === "italic") {
+                const em = document.createElement("em");
+                em.textContent = token.value;
+                parent.appendChild(em);
+            } else if (token.type === "code") {
+                const code = document.createElement("code");
+                code.textContent = token.value;
+                parent.appendChild(code);
+            }
+        });
+    }
+
+    function createTableNode(tableLines) {
+        function splitRow(line) {
+            let trimmed = line.trim();
+            if (trimmed.startsWith("|")) trimmed = trimmed.slice(1);
+            if (trimmed.endsWith("|")) trimmed = trimmed.slice(0, -1);
+            return trimmed.split("|").map(function (cell) { return cell.trim(); });
+        }
+
+        const headerCells = splitRow(tableLines[0]);
+        const alignCells = tableLines.length > 1 ? splitRow(tableLines[1]) : [];
+        const alignments = alignCells.map(function (cell) {
+            const left = cell.startsWith(":");
+            const right = cell.endsWith(":");
+            if (left && right) return "center";
+            if (right) return "right";
+            if (left) return "left";
+            return "";
+        });
+
+        const dataRows = tableLines.slice(2).map(splitRow);
+
+        const container = document.createElement("div");
+        container.className = "quiz-table-container";
+
+        const table = document.createElement("table");
+        table.className = "quiz-table";
+
+        const thead = document.createElement("thead");
+        const trHead = document.createElement("tr");
+        headerCells.forEach(function (headerText, index) {
+            const th = document.createElement("th");
+            if (alignments[index]) th.style.textAlign = alignments[index];
+            appendFormattedText(th, headerText);
+            trHead.appendChild(th);
+        });
+        thead.appendChild(trHead);
+        table.appendChild(thead);
+
+        const tbody = document.createElement("tbody");
+        dataRows.forEach(function (rowCells) {
+            const tr = document.createElement("tr");
+            headerCells.forEach(function (_, index) {
+                const td = document.createElement("td");
+                const cellText = rowCells[index] !== undefined ? rowCells[index] : "";
+                if (alignments[index]) td.style.textAlign = alignments[index];
+                appendFormattedText(td, cellText);
+                tr.appendChild(td);
+            });
+            tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        container.appendChild(table);
+
+        return container;
+    }
+
+    function renderFormattedContent(targetElement, markdownText) {
+        targetElement.replaceChildren();
+        if (!markdownText) return;
+
+        const lines = markdownText.split(/\r?\n/);
+        let i = 0;
+
+        function isSeparatorLine(line) {
+            if (!line || !line.includes("|")) return false;
+            const trimmed = line.trim();
+            return /^\s*\|?\s*:?-+:?\s*(\||\+)\s*:?-+:?\s*/.test(trimmed) &&
+                !/[a-zA-Z0-9]/.test(trimmed);
+        }
+
+        function isTableLine(line) {
+            return Boolean(line && line.trim() && line.includes("|"));
+        }
+
+        while (i < lines.length) {
+            if (i + 1 < lines.length && isTableLine(lines[i]) && isSeparatorLine(lines[i + 1])) {
+                const tableLines = [lines[i], lines[i + 1]];
+                i += 2;
+                while (i < lines.length && isTableLine(lines[i]) && !isSeparatorLine(lines[i])) {
+                    tableLines.push(lines[i]);
+                    i += 1;
+                }
+                const tableNode = createTableNode(tableLines);
+                targetElement.appendChild(tableNode);
+                continue;
+            }
+
+            const paragraphLines = [];
+            while (i < lines.length && !(i + 1 < lines.length && isTableLine(lines[i]) && isSeparatorLine(lines[i + 1]))) {
+                paragraphLines.push(lines[i]);
+                i += 1;
+            }
+
+            if (paragraphLines.length) {
+                const textBlock = paragraphLines.join("\n").trim();
+                if (textBlock) {
+                    const paragraphs = textBlock.split(/\n\s*\n/);
+                    paragraphs.forEach(function (pText) {
+                        const p = document.createElement("p");
+                        p.className = "question-paragraph";
+                        const pLines = pText.split(/\r?\n/);
+                        pLines.forEach(function (pLine, lineIdx) {
+                            if (lineIdx > 0) p.appendChild(document.createElement("br"));
+                            appendFormattedText(p, pLine.trim());
+                        });
+                        targetElement.appendChild(p);
+                    });
+                }
+            }
+        }
+    }
+
     function renderQuestion() {
         const question = questions[currentIndex];
         const selected = answers.get(question.number);
         elements.counter.textContent = "Question " + (currentIndex + 1) + " of " + questions.length;
         elements.answeredCounter.textContent = answers.size + " answered";
         elements.questionNumber.textContent = String(currentIndex + 1).padStart(2, "0");
-        elements.questionText.textContent = question.text;
+        renderFormattedContent(elements.questionText, question.text);
         const progress = Math.round(((currentIndex + 1) / questions.length) * 100);
         elements.progressFill.style.width = progress + "%";
         elements.progress.setAttribute("aria-valuenow", String(progress));
@@ -471,7 +632,7 @@
             letter.textContent = option.letter;
             const text = document.createElement("span");
             text.className = "option-text";
-            text.textContent = option.text;
+            appendFormattedText(text, option.text);
             button.append(letter, text);
             button.addEventListener("click", function () { selectAnswer(question, option); });
             elements.options.appendChild(button);
@@ -498,7 +659,7 @@
         elements.feedback.className = "feedback " + (correct ? "is-correct" : "is-incorrect");
         elements.feedbackIcon.textContent = correct ? "✓" : "!";
         elements.feedbackTitle.textContent = correct ? "That’s right!" : "Not quite — the answer is " + question.correctLetter + ".";
-        elements.feedbackCopy.textContent = question.explanation;
+        renderFormattedContent(elements.feedbackCopy, question.explanation);
     }
 
     function showTimeoutFeedback() {
@@ -576,13 +737,14 @@
             const correct = selectedLetter === question.correctLetter;
             const item = document.createElement("li");
             item.className = "review-item " + (correct ? "review-correct" : "review-incorrect");
-            const title = document.createElement("p");
+            const title = document.createElement("div");
             title.className = "review-question";
             const number = document.createElement("span");
             number.className = "review-index";
             number.textContent = String(index + 1).padStart(2, "0") + ".";
-            const prompt = document.createElement("span");
-            prompt.textContent = question.text;
+            const prompt = document.createElement("div");
+            prompt.className = "review-prompt";
+            renderFormattedContent(prompt, question.text);
             title.append(number, prompt);
             item.appendChild(title);
 
@@ -592,7 +754,12 @@
             yourLabel.textContent = "Your answer:";
             const yourValue = document.createElement("strong");
             yourValue.className = correct ? "answer-correct" : "answer-incorrect";
-            yourValue.textContent = selectedOption ? selectedOption.letter + ") " + selectedOption.text : "Not answered";
+            if (selectedOption) {
+                yourValue.textContent = selectedOption.letter + ") ";
+                appendFormattedText(yourValue, selectedOption.text);
+            } else {
+                yourValue.textContent = "Not answered";
+            }
             yourAnswer.append(yourLabel, yourValue);
 
             const correctAnswer = document.createElement("p");
@@ -601,7 +768,8 @@
             correctLabel.textContent = "Correct answer:";
             const correctValue = document.createElement("strong");
             correctValue.className = "answer-correct";
-            correctValue.textContent = question.correctLetter + ") " + question.correctText;
+            correctValue.textContent = question.correctLetter + ") ";
+            appendFormattedText(correctValue, question.correctText);
             correctAnswer.append(correctLabel, correctValue);
             item.append(yourAnswer, correctAnswer);
             elements.review.appendChild(item);

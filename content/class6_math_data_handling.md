@@ -73,95 +73,189 @@ B) A person's photograph
 C) A story
 D) A map
 Part 2: Reading and Interpreting Data
-Study the following table and answer Questions 61–65.
 
-The table shows the number of students who like different fruits.
-Fruit	Number of students
-Apple	20
-Mango	35
-Banana	15
-Orange	25
-Grapes	30
+11. The table shows the number of students who like different fruits:
 
-11. Which fruit is liked by the maximum number of students?
+| Fruit | Number of students |
+| :--- | :--- |
+| Apple | 20 |
+| Mango | 35 |
+| Banana | 15 |
+| Orange | 25 |
+| Grapes | 30 |
+
+Which fruit is liked by the maximum number of students?
 
 A) Apple
 B) Mango
 C) Orange
 D) Grapes
 
-12. Which fruit is liked by the minimum number of students?
+12. The table shows the number of students who like different fruits:
+
+| Fruit | Number of students |
+| :--- | :--- |
+| Apple | 20 |
+| Mango | 35 |
+| Banana | 15 |
+| Orange | 25 |
+| Grapes | 30 |
+
+Which fruit is liked by the minimum number of students?
 
 A) Banana
 B) Apple
 C) Orange
 D) Grapes
 
-13. How many students like Mango and Grapes together?
+13. The table shows the number of students who like different fruits:
+
+| Fruit | Number of students |
+| :--- | :--- |
+| Apple | 20 |
+| Mango | 35 |
+| Banana | 15 |
+| Orange | 25 |
+| Grapes | 30 |
+
+How many students like Mango and Grapes together?
 
 A) 55
 B) 60
 C) 65
 D) 70
 
-14. What is the difference between the number of students who like Mango and Banana?
+14. The table shows the number of students who like different fruits:
+
+| Fruit | Number of students |
+| :--- | :--- |
+| Apple | 20 |
+| Mango | 35 |
+| Banana | 15 |
+| Orange | 25 |
+| Grapes | 30 |
+
+What is the difference between the number of students who like Mango and Banana?
 
 A) 10
 B) 15
 C) 20
 D) 25
 
-15. What is the total number of students represented in the table?
+15. The table shows the number of students who like different fruits:
+
+| Fruit | Number of students |
+| :--- | :--- |
+| Apple | 20 |
+| Mango | 35 |
+| Banana | 15 |
+| Orange | 25 |
+| Grapes | 30 |
+
+What is the total number of students represented in the table?
 
 A) 115
 B) 120
 C) 125
 D) 130
 Part 3: Bar Graph-Based Questions
-The following data represents the number of books read by five students in a month.
-Student	Books read
-Aman	4
-Riya	8
-Rahul	6
-Neha	10
-Karan	2
 
-16. Who read the maximum number of books?
+16. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+Who read the maximum number of books?
 
 A) Aman
 B) Riya
 C) Neha
 D) Karan
 
-17. Who read the minimum number of books?
+17. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+Who read the minimum number of books?
 
 A) Aman
 B) Rahul
 C) Neha
 D) Karan
 
-18. How many books did Riya and Rahul read together?
+18. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+How many books did Riya and Rahul read together?
 
 A) 12
 B) 14
 C) 16
 D) 18
 
-19. What is the difference between the books read by Neha and Karan?
+19. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+What is the difference between the books read by Neha and Karan?
 
 A) 4
 B) 6
 C) 8
 D) 10
 
-20. How many books were read by all five students together?
+20. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+How many books were read by all five students together?
 
 A) 25
 B) 28
 C) 30
 D) 32
 
-21. If a bar graph represents the above data using a scale of 1 unit = 2 books, what will be the height of Riya's bar?
+21. The table below represents the number of books read by five students in a month:
+
+| Student | Books read |
+| :--- | :--- |
+| Aman | 4 |
+| Riya | 8 |
+| Rahul | 6 |
+| Neha | 10 |
+| Karan | 2 |
+
+If a bar graph represents the above data using a scale of 1 unit = 2 books, what will be the height of Riya's bar?
 
 A) 2 units
 B) 3 units
@@ -175,64 +269,137 @@ B) 15
 C) 20
 D) 25
 Part 4: Higher-Order Data Interpretation
-The following table shows the number of students present in a school during five days.
-Day	Students present
-Monday	120
-Tuesday	135
-Wednesday	110
-Thursday	145
-Friday	140
 
-23. On which day was the highest attendance recorded?
+23. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+On which day was the highest attendance recorded?
 
 A) Monday
 B) Tuesday
 C) Thursday
 D) Friday
 
-24. What was the lowest attendance?
+24. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+What was the lowest attendance?
 
 A) 100
 B) 110
 C) 120
 D) 135
 
-25. What was the difference between the highest and lowest attendance?
+25. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+What was the difference between the highest and lowest attendance?
 
 A) 25
 B) 30
 C) 35
 D) 40
 
-26. How many students were present on Monday and Friday together?
+26. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+How many students were present on Monday and Friday together?
 
 A) 240
 B) 250
 C) 260
 D) 270
 
-27. What was the total attendance over all five days?
+27. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+What was the total attendance over all five days?
 
 A) 640
 B) 650
 C) 660
 D) 670
 
-28. What was the average attendance per day?
+28. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+What was the average attendance per day?
 
 A) 120
 B) 125
 C) 130
 D) 135
 
-29. If the scale of a bar graph is 1 unit = 10 students, what will be the height of the bar representing Thursday?
+29. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+If the scale of a bar graph is 1 unit = 10 students, what will be the height of the bar representing Thursday?
 
 A) 10 units
 B) 12 units
 C) 14.5 units
 D) 15 units
 
-30. How many more students were present on Thursday than on Wednesday?
+30. The table below shows the number of students present in a school during five days:
+
+| Day | Students present |
+| :--- | :--- |
+| Monday | 120 |
+| Tuesday | 135 |
+| Wednesday | 110 |
+| Thursday | 145 |
+| Friday | 140 |
+
+How many more students were present on Thursday than on Wednesday?
 
 A) 25
 B) 30

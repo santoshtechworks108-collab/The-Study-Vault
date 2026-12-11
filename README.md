@@ -82,6 +82,7 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 | Chapter 8: Nature of Matter | `content/nature_of_matter_class8.md` |
 | Chapter 9: Solutes, Solvents and Solutions | `content/world_of_solute_solvent_and_mixtures_class8.md` |
 | Chapter 10: Light, Mirrors and Lenses | `content/Class8_mirror_and_lenses.md` |
+| Refraction of Light | `content/Refraction_quiz.md` |
 
 ## Available practice sets and worksheets
 
@@ -102,6 +103,8 @@ The registry currently includes Classes 6–10, all four core subjects, and Chem
 |---|---|
 | Compound Interest | `content/compound_interest_class8.md` |
 | Circumference and Area | `content/circumferrence_and_Area_class_8.md` |
+| Quadrilaterals | `content/class8_Quadrilaterals.md` |
+| Pie Charts | `content/class8_pie_charts.md` |
 
 Example:
 

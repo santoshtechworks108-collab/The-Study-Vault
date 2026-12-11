@@ -147,10 +147,18 @@
             {
               "id": "quadrilaterals",
               "title": "Quadrilaterals",
-              "description": "Class 8 Mathematics chapter test paper on quadrilaterals.",
-              "quizFile": null,
+              "description": "Class 8 Mathematics chapter quiz and practice question paper on quadrilaterals.",
+              "quizFile": "content/class8_Quadrilaterals.md",
               "notesFile": null,
               "practiceFile": "notes/practice_set/Class_8_Mathematics_Quadrilaterals_Question_Paper.pdf"
+            },
+            {
+              "id": "pie-charts",
+              "title": "Pie Charts",
+              "description": "Class 8 Mathematics MCQ practice on calculating sector angles, interpreting pie charts, percentages, and fractions.",
+              "quizFile": "content/class8_pie_charts.md",
+              "notesFile": null,
+              "practiceFile": null
             },
             {
               "id": "ganita-prakash-chapters-1-to-7",
@@ -225,6 +233,14 @@
               "title": "Chemical Reactions",
               "description": "Class 8 Science exam-ready quiz with 65 multiple-choice questions.",
               "quizFile": "content/Class_8_Chemical_Reactions_65_MCQs.md",
+              "notesFile": null,
+              "practiceFile": null
+            },
+            {
+              "id": "refraction-of-light",
+              "title": "Refraction of Light",
+              "description": "Class 8 Science question bank with 90 MCQs covering fundamentals, Snell's law, glass slab, prism, dispersion, rainbows, and atmospheric refraction.",
+              "quizFile": "content/Refraction_quiz.md",
               "notesFile": null,
               "practiceFile": null
             },
