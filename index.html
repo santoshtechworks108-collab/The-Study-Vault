@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8fafc">
-    <meta name="description" content="Explore chapter quizzes and study notes for school students with Santosh TechWorks.">
+    <meta name="description" content="Explore chapter quizzes, study notes, and textbook solutions for school students with Santosh TechWorks.">
     <title>StudySpace | Santosh TechWorks</title>
     <link rel="icon" type="image/png" href="assets/Santosh_TechWorks_Developer_Icon_512.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@
                 <div class="hero-copy">
                     <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL STUDY SPACE</p>
                     <h1>Small steps.<br><span>Big discoveries.</span></h1>
-                    <p class="hero-description">Pick a class, find your chapter, and turn what you’ve learned into knowledge that sticks. Take a quick quiz or download notes for your next study session.</p>
+                    <p class="hero-description">Pick your course and class, find your chapter, and turn what you’ve learned into knowledge that sticks. Take a quick quiz or download notes and solutions for your next study session.</p>
                     <a class="hero-link" href="#study-picker">Find your chapter <span aria-hidden="true">↓</span></a>
                 </div>
                 <div class="hero-art" aria-hidden="true">
@@ -63,7 +63,7 @@
                     </div>
                 </div>
                 <div class="hero-bottom">
-                    <span><strong>01</strong> Choose a chapter</span>
+                    <span><strong>01</strong> Choose a course & chapter</span>
                     <span class="hero-divider"></span>
                     <span><strong>02</strong> Learn your way</span>
                     <span class="hero-divider"></span>
@@ -76,25 +76,31 @@
             <div class="section-heading">
                 <p class="eyebrow">LET’S GET STARTED</p>
                 <h2>What are you studying today?</h2>
-                <p>Choose your class, subject, and chapter to find your quiz and notes.</p>
+                <p>Choose your course, class, subject, and chapter to find your quiz, notes, and solutions.</p>
             </div>
 
             <div class="study-layout">
                 <div class="picker-card">
                     <div class="picker-step">
                         <span class="step-number">01</span>
-                        <label for="class-select">Your class</label>
-                        <select id="class-select" aria-describedby="class-hint"></select>
-                        <span class="field-hint" id="class-hint">Choose your grade</span>
+                        <label for="course-select">Your course / board</label>
+                        <select id="course-select" aria-describedby="course-hint"></select>
+                        <span class="field-hint" id="course-hint">NCERT or ICSE (Selina)</span>
                     </div>
                     <div class="picker-step">
                         <span class="step-number">02</span>
+                        <label for="class-select">Your class</label>
+                        <select id="class-select" disabled aria-describedby="class-hint"></select>
+                        <span class="field-hint" id="class-hint">Choose your grade</span>
+                    </div>
+                    <div class="picker-step">
+                        <span class="step-number">03</span>
                         <label for="subject-select">Your subject</label>
                         <select id="subject-select" disabled></select>
                         <span class="field-hint">Subjects update with your class</span>
                     </div>
                     <div class="picker-step">
-                        <span class="step-number">03</span>
+                        <span class="step-number">04</span>
                         <label for="chapter-select">Your chapter</label>
                         <select id="chapter-select" disabled></select>
                         <span class="field-hint">Pick a chapter to see what’s ready</span>
@@ -108,18 +114,23 @@
                     </div>
                     <p class="chapter-kicker" id="chapter-subject">Choose a subject</p>
                     <h3 id="selected-chapter">Your chapter will appear here</h3>
-                    <p id="chapter-description" class="chapter-description">Select a chapter to see its quiz, notes, and practice set.</p>
+                    <p id="chapter-description" class="chapter-description">Select a chapter to see its quiz, notes, solutions, and practice set.</p>
                     <div class="chapter-facts">
                         <div><span class="fact-icon" aria-hidden="true">☷</span><span id="question-count">— questions</span></div>
                         <div><span class="fact-icon" aria-hidden="true">↓</span><span id="notes-status">Checking notes…</span></div>
+                        <div><span class="fact-icon" aria-hidden="true">✓</span><span id="solutions-status">Checking solutions…</span></div>
                         <div><span class="fact-icon" aria-hidden="true">✎</span><span id="practice-status">Checking practice sets…</span></div>
+                        <div><span class="fact-icon" aria-hidden="true">▤</span><span id="textbook-status">Checking textbook…</span></div>
                     </div>
                     <div class="chapter-actions">
                         <button class="button button-primary" id="start-session" type="button" disabled>Choose a Quiz Set <span aria-hidden="true">→</span></button>
                         <a class="button button-secondary notes-download" id="download-notes" href="" download hidden><span id="notes-download-label">Download Chapter Notes</span> <span id="notes-file-type"></span> <span aria-hidden="true">↓</span></a>
                         <button class="button notes-unavailable" id="notes-unavailable" type="button" disabled>Notes Coming Soon</button>
+                        <a class="button button-secondary solutions-download" id="download-solutions" href="" download hidden><span>Download Solutions</span> <span id="solutions-file-type"></span> <span aria-hidden="true">↓</span></a>
+                        <button class="button solutions-unavailable" id="solutions-unavailable" type="button" disabled>Solutions Coming Soon</button>
                         <a class="button button-secondary practice-download" id="download-practice" href="" download hidden><span>Download Practice Set</span> <span id="practice-file-type"></span> <span aria-hidden="true">↓</span></a>
                         <button class="button practice-unavailable" id="practice-unavailable" type="button" disabled>Practice Coming Soon</button>
+                        <a class="button button-secondary textbook-download" id="download-textbook" href="" download hidden><span>Download Textbook PDF</span> <span id="textbook-file-type"></span> <span aria-hidden="true">↓</span></a>
                     </div>
                     <p class="chapter-help" id="chapter-help">Choose a chapter above to continue.</p>
                 </aside>
