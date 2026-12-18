@@ -88,11 +88,11 @@
 
 ## Session 2: Facts, Properties, Formulas & Laws (Q11–Q20)
 
-**Q11.** According to the chapter notes, what is the exact formula for computing the mean of the first $n$ natural numbers? *(Concept: Mean Formulas)*
-- **A)** $n$
-- **B)** $\frac{n + 1}{2}$
-- **C)** $\frac{n(n + 1)}{2}$
-- **D)** $\frac{n - 1}{2}$
+**Q11.** According to the chapter notes, what is the exact formula for computing the mean of the first n natural numbers? *(Concept: Mean Formulas)*
+- **A)** n
+- **B)** n + 1/2
+- **C)** n(n + 1)/2
+- **D)** n - 1/2
 
 **Q12.** If a new value added to a data set is *less* than the current mean, what exact effect does it have on the overall mean? *(Concept: Effect of New Values)*
 - **A)** Increases the mean
@@ -110,7 +110,7 @@
 - **A)** When the group means are equal
 - **B)** When both groups have the exact same size
 - **C)** When the data set contains outliers
-- **D)** When $n$ is an even number
+- **D)** When n is an even number
 
 **Q15.** Which graph type is specifically defined in the chapter as showing each data value as a dot above a number line, quickly revealing spread and repeated values? *(Concept: Graph Types)*
 - **A)** Line graph
@@ -124,11 +124,11 @@
 - **C)** It resists distortion from extreme values (outliers)
 - **D)** It always equals zero for skewed data
 
-**Q17.** How is the median of a sorted data set found when the count $n$ is an *odd* number? *(Concept: Median Formulas)*
-- **A)** The $(n / 2)$-th term
-- **B)** The average of the $(n / 2)$-th and $(n / 2 + 1)$-th terms
-- **C)** The $((n + 1) / 2)$-th term
-- **D)** The $(n)$-th term
+**Q17.** How is the median of a sorted data set found when the count n is an *odd* number? *(Concept: Median Formulas)*
+- **A)** The (n / 2)-th term
+- **B)** The average of the (n / 2)-th and (n / 2 + 1)-th terms
+- **C)** The ((n + 1) / 2)-th term
+- **D)** The (n)-th term
 
 **Q18.** Which of the following statements best describes the property of the median compared to the mean? *(Concept: Median Concept)*
 - **A)** The median depends only on rank or position rather than the exact size of the values.
@@ -142,27 +142,27 @@
 - **C)** The mean remains unchanged.
 - **D)** The mean becomes zero.
 
-**Q20.** What is the mean of the first $n$ odd numbers according to the chapter formulas? *(Concept: Mean Formulas)*
-- **A)** $\frac{n + 1}{2}$
-- **B)** $n$
-- **C)** $n^2$
-- **D)** $\frac{n}{2}$
+**Q20.** What is the mean of the first n odd numbers according to the chapter formulas? *(Concept: Mean Formulas)*
+- **A)** n + 1/2
+- **B)** n
+- **C)** n^2
+- **D)** n/2
 
 ---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | The mean of the first $n$ natural numbers is given by the formula $\frac{n + 1}{2}$. |
+| 11 | **B** | The mean of the first n natural numbers is given by the formula n + 1/2. |
 | 12 | **B** | Adding a value below the current mean pulls the average down, thereby decreasing the mean. |
 | 13 | **C** | Combined mean must always be calculated as `(sum of group 1 + sum of group 2) ÷ (count 1 + count 2)`. |
 | 14 | **B** | You can only average two group means directly if both groups have the exact same size. |
 | 15 | **C** | Dot plots show each data value as a dot above a number line to reveal spread and repeated values. |
 | 16 | **C** | The median resists distortion from extreme values (outliers) because it depends only on rank or position. |
-| 17 | **C** | When $n$ is odd, the median is the $((n + 1) / 2)$-th term of the sorted data set. |
+| 17 | **C** | When n is odd, the median is the ((n + 1) / 2)-th term of the sorted data set. |
 | 18 | **A** | The median depends strictly on rank or position rather than the exact magnitude of the values. |
 | 19 | **C** | Adding a value equal to the current mean adds no proportional deviation, leaving the mean unchanged. |
-| 20 | **B** | The mean of the first $n$ odd numbers is simply equal to $n$. |
+| 20 | **B** | The mean of the first n odd numbers is simply equal to n. |
 
 ---
 
@@ -180,11 +180,11 @@
 - **C)** Dot Plot
 - **D)** Histogram
 
-**Q23. Class A** has 10 students with a mean weight of $40\text{ kg}$, and **Class B** has 30 students with a mean weight of $60\text{ kg}$. Which of the following represents the correct method to find the combined mean weight of all 40 students? *(Concept: Combined Mean Rule)*
-- **A)** Simply average $40\text{ kg}$ and $60\text{ kg}$ to get $50\text{ kg}$.
+**Q23. Class A** has 10 students with a mean weight of 40 kg, and **Class B** has 30 students with a mean weight of 60 kg. Which of the following represents the correct method to find the combined mean weight of all 40 students? *(Concept: Combined Mean Rule)*
+- **A)** Simply average 40 kg and 60 kg to get 50 kg.
 - **B)** Multiply each group mean by its count, sum them up, and divide by the total count of 40.
 - **C)** Subtract the smaller mean from the larger mean and divide by 2.
-- **D)** Add $40$ and $60$ directly without considering the number of students in each class.
+- **D)** Add 40 and 60 directly without considering the number of students in each class.
 
 **Q24.** A town's average household income is severely inflated by a few billionaires living in the area, making the mean unrepresentative of the typical resident. Which measure of central tendency resists this distortion because it depends on rank rather than exact size? *(Concept: Choosing Mean vs. Median)*
 - **A)** Mean
@@ -192,7 +192,7 @@
 - **C)** Sum
 - **D)** Range
 
-**Q25.** A data set representing weekly test scores has a current mean of $75$. If a student joins the class and scores exactly $75$, what will happen to the overall class mean? *(Concept: Effect of New Values)*
+**Q25.** A data set representing weekly test scores has a current mean of 75. If a student joins the class and scores exactly 75, what will happen to the overall class mean? *(Concept: Effect of New Values)*
 - **A)** The mean will increase.
 - **B)** The mean will decrease.
 - **C)** The mean will remain unchanged.
@@ -210,7 +210,7 @@
 - **C)** It will alter neither the mean nor the median.
 - **D)** It will change the rank of every data point equally.
 
-**Q28.** Group 1 has 15 members with a total score sum of $300$, and Group 2 has 15 members with a total score sum of $600$. Because both groups have the exact same size, what mathematical shortcut is valid in this specific scenario? *(Concept: Combined Mean Rule)*
+**Q28.** Group 1 has 15 members with a total score sum of 300, and Group 2 has 15 members with a total score sum of 600. Because both groups have the exact same size, what mathematical shortcut is valid in this specific scenario? *(Concept: Combined Mean Rule)*
 - **A)** The combined mean can be found by directly averaging the two group means.
 - **B)** The combined mean is equal to the product of the two group means.
 - **C)** The combined mean must be calculated using the geometric progression formula.
@@ -248,53 +248,53 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Find the exact mean of the first $19$ natural numbers using the formula provided in the chapter notes. *(Concept: Mean Formulas)*
-- **A)** $9.5$
-- **B)** $10.0$
-- **C)** $10.5$
-- **D)** $19.0$
+**Q31.** Find the exact mean of the first 19 natural numbers using the formula provided in the chapter notes. *(Concept: Mean Formulas)*
+- **A)** 9.5
+- **B)** 10.0
+- **C)** 10.5
+- **D)** 19.0
 
-**Q32.** What is the mean of the first $35$ odd numbers? *(Concept: Mean Formulas)*
-- **A)** $18.0$
-- **B)** $35.0$
-- **C)** $36.0$
-- **D)** $70.0$
+**Q32.** What is the mean of the first 35 odd numbers? *(Concept: Mean Formulas)*
+- **A)** 18.0
+- **B)** 35.0
+- **C)** 36.0
+- **D)** 70.0
 
-**Q33.** A data set of $9$ sorted numbers has a median value of $52$. If an extreme outlier of $500$ is added as the $10\text{th}$ value at the top end of the sorted set, what will happen to the median of the newly expanded data set? *(Concept: Median Concept & Outliers)*
+**Q33.** A data set of 9 sorted numbers has a median value of 52. If an extreme outlier of 500 is added as the 10th value at the top end of the sorted set, what will happen to the median of the newly expanded data set? *(Concept: Median Concept & Outliers)*
 - **A)** It will increase significantly because of the outlier.
-- **B)** It will become the average of the $5\text{th}$ and $6\text{th}$ terms, shifting slightly or remaining close because the median depends on rank/position.
+- **B)** It will become the average of the 5th and 6th terms, shifting slightly or remaining close because the median depends on rank/position.
 - **C)** It will drop to zero because an even count invalidates the median.
 - **D)** It will equal the mean of the data set.
 
-**Q34.** Group A consists of $12$ students with a total score sum of $480$, and Group B consists of $18$ students with a total score sum of $720$. What is the correct combined mean of all $30$ students? *(Concept: Combined Mean Rule)*
-- **A)** $40.0$
-- **B)** $42.0$
-- **C)** $44.0$
-- **D)** $48.0$
+**Q34.** Group A consists of 12 students with a total score sum of 480, and Group B consists of 18 students with a total score sum of 720. What is the correct combined mean of all 30 students? *(Concept: Combined Mean Rule)*
+- **A)** 40.0
+- **B)** 42.0
+- **C)** 44.0
+- **D)** 48.0
 
-**Q35.** A student calculates the combined mean of two classes by simply averaging Class A's mean ($50$) and Class B's mean ($70$), obtaining a combined mean of $60$. Class A has $10$ students and Class B has $30$ students. Why is this calculation mathematically incorrect? *(Concept: Combined Mean Rule)*
-- **A)** Class B has three times as many students as Class A, so the larger group carries more weight and the true combined mean is $65$.
+**Q35.** A student calculates the combined mean of two classes by simply averaging Class A's mean (50) and Class B's mean (70), obtaining a combined mean of 60. Class A has 10 students and Class B has 30 students. Why is this calculation mathematically incorrect? *(Concept: Combined Mean Rule)*
+- **A)** Class B has three times as many students as Class A, so the larger group carries more weight and the true combined mean is 65.
 - **B)** You cannot combine means if the subjects are the same.
 - **C)** The sum of the counts must be multiplied instead of added.
 - **D)** The student should have subtracted the counts instead.
 
-**Q36.** A data set has a current mean of $85$. If four new values—each exactly equal to $85$—are added to the data set, what happens to the overall mean? *(Concept: Effect of New Values)*
-- **A)** It increases to $89$.
-- **B)** It decreases to $81$.
-- **C)** It remains unchanged at $85$.
-- **D)** It becomes $340$.
+**Q36.** A data set has a current mean of 85. If four new values—each exactly equal to 85—are added to the data set, what happens to the overall mean? *(Concept: Effect of New Values)*
+- **A)** It increases to 89.
+- **B)** It decreases to 81.
+- **C)** It remains unchanged at 85.
+- **D)** It becomes 340.
 
-**Q37.** In a sorted data set of $15$ test scores, which specific term represents the median? *(Concept: Median Formulas)*
-- **A)** The $7\text{th}$ term
-- **B)** The $7.5\text{th}$ term
-- **C)** The $8\text{th}$ term
-- **D)** The average of the $7\text{th}$ and $8\text{th}$ terms
+**Q37.** In a sorted data set of 15 test scores, which specific term represents the median? *(Concept: Median Formulas)*
+- **A)** The 7th term
+- **B)** The 7.5th term
+- **C)** The 8th term
+- **D)** The average of the 7th and 8th terms
 
-**Q38.** A sorted data set contains $24$ items. According to the chapter rules, how is the median computed? *(Concept: Median for Even Count)*
-- **A)** By taking the $12\text{th}$ term directly.
-- **B)** By taking the $13\text{th}$ term directly.
-- **C)** By taking the average of the $12\text{th}$ and $13\text{th}$ terms.
-- **D)** By dividing the sum of all $24$ terms by $2$.
+**Q38.** A sorted data set contains 24 items. According to the chapter rules, how is the median computed? *(Concept: Median for Even Count)*
+- **A)** By taking the 12th term directly.
+- **B)** By taking the 13th term directly.
+- **C)** By taking the average of the 12th and 13th terms.
+- **D)** By dividing the sum of all 24 terms by 2.
 
 **Q39.** An investor looks at a line graph tracking a company's quarterly carbon emissions over five years and concludes that employee salaries must have doubled during that exact timeframe. Based on critical graph reading guidelines, why is this conclusion invalid? *(Concept: Reading Graphs Critically)*
 - **A)** Line graphs can only show monetary values, not emissions.
@@ -302,25 +302,25 @@
 - **C)** Line graphs cannot be used over a span of five years.
 - **D)** Carbon emissions and salaries always move in opposite directions.
 
-**Q40.** Two separate study groups took the same test. Group 1 has $20$ students with a total score sum of $1400$, and Group 2 also has $20$ students with a total score sum of $1000$. Because both groups have the exact same size, what mathematical shortcut can be used to find the combined mean? *(Concept: Combined Mean Rule)*
-- **A)** You can directly average the two group means ($\frac{70 + 50}{2} = 60$).
+**Q40.** Two separate study groups took the same test. Group 1 has 20 students with a total score sum of 1400, and Group 2 also has 20 students with a total score sum of 1000. Because both groups have the exact same size, what mathematical shortcut can be used to find the combined mean? *(Concept: Combined Mean Rule)*
+- **A)** You can directly average the two group means (70 + 50/2 = 60).
 - **B)** You must multiply the two means together.
 - **C)** You must divide the larger sum by the smaller count.
-- **D)** No shortcuts are allowed; you must divide by $40$.
+- **D)** No shortcuts are allowed; you must divide by 40.
 
 ---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | The mean of the first $n$ natural numbers is $(n + 1) / 2$, which gives $(19 + 1) / 2 = 20 / 2 = 10.5$. |
-| 32 | **B** | The mean of the first $n$ odd numbers is simply $n$, which is $35$. |
+| 31 | **C** | The mean of the first n natural numbers is (n + 1) / 2, which gives (19 + 1) / 2 = 20 / 2 = 10.5. |
+| 32 | **B** | The mean of the first n odd numbers is simply n, which is 35. |
 | 33 | **B** | The median depends on rank/position rather than exact size, so adding an extreme value at the top shifts the middle positions minimally. |
-| 34 | **A** | Combined mean = $(\text{Sum 1} + \text{Sum 2}) / (\text{Count 1} + \text{Count 2}) = (480 + 720) / (12 + 18) = 1200 / 30 = 40.0$. |
+| 34 | **A** | Combined mean = (Sum 1 + Sum 2) / (Count 1 + Count 2) = (480 + 720) / (12 + 18) = 1200 / 30 = 40.0. |
 | 35 | **A** | Different-sized groups carry different weights; simple averaging is only valid when both groups have the exact same size. |
 | 36 | **C** | Adding values equal to the current mean leaves the overall mean completely unchanged. |
-| 37 | **C** | For an odd count $n = 15$, the median is the $((15 + 1) / 2)\text{-th}$ = $8\text{th}$ term. |
-| 38 | **C** | For an even count $n = 24$, the median is the average of the $(24 / 2)\text{-th}$ and $(24 / 2 + 1)\text{-th}$, i.e., the $12\text{th}$ and $13\text{th}$ terms. |
+| 37 | **C** | For an odd count n = 15, the median is the ((15 + 1) / 2)-th = 8th term. |
+| 38 | **C** | For an even count n = 24, the median is the average of the (24 / 2)-th and (24 / 2 + 1)-th, i.e., the 12th and 13th terms. |
 | 39 | **B** | Always check what a graph actually shows and does not show before accepting claims; an emissions graph shows nothing about salaries. |
 | 40 | **A** | When both groups have the exact same size, it is mathematically valid to simply average the two group means. |
 
@@ -331,7 +331,7 @@
 **Q41.** Which of the following statements is **INCORRECT** regarding the median of a data set? *(Concept: Median Concept & Properties)*
 - **A)** The median is the middle value of a sorted data set.
 - **B)** The median is heavily distorted and shifted by extreme outliers at the upper end of a data set.
-- **C)** For an odd count $n$, the median is the $\frac{n+1}{2}$-th term of the sorted data.
+- **C)** For an odd count n, the median is the n+1/2-th term of the sorted data.
 - **D)** The median depends only on rank or position rather than the exact size of the values.
 
 **Q42.** A student claims that the combined mean of two classes can *always* be found by taking the arithmetic average of the two individual class means, regardless of class sizes. According to the chapter guidelines, under what exact condition is this claim valid? *(Concept: Combined Mean Rule Exception)*
@@ -352,13 +352,13 @@
 - **C)** You must always check what a graph actually shows and does not show before accepting claims based on it.
 - **D)** Line graphs can only display dot plots and nothing else.
 
-**Q45.** Consider the formulas for the mean of the first $n$ natural numbers versus the first $n$ odd numbers. Which of the following pairing statements is **INCORRECT**? *(Concept: Mean Formulas Comparison)*
-- **A)** The mean of the first $n$ natural numbers is given by $\frac{n + 1}{2}$.
-- **B)** The mean of the first $n$ odd numbers is given by $n$.
-- **C)** The mean of the first $n$ natural numbers is given by $n$.
-- **D)** Both formulas depend directly on the value of $n$.
+**Q45.** Consider the formulas for the mean of the first n natural numbers versus the first n odd numbers. Which of the following pairing statements is **INCORRECT**? *(Concept: Mean Formulas Comparison)*
+- **A)** The mean of the first n natural numbers is given by n + 1/2.
+- **B)** The mean of the first n odd numbers is given by n.
+- **C)** The mean of the first n natural numbers is given by n.
+- **D)** Both formulas depend directly on the value of n.
 
-**Q46.** Group 1 has 10 members with a mean of 50, and Group 2 has 30 members with a mean of 70. A novice analyst states that the combined mean is simply $\frac{50 + 70}{2} = 60$. Why is this specific calculation an exam trap / mathematical error? *(Concept: Combined Mean Trap)*
+**Q46.** Group 1 has 10 members with a mean of 50, and Group 2 has 30 members with a mean of 70. A novice analyst states that the combined mean is simply 50 + 70/2 = 60. Why is this specific calculation an exam trap / mathematical error? *(Concept: Combined Mean Trap)*
 - **A)** Group 2 is larger than Group 1, so the combined mean must be closer to 70 than 60 because larger groups carry more weight.
 - **B)** You cannot combine means if the group sizes are different.
 - **C)** The sum of Group 1 must be divided by 30 instead of 10.
@@ -376,10 +376,10 @@
 - **C)** Because the median resists distortion from extreme values since it depends on rank rather than exact size.
 - **D)** Because the mean can only be used when data counts are even.
 
-**Q49.** Which of the following statements regarding the computation of the median for an *even* count $n$ is **INCORRECT**? *(Concept: Median for Even Count)*
+**Q49.** Which of the following statements regarding the computation of the median for an *even* count n is **INCORRECT**? *(Concept: Median for Even Count)*
 - **A)** The data must first be arranged in sorted order.
 - **B)** You must find the single middle term directly as a standalone number from the data set.
-- **C)** You take the average of the $\frac{n}{2}$-th and $(\frac{n}{2} + 1)$-th terms.
+- **C)** You take the average of the n/2-th and (n/2 + 1)-th terms.
 - **D)** An even count means there is no single exact middle position, requiring a two-term average.
 
 **Q50.** An extreme outlier (an unusually massive value) is introduced into a data set. Which of the following best describes its impact on summary statistics? *(Concept: Outliers & Distortions)*
@@ -397,32 +397,32 @@
 | **Q42** | **C** | Simply averaging two group means is mathematically valid *only* when both groups have the exact same size (count). |
 | **Q43** | **D** | Adding a value higher than the current mean *increases* (not decreases) the overall mean. |
 | **Q44** | **C** | Critical graph reading requires checking what a graph actually shows and not jumping to unsupported conclusions. |
-| **Q45** | **C** | The mean of the first $n$ natural numbers is $\frac{n+1}{2}$, not $n$ (which is the mean of odd numbers). |
+| **Q45** | **C** | The mean of the first n natural numbers is n+1/2, not n (which is the mean of odd numbers). |
 | **Q46** | **A** | Different-sized groups carry different weights; Group 2 has 3 times more members, pulling the combined mean toward 70. |
 | **Q47** | **B** | Dot plots show each data value as a dot above a number line to quickly reveal spread and repeated values. |
 | **Q48** | **C** | The median depends on rank/position, making it robust against extreme skewness and outliers like billionaires. |
-| **Q49** | **B** | For an even count, there is no single middle term; you must average the $\frac{n}{2}$-th and $(\frac{n}{2}+1)$-th terms. |
+| **Q49** | **B** | For an even count, there is no single middle term; you must average the n/2-th and (n/2+1)-th terms. |
 | **Q50** | **A** | Outliers distort the mean significantly because every value affects the sum, while the median remains stable. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Assertion (A): The mean of the first $10$ natural numbers is $5.5$.
-Reason (R): The formula for the mean of the first $n$ natural numbers is given by $\frac{n + 1}{2}$. *(Concept: Assertion-Reason on Mean Formulas)*
+**Q51.** Assertion (A): The mean of the first 10 natural numbers is 5.5.
+Reason (R): The formula for the mean of the first n natural numbers is given by n + 1/2. *(Concept: Assertion-Reason on Mean Formulas)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q52.** Assertion (A): Adding a single extreme outlier of $1,000$ to a sorted data set of nine small numbers will drastically alter the mean.
+**Q52.** Assertion (A): Adding a single extreme outlier of 1,000 to a sorted data set of nine small numbers will drastically alter the mean.
 Reason (R): The mean is calculated using every single value in the data set, making it highly sensitive to extreme values, whereas the median depends only on rank or position. *(Concept: Assertion-Reason on Outliers & Distortions)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q53.** Assertion (A): Group 1 has $10$ members with a mean of $50$, and Group 2 has $30$ members with a mean of $70$. The combined mean is exactly $60$.
+**Q53.** Assertion (A): Group 1 has 10 members with a mean of 50, and Group 2 has 30 members with a mean of 70. The combined mean is exactly 60.
 Reason (R): The combined mean of two groups can always be found by taking the arithmetic average of their individual group means regardless of their sizes. *(Concept: Assertion-Reason on Combined Mean Trap)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
@@ -443,17 +443,17 @@ Reason (R): Adding a value equal to the current mean neither increases nor decre
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q56.** Which of the following formulas correctly represents the mean of the first $n$ odd numbers? *(Concept: Master Rapid-Fire Mean Formulas)*
-- **A)** $\frac{n + 1}{2}$
-- **B)** $n$
-- **C)** $n^2$
-- **D)** $\frac{n(n + 1)}{2}$
+**Q56.** Which of the following formulas correctly represents the mean of the first n odd numbers? *(Concept: Master Rapid-Fire Mean Formulas)*
+- **A)** n + 1/2
+- **B)** n
+- **C)** n^2
+- **D)** n(n + 1)/2
 
-**Q57.** When finding the median of a sorted data set where the count $n$ is an even number, what exact operation must be performed? *(Concept: Master Rapid-Fire Median Formulas)*
+**Q57.** When finding the median of a sorted data set where the count n is an even number, what exact operation must be performed? *(Concept: Master Rapid-Fire Median Formulas)*
 - **A)** Take the middle term directly.
-- **B)** Take the average of the $\left(\frac{n}{2}\right)$-th and $\left(\frac{n}{2} + 1\right)$-th terms.
-- **C)** Take the average of the $\left(\frac{n + 1}{2}\right)$-th terms.
-- **D)** Divide the sum of all terms by $2$.
+- **B)** Take the average of the \left(n/2\right)-th and \left(n/2 + 1\right)-th terms.
+- **C)** Take the average of the \left(n + 1/2\right)-th terms.
+- **D)** Divide the sum of all terms by 2.
 
 **Q58.** Why is the median preferred over the mean when analyzing skewed real-world data such as household incomes or house prices? *(Concept: Master Rapid-Fire Choosing Mean vs. Median)*
 - **A)** Because the median is much easier to compute manually than the mean.
@@ -468,25 +468,25 @@ Reason (R): Adding a value equal to the current mean neither increases nor decre
 - **D)** The graph lacks a title and a scale.
 
 **Q60.** Which of the following mathematical expressions correctly states the rule for finding the combined mean of two separate groups? *(Concept: Master Rapid-Fire Combined Mean Rule)*
-- **A)** $\frac{\text{Mean}_1 + \text{Mean}_2}{2}$
-- **B)** $\frac{(\text{Sum of Group 1}) \times (\text{Sum of Group 2})}{\text{Count}_1 + \text{Count}_2}$
-- **C)** $\frac{(\text{Sum of Group 1}) + (\text{Sum of Group 2})}{\text{Count}_1 + \text{Count}_2}$
-- **D)** $\frac{(\text{Count}_1 \times \text{Mean}_1) - (\text{Count}_2 \times \text{Mean}_2)}{\text{Count}_1 - \text{Count}_2}$
+- **A)** Mean_1 + Mean_2/2
+- **B)** (Sum of Group 1) × (Sum of Group 2)/Count_1 + Count_2
+- **C)** (Sum of Group 1) + (Sum of Group 2)/Count_1 + Count_2
+- **D)** (Count_1 × Mean_1) - (Count_2 × Mean_2)/Count_1 - Count_2
 
 ---
 
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **A** | Both statements are true, and the formula correctly yields $\frac{10 + 1}{2} = 5.5$. |
+| 51 | **A** | Both statements are true, and the formula correctly yields 10 + 1/2 = 5.5. |
 | 52 | **A** | Both statements are true; extreme outliers distort the mean because it accounts for exact magnitudes, while the median resists this. |
-| 53 | **D** | Both statements are false; the combined mean is actually $\frac{(10 \times 50) + (30 \times 70)}{10 + 30} = 65$, proving group means cannot be simply averaged. |
+| 53 | **D** | Both statements are false; the combined mean is actually (10 × 50) + (30 × 70)/10 + 30 = 65, proving group means cannot be simply averaged. |
 | 54 | **B** | Both statements are true definitions from the chapter, but R is a separate fact about line graphs, not the explanation for dot plots. |
 | 55 | **A** | Both statements are true and correctly linked regarding the effect of adding a value equal to the mean. |
-| 56 | **B** | The mean of the first $n$ odd numbers is simply $n$. |
-| 57 | **B** | For an even count $n$, the median is the average of the $(n/2)$-th and $(n/2 + 1)$-th terms. |
+| 56 | **B** | The mean of the first n odd numbers is simply n. |
+| 57 | **B** | For an even count n, the median is the average of the (n/2)-th and (n/2 + 1)-th terms. |
 | 58 | **B** | The median resists extreme value distortion because it depends strictly on rank or position. |
 | 59 | **B** | You must check what a graph actually shows before accepting claims; visitor counts do not show book genres. |
-| 60 | **C** | The combined mean is always total sum divided by total count: $\frac{\text{Sum}_1 + \text{Sum}_2}{\text{Count}_1 + \text{Count}_2}$. |
+| 60 | **C** | The combined mean is always total sum divided by total count: Sum_1 + Sum_2/Count_1 + Count_2. |
 
 ---

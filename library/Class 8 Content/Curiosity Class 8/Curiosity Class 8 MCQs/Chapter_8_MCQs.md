@@ -91,10 +91,10 @@
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
 **Q11.** What is the fixed mass ratio in which hydrogen and oxygen are combined in a water molecule, according to the Law of Definite Proportions? *(Concept: Law of Definite Proportions for Water)*
-- **A)** $1:2$
-- **B)** $1:8$
-- **C)** $2:1$
-- **D)** $8:1$
+- **A)** 1:2
+- **B)** 1:8
+- **C)** 2:1
+- **D)** 8:1
 
 **Q12.** Which of the following metals are the primary constituents of brass? *(Concept: Alloy Composition - Brass)*
 - **A)** Iron and carbon
@@ -103,28 +103,28 @@
 - **D)** Iron and sulphur
 
 **Q13.** Which gas is identified by its characteristic property of burning with a distinct "pop sound" when a burning splint is brought near it? *(Concept: Chemical Test for Hydrogen)*
-- **A)** Oxygen ($O_2$)
-- **B)** Carbon dioxide ($CO_2$)
-- **C)** Nitrogen ($N_2$)
-- **D)** Hydrogen ($H_2$)
+- **A)** Oxygen (O_2)
+- **B)** Carbon dioxide (CO_2)
+- **C)** Nitrogen (N_2)
+- **D)** Hydrogen (H_2)
 
-**Q14.** What is the specific chemical test result for oxygen gas ($O_2$)? *(Concept: Chemical Test for Oxygen)*
+**Q14.** What is the specific chemical test result for oxygen gas (O_2)? *(Concept: Chemical Test for Oxygen)*
 - **A)** Turns lime water milky
 - **B)** Relights a glowing splint
 - **C)** Burns with a pop sound
 - **D)** Extinguishes a flame with fizzing
 
 **Q15.** Which chemical compound is formed when carbon dioxide gas is bubbled through lime water, causing it to turn milky? *(Concept: Lime Water Test Product)*
-- **A)** Calcium oxide ($CaO$)
-- **B)** Calcium hydroxide ($Ca(OH)_2$)
-- **C)** Calcium carbonate ($CaCO_3$)
-- **D)** Calcium sulphide ($CaS$)
+- **A)** Calcium oxide (CaO)
+- **B)** Calcium hydroxide (Ca(OH)_2)
+- **C)** Calcium carbonate (CaCO_3)
+- **D)** Calcium sulphide (CaS)
 
 **Q16.** During the electrolysis of water, what is the volume ratio of hydrogen gas collected at the cathode compared to oxygen gas collected at the anode? *(Concept: Electrolysis of Water Ratio)*
-- **A)** $1:1$
-- **B)** $1:2$
-- **C)** $2:1$
-- **D)** $8:1$
+- **A)** 1:1
+- **B)** 1:2
+- **C)** 2:1
+- **D)** 8:1
 
 **Q17.** Which alloy consists mainly of iron and carbon? *(Concept: Alloy Composition - Steel)*
 - **A)** Brass
@@ -133,10 +133,10 @@
 - **D)** Iron sulphide
 
 **Q18.** What black-coloured compound is formed when a mixture of iron filings and sulphur powder is heated strongly? *(Concept: Iron-Sulphur Compound)*
-- **A)** Iron oxide ($FeO$)
-- **B)** Iron sulphide ($FeS$)
-- **C)** Iron chloride ($FeCl_2$)
-- **D)** Calcium carbonate ($CaCO_3$)
+- **A)** Iron oxide (FeO)
+- **B)** Iron sulphide (FeS)
+- **C)** Iron chloride (FeCl_2)
+- **D)** Calcium carbonate (CaCO_3)
 
 **Q19.** Which of the following metals make up the alloy known as bronze? *(Concept: Alloy Composition - Bronze)*
 - **A)** Copper and zinc
@@ -155,14 +155,14 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Water ($H_2O$) always contains hydrogen and oxygen combined in a fixed mass ratio of $1:8$. |
+| 11 | **B** | Water (H_2O) always contains hydrogen and oxygen combined in a fixed mass ratio of 1:8. |
 | 12 | **C** | Brass is a homogeneous mixture (alloy) composed of copper and zinc. |
 | 13 | **D** | Hydrogen gas is uniquely identified because it burns with a characteristic pop sound. |
 | 14 | **B** | Oxygen gas supports combustion and is tested by relighting a glowing splint. |
-| 15 | **C** | Carbon dioxide turns lime water milky due to the formation of insoluble calcium carbonate ($CaCO_3$). |
-| 16 | **C** | Electrolysis of water yields a hydrogen-to-oxygen volume ratio of $2:1$. |
+| 15 | **C** | Carbon dioxide turns lime water milky due to the formation of insoluble calcium carbonate (CaCO_3). |
+| 16 | **C** | Electrolysis of water yields a hydrogen-to-oxygen volume ratio of 2:1. |
 | 17 | **C** | Steel is an alloy consisting primarily of iron and carbon. |
-| 18 | **B** | Heating iron and sulphur together produces the black compound iron sulphide ($FeS$). |
+| 18 | **B** | Heating iron and sulphur together produces the black compound iron sulphide (FeS). |
 | 19 | **C** | Bronze is an alloy formed by combining copper and tin. |
 | 20 | **A** | During the electrolysis of water, hydrogen gas is collected at the cathode. |
 
@@ -184,7 +184,7 @@
 
 **Q23.** When a mixture of iron filings and sulphur powder is heated strongly, a new black-coloured substance is formed. What is this substance? *(Concept: Iron-Sulphur Compound Formation)*
 - **A)** Iron-sulphur mixture
-- **B)** Iron sulphide ($FeS$)
+- **B)** Iron sulphide (FeS)
 - **C)** Pure iron oxide
 - **D)** Zinc blend
 
@@ -195,10 +195,10 @@
 - **D)** Filtration
 
 **Q25.** A chemistry student bubbles an unknown colourless gas through clear lime water, and the solution turns milky due to the formation of insoluble calcium carbonate. What gas was introduced? *(Concept: Lime Water Test)*
-- **A)** Hydrogen ($H_2$)
-- **B)** Oxygen ($O_2$)
-- **C)** Carbon dioxide ($CO_2$)
-- **D)** Nitrogen ($N_2$)
+- **A)** Hydrogen (H_2)
+- **B)** Oxygen (O_2)
+- **C)** Carbon dioxide (CO_2)
+- **D)** Nitrogen (N_2)
 
 **Q26.** During the laboratory electrolysis of water, at which electrode is hydrogen gas collected? *(Concept: Electrolysis Cathode)*
 - **A)** Anode
@@ -219,10 +219,10 @@
 - **D)** Iron sulphide
 
 **Q29.** Which of the following substances is correctly classified as a mixture rather than a pure compound? *(Concept: Mixtures in Daily Life)*
-- **A)** Sugar ($C_6H_{12}O_6$)
+- **A)** Sugar (C_6H_{12}O_6)
 - **B)** Lime water
-- **C)** Pure sodium chloride ($NaCl$)
-- **D)** Carbon dioxide ($CO_2$)
+- **C)** Pure sodium chloride (NaCl)
+- **D)** Carbon dioxide (CO_2)
 
 **Q30.** What physical separation technique is best suited for separating iron filings from a dry mixture of sand and iron filings? *(Concept: Magnetic Separation Application)*
 - **A)** Filtration
@@ -235,7 +235,7 @@
 | :--- | :---: | :--- |
 | 21 | **B** | Brass is an alloy made of copper and zinc, representing a homogeneous mixture. |
 | 22 | **C** | Rust is hydrated iron oxide, which is a chemical compound formed by combination. |
-| 23 | **B** | Heating iron and sulphur produces iron sulphide ($FeS$), a distinct chemical compound. |
+| 23 | **B** | Heating iron and sulphur produces iron sulphide (FeS), a distinct chemical compound. |
 | 24 | **D** | Filtration separates insoluble solid particles from liquids based on particle size. |
 | 25 | **C** | Carbon dioxide turns lime water milky by forming insoluble calcium carbonate. |
 | 26 | **B** | During water electrolysis, hydrogen gas is collected at the cathode. |
@@ -254,17 +254,17 @@
 - **C)** Iron and sand have significantly different boiling points.
 - **D)** Iron particles are larger in size compared to fine sand particles.
 
-**Q32.** During a laboratory electrolysis experiment, a total volume of $30\text{ cm}^3$ of gas is collected at the cathode. Assuming complete and ideal decomposition of water, what volume of gas is collected at the anode? *(Concept: Electrolysis Volume Ratio)*
-- **A)** $15\text{ cm}^3$
-- **B)** $30\text{ cm}^3$
-- **C)** $60\text{ cm}^3$
-- **D)** $90\text{ cm}^3$
+**Q32.** During a laboratory electrolysis experiment, a total volume of 30 cm^3 of gas is collected at the cathode. Assuming complete and ideal decomposition of water, what volume of gas is collected at the anode? *(Concept: Electrolysis Volume Ratio)*
+- **A)** 15 cm^3
+- **B)** 30 cm^3
+- **C)** 60 cm^3
+- **D)** 90 cm^3
 
-**Q33.** According to the Law of Definite Proportions, if a pure sample of water is decomposed and yields $8\text{ grams}$ of oxygen gas, what mass of hydrogen gas is produced simultaneously from that same water sample? *(Concept: Law of Definite Proportions Calculation)*
-- **A)** $1\text{ gram}$
-- **B)** $8\text{ grams}$
-- **C)** $16\text{ grams}$
-- **D)** $64\text{ grams}$
+**Q33.** According to the Law of Definite Proportions, if a pure sample of water is decomposed and yields 8 grams of oxygen gas, what mass of hydrogen gas is produced simultaneously from that same water sample? *(Concept: Law of Definite Proportions Calculation)*
+- **A)** 1 gram
+- **B)** 8 grams
+- **C)** 16 grams
+- **D)** 64 grams
 
 **Q34. A student mixes iron filings and sulphur powder at room temperature and checks the mixture with a bar magnet. The iron filings are easily pulled away from the sulphur. The student then heats the mixture strongly until a black solid is formed. Why can the bar magnet no longer separate the iron from the black solid? *(Concept: Compound vs Mixture Properties)*
 - **A)** The iron has melted and evaporated completely during heating.
@@ -285,10 +285,10 @@
 - **D)** Sand is volatile and evaporates during filtration.
 
 **Q37.** An unknown colourless gas is bubbled into a clear test tube of lime water, and the solution immediately turns milky due to the formation of an insoluble precipitate. What is the identity of the precipitate that causes the milky appearance? *(Concept: Lime Water Test Product)*
-- **A)** Calcium hydroxide ($Ca(OH)_2$)
-- **B)** Carbon dioxide ($CO_2$)
-- **C)** Calcium carbonate ($CaCO_3$)
-- **D)** Iron sulphide ($FeS$)
+- **A)** Calcium hydroxide (Ca(OH)_2)
+- **B)** Carbon dioxide (CO_2)
+- **C)** Calcium carbonate (CaCO_3)
+- **D)** Iron sulphide (FeS)
 
 **Q38.** A manufacturing company produces an alloy of copper and zinc for making decorative hardware and musical instruments. How is this alloy correctly classified? *(Concept: Alloy Classification Analysis)*
 - **A)** A heterogeneous mixture because it contains two distinct metals.
@@ -297,12 +297,12 @@
 - **D)** A pure element because it has a single, shiny metallic appearance.
 
 **Q39.** A piece of pure iron is dropped into a test tube containing dilute hydrochloric acid, producing bubbles of a colourless gas. When a burning splint is brought near the mouth of the test tube, the gas burns with a characteristic "pop sound". What gas is produced? *(Concept: Chemical Test Analytical Reasoning)*
-- **A)** Oxygen ($O_2$)
-- **B)** Carbon dioxide ($CO_2$)
-- **C)** Hydrogen ($H_2$)
-- **D)** Water vapour ($H_2O$)
+- **A)** Oxygen (O_2)
+- **B)** Carbon dioxide (CO_2)
+- **C)** Hydrogen (H_2)
+- **D)** Water vapour (H_2O)
 
-**Q40.** A student analyses three substances: pure gold ($Au$), pure water ($H_2O$), and air. Which of the following correctly identifies each substance in the given order? *(Concept: Comprehensive Matter Classification)*
+**Q40.** A student analyses three substances: pure gold (Au), pure water (H_2O), and air. Which of the following correctly identifies each substance in the given order? *(Concept: Comprehensive Matter Classification)*
 - **A)** Element, Compound, Mixture
 - **B)** Compound, Element, Mixture
 - **C)** Mixture, Element, Compound
@@ -314,24 +314,24 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 31 | **B** | Magnetic separation relies on the magnetic attraction of iron versus non-magnetic sand. |
-| 32 | **A** | Water electrolysis yields hydrogen to oxygen in a $2:1$ volume ratio ($30\text{ cm}^3$ $H_2$ means $15\text{ cm}^3$ $O_2$). |
-| 33 | **A** | Water has a fixed hydrogen-to-oxygen mass ratio of $1:8$. |
-| 34 | **C** | Heating iron and sulphur forms iron sulphide ($FeS$), a compound where components lose their individual properties. |
+| 32 | **A** | Water electrolysis yields hydrogen to oxygen in a 2:1 volume ratio (30 cm^3 H_2 means 15 cm^3 O_2). |
+| 33 | **A** | Water has a fixed hydrogen-to-oxygen mass ratio of 1:8. |
+| 34 | **C** | Heating iron and sulphur forms iron sulphide (FeS), a compound where components lose their individual properties. |
 | 35 | **C** | Lime water is a clear, uniform solution (homogeneous mixture) of calcium hydroxide in water. |
 | 36 | **B** | Insoluble sand is retained on the filter paper, while dissolved salt passes through as filtrate. |
-| 37 | **C** | The milkiness is caused by the formation of insoluble calcium carbonate ($CaCO_3$). |
+| 37 | **C** | The milkiness is caused by the formation of insoluble calcium carbonate (CaCO_3). |
 | 38 | **B** | Alloys like brass are homogeneous mixtures of metals with uniform composition. |
-| 39 | **C** | Hydrogen gas ($H_2$) is identified by its characteristic "pop sound" when exposed to a burning splint. |
-| 40 | **A** | Gold is an element (one atom type), water is a compound ($H_2O$), and air is a mixture of gases. |
+| 39 | **C** | Hydrogen gas (H_2) is identified by its characteristic "pop sound" when exposed to a burning splint. |
+| 40 | **A** | Gold is an element (one atom type), water is a compound (H_2O), and air is a mixture of gases. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
 **Q41.** A student is asked to classify various materials studied in Chapter 8. Which of the following statements is **INCORRECT** regarding the classification of everyday substances? *(Concept: Exam Trap on Substance Classification)*
-- **A)** Pure gold ($Au$) is an element because it consists of only one kind of atom.
+- **A)** Pure gold (Au) is an element because it consists of only one kind of atom.
 - **B)** Brass is a chemical compound because it is a uniform, shiny solid with fixed melting properties.
-- **C)** Common salt ($NaCl$) is a pure compound formed by elements combined in a fixed mass ratio.
+- **C)** Common salt (NaCl) is a pure compound formed by elements combined in a fixed mass ratio.
 - **D)** Air is a homogeneous mixture composed of several gases like nitrogen, oxygen, and argon.
 
 **Q42.** When reviewing the properties of mixtures and compounds, a teacher points out several comparisons. Which of the following comparisons is **INCORRECT**? *(Concept: Mixtures vs. Compounds Comparison)*
@@ -341,12 +341,12 @@
 - **D)** Energy is always absorbed or released in a fixed proportion when a mixture is formed at room temperature.
 
 **Q43.** An inquisitive student questions whether all metallic-looking or uniform solids are pure compounds. Which of the following materials is an exception to the intuitive idea that a uniform, metallic solid must be a chemical compound? *(Concept: Exception of Alloys)*
-- **A)** Water ($H_2O$)
-- **B)** Carbon dioxide ($CO_2$)
+- **A)** Water (H_2O)
+- **B)** Carbon dioxide (CO_2)
 - **C)** Brass
-- **D)** Sodium chloride ($NaCl$)
+- **D)** Sodium chloride (NaCl)
 
-**Q44.** During a classroom discussion on elements and molecular structures, students analyze different forms of matter. Which of the following statements correctly explains why $O_2$ (oxygen gas) is classified as an element rather than a compound? *(Concept: Exception of Molecular Elements)*
+**Q44.** During a classroom discussion on elements and molecular structures, students analyze different forms of matter. Which of the following statements correctly explains why O_2 (oxygen gas) is classified as an element rather than a compound? *(Concept: Exception of Molecular Elements)*
 - **A)** It is composed of two different types of atoms chemically bonded together.
 - **B)** It can be broken down into simpler substances by physical filtration.
 - **C)** It consists of only one kind of atom, even though two atoms are chemically joined in a molecule.
@@ -367,7 +367,7 @@
 **Q47.** A lab assistant prepares clear lime water and tests various gases with it. Which of the following statements regarding lime water and its chemical test is **INCORRECT**? *(Concept: Lime Water Trap)*
 - **A)** Lime water is a mixture—specifically, a dilute solution of calcium hydroxide in water.
 - **B)** When carbon dioxide is bubbled through lime water, it turns milky due to soluble calcium carbonate.
-- **C)** The milky appearance is caused by the formation of insoluble calcium carbonate ($CaCO_3$).
+- **C)** The milky appearance is caused by the formation of insoluble calcium carbonate (CaCO_3).
 - **D)** Lime water cannot be classified as a pure compound because it is a solution.
 
 **Q48.** During the laboratory electrolysis of water, precise measurements are recorded. Which of the following statements about the electrolysis process and its products is **INCORRECT**? *(Concept: Electrolysis Exam Trap)*
@@ -377,7 +377,7 @@
 - **D)** The experiment demonstrates that water is a chemical compound.
 
 **Q49.** Students are asked to evaluate the Law of Definite Proportions for water obtained from different sources (rain, river, and laboratory synthesis). Which of the following statements is **INCORRECT** regarding this law? *(Concept: Law of Definite Proportions Trap)*
-- **A)** Water from any source always contains hydrogen and oxygen combined in a fixed mass ratio of $1:8$.
+- **A)** Water from any source always contains hydrogen and oxygen combined in a fixed mass ratio of 1:8.
 - **B)** The mass ratio of hydrogen to oxygen in water changes depending on whether the water is sourced from a tap or rainwater.
 - **C)** The constant mass ratio proves that water is a chemical compound rather than a mixture.
 - **D)** The Law of Definite Proportions applies strictly to chemical compounds, not physical mixtures.
@@ -396,12 +396,12 @@
 | 41 | **B** | Brass is an alloy (homogeneous mixture), not a compound, because its composition can vary and components retain their identities. |
 | 42 | **D** | Mixtures are formed through physical combination without fixed energy changes or fixed mass proportions characteristic of compounds. |
 | 43 | **C** | Brass is a homogeneous mixture (alloy), serving as an exception to the rule that uniform solids are usually compounds. |
-| 44 | **C** | An element is defined by having only one kind of atom, even if multiple atoms of that same element bond to form a molecule ($O_2$). |
+| 44 | **C** | An element is defined by having only one kind of atom, even if multiple atoms of that same element bond to form a molecule (O_2). |
 | 45 | **B** | Not all minerals are ores; only those minerals from which metals can be extracted economically and conveniently are classified as ores. |
-| 46 | **A** | Before heating, iron can be magnetically separated from the mixture; after heating, it forms a compound ($FeS$) without free iron. |
-| 47 | **B** | The milky appearance is caused by *insoluble* calcium carbonate ($CaCO_3$), not soluble. |
+| 46 | **A** | Before heating, iron can be magnetically separated from the mixture; after heating, it forms a compound (FeS) without free iron. |
+| 47 | **B** | The milky appearance is caused by *insoluble* calcium carbonate (CaCO_3), not soluble. |
 | 48 | **C** | Hydrogen gas (collected at the cathode) burns with a pop sound, whereas the gas at the *anode* is oxygen. |
-| 49 | **B** | The mass ratio of hydrogen to oxygen in water is always fixed at $1:8$ regardless of the water's source. |
+| 49 | **B** | The mass ratio of hydrogen to oxygen in water is always fixed at 1:8 regardless of the water's source. |
 | 50 | **C** | Graphene is an allotrope of carbon containing only one kind of atom, making it an element. |
 
 ---
@@ -453,7 +453,7 @@ Reason (R): Heating causes iron and sulphur to form a chemical compound (iron su
 - **C)** Distillation
 - **D)** Sieving
 
-**Q58.** Assertion (A): Water obtained from rain, a river, or a laboratory synthesis always contains hydrogen and oxygen combined in a $1:8$ mass ratio.
+**Q58.** Assertion (A): Water obtained from rain, a river, or a laboratory synthesis always contains hydrogen and oxygen combined in a 1:8 mass ratio.
 Reason (R): Water is a chemical compound governed by the Law of Definite Proportions. *(Concept: Assertion-Reason on Law of Definite Proportions)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
@@ -461,10 +461,10 @@ Reason (R): Water is a chemical compound governed by the Law of Definite Proport
 - **D)** Both (A) and (R) are false.
 
 **Q59.** Which of the following materials is correctly classified as an element despite existing as a diatomic molecule? *(Concept: Molecular Elements)*
-- **A)** Carbon dioxide ($CO_2$)
-- **B)** Water ($H_2O$)
-- **C)** Oxygen ($O_2$)
-- **D)** Sodium chloride ($NaCl$)
+- **A)** Carbon dioxide (CO_2)
+- **B)** Water (H_2O)
+- **C)** Oxygen (O_2)
+- **D)** Sodium chloride (NaCl)
 
 **Q60.** Assertion (A): Dissolving common salt in water to form a salt solution is a physical change rather than a chemical change.
 Reason (R): Salt can be recovered from the solution in its original form by evaporating the water through physical heating. *(Concept: Assertion-Reason on Solutions)*
@@ -484,7 +484,7 @@ Reason (R): Salt can be recovered from the solution in its original form by evap
 | 56 | **A** | Heating forms iron sulphide (compound), destroying individual magnetic properties of iron. |
 | 57 | **C** | Distillation separates components based on differences in their boiling points. |
 | 58 | **A** | The fixed mass ratio in water is a direct consequence of the Law of Definite Proportions for compounds. |
-| 59 | **C** | $O_2$ consists of only one kind of atom bonded together, classifying it as an element. |
+| 59 | **C** | O_2 consists of only one kind of atom bonded together, classifying it as an element. |
 | 60 | **A** | Salt solutions are physical mixtures where components can be recovered via evaporation. |
 
 ---

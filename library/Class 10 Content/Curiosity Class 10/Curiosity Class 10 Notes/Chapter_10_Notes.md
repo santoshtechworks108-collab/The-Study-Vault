@@ -19,14 +19,14 @@
 
 #### Power of Accommodation
 The ability of the eye lens to adjust its focal length using ciliary muscles.
-- **Near Point (Least Distance of Distinct Vision):** $25\text{ cm}$ for a normal adult eye.
-- **Far Point:** Infinity ($\infty$).
+- **Near Point (Least Distance of Distinct Vision):** 25 cm for a normal adult eye.
+- **Far Point:** Infinity (\infty).
 
 #### Vision Defects & Corrections
 
 | Defect | Description & Causes | Image Formation | Lens Used for Correction |
 |---|---|---|---|
-| **Myopia** (Near-sightedness) | Can see nearby objects clearly, but distant objects appear blurry.<br>*Causes:* Excessive curvature of eye lens OR elongation of eyeball. | Image formed **in front of retina**. | **Concave Lens** (Diverging lens) of suitable negative power.<br>$P = \frac{1}{f}$ |
+| **Myopia** (Near-sightedness) | Can see nearby objects clearly, but distant objects appear blurry.<br>*Causes:* Excessive curvature of eye lens OR elongation of eyeball. | Image formed **in front of retina**. | **Concave Lens** (Diverging lens) of suitable negative power.<br>P = 1/f |
 | **Hypermetropia** (Far-sightedness) | Can see distant objects clearly, but nearby objects appear blurry.<br>*Causes:* Focal length of eye lens too long OR eyeball too short. | Image formed **behind retina**. | **Convex Lens** (Converging lens) of suitable positive power. |
 | **Presbyopia** | Age-related defect; difficult to see nearby objects clearly.<br>*Causes:* Weakening of ciliary muscles & loss of lens flexibility. | Near point recedes beyond 25 cm. | **Bifocal Lenses** (Upper concave for distance, lower convex for reading). |
 | **Cataract** | Eye lens becomes cloudy/opaque leading to partial or total vision loss. | Light blocked by crystalline lens opacity. | Corrected by **cataract surgery** (IOL implant). |
@@ -46,7 +46,7 @@ Atmospheric refraction is the bending of light as it passes through layers of ai
 - **Dispersion of Light:** Splitting of white light into its 7 constituent colors (VIBGYOR) when passing through a glass prism due to different wavelengths bending by different angles (Violet bends most, Red least).
 - **Rainbow Formation:** Natural dispersion caused by water droplets acting as tiny prisms — involves **refraction, dispersion, internal reflection, and final refraction**.
 - **Tyndall Effect:** Scattering of light beam by colloidal particles in a medium, making the path of light visible.
-- **Blue Colour of the Sky:** Atmospheric $N_2$ and $O_2$ molecules have sizes smaller than the wavelength of visible light. They scatter shorter wavelengths (**blue/violet light**) much more strongly than longer red wavelengths ($S \propto 1/\lambda^4$).
+- **Blue Colour of the Sky:** Atmospheric N_2 and O_2 molecules have sizes smaller than the wavelength of visible light. They scatter shorter wavelengths (**blue/violet light**) much more strongly than longer red wavelengths (S \propto 1/\lambda^4).
 - **Reddish Appearance of Sun at Sunrise/Sunset:** Sunbeams travel through a thicker layer of atmosphere. Shorter blue wavelengths are scattered away, leaving longer **red wavelengths** to reach our eyes directly.
 
 ---
@@ -54,10 +54,10 @@ Atmospheric refraction is the bending of light as it passes through layers of ai
 ## Part II: Important Extra Questions & Exam Practice
 
 ### Very Short Answer Questions (1 Mark)
-**Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm}$?**  
+**Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm?**  
 *Solution:*  
-$f = -50\text{ cm} = -0.5\text{ m}$.  
-$P = \frac{1}{f} = \frac{1}{-0.5} = -2.0\text{ D}$.
+f = -50 cm = -0.5 m.  
+P = 1/f = 1/-0.5 = -2.0 D.
 
 **Q2. Why does the sky appear dark to astronauts in space?**  
 *Solution:* Space has no atmosphere; without atmospheric gas molecules, no scattering of light occurs, making the sky appear pitch black.
@@ -65,13 +65,13 @@ $P = \frac{1}{f} = \frac{1}{-0.5} = -2.0\text{ D}$.
 ---
 
 ### Short Answer Questions (2–3 Marks)
-**Q3. A person with a myopic eye cannot see objects beyond $1.2\text{ m}$ distinctly. What should be the type and power of the focal lens used to restore proper vision?**  
+**Q3. A person with a myopic eye cannot see objects beyond 1.2 m distinctly. What should be the type and power of the focal lens used to restore proper vision?**  
 *Solution:*  
-To see distant objects distinctly ($\infty$), the concave lens must form a virtual image of an object at $u = -\infty$ at $v = -1.2\text{ m}$.  
-By lens formula: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{-1.2} - \frac{1}{-\infty} = -\frac{1}{1.2}$.  
-$f = -1.2\text{ m}$.  
-Power $P = \frac{1}{-1.2} = -0.83\text{ D}$.  
-*Lens type:* Concave lens of power $-0.83\text{ D}$.
+To see distant objects distinctly (\infty), the concave lens must form a virtual image of an object at u = -\infty at v = -1.2 m.  
+By lens formula: 1/f = 1/v - 1/u = 1/-1.2 - 1/-\infty = -1/1.2.  
+f = -1.2 m.  
+Power P = 1/-1.2 = -0.83 D.  
+*Lens type:* Concave lens of power -0.83 D.
 
 ---
 

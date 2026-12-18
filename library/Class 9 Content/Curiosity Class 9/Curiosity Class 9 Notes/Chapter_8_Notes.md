@@ -27,37 +27,37 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 ### 1. Comparison of Subatomic Particles
 | Particle | Symbol | Absolute Charge | Relative Charge | Mass | Location in Atom |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Electron** | $e^-$ | $-1.6 \times 10^{-19}\text{ C}$ | $-1$ | $\frac{1}{1836}$ of a hydrogen atom ($\approx 9.1 \times 10^{-31}\text{ kg}$) | Outside nucleus (Orbits/Shells) |
-| **Proton** | $p^+$ | $+1.6 \times 10^{-19}\text{ C}$ | $+1$ | $1\text{ u}$ ($\approx 1.673 \times 10^{-27}\text{ kg}$) | Inside Nucleus |
-| **Neutron** | $n^0$ | $0$ (Neutral) | $0$ | $1\text{ u}$ ($\approx 1.675 \times 10^{-27}\text{ kg}$) | Inside Nucleus |
+| **Electron** | e^- | -1.6 × 10^{-19} C | -1 | 1/1836 of a hydrogen atom (\approx 9.1 × 10^{-31} kg) | Outside nucleus (Orbits/Shells) |
+| **Proton** | p^+ | +1.6 × 10^{-19} C | +1 | 1 u (\approx 1.673 × 10^{-27} kg) | Inside Nucleus |
+| **Neutron** | n^0 | 0 (Neutral) | 0 | 1 u (\approx 1.675 × 10^{-27} kg) | Inside Nucleus |
 
 ### 2. Comparison of Early Atomic Models
 | Model Name | Scientist Proposed | Core Postulate / Description | Major Limitation / Flaw |
 | :--- | :--- | :--- | :--- |
-| **Thomson’s Model** | J.J. Thomson (1904) | An atom is a sphere of positive charge with electrons embedded uniformly like plums in a pudding (or seeds in a watermelon). | Could not explain the results of Rutherford's $\alpha$-particle scattering experiment. |
+| **Thomson’s Model** | J.J. Thomson (1904) | An atom is a sphere of positive charge with electrons embedded uniformly like plums in a pudding (or seeds in a watermelon). | Could not explain the results of Rutherford's \alpha-particle scattering experiment. |
 | **Rutherford’s Model** | Ernest Rutherford (1911) | Positive charge and most mass are concentrated in a tiny central nucleus; electrons revolve around the nucleus in circular paths. | Could not explain atomic stability (accelerating charged particles should radiate energy and spiral into the nucleus). |
 | **Bohr’s Model** | Niels Bohr (1913) | Electrons revolve only in discrete, stable orbits called energy levels or shells without radiating energy. | Limited when applied to atoms with more than one electron (later refined by quantum mechanics). |
 
 ### 3. Isotopes vs Isobars
 | Feature | Isotopes | Isobars |
 | :--- | :--- | :--- |
-| **Definition** | Atoms of the same element having the same atomic number ($Z$) but different mass numbers ($A$). | Atoms of different elements having the same mass number ($A$) but different atomic numbers ($Z$). |
+| **Definition** | Atoms of the same element having the same atomic number (Z) but different mass numbers (A). | Atoms of different elements having the same mass number (A) but different atomic numbers (Z). |
 | **Proton Number** | Same | Different |
-| **Neutron Number** | Different | Same total sum of protons + neutrons ($A$) |
+| **Neutron Number** | Different | Same total sum of protons + neutrons (A) |
 | **Chemical Properties** | Identical (due to same number of valence electrons). | Different (since they belong to different elements). |
 | **Physical Properties** | Different (due to mass differences). | Different |
-| **Example** | Carbon-12 ($^{12}_{\ 6}\text{C}$) and Carbon-14 ($^{14}_{\ 6}\text{C}$) | Argon ($^{40}_{18}\text{Ar}$) and Calcium ($^{40}_{20}\text{Ca}$) |
+| **Example** | Carbon-12 (^{12}_{\ 6}C) and Carbon-14 (^{14}_{\ 6}C) | Argon (^{40}_{18}Ar) and Calcium (^{40}_{20}Ca) |
 
 ---
 
 ## KEY DEFINITIONS
 
 1. **Atom:** The fundamental building block of matter, once thought to be indivisible.
-2. **Electron ($e^-$):** A negatively charged subatomic particle discovered by J.J. Thomson.
-3. **Proton ($p^+$):** A positively charged subatomic particle discovered by E. Goldstein (named by Rutherford).
-4. **Neutron ($n^0$):** A neutral subatomic particle with mass nearly equal to that of a proton, discovered by J. Chadwick.
-5. **Atomic Number ($Z$):** The total number of protons present in the nucleus of an atom.
-6. **Mass Number ($A$):** The sum of the total number of protons and neutrons in the nucleus of an atom.
+2. **Electron (e^-):** A negatively charged subatomic particle discovered by J.J. Thomson.
+3. **Proton (p^+):** A positively charged subatomic particle discovered by E. Goldstein (named by Rutherford).
+4. **Neutron (n^0):** A neutral subatomic particle with mass nearly equal to that of a proton, discovered by J. Chadwick.
+5. **Atomic Number (Z):** The total number of protons present in the nucleus of an atom.
+6. **Mass Number (A):** The sum of the total number of protons and neutrons in the nucleus of an atom.
 7. **Valency:** The combining capacity of an atom, determined by the number of valence electrons in its outermost shell.
 8. **Isotopes:** Species of a chemical element with the same atomic number but different mass numbers.
 9. **Isobars:** Atoms of different chemical elements that have the same mass number.
@@ -74,13 +74,13 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 **Answer:** J. J. Thomson.
 
 **Q3. What is the maximum number of electrons that the K-shell can hold?**  
-**Answer:** 2 electrons (calculated using the formula $2n^2$, where $n = 1$).
+**Answer:** 2 electrons (calculated using the formula 2n^2, where n = 1).
 
 **Q4. Define atomic number.**  
 **Answer:** The atomic number of an element is equal to the total number of protons present in the nucleus of its atom.
 
 **Q5. Give an example of a pair of isotopes.**  
-**Answer:** Protium ($^{1}\text{H}$) and Deuterium ($^{2}\text{H}$) [or Carbon-12 and Carbon-14].
+**Answer:** Protium (^{1}H) and Deuterium (^{2}H) [or Carbon-12 and Carbon-14].
 
 **Q6. Who discovered the electron?**  
 **Answer:** J. J. Thomson.
@@ -92,10 +92,10 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 **Answer:** Canal rays (composed of protons).
 
 **Q9. In Rutherford’s gold foil experiment, what alpha-particle scattering observation proved that most of the atom is empty space?**  
-**Answer:** Most of the fast-moving $\alpha$-particles passed straight through the gold foil without any deflection.
+**Answer:** Most of the fast-moving \alpha-particles passed straight through the gold foil without any deflection.
 
-**Q10. What formula is used to calculate the maximum capacity of electrons in any given shell ($n$)?**  
-**Answer:** $2n^2$, where $n$ is the orbit number ($1, 2, 3, \dots$).
+**Q10. What formula is used to calculate the maximum capacity of electrons in any given shell (n)?**  
+**Answer:** 2n^2, where n is the orbit number (1, 2, 3, \dots).
 
 **Q11. What is the octet rule regarding valence electrons?**  
 **Answer:** Atoms are stable when they have 8 electrons in their outermost shell (or 2 electrons for the K-shell).
@@ -104,10 +104,10 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 **Answer:** Its valency is 1.
 
 **Q13. Write the mass number of an atom containing 6 protons and 6 neutrons.**  
-**Answer:** Mass number ($A$) = $6 + 6 = 12\text{ u}$.
+**Answer:** Mass number (A) = 6 + 6 = 12 u.
 
 **Q14. What isotope of uranium is commonly used in nuclear reactors?**  
-**Answer:** Uranium-235 ($^{235}\text{U}$).
+**Answer:** Uranium-235 (^{235}U).
 
 **Q15. Which isotope is used in the treatment of cancer?**  
 **Answer:** Cobalt-60.
@@ -124,7 +124,7 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 
 **Q3. Write the electron distribution for an atom with atomic number 17 (chlorine), and state its valency.**  
 **Answer:** 
-* Electron distribution: K=2, L=8, M=7 (written as $2, 8, 7$).
+* Electron distribution: K=2, L=8, M=7 (written as 2, 8, 7).
 * Valency: Since it needs 1 electron to complete its octet (or can gain 1 electron), its valency is **1**.
 
 **Q4. Explain why isotopes of an element have the same chemical properties but can have different physical properties.**  
@@ -139,18 +139,18 @@ The chapter **"Structure of the Atom"** (often referred to as the journey inside
 
 **Q1. An atom has an atomic number of 12 and a mass number of 24. Determine the number of protons, electrons, and neutrons, and write its electron distribution across shells.**  
 **Answer:**
-* **Protons:** Equal to atomic number = $12$.
-* **Electrons:** Equal to protons in a neutral atom = $12$.
-* **Neutrons:** Mass number $-$ Atomic number = $24 - 12 = 12$.
-* **Electron Distribution:** $2, 8, 2$ (K=2, L=8, M=2).
+* **Protons:** Equal to atomic number = 12.
+* **Electrons:** Equal to protons in a neutral atom = 12.
+* **Neutrons:** Mass number - Atomic number = 24 - 12 = 12.
+* **Electron Distribution:** 2, 8, 2 (K=2, L=8, M=2).
 
 **Q2. Two atoms, X and Y, have the same mass number but different atomic numbers. Are they isotopes or isobars? Explain your reasoning and describe one difference you would expect between them.**  
 **Answer:** 
 * They are **isobars**. 
-* **Reasoning:** Isobars are atoms of different elements that share an identical mass number ($A$) but possess different atomic numbers ($Z$). 
+* **Reasoning:** Isobars are atoms of different elements that share an identical mass number (A) but possess different atomic numbers (Z). 
 * **Difference:** Because X and Y belong to different elements (different proton counts), their chemical properties, valencies, and electron configurations will be completely distinct—unlike isotopes, which exhibit identical chemical characteristics.
 
-**Q3. If bromine atom is available in two isotopic forms, $^{79}_{35}\text{Br}$ (49.7%) and $^{81}_{35}\text{Br}$ (50.3%), calculate the average atomic mass of bromine.**  
+**Q3. If bromine atom is available in two isotopic forms, ^{79}_{35}Br (49.7%) and ^{81}_{35}Br (50.3%), calculate the average atomic mass of bromine.**  
 **Answer:**
-$$\text{Average Atomic Mass} = \left(79 \times \frac{49.7}{100}\right) + \left(81 \times \frac{50.3}{100}\right)$$
-$$= 39.263 + 40.743 = 80.006\text{ u} \approx 80\text{ u}$$
+$Average Atomic Mass = \left(79 × 49.7/100\right) + \left(81 × 50.3/100\right)
+= 39.263 + 40.743 = 80.006 u \approx 80 u$

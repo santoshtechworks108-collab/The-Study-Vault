@@ -35,10 +35,10 @@
 - **D)** Heat, nitrogen, and combustible substance
 
 **Q5.** Which gas is identified by its property of turning clear lime water milky white? *(Concept: Lime Water Test for Carbon Dioxide)*
-- **A)** Oxygen ($\text{O}_2$)
-- **B)** Nitrogen ($\text{N}_2$)
-- **C)** Carbon dioxide ($\text{CO}_2$)
-- **D)** Hydrogen ($\text{H}_2$)
+- **A)** Oxygen (O_2)
+- **B)** Nitrogen (N_2)
+- **C)** Carbon dioxide (CO_2)
+- **D)** Hydrogen (H_2)
 
 **Q6.** When iron rusts, what new chemical substance is formed? *(Concept: Rusting of Iron)*
 - **A)** Iron hydroxide
@@ -159,7 +159,7 @@
 | 12 | **C** | Magnesium oxide formed by burning magnesium has a basic chemical nature. |
 | 13 | **B** | Signs of a chemical change include new colour, release of gas bubbles, temperature change, or precipitate formation. |
 | 14 | **C** | Ignition temperature is defined as the minimum temperature at which a substance catches fire. |
-| 15 | **B** | Passing $\text{CO}_2$ through clear lime water turns it milky white due to the formation of calcium carbonate. |
+| 15 | **B** | Passing CO_2 through clear lime water turns it milky white due to the formation of calcium carbonate. |
 | 16 | **B** | A burning candle undergoes physical changes (melting/evaporating wax) and chemical changes (burning wax vapour) simultaneously. |
 | 17 | **B** | Combustion requires a combustible substance (fuel), oxygen, and reaching the ignition temperature. |
 | 18 | **B** | Dissolving sugar does not change its chemical makeup, and the original sugar can be recovered by evaporation. |
@@ -240,7 +240,7 @@
 | 23 | **C** | Solid wax melting and evaporating into wax vapour is a physical state change. |
 | 24 | **C** | A blanket placed over a fire cuts off the surrounding oxygen supply required for combustion. |
 | 25 | **C** | Setting of cement is an irreversible chemical hardening reaction. |
-| 26 | **B** | Passing $\text{CO}_2$ through lime water turns it milky white due to the formation of calcium carbonate. |
+| 26 | **B** | Passing CO_2 through lime water turns it milky white due to the formation of calcium carbonate. |
 | 27 | **C** | Dissolving is physical because the solute does not change chemically and can be recovered via evaporation. |
 | 28 | **B** | Wax vapour burning in oxygen produces new substances like carbon dioxide, water vapour, heat, and light. |
 | 29 | **B** | The defining feature of chemical changes is new substance formation, and they are generally irreversible. |
@@ -287,10 +287,10 @@
 - **D)** The statement is correct only for dissolving salt in water.
 
 **Q37.** Examine the following table mapping changes to their primary characteristics:
-1. Rusting of iron $\rightarrow$ Forms a new substance (iron oxide), irreversible
-2. Dissolving sugar in water $\rightarrow$ Forms new sugar molecules, irreversible
-3. Curdling of milk $\rightarrow$ Forms new substances with different properties, irreversible
-4. Freezing juice into ice pops $\rightarrow$ Alters state only, no new substance formed
+1. Rusting of iron → Forms a new substance (iron oxide), irreversible
+2. Dissolving sugar in water → Forms new sugar molecules, irreversible
+3. Curdling of milk → Forms new substances with different properties, irreversible
+4. Freezing juice into ice pops → Alters state only, no new substance formed
 Which of the mapped rows contains an error based on the chapter notes? *(Concept: Error Spotting in Changes)*
 - **A)** Row 1
 - **B)** Row 2
@@ -323,7 +323,7 @@ Which of the mapped rows contains an error based on the chapter notes? *(Concept
 | 31 | **C** | A burning candle simultaneously undergoes physical melting/evaporation and chemical burning of wax vapour. |
 | 32 | **D** | Soil formation combines physical weathering (breaking rocks) and chemical weathering (altering minerals). |
 | 33 | **B** | Setting of cement and digestion of food are chemical; melting ice cream and sharpening pencils are physical (total 2). |
-| 34 | **B** | Passing $\text{CO}_2$ through clear lime water turns it milky white due to the formation of calcium carbonate. |
+| 34 | **B** | Passing CO_2 through clear lime water turns it milky white due to the formation of calcium carbonate. |
 | 35 | **C** | A wet blanket smothers fire by cutting off oxygen and cooling the fuel below its ignition temperature. |
 | 36 | **B** | Irreversible changes that form new substances with different properties are classified as chemical changes. |
 | 37 | **B** | Dissolving sugar is a reversible physical change, not an irreversible chemical change producing new molecules. |
@@ -406,7 +406,7 @@ Which of the mapped rows contains an error based on the chapter notes? *(Concept
 | 44 | **C** | Digestion of food forms new substances and is correctly classified as a chemical change. |
 | 45 | **B** | Oxygen is an essential requirement for combustion; it cannot take place in its complete absence. |
 | 46 | **C** | A burning candle has dual changes (melting + burning), whereas dissolving sugar is solely physical. |
-| 47 | **C** | Passing $\text{CO}_2$ through clear lime water turns it milky white due to the formation of calcium carbonate. |
+| 47 | **C** | Passing CO_2 through clear lime water turns it milky white due to the formation of calcium carbonate. |
 | 48 | **A** | Physical weathering only breaks rocks into smaller fragments; altering mineral composition is chemical weathering. |
 | 49 | **B** | Melting solid wax into liquid and evaporating it into vapour involves state changes only, which are physical. |
 | 50 | **D** | Sharpening a pencil alters only its shape and size without creating any new substance. |
@@ -428,10 +428,10 @@ Which of the mapped rows contains an error based on the chapter notes? *(Concept
 - **D)** A physical change is always followed sequentially by a chemical change.
 
 **Q53.** A student pours clear lime water (calcium hydroxide) into a test tube and bubbles an unknown gas through it. The solution immediately turns milky white due to the formation of calcium carbonate. What does this test confirm? *(Concept: Lime Water Test for Carbon Dioxide)*
-- **A)** The presence of oxygen gas ($\text{O}_2$)
-- **B)** The presence of carbon dioxide gas ($\text{CO}_2$)
-- **C)** The presence of water vapour ($\text{H}_2\text{O}$)
-- **D)** The presence of nitrogen gas ($\text{N}_2$)
+- **A)** The presence of oxygen gas (O_2)
+- **B)** The presence of carbon dioxide gas (CO_2)
+- **C)** The presence of water vapour (H_2O)
+- **D)** The presence of nitrogen gas (N_2)
 
 **Q54.** Why is dissolving table salt in water classified as a physical change rather than a chemical change? *(Concept: Dissolving as a Physical Change)*
 - **A)** Because salt reacts chemically with water to form a new gas.
@@ -483,7 +483,7 @@ Which of the mapped rows contains an error based on the chapter notes? *(Concept
 | :--- | :---: | :--- |
 | 51 | **B** | Observable signs like gas bubbles and new colours indicate a chemical change. |
 | 52 | **C** | Melting/evaporating wax is physical, while burning wax vapour is chemical. |
-| 53 | **B** | Passing $\text{CO}_2$ through clear lime water turns it milky white. |
+| 53 | **B** | Passing CO_2 through clear lime water turns it milky white. |
 | 54 | **D** | Dissolving is physical because salt retains its properties and can be recovered by evaporation. |
 | 55 | **B** | Combustion strictly requires a fuel, oxygen, and reaching ignition temperature. |
 | 56 | **A** | Setting cement forms new substances permanently, making it an irreversible chemical change. |

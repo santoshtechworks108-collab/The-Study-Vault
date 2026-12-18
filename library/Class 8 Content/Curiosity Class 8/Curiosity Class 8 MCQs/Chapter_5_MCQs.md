@@ -66,9 +66,9 @@
 
 **Q10.** How does the Moon's gravitational pull compare to Earth's gravitational pull? *(Concept: Gravity on Moon vs Earth)*
 - **A)** It is equal to Earth's pull
-- **B)** It is half ($\frac{1}{2}$) of Earth's pull
-- **C)** It is one-third ($\frac{1}{3}$) of Earth's pull
-- **D)** It is approximately one-sixth ($\frac{1}{6}$) of Earth's pull
+- **B)** It is half (1/2) of Earth's pull
+- **C)** It is one-third (1/3) of Earth's pull
+- **D)** It is approximately one-sixth (1/6) of Earth's pull
 
 ---
 
@@ -84,7 +84,7 @@
 | 7 | **B** | A spring balance is used to measure force or weight in newtons. |
 | 8 | **C** | The upward force exerted by a liquid or gas on an immersed object is the buoyant force. |
 | 9 | **B** | An object floats when the upward buoyant force balances the object's weight. |
-| 10 | **D** | The Moon's gravitational pull is approximately one-sixth ($\frac{1}{6}$) of Earth's. |
+| 10 | **D** | The Moon's gravitational pull is approximately one-sixth (1/6) of Earth's. |
 
 ---
 
@@ -108,11 +108,11 @@
 - **C)** It is always attractive
 - **D)** It only acts when objects are in physical contact
 
-**Q14.** What is the correct mathematical relationship between weight ($W$), mass ($m$), and acceleration due to gravity ($g$)? *(Concept: Weight Formula)*
-- **A)** $W = m + g$
-- **B)** $W = \frac{m}{g}$
-- **C)** $W = m \times g$
-- **D)** $W = \frac{g}{m}$
+**Q14.** What is the correct mathematical relationship between weight (W), mass (m), and acceleration due to gravity (g)? *(Concept: Weight Formula)*
+- **A)** W = m + g
+- **B)** W = m/g
+- **C)** W = m × g
+- **D)** W = g/m
 
 **Q15.** How does static friction compare to sliding friction for a given pair of surfaces? *(Concept: Friction Comparison)*
 - **A)** Static friction is generally greater than sliding friction
@@ -127,15 +127,15 @@
 - **D)** It equals the volume of the object multiplied by its density
 
 **Q17.** What is the condition required for an object to float in a fluid? *(Concept: Floating Condition)*
-- **A)** $\text{Buoyant force} < \text{Weight of the object}$
-- **B)** $\text{Buoyant force} = \text{Weight of the object}$
-- **C)** $\text{Weight of the object} > \text{Maximum buoyant force}$
-- **D)** $\text{Buoyant force} = 0$
+- **A)** Buoyant force < Weight of the object
+- **B)** Buoyant force = Weight of the object
+- **C)** Weight of the object > Maximum buoyant force
+- **D)** Buoyant force = 0
 
 **Q18.** How does the Moon's gravitational pull compare to Earth's gravitational pull? *(Concept: Gravity on Moon vs Earth)*
 - **A)** It is six times greater than Earth's
 - **B)** It is equal to Earth's
-- **C)** It is approximately one-sixth ($\frac{1}{6}$) of Earth's
+- **C)** It is approximately one-sixth (1/6) of Earth's
 - **D)** It is zero because the Moon has no mass
 
 **Q19.** Which of the following methods is used to *reduce* friction in machines? *(Concept: Reducing Friction)*
@@ -156,11 +156,11 @@
 | 11 | **B** | Magnetic, electrostatic, and gravitational forces act without requiring physical contact. |
 | 12 | **B** | Like charges repel, unlike charges attract, and charged objects can also attract certain uncharged objects. |
 | 13 | **C** | Gravitational force between masses is always an attractive force. |
-| 14 | **C** | The formula relating weight, mass, and gravity is $W = m \times g$. |
+| 14 | **C** | The formula relating weight, mass, and gravity is W = m × g. |
 | 15 | **A** | Static friction (opposing the start of motion) is generally greater than sliding friction. |
 | 16 | **B** | Buoyant force equals the weight of the fluid displaced by the immersed object. |
 | 17 | **B** | An object floats when the upward buoyant force balances its weight. |
-| 18 | **C** | The Moon's gravitational pull is approximately one-sixth ($\frac{1}{6}$) of Earth's. |
+| 18 | **C** | The Moon's gravitational pull is approximately one-sixth (1/6) of Earth's. |
 | 19 | **C** | Applying lubricants like oil or grease reduces friction between moving surfaces. |
 | 20 | **B** | Mass is matter in kg (constant), whereas weight is gravitational force in N (varies with gravity). |
 
@@ -233,7 +233,7 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 21 | **B** | A horse pulling a cart is a direct application of muscular force produced by animal muscles. |
-| 22 | **C** | The Moon's gravitational pull is approximately one-sixth of Earth's ($\frac{600}{6} = 100\text{ N}$). |
+| 22 | **C** | The Moon's gravitational pull is approximately one-sixth of Earth's (600/6 = 100 N). |
 | 23 | **A** | A ship's hollow shape displaces a large volume of water, generating a buoyant force large enough to balance its weight. |
 | 24 | **C** | Buoyant force depends on the volume of fluid displaced, not the material's weight; equal volumes displace equal water. |
 | 25 | **D** | Sliding (kinetic) friction is the force needed to keep an object moving at constant speed, which is 12 N here. |
@@ -253,7 +253,7 @@
 - **C)** 72 kg and 120 N
 - **D)** 12 kg and 720 N
 
-**Q32.** An iron cube and a wooden cube of identical dimensions ($10\text{ cm} \times 10\text{ cm} \times 10\text{ cm}$) are completely submerged under water in a large tank. How do the buoyant forces acting on them compare? *(Concept: Factors Affecting Buoyant Force)*
+**Q32.** An iron cube and a wooden cube of identical dimensions (10 cm × 10 cm × 10 cm) are completely submerged under water in a large tank. How do the buoyant forces acting on them compare? *(Concept: Factors Affecting Buoyant Force)*
 - **A)** The iron cube experiences a greater buoyant force because iron is denser.
 - **B)** The wooden cube experiences a greater buoyant force because wood is lighter.
 - **C)** Both cubes experience equal buoyant forces because they displace equal volumes of water.
@@ -265,7 +265,7 @@
 - **C)** 75 N and 15 N
 - **D)** 45 N and 45 N
 
-**Q34.** Using the standard gravitational relation $W = m \times g$, what is the mass of an object that experiences a gravitational downward pull (weight) of 250 N on Earth (where acceleration due to gravity $g$ is approximately $10\text{ m/s}^2$)? *(Concept: Weight Calculation Formula)*
+**Q34.** Using the standard gravitational relation W = m × g, what is the mass of an object that experiences a gravitational downward pull (weight) of 250 N on Earth (where acceleration due to gravity g is approximately 10 m/s^2)? *(Concept: Weight Calculation Formula)*
 - **A)** 2500 kg
 - **B)** 25 kg
 - **C)** 2.5 kg
@@ -283,11 +283,11 @@
 - **C)** Electrostatic force in both cases
 - **D)** Muscular force and Magnetic force
 
-**Q37.** An object is placed into a liquid container and it sinks directly to the bottom. What must be true regarding the relationship between its weight ($W$) and the maximum buoyant force ($F_b$) the liquid can exert on it? *(Concept: Conditions for Sinking)*
-- **A)** $W = F_b$
-- **B)** $W < F_b$
-- **C)** $W > F_b$
-- **D)** $F_b = 0\text{ N}$
+**Q37.** An object is placed into a liquid container and it sinks directly to the bottom. What must be true regarding the relationship between its weight (W) and the maximum buoyant force (F_b) the liquid can exert on it? *(Concept: Conditions for Sinking)*
+- **A)** W = F_b
+- **B)** W < F_b
+- **C)** W > F_b
+- **D)** F_b = 0 N
 
 **Q38.** A laboratory spring balance is calibrated in Newtons. When a stone is suspended from its hook, the spring stretches because of the pull of gravity. If the stone is taken to a place where gravity is weaker, what happens to the spring reading? *(Concept: Spring Balance Mechanism)*
 - **A)** The reading increases because mass increases.
@@ -312,14 +312,14 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Mass remains constant (72 kg), while weight on the Moon is $\frac{1}{6}$th of Earth's weight ($720\text{ N} \div 6 = 120\text{ N}$). |
+| 31 | **C** | Mass remains constant (72 kg), while weight on the Moon is 1/6th of Earth's weight (720 N ÷ 6 = 120 N). |
 | 32 | **C** | Buoyant force depends strictly on the volume of liquid displaced, which is identical for both equal-volume cubes. |
 | 33 | **B** | Static friction opposes the start of motion (45 N), while sliding friction opposes ongoing motion (30 N). |
-| 34 | **B** | Rearranging $W = m \times g$ gives $m = \frac{W}{g} = \frac{250}{10} = 25\text{ kg}$. |
+| 34 | **B** | Rearranging W = m × g gives m = W/g = 250/10 = 25 kg. |
 | 35 | **B** | A hollow shape displaces a large volume of water, creating a buoyant force equal to the ship's total weight. |
 | 36 | **C** | Both phenomena (attracting uncharged paper and repelling like charges) are governed by electrostatic force. |
-| 37 | **C** | An object sinks when its downward weight exceeds the maximum upward buoyant force ($W > F_b$). |
-| 38 | **B** | A spring balance measures weight ($W = m \times g$); weaker gravity results in less stretch and a lower reading. |
+| 37 | **C** | An object sinks when its downward weight exceeds the maximum upward buoyant force (W > F_b). |
+| 38 | **B** | A spring balance measures weight (W = m × g); weaker gravity results in less stretch and a lower reading. |
 | 39 | **B** | Gravitational force of attraction acts between masses; greater mass experiences a larger gravitational pull. |
 | 40 | **B** | An unbalanced frictional force acts in the direction opposite to motion, slowing down and stopping the object. |
 
@@ -467,7 +467,7 @@ Which of these statements is/are correct? *(Concept: Non-Contact Forces Properti
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q60.** If an object has a mass of 50 kg, what is its approximate weight on Earth, taking acceleration due to gravity ($g$) to be approximately $10\text{ m/s}^2$? *(Concept: Weight Calculation Formula)*
+**Q60.** If an object has a mass of 50 kg, what is its approximate weight on Earth, taking acceleration due to gravity (g) to be approximately 10 m/s^2? *(Concept: Weight Calculation Formula)*
 - **A)** 5 N
 - **B)** 50 N
 - **C)** 500 N
@@ -487,6 +487,6 @@ Which of these statements is/are correct? *(Concept: Non-Contact Forces Properti
 | 57 | **C** | Electrostatic force acts without physical contact between the charged comb and paper bits. |
 | 58 | **B** | An object floats when the upward buoyant force perfectly balances its weight. |
 | 59 | **C** | Assertion is true regarding charge behavior, but reason is false because electrostatic force is a *non-contact* force. |
-| 60 | **C** | Using $W = m \times g$, $50\text{ kg} \times 10\text{ m/s}^2 = 500\text{ N}$. |
+| 60 | **C** | Using W = m × g, 50 kg × 10 m/s^2 = 500 N. |
 
 ---

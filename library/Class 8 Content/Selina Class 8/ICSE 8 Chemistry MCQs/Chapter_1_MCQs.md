@@ -28,8 +28,8 @@
 - **C)** Cohesive force
 - **D)** Gravitational force
 
-**Q4.** According to the Kinetic Theory of Matter, the kinetic energy ($KE$) possessed by particles is directly proportional to which of the following? *(Concept: Kinetic Energy & Temperature)*
-- **A)** Absolute Temperature ($T$)
+**Q4.** According to the Kinetic Theory of Matter, the kinetic energy (KE) possessed by particles is directly proportional to which of the following? *(Concept: Kinetic Energy & Temperature)*
+- **A)** Absolute Temperature (T)
 - **B)** Volume of the container
 - **C)** Atmospheric pressure
 - **D)** Surface area of the substance
@@ -78,11 +78,11 @@
 | 1 | **B** | Matter is strictly defined as anything that has mass, occupies space (volume), and can be perceived by our senses. |
 | 2 | **C** | Intermolecular space refers specifically to the vacant gaps existing between the individual constituent molecules of matter. |
 | 3 | **C** | Cohesion (cohesive force) is the force of attraction between identical molecules, unlike adhesion which acts between different substances. |
-| 4 | **A** | Particle kinetic energy is directly proportional to absolute temperature ($KE \propto T$); heating increases velocity while cooling decreases it. |
+| 4 | **A** | Particle kinetic energy is directly proportional to absolute temperature (KE \propto T); heating increases velocity while cooling decreases it. |
 | 5 | **C** | Brownian motion describes the ceaseless, random, zig-zag motion of particles suspended in a liquid or gas due to molecular collisions. |
 | 6 | **B** | Diffusion is the spontaneous intermixing of particles from regions of higher concentration to lower concentration driven by random motion. |
 | 7 | **C** | The melting point is the fixed constant temperature at which a solid transforms into a liquid at normal atmospheric pressure. |
-| 8 | **B** | Ammonium chloride ($NH_4Cl$) is a sublimable solid, meaning it transitions directly from solid to gas upon heating without melting. |
+| 8 | **B** | Ammonium chloride (NH_4Cl) is a sublimable solid, meaning it transitions directly from solid to gas upon heating without melting. |
 | 9 | **B** | Both liquids and gases are termed fluids because they can flow freely and take the shape of their enclosing container. |
 | 10 | **C** | Antoine Lavoisier experimentally formulated the Law of Conservation of Mass in 1789, proving mass is neither created nor destroyed. |
 
@@ -96,10 +96,10 @@
 - **C)** Gravitational force
 - **D)** Centripetal force
 
-**Q12.** According to the Kinetic Theory of Matter, the kinetic energy ($KE$) possessed by the constituent particles is directly proportional to which of the following parameters? *(Concept: Temperature and Kinetic Energy)*
+**Q12.** According to the Kinetic Theory of Matter, the kinetic energy (KE) possessed by the constituent particles is directly proportional to which of the following parameters? *(Concept: Temperature and Kinetic Energy)*
 - **A)** Atmospheric pressure
 - **B)** Volume of the container
-- **C)** Absolute temperature ($T$)
+- **C)** Absolute temperature (T)
 - **D)** Total mass of the substance
 
 **Q13.** Which of the following physical states of matter possesses the **minimum** intermolecular space and **maximum** intermolecular forces of attraction? *(Concept: Characteristics of Solids)*
@@ -115,10 +115,10 @@
 - **D)** Deposition
 
 **Q15.** Which of the following substances is classified as a **sublimable substance** that directly converts from solid to gas upon heating? *(Concept: Sublimation)*
-- **A)** Common salt ($\text{NaCl}$)
-- **B)** Water ($\text{H}_2\text{O}$)
-- **C)** Ammonium chloride ($\text{NH}_4\text{Cl}$)
-- **D)** Sugar ($\text{C}_{12}\text{H}_{22}\text{O}_{11}$)
+- **A)** Common salt (NaCl)
+- **B)** Water (H_2O)
+- **C)** Ammonium chloride (NH_4Cl)
+- **D)** Sugar (C_{12}H_{22}O_{11})
 
 **Q16. Who formulated the Law of Conservation of Mass in the year 1789?** *(Concept: Law of Conservation of Mass)*
 - **A)** Robert Boyle
@@ -133,12 +133,12 @@
 - **D)** It drops to absolute zero
 
 **Q18.** Which of the following chemical equations correctly represents the reaction used in Landolt's experiment to verify the Law of Conservation of Mass? *(Concept: Experimental Verification of Conservation of Mass)*
-- **A)** $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$
-- **B)** $\text{BaCl}_2 + \text{Na}_2\text{SO}_4 \rightarrow \text{BaSO}_4\downarrow + 2\text{NaCl}$
-- **C)** $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$
-- **D)** $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$
+- **A)** 2Mg + O_2 → 2MgO
+- **B)** BaCl_2 + Na_2SO_4 → BaSO_4\downarrow + 2NaCl
+- **C)** CaCO_3 → CaO + CO_2
+- **D)** 2H_2 + O_2 → 2H_2O
 
-**Q19.** Why does the volume of water not significantly increase when sodium chloride ($\text{NaCl}$) is dissolved in it? *(Concept: Intermolecular Space)*
+**Q19.** Why does the volume of water not significantly increase when sodium chloride (NaCl) is dissolved in it? *(Concept: Intermolecular Space)*
 - **A)** Salt particles evaporate into the air
 - **B)** Salt particles occupy the pre-existing intermolecular spaces between water molecules
 - **C)** Salt molecules react chemically to destroy water molecules
@@ -157,13 +157,13 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | **Q11** | **B** | Cohesion is the intermolecular force of attraction between identical molecules (e.g., water to water). |
-| **Q12** | **C** | Kinetic energy of particles is directly proportional to absolute temperature ($KE \propto T$). |
+| **Q12** | **C** | Kinetic energy of particles is directly proportional to absolute temperature (KE \propto T). |
 | **Q13** | **D** | Solids have tightly packed particles with minimum intermolecular space and maximum forces. |
 | **Q14** | **B** | Evaporation is a slow surface phenomenon occurring at any temperature below the boiling point. |
 | **Q15** | **C** | Ammonium chloride is a classic sublimable solid that turns directly into gas on heating. |
 | **Q16** | **B** | Antoine Lavoisier formulated the Law of Conservation of Mass in 1789. |
 | **Q17** | **C** | Temperature remains constant during phase changes (like melting or boiling) as heat energy overcomes intermolecular forces. |
-| **Q18** | **B** | Landolt's experiment uses the reaction between $\text{BaCl}_2$ and $\text{Na}_2\text{SO}_4$ producing a white precipitate of $\text{BaSO}_4$. |
+| **Q18** | **B** | Landolt's experiment uses the reaction between BaCl_2 and Na_2SO_4 producing a white precipitate of BaSO_4. |
 | **Q19** | **B** | Salt dissolves by fitting neatly into the vacant intermolecular spaces between water molecules. |
 | **Q20** | **C** | Both liquids and gases are termed **fluids** because they can flow and lack a fixed shape. |
 
@@ -192,11 +192,11 @@
 - **D)** Dissolution of the entire flask into liquid
 - **Answer**: **C**
 
-**Q24.** During the heating of ice from $-10^\circ\text{C}$ to steam at $110^\circ\text{C}$, at which exact temperature does a temperature plateau occur where solid and liquid phases co-exist while heat is continuously supplied? *(Concept: Melting Point Plateau)*
-- **A)** $0^\circ\text{C}$
-- **B)** $50^\circ\text{C}$
-- **C)** $100^\circ\text{C}$
-- **D)** $110^\circ\text{C}$
+**Q24.** During the heating of ice from -10^°C to steam at 110^°C, at which exact temperature does a temperature plateau occur where solid and liquid phases co-exist while heat is continuously supplied? *(Concept: Melting Point Plateau)*
+- **A)** 0^°C
+- **B)** 50^°C
+- **C)** 100^°C
+- **D)** 110^°C
 - **Answer**: **A**
 
 **Q25.** Why does a piece of iron nail resist breaking into pieces when struck with a hammer, whereas a chalk stick breaks easily? *(Concept: Cohesive Force & Rigidity)*
@@ -220,14 +220,14 @@
 - **D)** Hot food particles have stronger intermolecular attraction than cold food
 - **Answer**: **B**
 
-**Q28.** In a heating curve diagram for pure water, what is the exact physical significance of the constant temperature plateau observed at $100^\circ\text{C}$? *(Concept: Boiling Point Plateau)*
+**Q28.** In a heating curve diagram for pure water, what is the exact physical significance of the constant temperature plateau observed at 100^°C? *(Concept: Boiling Point Plateau)*
 - **A)** Heat supplied is increasing the kinetic energy of particles rapidly
 - **B)** Heat supplied is utilized entirely to overcome intermolecular forces of attraction (latent heat) to convert liquid into gas
 - **C)** The water has completely evaporated into outer space
-- **D)** The substance is undergoing sublimation at $100^\circ\text{C}$
+- **D)** The substance is undergoing sublimation at 100^°C
 - **Answer**: **B**
 
-**Q29.** A student dissolves $10\text{ g}$ of common salt into $100\text{ g}$ of pure water in a beaker. The total mass of the resulting salt solution is found to be $110\text{ g}$, but the volume of the solution does not noticeably increase. What explains this? *(Concept: Intermolecular Space Application)*
+**Q29.** A student dissolves 10 g of common salt into 100 g of pure water in a beaker. The total mass of the resulting salt solution is found to be 110 g, but the volume of the solution does not noticeably increase. What explains this? *(Concept: Intermolecular Space Application)*
 - **A)** Salt particles evaporate into the surrounding atmosphere
 - **B)** Salt ions break apart and fit snugly into the pre-existing intermolecular spaces between water molecules
 - **C)** Water molecules expand in size to accommodate the salt mass
@@ -249,10 +249,10 @@
 | :--- | :---: | :--- |
 | **Q21** | **B** | Ammonium chloride is a classic sublimable solid that turns directly from solid to gas on heating. |
 | **Q22** | **C** | The direct transition of solid iodine to violet vapours without passing through a liquid phase is sublimation. |
-| **Q23** | **C** | Mixing $\text{BaCl}_2$ and $\text{Na}_2\text{SO}_4$ produces an insoluble white precipitate of Barium Sulphate ($\text{BaSO}_4$). |
-| **Q24** | **A** | A temperature plateau occurs at $0^\circ\text{C}$ during melting where solid ice and liquid water co-exist at constant temperature. |
+| **Q23** | **C** | Mixing BaCl_2 and Na_2SO_4 produces an insoluble white precipitate of Barium Sulphate (BaSO_4). |
+| **Q24** | **A** | A temperature plateau occurs at 0^°C during melting where solid ice and liquid water co-exist at constant temperature. |
 | **Q25** | **B** | Iron has extremely strong cohesive forces between its particles, making it rigid and unbreakable compared to chalk. |
-| **Q26** | **B** | The increased mass of $\text{MgO}$ includes the mass of atmospheric oxygen that chemically reacted with the magnesium ribbon. |
+| **Q26** | **B** | The increased mass of MgO includes the mass of atmospheric oxygen that chemically reacted with the magnesium ribbon. |
 | **Q27** | **B** | Higher temperature increases particle kinetic energy, which directly accelerates the rate of molecular diffusion. |
 | **Q28** | **B** | Plateau energy is consumed in overcoming intermolecular forces to change state rather than raising temperature. |
 | **Q29** | **B** | Salt particles/ions occupy the tiny vacant intermolecular spaces present between liquid water molecules without increasing total volume. |
@@ -262,19 +262,19 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** A student takes $15.0\text{ g}$ of solid ammonium chloride ($\text{NH}_4\text{Cl}$) in an open china dish and heats it strongly over a Bunsen burner. After a few minutes, no residue is left in the dish. Which kinetic property of ammonium chloride best explains this phenomenon? *(Concept: Sublimation & Intermolecular Forces)*
+**Q31.** A student takes 15.0 g of solid ammonium chloride (NH_4Cl) in an open china dish and heats it strongly over a Bunsen burner. After a few minutes, no residue is left in the dish. Which kinetic property of ammonium chloride best explains this phenomenon? *(Concept: Sublimation & Intermolecular Forces)*
 - **A)** Extremely strong cohesive forces that prevent melting
 - **B)** Exceptionally weak intermolecular forces that allow direct transition from solid to vapour upon absorbing thermal energy
 - **C)** High density that causes the solid to sink into the ceramic pores of the dish
 - **D)** Infinite solubility in atmospheric air moisture
 
-**Q32.** When ice melts at $0^\circ\text{C}$ to form liquid water at $0^\circ\text{C}$, heat is continuously supplied, yet the thermometer reading remains completely constant. Where does this supplied thermal energy go? *(Concept: Melting Point Plateau & Potential Energy)*
+**Q32.** When ice melts at 0^°C to form liquid water at 0^°C, heat is continuously supplied, yet the thermometer reading remains completely constant. Where does this supplied thermal energy go? *(Concept: Melting Point Plateau & Potential Energy)*
 - **A)** It is radiated away into the surrounding atmosphere as light energy.
 - **B)** It is converted directly into atomic mass according to Einstein's mass-energy equation.
 - **C)** It is utilized entirely to increase the kinetic energy of the molecules.
 - **D)** It is used to overcome the strong intermolecular forces of attraction, increasing the potential energy of the molecules.
 
-**Q33.** A sealed glass flask contains $5.0\text{ g}$ of pure magnesium ribbon and is filled with oxygen gas. The system is heated until the magnesium completely burns to form white magnesium oxide ash. If the flask is weighed before and after the reaction without opening it, what will be observed regarding its total mass? *(Concept: Law of Conservation of Mass Verification)*
+**Q33.** A sealed glass flask contains 5.0 g of pure magnesium ribbon and is filled with oxygen gas. The system is heated until the magnesium completely burns to form white magnesium oxide ash. If the flask is weighed before and after the reaction without opening it, what will be observed regarding its total mass? *(Concept: Law of Conservation of Mass Verification)*
 - **A)** The total mass will be greater than the initial mass because oxygen gained weight from the flame.
 - **B)** The total mass will remain exactly identical to the initial mass because mass is neither created nor destroyed in a closed system.
 - **C)** The total mass will decrease because energy was released as heat and light.
@@ -286,7 +286,7 @@
 - **C)** The volume of hot water decreases due to expansion, forcing the ink particles closer together.
 - **D)** Heating causes the ink molecules to undergo chemical decomposition into lighter gases.
 
-**Q35.** A student dissolves $12\text{ g}$ of sugar into $100\text{ g}$ of water in a graduated cylinder. The total mass of the resulting sugar solution is accurately recorded as $112\text{ g}$, but the final liquid volume shows almost no noticeable increase above the $100\text{ g}$ water mark. Which fundamental postulate of the Kinetic Theory of Matter accounts for this? *(Concept: Intermolecular Space Application)*
+**Q35.** A student dissolves 12 g of sugar into 100 g of water in a graduated cylinder. The total mass of the resulting sugar solution is accurately recorded as 112 g, but the final liquid volume shows almost no noticeable increase above the 100 g water mark. Which fundamental postulate of the Kinetic Theory of Matter accounts for this? *(Concept: Intermolecular Space Application)*
 - **A)** Particles of matter exert strong adhesive forces on container walls.
 - **B)** Matter is continuous and unbroken, filling all geometric boundaries uniformly.
 - **C)** There exist vacant distances or intermolecular spaces between water molecules into which the smaller dissolved sugar particles fit.
@@ -298,9 +298,9 @@
 - **C)** Ability to flow from a higher to a lower level
 - **D)** Neither definite shape nor definite volume, coupled with high compressibility
 
-**Q37.** In Landolt's experiment demonstrating the Law of Conservation of Mass, solutions of Barium Chloride ($\text{BaCl}_2$) and Sodium Sulphate ($\text{Na}_2\text{SO}_4$) are mixed in a sealed conical flask. What visual evidence confirms that a chemical reaction has successfully taken place inside the flask? *(Concept: Landolt's Experiment Observation)*
+**Q37.** In Landolt's experiment demonstrating the Law of Conservation of Mass, solutions of Barium Chloride (BaCl_2) and Sodium Sulphate (Na_2SO_4) are mixed in a sealed conical flask. What visual evidence confirms that a chemical reaction has successfully taken place inside the flask? *(Concept: Landolt's Experiment Observation)*
 - **A)** The sudden evolution of pungent brown fumes
-- **B)** The formation of an insoluble white precipitate of Barium Sulphate ($\text{BaSO}_4$)
+- **B)** The formation of an insoluble white precipitate of Barium Sulphate (BaSO_4)
 - **C)** A sudden explosive sound followed by shattering of the glassware
 - **D)** Complete vaporization of the entire liquid solution into steam
 
@@ -330,10 +330,10 @@
 | 31 | **B** | Sublimable solids have weak intermolecular forces that allow them to vaporize directly without melting. |
 | 32 | **D** | Heat supplied during a melting point plateau overcomes intermolecular attractive forces, increasing potential energy rather than kinetic energy. |
 | 33 | **B** | In a closed system, total mass remains constant (Law of Conservation of Mass) as no matter escapes. |
-| 34 | **A** | Higher temperature increases particle kinetic energy ($KE \propto T$), speeding up random motion and diffusion. |
+| 34 | **A** | Higher temperature increases particle kinetic energy (KE \propto T), speeding up random motion and diffusion. |
 | 35 | **C** | Dissolved solute particles occupy pre-existing vacant intermolecular spaces between solvent molecules without significantly increasing total volume. |
 | 36 | **D** | Gases are uniquely characterized by having neither a fixed shape nor a fixed volume, alongside high compressibility. |
-| 37 | **B** | Mixing $\text{BaCl}_2$ and $\text{Na}_2\text{SO}_4$ produces a white precipitate of $\text{BaSO}_4$, indicating a chemical reaction. |
+| 37 | **B** | Mixing BaCl_2 and Na_2SO_4 produces a white precipitate of BaSO_4, indicating a chemical reaction. |
 | 38 | **A** | Solid particles only vibrate about fixed positions (low KE), while gas particles move freely at high speeds (high KE). |
 | 39 | **C** | Freezing (liquid to solid) and condensation (gas to liquid) release thermal energy to the surroundings. |
 | 40 | **B** | Strong cohesive forces in iron provide high rigidity and resistance to breaking compared to weaker forces in chalk. |
@@ -373,7 +373,7 @@
 **Q45. In the context of phase interconversions, which of the following statements is **FALSE**?** *(Concept: Interconversions & Heat)*
 - **A)** Melting is an endothermic process where heat energy is absorbed at a constant temperature plateau.
 - **B)** Freezing is an exothermic process where thermal energy is released by the liquid.
-- **C)** During the boiling of water at $100^\circ\text{C}$, the temperature of the liquid continues to rise steadily as heat is supplied.
+- **C)** During the boiling of water at 100^°C, the temperature of the liquid continues to rise steadily as heat is supplied.
 - **D)** Condensation involves the conversion of a gas into a liquid upon cooling.
 *(Concept: Interconversions & Heat)*
 
@@ -392,9 +392,9 @@
 *(Concept: Conservation of Mass Trap)*
 
 **Q48. Which of the following substances does **NOT** undergo sublimation upon gentle heating?** *(Concept: Sublimable Substances Exception)*
-- **A)** Ammonium chloride ($\text{NH}_4\text{Cl}$)
-- **B)** Sodium chloride ($\text{NaCl}$)
-- **C)** Iodine ($\text{I}_2$)
+- **A)** Ammonium chloride (NH_4Cl)
+- **B)** Sodium chloride (NaCl)
+- **C)** Iodine (I_2)
 - **D)** Camphor
 *(Concept: Sublimable Substances Exception)*
 
@@ -421,10 +421,10 @@
 | 42 | **D** | Gases possess the highest kinetic energy, whereas solids possess the minimum/lowest kinetic energy. |
 | 43 | **B** | Sublimable solids possess relatively weak intermolecular forces, enabling direct phase transition from solid to gas. |
 | 44 | **C** | Water sticking to glass is an example of **adhesive** force (between different substances), not cohesive. |
-| 45 | **C** | During boiling at $100^\circ\text{C}$, the temperature remains **constant** (plateau), not rising steadily. |
+| 45 | **C** | During boiling at 100^°C, the temperature remains **constant** (plateau), not rising steadily. |
 | 46 | **B** | Evaporation occurs at *all temperatures* below the boiling point, unlike boiling which occurs at a fixed temperature. |
 | 47 | **C** | Landolt's experiment requires a **closed system** (flask) to prevent escaping gases from showing false mass changes. |
-| 48 | **B** | Common salt ($\text{NaCl}$) melts at a very high temperature into liquid; it does not sublime under normal heating. |
+| 48 | **B** | Common salt (NaCl) melts at a very high temperature into liquid; it does not sublime under normal heating. |
 | 49 | **A** | Brownian motion is the zig-zag movement of suspended particles; diffusion is the intermixing of substance particles. |
 | 50 | **B** | Dissolved solute particles fit neatly into the pre-existing intermolecular spaces of water without increasing liquid volume. |
 
@@ -457,7 +457,7 @@
 - **C)** A is true, but R is false.
 - **D)** A is false, but R is true.
 
-**Q55.** What occurs physically to the temperature of pure ice during the exact melting plateau at $0^\circ\text{C}$ as heat is continuously supplied? *(Concept: Melting Point Plateau)*
+**Q55.** What occurs physically to the temperature of pure ice during the exact melting plateau at 0^°C as heat is continuously supplied? *(Concept: Melting Point Plateau)*
 - **A)** Temperature rises steadily at a uniform rate.
 - **B)** Temperature drops sharply as ice absorbs latent heat.
 - **C)** Temperature remains completely constant while solid and liquid phases co-exist.
@@ -489,11 +489,11 @@
 - **C)** A is true, but R is false.
 - **D)** A is false, but R is true.
 
-**Q60.** According to the Kinetic Theory of Matter, which mathematical relationship correctly correlates the kinetic energy ($KE$) of constituent particles with absolute temperature ($T$)? *(Concept: Temperature and Kinetic Energy Formula)*
-- **A)** $KE \propto T$
-- **B)** $KE \propto T^2$
-- **C)** $KE \propto \frac{1}{T}$
-- **D)** $KE$ is independent of $T$
+**Q60.** According to the Kinetic Theory of Matter, which mathematical relationship correctly correlates the kinetic energy (KE) of constituent particles with absolute temperature (T)? *(Concept: Temperature and Kinetic Energy Formula)*
+- **A)** KE \propto T
+- **B)** KE \propto T^2
+- **C)** KE \propto 1/T
+- **D)** KE is independent of T
 
 ---
 
@@ -510,6 +510,6 @@
 | 57 | **C** | Freezing (liquid to solid) and condensation (gas to liquid) require the release of thermal energy (exothermic). |
 | 58 | **B** | Evaporation is a slow surface phenomenon at any temperature, whereas boiling is a rapid bulk phenomenon at a fixed boiling point. |
 | 59 | **D** | Assertion is false because sublimable solids actually possess *weak* intermolecular forces; Reason is true. |
-| 60 | **A** | Kinetic energy of particles is directly proportional to absolute temperature ($KE \propto T$). |
+| 60 | **A** | Kinetic energy of particles is directly proportional to absolute temperature (KE \propto T). |
 
 ---

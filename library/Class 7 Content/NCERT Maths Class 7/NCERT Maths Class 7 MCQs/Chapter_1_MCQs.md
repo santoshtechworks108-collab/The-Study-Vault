@@ -59,16 +59,16 @@
 - **D)** 4,60,000
 
 **Q9.** Which multiplication shortcut is correct for finding products involving 125 quickly? *(Concept: Multiplication Shortcuts)*
-- **A)** $125 = 100 \div 4$
-- **B)** $125 = 1000 \div 8$
-- **C)** $125 = 500 \div 5$
-- **D)** $125 = 1000 \div 4$
+- **A)** 125 = 100 ÷ 4
+- **B)** 125 = 1000 ÷ 8
+- **C)** 125 = 500 ÷ 5
+- **D)** 125 = 1000 ÷ 4
 
-**Q10.** What is the possible number of digits in the product of an $m$-digit number and an $n$-digit number? *(Concept: Digit-Count Rule)*
-- **A)** $m + n$ only
-- **B)** $m \times n$
-- **C)** $(m + n - 1)$ or $(m + n)$
-- **D)** $(m + n + 1)$
+**Q10.** What is the possible number of digits in the product of an m-digit number and an n-digit number? *(Concept: Digit-Count Rule)*
+- **A)** m + n only
+- **B)** m × n
+- **C)** (m + n - 1) or (m + n)
+- **D)** (m + n + 1)
 
 ---
 
@@ -83,18 +83,18 @@
 | 6 | **B** | The International system strictly groups all digits in sets of three from the right. |
 | 7 | **B** | 3 lakh (3,00,000) is clearly greater than 30 thousand (30,000). |
 | 8 | **C** | Since the thousands part (63,128) is greater than 50,000, we round up to 5,00,000. |
-| 9 | **B** | 125 can be expressed as $1000 \div 8$, serving as a helpful shortcut for mental math. |
-| 10 | **C** | The product of an $m$-digit and an $n$-digit number always has either $(m + n - 1)$ or $(m + n)$ digits. |
+| 9 | **B** | 125 can be expressed as 1000 ÷ 8, serving as a helpful shortcut for mental math. |
+| 10 | **C** | The product of an m-digit and an n-digit number always has either (m + n - 1) or (m + n) digits. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
 **Q11.** Which of the following exponential representations correctly corresponds to one crore? *(Concept: Powers of Ten Representation)*
-- **A)** $10^5$
-- **B)** $10^6$
-- **C)** $10^7$
-- **D)** $10^9$
+- **A)** 10^5
+- **B)** 10^6
+- **C)** 10^7
+- **D)** 10^9
 
 **Q12.** According to the core properties in the chapter, how many lakhs are equivalent to 1 billion? *(Concept: Billion to Lakh Equivalency)*
 - **A)** 100 lakhs
@@ -102,23 +102,23 @@
 - **C)** 10,000 lakhs
 - **D)** 1,00,000 lakhs
 
-**Q13.** When expressing a power of ten in the form $10^n$, what does the exponent $n$ signify in terms of standard numerical notation? *(Concept: Zeros Rule)*
+**Q13.** When expressing a power of ten in the form 10^n, what does the exponent n signify in terms of standard numerical notation? *(Concept: Zeros Rule)*
 - **A)** The number of digits in the number
 - **B)** The number of ones in the number
 - **C)** The number of zeros following 1
 - **D)** The number of comma separators
 
 **Q14.** Which of the following multiplication shortcut pairs correctly results in a product of 100 or 1,000 as stated in the master notes? *(Concept: Multiplication Shortcuts)*
-- **A)** $2 \times 50 = 100$
-- **B)** $3 \times 30 = 100$
-- **C)** $6 \times 15 = 100$
-- **D)** $7 \times 15 = 100$
+- **A)** 2 × 50 = 100
+- **B)** 3 × 30 = 100
+- **C)** 6 × 15 = 100
+- **D)** 7 × 15 = 100
 
-**Q15.** According to the digit-count rule, if you multiply an $m$-digit number by an $n$-digit number, what are the possible digit-counts for the resulting product? *(Concept: Digit-Count Rule)*
-- **A)** $m + n$ or $m + n + 1$
-- **B)** $m + n - 1$ or $m + n$
-- **C)** $m \times n$ or $m \times n - 1$
-- **D)** $m + n - 2$ or $m + n - 1$
+**Q15.** According to the digit-count rule, if you multiply an m-digit number by an n-digit number, what are the possible digit-counts for the resulting product? *(Concept: Digit-Count Rule)*
+- **A)** m + n or m + n + 1
+- **B)** m + n - 1 or m + n
+- **C)** m × n or m × n - 1
+- **D)** m + n - 2 or m + n - 1
 
 **Q16.** How many groups of 3 digits from the right are formed initially in the Indian place-value system before switching to groups of 2 digits? *(Concept: Indian Place-Value Grouping)*
 - **A)** 1 digit
@@ -133,10 +133,10 @@
 - **D)** The first group has 3 digits, and all subsequent groups have 2 digits
 
 **Q18.** Which of the following multiplication shortcuts specifically involves the number 125 to quickly arrive at a multiple of 1,000? *(Concept: Special Multipliers)*
-- **A)** $2 \times 500$
-- **B)** $4 \times 25$
-- **C)** $8 \times 125$
-- **D)** $16 \times 625$
+- **A)** 2 × 500
+- **B)** 4 × 25
+- **C)** 8 × 125
+- **D)** 16 × 625
 
 **Q19.** How many total seconds are there in a single standard day, which is frequently used as a conversion factor in time-based estimation problems? *(Concept: Time Conversion Factors)*
 - **A)** 1,440 seconds
@@ -153,15 +153,15 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **C** | One crore is equal to $1,00,00,000$, which has 7 zeros and is represented as $10^7$. |
-| 12 | **C** | Master notes explicitly state that 1 billion equals $10,000$ lakhs. |
-| 13 | **C** | The exponent $n$ in $10^n$ indicates exactly 1 followed by $n$ zeros. |
-| 14 | **A** | Among the choices, $2 \times 50 = 100$ is an officially listed multiplication shortcut in the chapter. |
-| 15 | **B** | The digit-count rule dictates that the product has either $(m + n - 1)$ or $(m + n)$ digits. |
+| 11 | **C** | One crore is equal to 1,00,00,000, which has 7 zeros and is represented as 10^7. |
+| 12 | **C** | Master notes explicitly state that 1 billion equals 10,000 lakhs. |
+| 13 | **C** | The exponent n in 10^n indicates exactly 1 followed by n zeros. |
+| 14 | **A** | Among the choices, 2 × 50 = 100 is an officially listed multiplication shortcut in the chapter. |
+| 15 | **B** | The digit-count rule dictates that the product has either (m + n - 1) or (m + n) digits. |
 | 16 | **C** | In the Indian system, the first group from the right contains 3 digits (ones, tens, hundreds). |
 | 17 | **B** | In the International system, every single group consists uniformly of 3 digits. |
-| 18 | **C** | The shortcut $8 \times 125 = 1,000$ is used to simplify products involving 125. |
-| 19 | **D** | A day has 24 hours $\times$ 60 minutes $\times$ 60 seconds = $86,400$ seconds. |
+| 18 | **C** | The shortcut 8 × 125 = 1,000 is used to simplify products involving 125. |
+| 19 | **D** | A day has 24 hours × 60 minutes × 60 seconds = 86,400 seconds. |
 | 20 | **B** | Proper estimation involves rounding first, performing the operation, and then checking it against the exact answer. |
 
 ---
@@ -235,13 +235,13 @@
 | :--- | :---: | :--- |
 | 21 | **B** | 90,000 from 9 ten-thousand presses + 2,100 from 21 hundred presses = 30 total presses. |
 | 22 | **B** | Converting 180 m to mm gives 1,80,000 mm, requiring 1,80,000 one-millimetre coins. |
-| 23 | **C** | Using 125 = 1000 ÷ 8, $72 \times (1000 \div 8) = 9 \times 1000 = 9,000$. |
-| 24 | **A** | Total capacity is $5,000 \times 2,500 = 1,25,00,000$, which exceeds Mumbai's 1,24,00,000 population. |
-| 25 | **C** | 10 years of travel equals $100 \times 365 \times 10 = 3,65,000\text{ km}$, leaving a shortfall of $19,400\text{ km}$. |
-| 26 | **B** | $1,00,000 \times 5\text{ g} = 5,00,000\text{ g}$, which equals $500\text{ kg}$ when divided by 1,000. |
-| 27 | **C** | A day has 1,440 minutes; $250 \times 1,440 = 3,60,000$ babies, which is well below one million. |
-| 28 | **B** | $10,00,000 \div 86,400 \approx 11.57$ days, meaning it takes about 11.6 days. |
-| 29 | **A** | 5 million is $50,00,000$ (50 lakh) and 500 lakh is $5,00,00,000$ (5 crore). |
+| 23 | **C** | Using 125 = 1000 ÷ 8, 72 × (1000 ÷ 8) = 9 × 1000 = 9,000. |
+| 24 | **A** | Total capacity is 5,000 × 2,500 = 1,25,00,000, which exceeds Mumbai's 1,24,00,000 population. |
+| 25 | **C** | 10 years of travel equals 100 × 365 × 10 = 3,65,000 km, leaving a shortfall of 19,400 km. |
+| 26 | **B** | 1,00,000 × 5 g = 5,00,000 g, which equals 500 kg when divided by 1,000. |
+| 27 | **C** | A day has 1,440 minutes; 250 × 1,440 = 3,60,000 babies, which is well below one million. |
+| 28 | **B** | 10,00,000 ÷ 86,400 \approx 11.57 days, meaning it takes about 11.6 days. |
+| 29 | **A** | 5 million is 50,00,000 (50 lakh) and 500 lakh is 5,00,00,000 (5 crore). |
 | 30 | **C** | Single-digit and two-digit numbers use 189 digits, leaving 811 digits for 3-digit numbers ending at the digit 3 of the number 370. |
 
 ---
@@ -254,7 +254,7 @@
 - **C)** 5,00,000
 - **D)** 4,60,000
 
-**Q32.** Using the multiplication shortcut for 125, what is the exact product of $56 \times 125$? *(Concept: Multiplication Shortcut with 125)*
+**Q32.** Using the multiplication shortcut for 125, what is the exact product of 56 × 125? *(Concept: Multiplication Shortcut with 125)*
 - **A)** 5,000
 - **B)** 6,000
 - **C)** 7,000
@@ -312,15 +312,15 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 31 | **C** | Since the thousands digit (63) is greater than 50, round up 4,63,128 to 5,00,000. |
-| 32 | **C** | Using $56 \times (1000 \div 8)$, divide 56 by 8 to get 7, then multiply by 1,000 to get 7,000. |
-| 33 | **B** | 51,200 requires 5 presses of 10,000 and 12 presses of 100, totaling $5 + 12 = 17$ presses. |
-| 34 | **B** | Total thickness is $10,00,000 \times 0.1\text{ mm} = 1,00,000\text{ mm} = 100\text{ m}$. |
-| 35 | **B** | By the digit-count rule ($m+n-1$ or $m+n$), $3 + 4 - 1 = 6$ or $3 + 4 = 7$ is incorrect; wait: $3 + 4 - 1 = 6$ or $3 + 4 = 7$... Oh, wait, for 3-digit ($m=3$) and 4-digit ($n=4$), $3+4-1=6$ and $3+4=7$. Let's check options: 6 or 7 digits (Option C). |
-| 36 | **D** | Total capacity divided by ship capacity: $1,25,00,000 \div 2,500 = 5,000$ ships. |
-| 37 | **B** | Distance = $200 \times 365 \times 5 = 200 \times 1,825 = 3,65,000 \times 2 = 7,30,000\text{ km}$. |
-| 38 | **C** | Total weight in grams is $1,00,000 \times 250 = 2,50,00,000\text{ g}$. Dividing by 1,000 gives 25,000 kg. |
-| 39 | **A** | Total items divided by items per carton: $1,00,000 \div 400 = 250$ cartons. |
-| 40 | **A** | Since 1 billion = 10,000 lakh, 2 billion equals $2 \times 10,000 = 20,000$ lakh. |
+| 32 | **C** | Using 56 × (1000 ÷ 8), divide 56 by 8 to get 7, then multiply by 1,000 to get 7,000. |
+| 33 | **B** | 51,200 requires 5 presses of 10,000 and 12 presses of 100, totaling 5 + 12 = 17 presses. |
+| 34 | **B** | Total thickness is 10,00,000 × 0.1 mm = 1,00,000 mm = 100 m. |
+| 35 | **B** | By the digit-count rule (m+n-1 or m+n), 3 + 4 - 1 = 6 or 3 + 4 = 7 is incorrect; wait: 3 + 4 - 1 = 6 or 3 + 4 = 7... Oh, wait, for 3-digit (m=3) and 4-digit (n=4), 3+4-1=6 and 3+4=7. Let's check options: 6 or 7 digits (Option C). |
+| 36 | **D** | Total capacity divided by ship capacity: 1,25,00,000 ÷ 2,500 = 5,000 ships. |
+| 37 | **B** | Distance = 200 × 365 × 5 = 200 × 1,825 = 3,65,000 × 2 = 7,30,000 km. |
+| 38 | **C** | Total weight in grams is 1,00,000 × 250 = 2,50,00,000 g. Dividing by 1,000 gives 25,000 kg. |
+| 39 | **A** | Total items divided by items per carton: 1,00,000 ÷ 400 = 250 cartons. |
+| 40 | **A** | Since 1 billion = 10,000 lakh, 2 billion equals 2 × 10,000 = 20,000 lakh. |
 
 ---
 
@@ -344,9 +344,9 @@
 - **C)** 2 billion = 2,00,000 lakh
 - **D)** 1 billion = 10,000 lakh
 
-**Q44.** Consider the digit-count rule for multiplying an $m$-digit number by an $n$-digit number. Which of the following statements is **INCORRECT**? *(Concept: Digit-Count Rule Exceptions)*
-- **A)** The product can have $m + n$ digits.
-- **B)** The product can have $m + n - 1$ digits.
+**Q44.** Consider the digit-count rule for multiplying an m-digit number by an n-digit number. Which of the following statements is **INCORRECT**? *(Concept: Digit-Count Rule Exceptions)*
+- **A)** The product can have m + n digits.
+- **B)** The product can have m + n - 1 digits.
 - **C)** The product of two 2-digit numbers can never have 5 digits.
 - **D)** The product of two 2-digit numbers will always have exactly 4 digits.
 
@@ -357,10 +357,10 @@
 - **D)** Counting 1 coin per second allows you to count 10 lakh coins in exactly one day.
 
 **Q46.** Which of the following multiplication shortcuts given in the chapter notes is **INCORRECT**? *(Concept: Multiplication Shortcuts Exceptions)*
-- **A)** $2 \times 50 = 100$
-- **B)** $4 \times 25 = 100$
-- **C)** $6 \times 125 = 1,000$
-- **D)** $8 \times 125 = 1,000$
+- **A)** 2 × 50 = 100
+- **B)** 4 × 25 = 100
+- **C)** 6 × 125 = 1,000
+- **D)** 8 × 125 = 1,000
 
 **Q47.** A student states: "To round 4,63,128 to the nearest lakh, we look at the thousands part." Which of the following describes the correct evaluation of this statement? *(Concept: Estimation and Rounding Rules)*
 - **A)** Incorrect, because we must look at the units place.
@@ -372,7 +372,7 @@
 - **A)** In the Indian system, the first group from the right has 3 digits.
 - **B)** In the Indian system, all groups after the first group from the right have 3 digits each.
 - **C)** In the International system, every group has 3 digits.
-- **D)** 1 crore is written with 7 zeros as $1,00,00,000$.
+- **D)** 1 crore is written with 7 zeros as 1,00,00,000.
 
 **Q49.** Which of the following real-life application assumptions is **INCORRECT**? *(Concept: Reasonable Assumptions Exceptions)*
 - **A)** 1 lakh sheets of paper weighing 5 g each have a total weight of 500 kg.
@@ -381,10 +381,10 @@
 - **D)** A ship carrying 2,500 passengers can transport a total of 1,25,00,000 people using 5,000 such ships.
 
 **Q50.** Which of the following statements about powers of ten and zeros is **INCORRECT**? *(Concept: Zeros Rule Exceptions)*
-- **A)** A power of ten, $10^n$, is written as 1 followed by $n$ zeros.
-- **B)** One crore can be represented exponentially as $10^7$.
-- **C)** One billion can be represented exponentially as $10^9$.
-- **D)** One lakh can be represented exponentially as $10^4$.
+- **A)** A power of ten, 10^n, is written as 1 followed by n zeros.
+- **B)** One crore can be represented exponentially as 10^7.
+- **C)** One billion can be represented exponentially as 10^9.
+- **D)** One lakh can be represented exponentially as 10^4.
 
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
@@ -392,13 +392,13 @@
 | 41 | **B** | 1 billion is equal to 10,000 lakh (or 100 crore), not 1,000 lakh. |
 | 42 | **B** | 640 crore equals 6.4 billion, which is indeed less than 60 billion. |
 | 43 | **C** | 2 billion equals 2,00,000 lakh, wait—1 billion = 10,000 lakh, so 2 billion = 20,000 lakh, making option C incorrect in numerical value. |
-| 44 | **D** | The product can have $m+n-1$ or $m+n$ digits; it does not *always* have 4 digits for two 2-digit numbers (e.g., $10 \times 10 = 100$ has 3 digits). |
+| 44 | **D** | The product can have m+n-1 or m+n digits; it does not *always* have 4 digits for two 2-digit numbers (e.g., 10 × 10 = 100 has 3 digits). |
 | 45 | **D** | A day has 86,400 seconds, so counting 10 lakh coins takes about 11.6 days, not one day. |
-| 46 | **C** | The correct multiplier for 125 to get 1,000 is 8 ($8 \times 125 = 1,000$), not 6. |
+| 46 | **C** | The correct multiplier for 125 to get 1,000 is 8 (8 × 125 = 1,000), not 6. |
 | 47 | **B** | The rule for rounding to the nearest lakh looks at the thousands period (63,128), and since it exceeds 50,000, it rounds up to 5,00,000. |
 | 48 | **B** | In the Indian system, groups after the first 3 digits from the right contain 2 digits each, not 3. |
-| 49 | **B** | At 250 babies per minute, a day produces $250 \times 1,440 = 3,60,000$ babies, which is less than a million. |
-| 50 | **D** | One lakh is $1,00,000$, which contains 5 zeros, so its exponential form is $10^5$, not $10^4$. |
+| 49 | **B** | At 250 babies per minute, a day produces 250 × 1,440 = 3,60,000 babies, which is less than a million. |
+| 50 | **D** | One lakh is 1,00,000, which contains 5 zeros, so its exponential form is 10^5, not 10^4. |
 
 ---
 
@@ -428,7 +428,7 @@
 - **C)** 8 × 125
 - **D)** All of the above
 
-**Q55.** What is the exact product of $64 \times 125$ using the standard multiplication shortcut? *(Concept: Multiplication Shortcut with 125)*
+**Q55.** What is the exact product of 64 × 125 using the standard multiplication shortcut? *(Concept: Multiplication Shortcut with 125)*
 - **A)** 7,000
 - **B)** 8,000
 - **C)** 9,000
@@ -448,7 +448,7 @@
 - **D)** A is false, but R is true.
 
 **Q58.** **Assertion (A):** The product of two 3-digit numbers can never have more than 6 digits.
-**Reason (R):** According to the digit-count rule, multiplying an $m$-digit number by an $n$-digit number yields a product with at most $m + n$ digits. *(Concept: Assertion–Reason Digit-Count)*
+**Reason (R):** According to the digit-count rule, multiplying an m-digit number by an n-digit number yields a product with at most m + n digits. *(Concept: Assertion–Reason Digit-Count)*
 - **A)** Both A and R are true, and R explains A.
 - **B)** Both A and R are true, but R does not explain A.
 - **C)** A is true, but R is false.
@@ -476,12 +476,12 @@
 | :--- | :---: | :--- |
 | 51 | **C** | Since 1 crore = 100 lakh = 1,00,00,000, 10 crores = 1,00,00,00,000, which equals 1,00,000 thousands. |
 | 52 | **C** | According to core chapter equivalences, 1 billion is exactly equal to 10,000 lakh. |
-| 53 | **B** | By the digit-count rule, the product of an $m$-digit and an $n$-digit number has $m + n - 1$ or $m + n$ digits ($4 + 5 - 1 = 8$ or $4 + 5 = 9$). |
-| 54 | **D** | All listed pairs ($2 \times 500$, $4 \times 250$, and $8 \times 125$) correctly evaluate to 1,000. |
-| 55 | **B** | Using the shortcut $64 \times (1000 \div 8) = (64 \div 8) \times 1000 = 8 \times 1000 = 8,000$. |
-| 56 | **C** | A standard day has $24 \times 60 \times 60 = 86,400$ seconds. |
+| 53 | **B** | By the digit-count rule, the product of an m-digit and an n-digit number has m + n - 1 or m + n digits (4 + 5 - 1 = 8 or 4 + 5 = 9). |
+| 54 | **D** | All listed pairs (2 × 500, 4 × 250, and 8 × 125) correctly evaluate to 1,000. |
+| 55 | **B** | Using the shortcut 64 × (1000 ÷ 8) = (64 ÷ 8) × 1000 = 8 × 1000 = 8,000. |
+| 56 | **C** | A standard day has 24 × 60 × 60 = 86,400 seconds. |
 | 57 | **A** | 500 lakh equals 5 crore (5,00,00,000), which is indeed greater than 5 million (50,00,000), and the reason correctly proves this. |
-| 58 | **A** | The rule states the product has $m+n-1$ or $m+n$ digits; for two 3-digit numbers, this is $3+3-1=5$ or $3+3=6$ digits maximum. |
+| 58 | **A** | The rule states the product has m+n-1 or m+n digits; for two 3-digit numbers, this is 3+3-1=5 or 3+3=6 digits maximum. |
 | 59 | **D** | Assertion A is false because it takes about 11.6 days (not less than 2 days), while Reason R is mathematically true. |
 | 60 | **A** | Because 63,128 is greater than 50,000, rounding to the nearest lakh requires rounding up 4 lakh to 5 lakh. |
 

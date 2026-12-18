@@ -19,14 +19,14 @@
 **Q2. If you were a tree in a dense forest, what relationships would you have with water, sunlight, animals, and other forest components?**  
 **Solution:**
 * **Water & Soil:** Roots absorb water and minerals while anchoring the tree and preventing soil erosion.
-* **Sunlight & Air:** Leaves capture solar energy for photosynthesis, absorbing $CO_2$ and releasing $O_2$.
+* **Sunlight & Air:** Leaves capture solar energy for photosynthesis, absorbing CO_2 and releasing O_2.
 * **Animals & Birds:** Provides nesting habitat, shade, and food; relies on birds/insects for pollination and seed dispersal.
 * **Fungi & Microbes:** Forms mycorrhizal associations with soil fungi to enhance nutrient uptake.
 
 **Q3. Can Earth thrive without humans? Can humans survive without Earth?**  
 **Solution:**
 * **Earth can thrive without humans:** Natural ecosystems (forests, oceans) self-regulate through natural nutrient cycles and food webs without human intervention.
-* **Humans cannot survive without Earth:** Human survival depends completely on Earth's ecosystem services—clean air ($O_2$), fresh water, fertile soil, stable climate, and food.
+* **Humans cannot survive without Earth:** Human survival depends completely on Earth's ecosystem services—clean air (O_2), fresh water, fertile soil, stable climate, and food.
 
 ---
 
@@ -44,7 +44,7 @@
 **Q3. A village near Cuddalore, Tamil Nadu, was less affected by the 2004 tsunami thanks to mangrove forests. Explain why.**  
 **Solution:** Mangrove trees have dense, stilt-like aerial root systems anchored in coastal mud that act as physical shock absorbers—reducing wave velocity, dissipating tsunami wave energy, trapping sediment, and preventing coastal erosion.
 
-**Q4. In the food chain $\text{Grass} \to \text{Grasshopper} \to \text{Frog} \to \text{Snake}$, what happens if frogs disappear?**  
+**Q4. In the food chain Grass \to Grasshopper \to Frog \to Snake, what happens if frogs disappear?**  
 **Solution:**
 * **Grasshoppers (Primary Consumer):** Population **increases** rapidly due to absence of their main predator (frogs).
 * **Snakes (Tertiary Consumer):** Population **decreases** or declines due to loss of their primary food source (frogs).

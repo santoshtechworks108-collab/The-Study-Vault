@@ -12,7 +12,7 @@
 * Distinguish between **luminous** and **non-luminous** objects, and between **transparent**, **translucent**, and **opaque** materials.
 * Understand **rectilinear propagation of light**, how **shadows** form, and how shadow size, sharpness, and length change.
 * Differentiate between **regular reflection** and **diffuse reflection (scattering)**, and state the **law of reflection**.
-* Explain **plane mirror image properties**, **lateral inversion**, the **pinhole camera**, and the **periscope** ($45^\circ$ mirrors).
+* Explain **plane mirror image properties**, **lateral inversion**, the **pinhole camera**, and the **periscope** (45^° mirrors).
 
 ---
 
@@ -35,7 +35,7 @@
 * **Plane Mirror Image:** **Virtual** (cannot be caught on a screen), **erect** (right-side up), **same size** as the object, and **as far behind** the mirror as the object is in front.
 * **Lateral Inversion:** Plane mirrors reverse **left and right** (not up and down). *"AMBULANCE"* is printed mirror-reversed so it reads correctly in rear-view mirrors. Letters with vertical-line symmetry (**A, H, I, M, O, T, U, V, W, X, Y**) look unchanged.
 * **Pinhole Camera:** Uses a tiny hole so light rays from the top and bottom of an object **cross over**, forming a **small, real, inverted** image on a screen.
-* **Periscope:** Uses two plane mirrors fixed at **$45^\circ$** to the tube, facing each other, to redirect light through two **$90^\circ$** turns—used to see over or around obstacles (submarines, trenches).
+* **Periscope:** Uses two plane mirrors fixed at **45^°** to the tube, facing each other, to redirect light through two **90^°** turns—used to see over or around obstacles (submarines, trenches).
 
 ---
 
@@ -69,7 +69,7 @@
 **Answer:** A small, real, inverted image.
 
 **Q10. At what angle are the two plane mirrors fixed inside a periscope?**
-**Answer:** $45^\circ$ to the tube (facing each other).
+**Answer:** 45^° to the tube (facing each other).
 
 ---
 
@@ -91,13 +91,13 @@
 
 ### Section C — Short Answer Questions (3 Marks Each)
 
-**Q1. Why is $45^\circ$ the exact right angle for mirrors in a periscope to turn light by $90^\circ$?**
-**Answer:** When light reflects off a mirror, the change in its direction is **twice the angle** between the incoming ray and the mirror surface. To turn light through a $90^\circ$ bend down the periscope tube and another $90^\circ$ bend into the observer's eye, each mirror must be tilted at half of $90^\circ$, i.e. **$45^\circ$**.
+**Q1. Why is 45^° the exact right angle for mirrors in a periscope to turn light by 90^°?**
+**Answer:** When light reflects off a mirror, the change in its direction is **twice the angle** between the incoming ray and the mirror surface. To turn light through a 90^° bend down the periscope tube and another 90^° bend into the observer's eye, each mirror must be tilted at half of 90^°, i.e. **45^°**.
 
 **Q2. Both a pinhole camera and a periscope rely on light travelling in straight lines. Compare how each uses this property.**
 **Answer:**
 * **Pinhole Camera:** Combines straight-line travel with a single tiny opening so rays from top and bottom **cross over**, forming a small, **inverted real image** to capture or view a scene.
-* **Periscope:** Combines straight-line travel with two plane mirrors at **$45^\circ$** to **redirect** light around bends without crossing rays over, allowing someone to see over or around obstacles.
+* **Periscope:** Combines straight-line travel with two plane mirrors at **45^°** to **redirect** light around bends without crossing rays over, allowing someone to see over or around obstacles.
 
 ---
 
@@ -149,4 +149,4 @@
 ### Quick Revision & Exam Success Strategy
 * **Shadow Rule:** Closer to source = **Bigger & blurrier** | Closer to screen = **Smaller & sharper**.
 * **Mirror Image:** **Virtual, erect, same size, equal distance, laterally inverted**.
-* **Periscope:** 2 mirrors at **$45^\circ$** → two **$90^\circ$** turns.
+* **Periscope:** 2 mirrors at **45^°** → two **90^°** turns.

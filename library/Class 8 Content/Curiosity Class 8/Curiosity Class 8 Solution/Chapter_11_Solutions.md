@@ -61,14 +61,14 @@ The **far side of the Moon** is never directly visible from Earth because the Mo
 **Answer:** **More often.** A longer lunar month means 12 lunar months differ even more from a solar year, requiring an extra month more frequently to stay aligned with the seasons.
 
 **Q8. 37 full Moons occur across 3 years on a solar calendar. Show that at least two must fall in the same calendar month.**  
-**Answer:** Number of calendar months in 3 years $= 3 \times 12 = 36$ months. Since 37 full Moons exceed 36 calendar months, at least one month must contain two or more full Moons (by the **pigeonhole principle**).
+**Answer:** Number of calendar months in 3 years = 3 × 12 = 36 months. Since 37 full Moons exceed 36 calendar months, at least one month must contain two or more full Moons (by the **pigeonhole principle**).
 
 **Q9. Vaishali saw the Moon in the sky continuously from sunset to sunrise. What phase was it?**  
 **Answer:** **Full Moon** (rises around sunset, remains visible through the night, sets around sunrise).
 
 **Q10. If leap years were stopped, in about how many years would 15th August drift into winter?**  
 **Answer:** Without leap years, the calendar drifts by about 1 day every 4 years. For a half-year drift (~183 days):
-$$183 \times 4 = 732\text{ years}$$
+$183 × 4 = 732 years$
 Approximately **730–732 years**.
 
 **Q11. What is the purpose of launching artificial satellites?**  

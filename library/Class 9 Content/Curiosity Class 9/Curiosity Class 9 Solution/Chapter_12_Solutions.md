@@ -42,7 +42,7 @@
 | **Body Covering** | Skin covered with fur or hair | Wings and body covered with microscopic chitinous scales |
 | **Locomotion** | Walks and runs using four jointed limbs | Flies using two pairs of membranous wings |
 | **Reproduction** | Viviparous (gives birth to live young) | Oviparous (lays eggs; undergoes complete metamorphosis) |
-| **Taxonomic Placement** | Phylum Chordata $\rightarrow$ Class Mammalia | Phylum Arthropoda $\rightarrow$ Class Insecta |
+| **Taxonomic Placement** | Phylum Chordata → Class Mammalia | Phylum Arthropoda → Class Insecta |
 
 * **Conclusion:** Observable variations in skeletal support, integumentary covering, locomotion mechanisms, and reproductive strategies form the diagnostic criteria used by taxonomists to categorize organisms into distinct phyla and classes.
 
@@ -129,7 +129,7 @@
 **Q12. In the classification hierarchy, which group—class or genus—has fewer members but more features in common? Explain your answer.**  
 
 **Answer:** **Genus** has fewer members but far more features in common. 
-* **Reasoning:** As one moves down the taxonomic hierarchy (Kingdom $\rightarrow$ Phylum $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarrow$ Species), the scope narrows. A **Class** (e.g., *Mammalia*) encompasses diverse organisms (whales, bats, humans, mice) that share only broad, fundamental traits (mammary glands, hair). In contrast, a **Genus** (e.g., *Panthera*) contains only closely related species (lion, tiger, jaguar) sharing detailed anatomical, physiological, and genetic characteristics.
+* **Reasoning:** As one moves down the taxonomic hierarchy (Kingdom → Phylum → Class → Order → Family → Genus → Species), the scope narrows. A **Class** (e.g., *Mammalia*) encompasses diverse organisms (whales, bats, humans, mice) that share only broad, fundamental traits (mammary glands, hair). In contrast, a **Genus** (e.g., *Panthera*) contains only closely related species (lion, tiger, jaguar) sharing detailed anatomical, physiological, and genetic characteristics.
 
 ---
 

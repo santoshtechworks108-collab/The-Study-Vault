@@ -17,7 +17,7 @@
 **Q2. Arrange the following stages of sexual reproduction in plants in the correct order:**  
 **(i) Pollen germination on stigma (ii) Fertilisation (iii) Pollination (iv) Formation of zygote**  
 **Answer:** The correct sequence is:  
-**(iii) Pollination** $\rightarrow$ **(i) Pollen germination on stigma** $\rightarrow$ **(ii) Fertilisation** $\rightarrow$ **(iv) Formation of zygote**.  
+**(iii) Pollination** → **(i) Pollen germination on stigma** → **(ii) Fertilisation** → **(iv) Formation of zygote**.  
 *Explanation:* Pollen first lands on the stigma (pollination), germinates and grows a pollen tube down to the ovule, the male and female gametes fuse (fertilisation), and this fusion finally produces the zygote.
 
 **Q3. Assertion (A): The zygote formed after fertilisation immediately attaches to the uterus wall.**  
@@ -114,7 +114,7 @@
 **Answer:** Yes, *Aspergillus tubingensis* and *Pestalotiopsis microspora* are notable fungi capable of breaking down synthetic plastics (like polyurethane and polyesters) by using them as carbon sources via enzymatic action.
 
 **Q2. How many combinations of characters can gametes carry?**  
-**Answer:** The number of genetic combinations is determined by independent assortment during meiosis, calculated as $2^n$ (where $n$ is the haploid chromosome number or number of chromosome pairs). For humans ($n = 23$), this yields $2^{23}$ (over 8.3 million) distinct gametic chromosome combinations from a single parent.
+**Answer:** The number of genetic combinations is determined by independent assortment during meiosis, calculated as 2^n (where n is the haploid chromosome number or number of chromosome pairs). For humans (n = 23), this yields 2^{23} (over 8.3 million) distinct gametic chromosome combinations from a single parent.
 
 **Q3. Flowers also enhance the aesthetics of the plants as they are coloured and/or fragrant. How are these features of flowers useful for reproduction?**  
 **Answer:** These traits act as biological attractants. Bright petal coloration serves as a visual cue, while floral scents act as olfactory signals, drawing pollinators (insects, birds, bats) to facilitate pollen transfer and ensure cross-pollination.
@@ -170,7 +170,7 @@
 * **Activity 11.1 (Vegetative Propagation):** Demonstrates how artificial propagation techniques (cutting, grafting, layering) harness plant meristems to clone high-yield agricultural crops.
 * **Activity 11.2 (Budding in Yeast):** Illustrates asexual mitotic budding under a compound microscope, showing asymmetric cell division.
 * **Activity 11.3 (Bread Mould / Rhizopus):** Cultivates zygomycete fungi, highlighting sporangial spore production as a durable dispersal mechanism.
-* **Activity 11.4 (Chromosome Combinations):** Uses color-coded bead models to prove how meiotic independent assortment generates astronomical genetic variation ($2^n$).
+* **Activity 11.4 (Chromosome Combinations):** Uses color-coded bead models to prove how meiotic independent assortment generates astronomical genetic variation (2^n).
 * **Activity 11.5 & 11.6 (Floral Dissection & Pollination Exclusion):** Confirms through bagging experiments that physical pollen transfer to stigmas is mandatory for pistil maturation, ovule fertilization, and successful fruit set.
 * **Activity 11.7 (Pollen-to-Seed Ratios):** Compares wind-pollination (inefficient, high pollen output) with insect-pollination (targeted, high efficiency).
 

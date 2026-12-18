@@ -55,13 +55,13 @@
 **Answer:** **Kilogram (kg)** (smaller objects are often measured in grams, g).
 
 **Q13. What is the SI unit of volume?**  
-**Answer:** **Cubic metre ($m^3$)** (commonly expressed in $cm^3$ or mL).
+**Answer:** **Cubic metre (m^3)** (commonly expressed in cm^3 or mL).
 
-**Q14. What is the conversion between mL and $cm^3$?**  
-**Answer:** $1\text{ mL} = 1\text{ cm}^3$.
+**Q14. What is the conversion between mL and cm^3?**  
+**Answer:** 1 mL = 1 cm^3.
 
 **Q15. Write the formulae for the volume of a cuboid and a cube.**  
-**Answer:** Cuboid: $V = l \times b \times h$; Cube: $V = a^3$.
+**Answer:** Cuboid: V = l × b × h; Cube: V = a^3.
 
 **Q16. What is a meniscus?**  
 **Answer:** The curved surface formed by a liquid inside a container such as a measuring cylinder.
@@ -71,16 +71,16 @@
 
 **Q18. Define density and write its formula.**  
 **Answer:** Density is the mass of a substance per unit volume:
-$$\text{Density} = \frac{\text{Mass}}{\text{Volume}}$$
+$Density = Mass/Volume
 
 **Q19. State two common units of density.**  
-**Answer:** $g/cm^3$ and $kg/m^3$.
+**Answer:** g/cm^3 and kg/m^3.
 
 **Q20. Write the formula for the floating fraction of an object in a liquid.**  
-**Answer:** $\text{Fraction submerged} = \frac{\text{Density of object}}{\text{Density of liquid}}$.
+**Answer:** Fraction submerged = Density of object/Density of liquid.
 
 **Q21. At what temperature is the density of water greatest?**  
-**Answer:** Approximately **$4^\circ\text{C}$**.
+**Answer:** Approximately **4^°C**.
 
 **Q22. Does reshaping a solid change its density if mass and actual volume stay constant?**  
 **Answer:** **No**, its density remains unchanged.
@@ -105,8 +105,8 @@ $$\text{Density} = \frac{\text{Mass}}{\text{Volume}}$$
 
 **Q3. How do you find the mass of an object inside a container and the volume of an irregular solid?**  
 **Answer:**
-* **Mass of object:** $\text{Mass of (container + object)} - \text{Mass of empty container}$.
-* **Volume of irregular solid (water-displacement):** $\text{Final water level} - \text{Initial water level}$.
+* **Mass of object:** Mass of (container + object) - Mass of empty container.
+* **Volume of irregular solid (water-displacement):** Final water level - Initial water level.
 
 **Q4. List the correct steps for reading a measuring cylinder accurately.**  
 **Answer:**
@@ -116,18 +116,18 @@ $$\text{Density} = \frac{\text{Mass}}{\text{Volume}}$$
 
 **Q5. State the relationship between average density and floating or sinking.**  
 **Answer:**
-* $\text{Object density} < \text{Liquid density}$ $\rightarrow$ **Floats** (e.g., wood, oil on water).
-* $\text{Object density} > \text{Liquid density}$ $\rightarrow$ **Sinks** (e.g., stone in water).
-* $\text{Object density} = \text{Liquid density}$ $\rightarrow$ May remain **suspended**.
+* Object density < Liquid density → **Floats** (e.g., wood, oil on water).
+* Object density > Liquid density → **Sinks** (e.g., stone in water).
+* Object density = Liquid density → May remain **suspended**.
 
 **Q6. Why does an unpeeled orange float in water while a peeled orange may sink?**  
 **Answer:** The orange peel contains tiny **air pockets** that lower the average density of the unpeeled orange below that of water. Once peeled, the remaining fruit can have a higher density than water and sink.
 
 **Q7. Why does a warm soft drink lose its fizz faster than a cold one?**  
-**Answer:** Carbon dioxide ($CO_2$) is **less soluble in warm liquids** than in cold liquids. As the drink warms up, dissolved $CO_2$ escapes more readily, causing it to lose its fizz faster.
+**Answer:** Carbon dioxide (CO_2) is **less soluble in warm liquids** than in cold liquids. As the drink warms up, dissolved CO_2 escapes more readily, causing it to lose its fizz faster.
 
 **Q8. Spot the error: "Since a sponge floats in water, its density must be greater than water's density."**  
-**Answer:** **Incorrect.** An object floats because its average density is **less** than water's density ($1\text{ g/cm}^3$). A sponge contains trapped air pockets that lower its overall average density.
+**Answer:** **Incorrect.** An object floats because its average density is **less** than water's density (1 g/cm^3). A sponge contains trapped air pockets that lower its overall average density.
 
 ---
 
@@ -145,44 +145,44 @@ $$\text{Density} = \frac{\text{Mass}}{\text{Volume}}$$
 
 **Q3. How does heating generally affect density, and what is water's special behaviour near freezing?**  
 **Answer:**
-* Heating generally causes substances to **expand** (volume increases while mass stays constant). Since $D = \frac{M}{V}$, density **decreases** on heating and **increases** on cooling.
-* **Special case (water):** Water reaches its **maximum density at approximately $4^\circ\text{C}$**. Below $4^\circ\text{C}$, it expands as it approaches freezing.
+* Heating generally causes substances to **expand** (volume increases while mass stays constant). Since D = M/V, density **decreases** on heating and **increases** on cooling.
+* **Special case (water):** Water reaches its **maximum density at approximately 4^°C**. Below 4^°C, it expands as it approaches freezing.
 
 ---
 
 ## SECTION D — SOLVED NUMERICALS (3–5 MARKS EACH)
 
-**Q1 (Floating Fraction). A block of wood has mass 540 g and volume $900\text{ cm}^3$. Will it float or sink in water ($D = 1\text{ g/cm}^3$)? Find the percentage submerged.**  
+**Q1 (Floating Fraction). A block of wood has mass 540 g and volume 900 cm^3. Will it float or sink in water (D = 1 g/cm^3)? Find the percentage submerged.**  
 **Solution:**
-$$D = \frac{540}{900} = 0.6\text{ g/cm}^3$$
-Since $0.6 < 1$, the wood **floats**.
-$$\text{Fraction submerged} = \frac{0.6}{1} = 0.6 \implies \mathbf{60\% \text{ submerged}}$$
+D = 540/900 = 0.6 g/cm^3
+Since 0.6 < 1, the wood **floats**.
+Fraction submerged = 0.6/1 = 0.6 \implies \mathbf{60\%  submerged}
 
-**Q2 (Solubility Scaling). At $20^\circ\text{C}$, 36 g of salt dissolves in 100 g of water to make a saturated solution. What is the maximum mass of salt that can dissolve in 250 g of water at the same temperature?**  
+**Q2 (Solubility Scaling). At 20^°C, 36 g of salt dissolves in 100 g of water to make a saturated solution. What is the maximum mass of salt that can dissolve in 250 g of water at the same temperature?**  
 **Solution:**
-$$\frac{36}{100} = \frac{x}{250} \implies x = \frac{36 \times 250}{100} = \mathbf{90\text{ g}}$$
+36/100 = x/250 \implies x = 36 × 250/100 = \mathbf{90 g}
 
-**Q3 (Identify the Metal). A metal cube has side 2 cm and mass 63.2 g. Identify it using standard densities (iron ≈ 7.9, aluminium ≈ 2.7, copper ≈ 8.9, lead ≈ 11.3 $\text{g/cm}^3$).**  
+**Q3 (Identify the Metal). A metal cube has side 2 cm and mass 63.2 g. Identify it using standard densities (iron ≈ 7.9, aluminium ≈ 2.7, copper ≈ 8.9, lead ≈ 11.3 g/cm^3).**  
 **Solution:**
-$$V = a^3 = 2^3 = 8\text{ cm}^3$$
-$$D = \frac{63.2}{8} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
+V = a^3 = 2^3 = 8 cm^3
+D = 63.2/8 = \mathbf{7.9 g/cm^3} \implies \textbf{Iron}
 
-**Q4 (Displacement & Density). A stone raises water in a measuring cylinder from 40 mL to 65 mL and has mass 87.5 g. Find its density and predict if it floats in mercury ($D \approx 13.6\text{ g/cm}^3$).**  
+**Q4 (Displacement & Density). A stone raises water in a measuring cylinder from 40 mL to 65 mL and has mass 87.5 g. Find its density and predict if it floats in mercury (D \approx 13.6 g/cm^3).**  
 **Solution:**
-$$V = 65 - 40 = 25\text{ mL} = 25\text{ cm}^3$$
-$$D = \frac{87.5}{25} = \mathbf{3.5\text{ g/cm}^3}$$
-Since $3.5 < 13.6$, it would **float in mercury**.
+V = 65 - 40 = 25 mL = 25 cm^3
+D = 87.5/25 = \mathbf{3.5 g/cm^3}
+Since 3.5 < 13.6, it would **float in mercury**.
 
 **Q5 (Two-Object Displacement). Two stones together displace water from 50 mL to 78 mL. Stone A alone displaces water from 50 mL to 62 mL. Find Stone B's volume.**  
 **Solution:**
-* Combined volume $= 78 - 50 = 28\text{ cm}^3$
-* Volume of Stone A $= 62 - 50 = 12\text{ cm}^3$
-* Volume of Stone B $= 28 - 12 = \mathbf{16\text{ cm}^3}$
+* Combined volume = 78 - 50 = 28 cm^3
+* Volume of Stone A = 62 - 50 = 12 cm^3
+* Volume of Stone B = 28 - 12 = \mathbf{16 cm^3}
 
-**Q6 (Identify by Density). A rectangular metal block measures $5\text{ cm} \times 4\text{ cm} \times 2\text{ cm}$ and has mass 316 g. Find its density and identify the metal.**  
+**Q6 (Identify by Density). A rectangular metal block measures 5 cm × 4 cm × 2 cm and has mass 316 g. Find its density and identify the metal.**  
 **Solution:**
-$$V = 5 \times 4 \times 2 = 40\text{ cm}^3$$
-$$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
+V = 5 × 4 × 2 = 40 cm^3
+D = 316/40 = \mathbf{7.9 g/cm^3} \implies \textbf{Iron}
 
 ---
 
@@ -195,16 +195,16 @@ $$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
 **Answer:** **No**, provided no material is added/removed and its actual volume remains unchanged (no air trapped, not compressed).
 
 **Q3. Why does sawdust float on water while sand sinks?**  
-**Answer:** Sawdust has a **lower average density** than water ($< 1\text{ g/cm}^3$), whereas sand has a **higher density** ($> 1\text{ g/cm}^3$).
+**Answer:** Sawdust has a **lower average density** than water (< 1 g/cm^3), whereas sand has a **higher density** (> 1 g/cm^3).
 
 ---
 
 ## SECTION F — KEY FORMULAE & QUICK REVISION SUMMARY
 
-* **Volume of cuboid:** $V = l \times b \times h$ | **Volume of cube:** $V = a^3$
-* **Displacement volume:** $V = V_{\text{final}} - V_{\text{initial}}$ ($1\text{ mL} = 1\text{ cm}^3$)
-* **Density:** $D = \frac{M}{V}$ | **Mass:** $M = D \times V$ | **Volume:** $V = \frac{M}{D}$
-* **Floating fraction:** $\frac{\text{Density of object}}{\text{Density of liquid}}$
+* **Volume of cuboid:** V = l × b × h | **Volume of cube:** V = a^3
+* **Displacement volume:** V = V_{final} - V_{initial} (1 mL = 1 cm^3)
+* **Density:** D = M/V | **Mass:** M = D × V | **Volume:** V = M/D
+* **Floating fraction:** Density of object/Density of liquid
 
 ---
 
@@ -215,7 +215,7 @@ $$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
 | Solute Type | Temperature ↑ | Example |
 | :--- | :--- | :--- |
 | Most solids in liquids | Solubility **increases** | More sugar/salt dissolves in hot water |
-| Most gases in liquids | Solubility **decreases** | Cold water holds more $O_2$; warm soda loses $CO_2$ fizz faster |
+| Most gases in liquids | Solubility **decreases** | Cold water holds more O_2; warm soda loses CO_2 fizz faster |
 
 ---
 
@@ -230,19 +230,19 @@ $$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
 **Q3. As temperature rises, solubility of most gases in water:**  
 **Answer:** (b) Decreases
 
-**Q4. $1\text{ mL}$ is equal to:**  
-**Answer:** (a) $1\text{ cm}^3$
+**Q4. 1 mL is equal to:**  
+**Answer:** (a) 1 cm^3
 
 **Q5. For colourless liquids like water, read which part of the meniscus?**  
 **Answer:** (b) Bottom of the meniscus
 
-**Q6. An object has mass 200 g and volume $50\text{ cm}^3$. Its density is:**  
-**Answer:** (c) $4\text{ g/cm}^3$
+**Q6. An object has mass 200 g and volume 50 cm^3. Its density is:**  
+**Answer:** (c) 4 g/cm^3
 
 **Q7. Water has its maximum density at approximately:**  
-**Answer:** (b) $4^\circ\text{C}$
+**Answer:** (b) 4^°C
 
-**Q8. Wood ($D = 0.6\text{ g/cm}^3$) floating in water ($D = 1\text{ g/cm}^3$) has how much volume submerged?**  
+**Q8. Wood (D = 0.6 g/cm^3) floating in water (D = 1 g/cm^3) has how much volume submerged?**  
 **Answer:** (c) 60%
 
 ---
@@ -252,9 +252,9 @@ $$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
 1. A **solution** is a homogeneous mixture; a **suspension** is heterogeneous.
 2. In air, **nitrogen** acts as the solvent.
 3. Solubility of most solids **increases** with temperature; solubility of gases **decreases**.
-4. $1\text{ mL} = \mathbf{1\text{ cm}^3}$.
-5. $\text{Density} = \frac{\text{Mass}}{\text{Volume}}$.
-6. Water reaches its maximum density at approximately **$4^\circ\text{C}$**.
+4. 1 mL = \mathbf{1 cm^3}.
+5. Density = Mass/Volume.
+6. Water reaches its maximum density at approximately **4^°C**.
 7. A sponge and an unpeeled orange float because trapped **air pockets** lower their average density.
 
 ---
@@ -273,17 +273,17 @@ $$D = \frac{316}{40} = \mathbf{7.9\text{ g/cm}^3} \implies \textbf{Iron}$$
 ## SECTION K & L — CASE STUDIES & REASONING
 
 ### Case Study 1: Measuring an Unknown Metal Block
-A rectangular block measures $5\text{ cm} \times 4\text{ cm} \times 2\text{ cm}$ and has mass $316\text{ g}$.
+A rectangular block measures 5 cm × 4 cm × 2 cm and has mass 316 g.
 * **Q1. Find its volume.**  
-  **Answer:** $5 \times 4 \times 2 = \mathbf{40\text{ cm}^3}$.
+  **Answer:** 5 × 4 × 2 = \mathbf{40 cm^3}.
 * **Q2. Find its density.**  
-  **Answer:** $\frac{316}{40} = \mathbf{7.9\text{ g/cm}^3}$.
-* **Q3. Identify the metal (Al = 2.7, Fe = 7.9, Pb = 11.3 $\text{g/cm}^3$).**  
+  **Answer:** 316/40 = \mathbf{7.9 g/cm^3}.
+* **Q3. Identify the metal (Al = 2.7, Fe = 7.9, Pb = 11.3 g/cm^3).**  
   **Answer:** **Iron**.
 
 ---
 
 ### Class 8 Science Exam Success Strategy
-* Memorise the **3 core formulas**: $D = M/V$, **Floating fraction** $= D_{\text{object}}/D_{\text{liquid}}$, and **Displacement** $= V_{\text{final}} - V_{\text{initial}}$.
+* Memorise the **3 core formulas**: D = M/V, **Floating fraction** = D_{object}/D_{liquid}, and **Displacement** = V_{final} - V_{initial}$.
 * Remember the opposite temperature rules: **Solids ↑ with heat**; **Gases ↓ with heat**.
 * Keep **meniscus reading** clear: **bottom** for colourless liquids, **top** for dark/opaque liquids.

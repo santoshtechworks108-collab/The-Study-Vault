@@ -22,17 +22,17 @@
 - **C)** Subtracting the minimum value from the maximum value
 - **D)** Removing all duplicate values from the list *(Concept: Median Prerequisites)*
 
-**Q3.** For an odd count $n$ of sorted data values, how is the exact position of the median determined? *(Concept: Median Position - Odd Count)*
-- **A)** The $(n / 2)$th term
-- **B)** The $((n + 1) / 2)$th term
-- **C)** The $(n + 1)$th term
-- **D)** The average of the $(n / 2)$th and $((n / 2) + 1)$th terms
+**Q3.** For an odd count n of sorted data values, how is the exact position of the median determined? *(Concept: Median Position - Odd Count)*
+- **A)** The (n / 2)th term
+- **B)** The ((n + 1) / 2)th term
+- **C)** The (n + 1)th term
+- **D)** The average of the (n / 2)th and ((n / 2) + 1)th terms
 
-**Q4.** For an even count $n$ of sorted data values, how is the median calculated? *(Concept: Median Calculation - Even Count)*
+**Q4.** For an even count n of sorted data values, how is the median calculated? *(Concept: Median Calculation - Even Count)*
 - **A)** By taking the middle single value
-- **B)** By subtracting the $(n / 2)$th term from the $((n / 2) + 1)$th term
-- **C)** By finding the average of the $(n / 2)$th and $((n / 2) + 1)$th terms
-- **D)** By dividing the sum of all terms by $n$
+- **B)** By subtracting the (n / 2)th term from the ((n / 2) + 1)th term
+- **C)** By finding the average of the (n / 2)th and ((n / 2) + 1)th terms
+- **D)** By dividing the sum of all terms by n
 
 **Q5.** Which measure of central tendency is most strongly affected (pulled upward or downward) by an extreme outlier? *(Concept: Effect of Outliers on Mean)*
 - **A)** Median
@@ -75,8 +75,8 @@
 | :--- | :---: | :--- |
 | 1 | **B** | Mean is calculated by dividing the total sum of all data values by the number of values. |
 | 2 | **B** | Data values must always be sorted in ascending or descending order before the middle value (median) can be identified. |
-| 3 | **B** | For an odd number $n$ of sorted values, the median is located at the $((n + 1) / 2)$th position. |
-| 4 | **C** | For an even number $n$, there is no single middle value, so the median is the average of the two middle terms. |
+| 3 | **B** | For an odd number n of sorted values, the median is located at the ((n + 1) / 2)th position. |
+| 4 | **C** | For an even number n, there is no single middle value, so the median is the average of the two middle terms. |
 | 5 | **C** | Because the mean incorporates every single value in its calculation, extreme outliers pull its value significantly. |
 | 6 | **B** | The median depends only on the middle position(s), making it stable and unaffected by extreme high or low values. |
 | 7 | **C** | Repeated data values are stacked vertically as multiple dots directly above their corresponding value on the number line. |
@@ -94,11 +94,11 @@
 - **C)** The mean is always equal to the midpoint of the minimum and maximum values.
 - **D)** The mean can sometimes exceed the maximum value if the data set is large.
 
-**Q12.** In a data set containing an even count $n$ of values arranged in ascending order, how is the exact median calculated? *(Concept: Median Calculation - Even Count Formula)*
-- **A)** By taking the value of the $\left(\frac{n}{2}\right)\text{th}$ term only
-- **B)** By taking the value of the $\left(\frac{n}{2} + 1\right)\text{th}$ term only
-- **C)** By finding the arithmetic average of the $\left(\frac{n}{2}\right)\text{th}$ and $\left(\frac{n}{2} + 1\right)\text{th}$ terms
-- **D)** By finding the difference between the $\left(\frac{n}{2}\right)\text{th}$ and $\left(\frac{n}{2} + 1\right)\text{th}$ terms
+**Q12.** In a data set containing an even count n of values arranged in ascending order, how is the exact median calculated? *(Concept: Median Calculation - Even Count Formula)*
+- **A)** By taking the value of the \left(n/2\right)th term only
+- **B)** By taking the value of the \left(n/2 + 1\right)th term only
+- **C)** By finding the arithmetic average of the \left(n/2\right)th and \left(n/2 + 1\right)th terms
+- **D)** By finding the difference between the \left(n/2\right)th and \left(n/2 + 1\right)th terms
 
 **Q13.** Why is the median considered a more reliable "typical value" than the mean when a data set contains an extreme outlier? *(Concept: Outlier Resistance Property)*
 - **A)** Because the median uses every single value in the data set to compute its final result.
@@ -113,7 +113,7 @@
 - **D)** It calculates the exact mean automatically without adding the values.
 
 **Q15.** When constructing or reading a bar graph, what mathematical property must the numerical scale strictly maintain across all axes? *(Concept: Consistent Graph Scale)*
-- **A)** The scale intervals must be completely consistent and uniform (e.g., $1\text{ unit} = 25,000$).
+- **A)** The scale intervals must be completely consistent and uniform (e.g., 1 unit = 25,000).
 - **B)** The scale must increase exponentially as the height of the bars increases.
 - **C)** The scale must change dynamically based on the largest data value in each individual bar.
 - **D)** The scale must be measured in fractions rather than whole numbers.
@@ -130,7 +130,7 @@
 - **C)** Addition
 - **D)** Finding the mean
 
-**Q18.** If a data set consists of 20 values arranged in ascending order, which specific positions must be averaged to determine the exact median? *(Concept: Median Positions for $n=20$)*
+**Q18.** If a data set consists of 20 values arranged in ascending order, which specific positions must be averaged to determine the exact median? *(Concept: Median Positions for n=20)*
 - **A)** The 9th and 10th terms
 - **B)** The 10th and 11th terms
 - **C)** The 11th and 12th terms
@@ -154,13 +154,13 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 11 | **B** | The mean always lies strictly between the minimum and maximum values of any data set. |
-| 12 | **C** | For an even count $n$, the median is the average of the $\left(\frac{n}{2}\right)\text{th}$ and $\left(\frac{n}{2} + 1\right)\text{th}$ terms. |
+| 12 | **C** | For an even count n, the median is the average of the \left(n/2\right)th and \left(n/2 + 1\right)th terms. |
 | 13 | **B** | The median is resistant to extreme outliers because it depends solely on the middle position(s). |
 | 14 | **B** | Dot plots use stacked dots above a number line to easily reveal clusters, spread, and outliers. |
-| 15 | **A** | Bar graphs must always use a consistent, uniform scale (e.g., $1\text{ unit} = 25,000$). |
+| 15 | **A** | Bar graphs must always use a consistent, uniform scale (e.g., 1 unit = 25,000). |
 | 16 | **D** | The phrase *"How many more?"* or finding a difference always requires subtraction. |
-| 17 | **B** | The phrase *"How many times more?"* always requires division (larger value $\div$ smaller value). |
-| 18 | **B** | For $n = 20$ (even), the median is the average of the 10th ($n/2$) and 11th ($n/2 + 1$) terms. |
+| 17 | **B** | The phrase *"How many times more?"* always requires division (larger value ÷ smaller value). |
+| 18 | **B** | For n = 20 (even), the median is the average of the 10th (n/2) and 11th (n/2 + 1) terms. |
 | 19 | **A** | The mean incorporates every value, whereas the median relies solely on the middle position(s). |
 | 20 | **B** | Failing to sort the data in ascending or descending order first is the most common median error. |
 
@@ -222,7 +222,7 @@
 - **C)** The student used the mean formula instead of the median formula.
 - **D)** The student included an extreme outlier.
 
-**Q30.** If a data set has an odd count $n = 15$ of values arranged in ascending order, which specific term position represents the median? *(Concept: Median Position for Odd Count)*
+**Q30.** If a data set has an odd count n = 15 of values arranged in ascending order, which specific term position represents the median? *(Concept: Median Position for Odd Count)*
 - **A)** 7th term
 - **B)** 7.5th term
 - **C)** 8th term
@@ -231,28 +231,28 @@
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **C** | Total sum for 5 students is $14 \times 5 = 70$; subtracting the four known scores ($10+12+15+18 = 55$) leaves $70 - 55 = 17$. |
+| 21 | **C** | Total sum for 5 students is 14 × 5 = 70; subtracting the four known scores (10+12+15+18 = 55) leaves 70 - 55 = 17. |
 | 22 | **B** | The value ₹100 is an extreme outlier that pulls the mean upward, making the median the more stable typical value. |
 | 23 | **C** | Stacked dots on a dot plot represent the frequency or count of observations sharing that exact value. |
-| 24 | **B** | "How many times more" requires division: $600,000 \div 150,000 = 4$ times. |
-| 25 | **B** | For an even count $n=10$, the median is the average of the $(10/2)\text{th}$ (5th) and $(10/2 + 1)\text{th}$ (6th) terms. |
+| 24 | **B** | "How many times more" requires division: 600,000 ÷ 150,000 = 4 times. |
+| 25 | **B** | For an even count n=10, the median is the average of the (10/2)th (5th) and (10/2 + 1)th (6th) terms. |
 | 26 | **C** | A legend clarifies which colour or pattern corresponds to each specific category or group in a multi-data graph. |
 | 27 | **C** | The mathematical definition of the mean ensures it always falls between the minimum and maximum data values. |
-| 28 | **C** | Questions asking "how many more" or finding a difference always require subtraction ($400 - 100$). |
+| 28 | **C** | Questions asking "how many more" or finding a difference always require subtraction (400 - 100). |
 | 29 | **B** | The median can never be found reliably without first sorting the data values in order. |
-| 30 | **C** | For an odd count $n=15$, the median position is given by $(15 + 1) / 2 = 8\text{th}$ term. |
+| 30 | **C** | For an odd count n=15, the median position is given by (15 + 1) / 2 = 8th term. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** A student calculates the mean of five numbers: `12, 15, 18, 20, x`. If the resulting mean is `17`, what is the exact numerical value of $x$? *(Concept: Calculating Missing Value from Mean)*
+**Q31.** A student calculates the mean of five numbers: `12, 15, 18, 20, x`. If the resulting mean is `17`, what is the exact numerical value of x? *(Concept: Calculating Missing Value from Mean)*
 - **A)** `16`
 - **B)** `17`
 - **C)** `19`
 - **D)** `21`
 
-**Q32.** Consider a data set consisting of 12 distinct values arranged in ascending order. To compute the exact median of this data set, which specific term positions must be averaged? *(Concept: Median Position for Even Count $n=12$)*
+**Q32.** Consider a data set consisting of 12 distinct values arranged in ascending order. To compute the exact median of this data set, which specific term positions must be averaged? *(Concept: Median Position for Even Count n=12)*
 - **A)** 5th and 6th terms
 - **B)** 6th and 7th terms
 - **C)** 7th and 8th terms
@@ -289,10 +289,10 @@
 - **D)** The mean can exceed `205 cm` if the sum is large enough.
 
 **Q38.** Company X reports an annual profit of ₹450,000, and Company Y reports an annual profit of ₹90,000. An analyst remarks: *"Company X earned ₹360,000 more profit than Company Y."* Which mathematical operation justifies this specific analytical statement? *(Concept: Operation for Difference)*
-- **A)** Division ($\text{₹}450,000 \div \text{₹}90,000$)
-- **B)** Subtraction ($\text{₹}450,000 - \text{₹}90,000$)
-- **C)** Multiplication ($\text{₹}450,000 \times \text{₹}90,000$)
-- **D)** Addition ($\text{₹}450,000 + \text{₹}90,000$)
+- **A)** Division (₹450,000 ÷ ₹90,000)
+- **B)** Subtraction (₹450,000 - ₹90,000)
+- **C)** Multiplication (₹450,000 × ₹90,000)
+- **D)** Addition (₹450,000 + ₹90,000)
 
 **Q39.** A student is given a raw, unsorted data set: `22, 8, 15, 3, 19, 11` and attempts to calculate the median without sorting. The student takes the two middle numbers in the given written order (`15` and `3`) and averages them to get `9`. What is the fundamental error in this procedure? *(Concept: Median Sorting Requirement)*
 - **A)** The student divided by the wrong number of terms.
@@ -311,14 +311,14 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | The sum must be $17 \times 5 = 85$; subtracting the known sum ($12+15+18+20 = 65$) gives $85 - 65 = 19$. |
-| 32 | **B** | For an even count $n=12$, the median is the average of the $(12/2)$th and $(12/2 + 1)$th, which are the 6th and 7th terms. |
-| 33 | **B** | The extreme outlier ($\text{₹}300$) heavily skews the mean upward, while the median remains stable and resistant. |
-| 34 | **A** | Dividing the larger height by the smaller height ($7.5 \div 2.5 = 3$) shows Alpha has 3 times the rainfall of Beta. |
-| 35 | **B** | For an odd count $n=9$, the median position is $(9+1)/2 = 5$th term, which corresponds to the value `16`. |
+| 31 | **C** | The sum must be 17 × 5 = 85; subtracting the known sum (12+15+18+20 = 65) gives 85 - 65 = 19. |
+| 32 | **B** | For an even count n=12, the median is the average of the (12/2)th and (12/2 + 1)th, which are the 6th and 7th terms. |
+| 33 | **B** | The extreme outlier (₹300) heavily skews the mean upward, while the median remains stable and resistant. |
+| 34 | **A** | Dividing the larger height by the smaller height (7.5 ÷ 2.5 = 3) shows Alpha has 3 times the rainfall of Beta. |
+| 35 | **B** | For an odd count n=9, the median position is (9+1)/2 = 5th term, which corresponds to the value `16`. |
 | 36 | **C** | A double-bar graph requires a legend to distinguish between the two related data sets using colours or patterns. |
 | 37 | **B** | The mean (and median) of any data set must always lie between its minimum (`172`) and maximum (`205`) values. |
-| 38 | **B** | Finding "how many more" or calculating the absolute difference requires subtraction ($\text{₹}450,000 - \text{₹}90,000$). |
+| 38 | **B** | Finding "how many more" or calculating the absolute difference requires subtraction (₹450,000 - ₹90,000). |
 | 39 | **B** | The fundamental rule of finding a median is that data values must always be sorted first in order of magnitude. |
 | 40 | **A** | Stacked dots on a dot plot represent the exact frequency (how many times) a specific value occurs in the data set. |
 
@@ -351,9 +351,9 @@
 - **D)** The student failed to arrange the revenues in ascending order first.
 
 **Q45.** Consider a data set containing 10 values arranged in ascending order. A student states that the median is simply the 5th value in the list. Why is this statement **INCORRECT**? *(Concept: Even Count Median Exception)*
-- **A)** For an even count $n = 10$, the median must be the average of the 5th and 6th terms.
+- **A)** For an even count n = 10, the median must be the average of the 5th and 6th terms.
 - **B)** For an even count, the median is always the 10th term.
-- **C)** The median cannot be found when $n$ is an even number.
+- **C)** The median cannot be found when n is an even number.
 - **D)** The student must average the 1st and 10th terms instead.
 
 **Q46.** Which of the following represents an **EXCEPTION** to how the mean behaves compared to the median when an extreme outlier is added to a data set? *(Concept: Outlier Impact Exception)*
@@ -381,7 +381,7 @@
 - **D)** The stacked dots indicate a repetition of the value `8` on the number line.
 
 **Q50.** If a data set consists of 15 values arranged in ascending order, a student claims that the median is found by averaging the 7th and 8th terms. Why is this statement **INCORRECT**? *(Concept: Odd Count Median Trap)*
-- **A)** For an odd count $n = 15$, the median is a single unique term, specifically the 8th term, not an average of two terms.
+- **A)** For an odd count n = 15, the median is a single unique term, specifically the 8th term, not an average of two terms.
 - **B)** For an odd count, you must always average the 1st and 15th terms.
 - **C)** The median for an odd count is always the 7th term.
 - **D)** Odd counts cannot have a median calculated without adding a 16th value.
@@ -395,12 +395,12 @@
 | 42 | **C** | Finding the median strictly requires sorting the data set in ascending or descending order first. |
 | 43 | **C** | The median is resistant to extreme outliers because it depends only on the middle position(s) rather than every value. |
 | 44 | **B** | Asking "how many times more" requires division, whereas subtraction yields the difference ("how much more"). |
-| 45 | **A** | For an even count ($n = 10$), the median is the average of the $\frac{n}{2}\text{th}$ and $(\frac{n}{2} + 1)\text{th}$ terms (5th and 6th). |
+| 45 | **A** | For an even count (n = 10), the median is the average of the n/2th and (n/2 + 1)th terms (5th and 6th). |
 | 46 | **B** | Extreme outliers heavily pull the mean while leaving the median relatively stable. |
 | 47 | **C** | A legend is essential in a double-bar graph to distinguish between two related data sets or categories. |
 | 48 | **C** | "How many times more?" requires division; subtracting would be mathematically incorrect for finding a ratio. |
 | 49 | **B** | Stacked dots simply represent repeated values; they do not automatically denote an outlier. |
-| 50 | **A** | For an odd count $n = 15$, the median is a single exact term ($\frac{15+1}{2} = 8\text{th}$ term), not an average. |
+| 50 | **A** | For an odd count n = 15, the median is a single exact term (15+1/2 = 8th term), not an average. |
 
 ---
 
@@ -446,10 +446,10 @@
 - **A)** Because sorting automatically calculates the sum required for the mean formula.
 - **B)** Because the median is defined strictly as the middle value of an ordered sequence, and unsorted data yields arbitrary middle positions.
 - **C)** Because sorting eliminates all extreme outliers from the data set.
-- **D)** Because sorting ensures that the number of data values ($n$) becomes an even number.
+- **D)** Because sorting ensures that the number of data values (n) becomes an even number.
 
 **Q58.** Assertion (A): If a data set contains an even number of values, the median will never be equal to any of the original data values unless the two middle values are identical.
-Reason (R): The median for an even count $n$ is calculated by taking the exact average of the $(n/2)\text{th}$ and $((n/2) + 1)\text{th}$ terms. *(Concept: Assertion-Reason on Even Median)*
+Reason (R): The median for an even count n is calculated by taking the exact average of the (n/2)th and ((n/2) + 1)th terms. *(Concept: Assertion-Reason on Even Median)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
 - **C)** A is true, but R is false.
@@ -472,9 +472,9 @@ Reason (R): Subtraction measures the absolute difference between two quantities,
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | The mean uses every value and shifts toward outliers, whereas the median remains resistant and stable. |
-| 52 | **C** | For $n = 14$ (even), the median is the average of the $14/2 = 7\text{th}$ and $7 + 1 = 8\text{th}$ terms. |
-| 53 | **C** | Total sum = $4 \times 12 = 48$; sum of knowns = $8 + 10 + 15 = 33$; fourth number = $48 - 33 = 18$. |
-| 54 | **C** | Finding "how many times more" requires dividing the larger quantity by the smaller quantity ($600,000 \div 150,000 = 4$). |
+| 52 | **C** | For n = 14 (even), the median is the average of the 14/2 = 7th and 7 + 1 = 8th terms. |
+| 53 | **C** | Total sum = 4 × 12 = 48; sum of knowns = 8 + 10 + 15 = 33; fourth number = 48 - 33 = 18. |
+| 54 | **C** | Finding "how many times more" requires dividing the larger quantity by the smaller quantity (600,000 ÷ 150,000 = 4). |
 | 55 | **A** | Stacked dots on a dot plot represent repeated values, meaning 6 students achieved a score of 9. |
 | 56 | **B** | Both the mean and the median are mathematically bounded by and must always lie between the minimum and maximum values. |
 | 57 | **B** | The median requires a sorted sequence because position matters; unsorted data destroys the concept of a true middle. |

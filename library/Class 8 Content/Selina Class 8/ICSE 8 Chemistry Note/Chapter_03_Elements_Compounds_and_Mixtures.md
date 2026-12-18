@@ -58,10 +58,10 @@ ELEMENTS    COMPOUNDS                                        HOMOGENEOUS   HETER
 * **Atom**: The smallest unit of an element that retains all the chemical properties of that element and takes part in a chemical reaction.
 * **Molecule**: The smallest particle of an element or compound that can exist independently in nature and retains all the characteristic chemical properties of that substance.
 * **Atomicity**: The total number of atoms present in one molecule of an element.
-  * **Monoatomic**: Elements whose molecules consist of a single atom (e.g., Helium - $\text{He}$, Neon - $\text{Ne}$, Argon - $\text{Ar}$, Metals like $\text{Na}, \text{Fe}$).
-  * **Diatomic**: Elements whose molecules consist of two atoms (e.g., Hydrogen - $\text{H}_2$, Oxygen - $\text{O}_2$, Nitrogen - $\text{N}_2$, Chlorine - $\text{Cl}_2$).
-  * **Triatomic**: Elements whose molecules consist of three atoms (e.g., Ozone - $\text{O}_3$).
-  * **Polyatomic**: Elements whose molecules consist of four or more atoms (e.g., Phosphorus - $\text{P}_4$, Sulphur - $\text{S}_8$).
+  * **Monoatomic**: Elements whose molecules consist of a single atom (e.g., Helium - He, Neon - Ne, Argon - Ar, Metals like Na, Fe).
+  * **Diatomic**: Elements whose molecules consist of two atoms (e.g., Hydrogen - H_2, Oxygen - O_2, Nitrogen - N_2, Chlorine - Cl_2).
+  * **Triatomic**: Elements whose molecules consist of three atoms (e.g., Ozone - O_3).
+  * **Polyatomic**: Elements whose molecules consist of four or more atoms (e.g., Phosphorus - P_4, Sulphur - S_8).
 * **Compound**: A pure substance formed when two or more elements combine chemically in a fixed proportion by mass.
 * **Homogeneous Mixture**: A mixture in which the constituent components are uniformly distributed throughout its volume, showing a single phase with no visible boundaries of separation (e.g., sugar solution, air, brass).
 * **Heterogeneous Mixture**: A mixture in which the components are not uniformly distributed throughout its volume, showing visible boundaries between different components (e.g., sand and water, oil and water, soil).
@@ -92,16 +92,16 @@ ELEMENTS    COMPOUNDS                                        HOMOGENEOUS   HETER
 
 | Common Name | Chemical Name | Molecular Formula | Constituent Elements |
 |---|---|---|---|
-| Baking Soda | Sodium Bicarbonate / Sodium Hydrogen Carbonate | $\text{NaHCO}_3$ | Sodium, Hydrogen, Carbon, Oxygen |
-| Vinegar | Acetic Acid (dilute solution) | $\text{CH}_3\text{COOH}$ | Carbon, Hydrogen, Oxygen |
-| Marble / Limestone / Chalk | Calcium Carbonate | $\text{CaCO}_3$ | Calcium, Carbon, Oxygen |
-| Sand / Quartz | Silicon Dioxide | $\text{SiO}_2$ | Silicon, Oxygen |
-| Common Salt | Sodium Chloride | $\text{NaCl}$ | Sodium, Chlorine |
-| Water | Hydrogen Oxide | $\text{H}_2\text{O}$ | Hydrogen, Oxygen |
-| Carbon Dioxide | Carbon Dioxide | $\text{CO}_2$ | Carbon, Oxygen |
-| Iron Sulphide | Ferrous Sulphide | $\text{FeS}$ | Iron, Sulphur |
-| Ammonia | Ammonia | $\text{NH}_3$ | Nitrogen, Hydrogen |
-| Cane Sugar | Sucrose | $\text{C}_{12}\text{H}_{22}\text{O}_{11}$ | Carbon, Hydrogen, Oxygen |
+| Baking Soda | Sodium Bicarbonate / Sodium Hydrogen Carbonate | NaHCO_3 | Sodium, Hydrogen, Carbon, Oxygen |
+| Vinegar | Acetic Acid (dilute solution) | CH_3COOH | Carbon, Hydrogen, Oxygen |
+| Marble / Limestone / Chalk | Calcium Carbonate | CaCO_3 | Calcium, Carbon, Oxygen |
+| Sand / Quartz | Silicon Dioxide | SiO_2 | Silicon, Oxygen |
+| Common Salt | Sodium Chloride | NaCl | Sodium, Chlorine |
+| Water | Hydrogen Oxide | H_2O | Hydrogen, Oxygen |
+| Carbon Dioxide | Carbon Dioxide | CO_2 | Carbon, Oxygen |
+| Iron Sulphide | Ferrous Sulphide | FeS | Iron, Sulphur |
+| Ammonia | Ammonia | NH_3 | Nitrogen, Hydrogen |
+| Cane Sugar | Sucrose | C_{12}H_{22}O_{11} | Carbon, Hydrogen, Oxygen |
 
 ---
 
@@ -109,15 +109,15 @@ ELEMENTS    COMPOUNDS                                        HOMOGENEOUS   HETER
 
 | Characteristic / Property | Element Name | Chemical Symbol | Notes / Significance |
 |---|---|---|---|
-| Soft Metal | Sodium / Potassium | $\text{Na} / \text{K}$ | Can be easily cut with a knife |
-| Brittle Metal | Zinc | $\text{Zn}$ | Breaks easily upon hammering, not malleable |
-| Liquid Metal | Mercury | $\text{Hg}$ | Only metal existing as liquid at room temperature |
-| Poor Electrical Conductor Metal | Tungsten / Lead | $\text{W} / \text{Pb}$ | High electrical resistance |
-| Liquid Non-metal | Bromine | $\text{Br}$ | Reddish-brown liquid at room temperature |
-| Lustrous Non-metal | Graphite / Iodine | $\text{C} / \text{I}_2$ | Displays metallic shine/luster |
-| Good Electrical Conductor Non-metal | Graphite | $\text{C}$ (allotrope) | Contains free electrons for conduction |
-| Hardest Naturally Occurring Substance | Diamond | $\text{C}$ (allotrope) | Extremely high melting point and hardness |
-| Inert / Noble Gases | Helium, Neon, Argon, Krypton | $\text{He}, \text{Ne}, \text{Ar}, \text{Kr}$ | Chemically unreactive, monoatomic gases |
+| Soft Metal | Sodium / Potassium | Na / K | Can be easily cut with a knife |
+| Brittle Metal | Zinc | Zn | Breaks easily upon hammering, not malleable |
+| Liquid Metal | Mercury | Hg | Only metal existing as liquid at room temperature |
+| Poor Electrical Conductor Metal | Tungsten / Lead | W / Pb | High electrical resistance |
+| Liquid Non-metal | Bromine | Br | Reddish-brown liquid at room temperature |
+| Lustrous Non-metal | Graphite / Iodine | C / I_2 | Displays metallic shine/luster |
+| Good Electrical Conductor Non-metal | Graphite | C (allotrope) | Contains free electrons for conduction |
+| Hardest Naturally Occurring Substance | Diamond | C (allotrope) | Extremely high melting point and hardness |
+| Inert / Noble Gases | Helium, Neon, Argon, Krypton | He, Ne, Ar, Kr | Chemically unreactive, monoatomic gases |
 
 ---
 
@@ -151,27 +151,27 @@ An **element** is the simplest form of matter that cannot be split into two or m
 1. Made up of only **one kind of atom**.
 2. Possesses a definite set of physical and chemical properties.
 3. Has a fixed melting point and boiling point.
-4. Represented by a specific chemical symbol (e.g., $\text{H}$ for Hydrogen, $\text{Fe}$ for Iron).
+4. Represented by a specific chemical symbol (e.g., H for Hydrogen, Fe for Iron).
 
 #### Classification of Elements
 
 1. **Metals**:
    * *Properties*: Hard, malleable (can be beaten into thin sheets), ductile (can be drawn into wires), lustrous (shiny), sonorous (produce ringing sound), good conductors of heat and electricity. High densities, melting points, and boiling points.
-   * *Examples*: Iron ($\text{Fe}$), Copper ($\text{Cu}$), Gold ($\text{Au}$), Aluminium ($\text{Al}$), Silver ($\text{Ag}$).
-   * *Exceptions*: Sodium ($\text{Na}$) and Potassium ($\text{K}$) are soft metals; Mercury ($\text{Hg}$) is a liquid metal; Zinc ($\text{Zn}$) is brittle; Tungsten ($\text{W}$) is a poor conductor.
+   * *Examples*: Iron (Fe), Copper (Cu), Gold (Au), Aluminium (Al), Silver (Ag).
+   * *Exceptions*: Sodium (Na) and Potassium (K) are soft metals; Mercury (Hg) is a liquid metal; Zinc (Zn) is brittle; Tungsten (W) is a poor conductor.
 
 2. **Non-Metals**:
    * *Properties*: Non-lustrous (dull), brittle in solid state, non-malleable, non-ductile, non-sonorous, poor conductors of heat and electricity. Low densities and low melting/boiling points.
-   * *Examples*: Oxygen ($\text{O}$), Nitrogen ($\text{N}$), Sulphur ($\text{S}$), Carbon ($\text{C}$), Chlorine ($\text{Cl}$).
-   * *Exceptions*: Bromine ($\text{Br}$) is a liquid non-metal; Diamond (Carbon allotrope) is the hardest natural substance; Graphite (Carbon allotrope) and Iodine ($\text{I}_2$) are lustrous; Graphite is a good conductor of electricity.
+   * *Examples*: Oxygen (O), Nitrogen (N), Sulphur (S), Carbon (C), Chlorine (Cl).
+   * *Exceptions*: Bromine (Br) is a liquid non-metal; Diamond (Carbon allotrope) is the hardest natural substance; Graphite (Carbon allotrope) and Iodine (I_2) are lustrous; Graphite is a good conductor of electricity.
 
 3. **Metalloids**:
    * *Properties*: Elements that show properties intermediate between metals and non-metals.
-   * *Examples*: Boron ($\text{B}$), Silicon ($\text{Si}$), Germanium ($\text{Ge}$), Arsenic ($\text{As}$), Antimony ($\text{Sb}$), Tellurium ($\text{Te}$).
+   * *Examples*: Boron (B), Silicon (Si), Germanium (Ge), Arsenic (As), Antimony (Sb), Tellurium (Te).
 
 4. **Noble / Inert Gases**:
    * *Properties*: Chemically unreactive gaseous elements present in trace amounts in the atmosphere. Their outermost electron shells are completely filled.
-   * *Examples*: Helium ($\text{He}$), Neon ($\text{Ne}$), Argon ($\text{Ar}$), Krypton ($\text{Kr}$), Xenon ($\text{Xe}$), Radon ($\text{Rn}$).
+   * *Examples*: Helium (He), Neon (Ne), Argon (Ar), Krypton (Kr), Xenon (Xe), Radon (Rn).
 
 ---
 
@@ -181,7 +181,7 @@ A **compound** is a pure substance composed of two or more elements combined che
 
 #### Key Characteristics of Compounds
 1. **Chemical Combination**: Formed as a result of a chemical reaction between constituent elements.
-2. **Fixed Ratio**: Constituent elements are always present in a fixed mass ratio (e.g., in water $\text{H}_2\text{O}$, Hydrogen and Oxygen combine in a $1:8$ ratio by mass).
+2. **Fixed Ratio**: Constituent elements are always present in a fixed mass ratio (e.g., in water H_2O, Hydrogen and Oxygen combine in a 1:8 ratio by mass).
 3. **Homogeneous Nature**: A pure compound has a uniform composition throughout its mass.
 4. **Distinct Properties**: The properties of a compound are entirely different from those of its constituent elements.
 5. **Fixed Physical Constants**: Pure compounds have sharp, fixed melting points and boiling points.
@@ -190,7 +190,7 @@ A **compound** is a pure substance composed of two or more elements combined che
 
 #### Detailed Case Studies of Compounds
 
-##### Case Study 1: Iron Sulphide ($\text{FeS}$) vs. Mixture of Iron ($\text{Fe}$) and Sulphur ($\text{S}$)
+##### Case Study 1: Iron Sulphide (FeS) vs. Mixture of Iron (Fe) and Sulphur (S)
 
 ```
                    HEATING
@@ -198,22 +198,22 @@ A **compound** is a pure substance composed of two or more elements combined che
   [Magnetic, CS₂ insoluble]                  [Non-magnetic, CS₂ insoluble]
 ```
 
-* **Preparation**: Mixing iron filings and sulphur powder at room temperature gives a *mixture*. Heating this mixture strongly produces a *compound* called Ferrous Sulphide ($\text{FeS}$).
+* **Preparation**: Mixing iron filings and sulphur powder at room temperature gives a *mixture*. Heating this mixture strongly produces a *compound* called Ferrous Sulphide (FeS).
 
-| Feature | Iron ($\text{Fe}$) + Sulphur ($\text{S}$) Mixture | Iron Sulphide ($\text{FeS}$) Compound |
+| Feature | Iron (Fe) + Sulphur (S) Mixture | Iron Sulphide (FeS) Compound |
 |---|---|---|
 | **Appearance** | Grey-black iron filings and yellow sulphur powder can be seen separately. | Uniform, homogeneous black solid mass. |
 | **Action of Magnet** | Iron filings get attracted to the magnet, leaving yellow sulphur behind. | Non-magnetic; magnet fails to attract any iron. |
-| **Action of Carbon Disulphide ($\text{CS}_2$)** | Sulphur dissolves in $\text{CS}_2$; iron remains undissolved. | Completely insoluble in $\text{CS}_2$. |
-| **Composition** | Iron and Sulphur can be mixed in any ratio. | Iron and Sulphur are combined in a fixed mass ratio of $7:4$. |
+| **Action of Carbon Disulphide (CS_2)** | Sulphur dissolves in CS_2; iron remains undissolved. | Completely insoluble in CS_2. |
+| **Composition** | Iron and Sulphur can be mixed in any ratio. | Iron and Sulphur are combined in a fixed mass ratio of 7:4. |
 | **Energy Change** | No energy is evolved or absorbed during mixing. | Heat and light are evolved during its formation. |
 
-##### Case Study 2: Sodium Chloride ($\text{NaCl}$) vs. Constituent Elements
+##### Case Study 2: Sodium Chloride (NaCl) vs. Constituent Elements
 
-* **Sodium ($\text{Na}$)**: A soft, silvery, highly reactive metal that catches fire spontaneously when exposed to air or water.
-* **Chlorine ($\text{Cl}_2$)**: A toxic, suffocating, greenish-yellow gas.
-* **Sodium Chloride ($\text{NaCl}$)**: A harmless, white, crystalline solid that is essential in human diet and dissolves in water without violent reactivity.
-* **Conclusion**: Properties of the compound $\text{NaCl}$ bear no resemblance to its constituent elements $\text{Na}$ and $\text{Cl}_2$.
+* **Sodium (Na)**: A soft, silvery, highly reactive metal that catches fire spontaneously when exposed to air or water.
+* **Chlorine (Cl_2)**: A toxic, suffocating, greenish-yellow gas.
+* **Sodium Chloride (NaCl)**: A harmless, white, crystalline solid that is essential in human diet and dissolves in water without violent reactivity.
+* **Conclusion**: Properties of the compound NaCl bear no resemblance to its constituent elements Na and Cl_2.
 
 ---
 
@@ -281,7 +281,7 @@ A **mixture** is an impure substance formed by physically combining two or more 
 | **Smallest Unit** | Atom (or molecule of an element). | Molecule of a compound. |
 | **Decomposition** | Cannot be broken down into simpler substances by physical or chemical means. | Can be decomposed into constituent elements by chemical/electrochemical methods. |
 | **Properties** | Possesses its own unique intrinsic properties. | Properties are entirely different from its constituent elements. |
-| **Representation** | Represented by a chemical symbol (e.g., $\text{O}$, $\text{Fe}$, $\text{Cu}$). | Represented by a molecular formula (e.g., $\text{H}_2\text{O}$, $\text{CO}_2$, $\text{CaCO}_3$). |
+| **Representation** | Represented by a chemical symbol (e.g., O, Fe, Cu). | Represented by a molecular formula (e.g., H_2O, CO_2, CaCO_3). |
 | **Examples** | Iron, Oxygen, Gold, Sulphur. | Water, Carbon dioxide, Sodium chloride, Iron sulphide. |
 
 ---
@@ -298,7 +298,7 @@ A **mixture** is an impure substance formed by physically combining two or more 
 | **Energy Change** | Heat, light, or electricity is absorbed or evolved during formation. | No energy change occurs during formation. |
 | **Separation** | Components cannot be separated by physical methods (requires chemical methods). | Components can be easily separated by simple physical methods. |
 | **Melting / Boiling Point** | Has a sharp and fixed melting and boiling point. | Does not have a sharp or fixed melting/boiling point. |
-| **Examples** | Water ($\text{H}_2\text{O}$), Common Salt ($\text{NaCl}$), Ferrous Sulphide ($\text{FeS}$). | Air, Sea water, Brass, Sand and salt, Soil. |
+| **Examples** | Water (H_2O), Common Salt (NaCl), Ferrous Sulphide (FeS). | Air, Sea water, Brass, Sand and salt, Soil. |
 
 ---
 
@@ -339,7 +339,7 @@ A **mixture** is an impure substance formed by physically combining two or more 
 ##### 3. Sublimation
 * **Principle**: One solid component directly converts into vapors upon heating (sublimable solid), while the other solid component remains non-volatile.
 * **Procedure**: Place the mixture in a porcelain dish covered with an inverted glass funnel whose neck is plugged with cotton. Heat the dish. The sublimable solid vaporizes and condenses on the cool inner walls of the funnel as pure solid (sublimate).
-* **Sublimable Substances**: Ammonium chloride ($\text{NH}_4\text{Cl}$), Camphor, Naphthalene, Iodine, Anthracene, Benzoic Acid.
+* **Sublimable Substances**: Ammonium chloride (NH_4Cl), Camphor, Naphthalene, Iodine, Anthracene, Benzoic Acid.
 * **Application**: Separating ammonium chloride from a mixture of sand and common salt.
 
 ##### 4. Solvent Extraction
@@ -347,12 +347,12 @@ A **mixture** is an impure substance formed by physically combining two or more 
 * **Procedure**: Add the specific solvent to the mixture and stir thoroughly. The soluble component dissolves. Filter the mixture to collect the insoluble solid as residue. Evaporate the filtrate to recover the dissolved solid.
 * **Examples**:
   * *Sand and Salt*: Add water. Salt dissolves; sand is filtered out as residue. Evaporate filtrate to obtain salt.
-  * *Iron filings and Sulphur*: Add Carbon Disulphide ($\text{CS}_2$). Sulphur dissolves; iron remains insoluble.
+  * *Iron filings and Sulphur*: Add Carbon Disulphide (CS_2). Sulphur dissolves; iron remains insoluble.
 
 ##### 5. Fractional Crystallisation
 * **Principle**: Difference in the solubilities of two soluble solids in the same solvent at different temperatures.
 * **Procedure**: Dissolve the solid mixture in a minimum quantity of hot solvent to prepare a saturated solution. Cool the solution slowly. The component with lower solubility at lower temperature crystallizes out first, while the more soluble component remains in solution. Filter out the crystals.
-* **Application**: Separating a mixture of Potassium Nitrate ($\text{KNO}_3$) and Sodium Chloride ($\text{NaCl}$) from their aqueous solution ($\text{KNO}_3$ crystallizes out first on cooling).
+* **Application**: Separating a mixture of Potassium Nitrate (KNO_3) and Sodium Chloride (NaCl) from their aqueous solution (KNO_3 crystallizes out first on cooling).
 
 ---
 
@@ -428,12 +428,12 @@ SEDIMENTATION FILTRATION CENTRIFUGATION EVAPORATION CRYSTALLISATION DISTILLATION
 ##### 2. Fractional Distillation (For Miscible Liquids)
 * **Principle**: Difference in the boiling points of two or more miscible liquids.
 * **Procedure**: Place the liquid mixture in a distilling flask fitted with a **fractionating column** (filled with glass beads to provide a large cooling surface area). Heat the mixture. The liquid with the lower boiling point vaporizes faster, rises up the column, condenses in the Liebig condenser, and is collected first in the receiver. As temperature rises, the liquid with the higher boiling point vaporizes and is collected in a second receiver.
-* **Example**: Mixture of Ethyl Alcohol (Boiling point = $78^\circ\text{C}$) and Water (Boiling point = $100^\circ\text{C}$). Ethanol vaporizes first and condenses as distillate (95.5% pure ethanol).
+* **Example**: Mixture of Ethyl Alcohol (Boiling point = 78^°C) and Water (Boiling point = 100^°C). Ethanol vaporizes first and condenses as distillate (95.5% pure ethanol).
 * **Application**: Refining crude petroleum into fractions (petrol, diesel, kerosene, paraffin wax); separating liquid air into nitrogen, oxygen, and argon.
 
 ##### 3. Paper Chromatography
 * **Principle**: Differential adsorption and solubility of different dissolved solute constituents on a stationary phase (chromatography paper) as a mobile phase (solvent) moves over it.
-* **Procedure**: Take a strip of Whatman filter paper. Draw a pencil line about $2\text{ cm}$ from the bottom edge. Place a small spot of ink/dye mixture on the pencil line and let it dry. Suspend the paper vertically in a glass Jar containing a small amount of solvent (water or alcohol) such that the pencil spot remains just above the solvent level. As the solvent rises by capillary action, components move upwards at different speeds according to their solubilities and are separated into distinct colored bands (**chromatogram**).
+* **Procedure**: Take a strip of Whatman filter paper. Draw a pencil line about 2 cm from the bottom edge. Place a small spot of ink/dye mixture on the pencil line and let it dry. Suspend the paper vertically in a glass Jar containing a small amount of solvent (water or alcohol) such that the pencil spot remains just above the solvent level. As the solvent rises by capillary action, components move upwards at different speeds according to their solubilities and are separated into distinct colored bands (**chromatogram**).
 * **Advantages**:
   1. Requires extremely small quantities of sample.
   2. Separates components with very similar physical and chemical properties.
@@ -448,13 +448,13 @@ SEDIMENTATION FILTRATION CENTRIFUGATION EVAPORATION CRYSTALLISATION DISTILLATION
 |---|---|---|---|---|
 | **Solid - Solid** | Magnetic + Non-magnetic | Magnetic Separation | Magnetic attraction | Iron filings + Sulphur |
 | **Solid - Solid** | Heavy solid + Light solid | Gravity Separation / Winnowing | Difference in densities | Sand + Sawdust / Wheat + Husk |
-| **Solid - Solid** | Sublimable + Non-sublimable | Sublimation | Direct solid-to-gas phase change | $\text{NH}_4\text{Cl}$ + Sand |
+| **Solid - Solid** | Sublimable + Non-sublimable | Sublimation | Direct solid-to-gas phase change | NH_4Cl + Sand |
 | **Solid - Solid** | Soluble solid + Insoluble solid | Solvent Extraction | Differential solubility in a solvent | Common salt + Sand (in water) |
-| **Solid - Solid** | Soluble solids with diff. solubility | Fractional Crystallisation | Temperature-dependent solubility | $\text{KNO}_3$ + $\text{NaCl}$ |
+| **Solid - Solid** | Soluble solids with diff. solubility | Fractional Crystallisation | Temperature-dependent solubility | KNO_3 + NaCl |
 | **Solid - Liquid** | Insoluble heavy solid + Liquid | Sedimentation & Decantation | Gravity settling of heavy particles | Mud + Water |
 | **Solid - Liquid** | Insoluble solid + Liquid | Filtration | Particle size separation via filter paper | Chalk powder + Water |
 | **Solid - Liquid** | Soluble solid + Liquid (Solute only) | Evaporation | Vaporization of liquid solvent | Salt from Sea water |
-| **Solid - Liquid** | Pure soluble solid + Liquid | Crystallisation | Solidification from supersaturated solution | Pure $\text{CuSO}_4$ crystals |
+| **Solid - Liquid** | Pure soluble solid + Liquid | Crystallisation | Solidification from supersaturated solution | Pure CuSO_4 crystals |
 | **Solid - Liquid** | Soluble solid + Liquid (Both) | Simple Distillation | Vaporization & condensation | Pure water from salt solution |
 | **Liquid - Liquid** | Immiscible liquids | Separating Funnel | Difference in liquid densities | Kerosene oil + Water |
 | **Liquid - Liquid** | Miscible liquids (Diff. Boiling Points) | Fractional Distillation | Difference in boiling points | Alcohol + Water |
@@ -466,24 +466,24 @@ SEDIMENTATION FILTRATION CENTRIFUGATION EVAPORATION CRYSTALLISATION DISTILLATION
 
 ### 4.1 Give Reasons (ICSE Conceptual Reasoning)
 
-#### Q1. Iron sulphide ($\text{FeS}$) is classified as a compound, whereas a mixture of iron filings and sulphur powder is classified as a mixture. Give reasons.
+#### Q1. Iron sulphide (FeS) is classified as a compound, whereas a mixture of iron filings and sulphur powder is classified as a mixture. Give reasons.
 **Answer:**
-Iron sulphide ($\text{FeS}$) is a compound because:
-1. It is formed by the chemical combination of iron and sulphur on strong heating in a fixed mass ratio of $7:4$.
+Iron sulphide (FeS) is a compound because:
+1. It is formed by the chemical combination of iron and sulphur on strong heating in a fixed mass ratio of 7:4.
 2. It is a homogeneous black solid whose properties are entirely different from iron and sulphur.
-3. Iron in $\text{FeS}$ cannot be attracted by a magnet, and sulphur in $\text{FeS}$ does not dissolve in carbon disulphide ($\text{CS}_2$).
-In contrast, a mixture of iron filings and sulphur powder is physical, non-fixed in composition, heterogeneous, retains individual properties (iron is magnetic, sulphur dissolves in $\text{CS}_2$), and forms without any heat energy change.
+3. Iron in FeS cannot be attracted by a magnet, and sulphur in FeS does not dissolve in carbon disulphide (CS_2).
+In contrast, a mixture of iron filings and sulphur powder is physical, non-fixed in composition, heterogeneous, retains individual properties (iron is magnetic, sulphur dissolves in CS_2), and forms without any heat energy change.
 
 #### Q2. Air is considered a mixture and not a compound. Explain with five reasons.
 **Answer:**
 Air is considered a mixture because:
-1. **Variable Composition**: The proportions of gases in air (e.g., $\text{O}_2, \text{CO}_2$, water vapor) vary from place to place and time to time.
+1. **Variable Composition**: The proportions of gases in air (e.g., O_2, CO_2, water vapor) vary from place to place and time to time.
 2. **Retention of Properties**: Oxygen in air supports combustion, and carbon dioxide turns lime water milky, showing gases retain their individual properties.
 3. **Physical Separation**: Components of liquid air can be separated by physical methods like fractional distillation.
 4. **No Energy Change**: No heat or light is evolved or absorbed when atmospheric gases mix to form air.
 5. **No Chemical Formula**: Air has no fixed molecular formula.
 
-#### Q3. Properties of sodium chloride ($\text{NaCl}$) are completely different from its constituent elements sodium ($\text{Na}$) and chlorine ($\text{Cl}_2$). Why?
+#### Q3. Properties of sodium chloride (NaCl) are completely different from its constituent elements sodium (Na) and chlorine (Cl_2). Why?
 **Answer:**
 Sodium chloride is a compound formed by a chemical reaction between sodium metal and chlorine gas. During compound formation, chemical bonds are created, producing a completely new substance with a new molecular structure. Sodium is a soft, highly reactive metal that reacts violently with water, and chlorine is a poisonous, greenish-yellow gas. Sodium chloride, however, is a non-poisonous, stable, white crystalline solid essential for human metabolism.
 
@@ -494,7 +494,7 @@ In evaporation, the liquid water solvent escapes into the atmosphere as vapor an
 #### Q5. Brass is considered a homogeneous mixture (alloy) even though it is a solid. Why?
 **Answer:**
 Brass is considered a homogeneous mixture because:
-1. It is composed of Copper ($\approx 60\text{--}80\%$) and Zinc ($\approx 20\text{--}40\%$) mixed uniformly throughout its bulk without forming chemical bonds.
+1. It is composed of Copper (\approx 60--80\%) and Zinc (\approx 20--40\%) mixed uniformly throughout its bulk without forming chemical bonds.
 2. It retains the individual properties of copper and zinc.
 3. Its composition can be varied by altering the proportions of copper and zinc.
 
@@ -537,7 +537,7 @@ Chromatography is preferred because:
 ```
 
 * **Target Mixture**: Kerosene oil and water.
-* **Working Principle**: Density difference between immiscible liquids. Water ($1.0\text{ g/cm}^3$) forms the lower layer; kerosene oil ($0.8\text{ g/cm}^3$) forms the upper layer.
+* **Working Principle**: Density difference between immiscible liquids. Water (1.0 g/cm^3) forms the lower layer; kerosene oil (0.8 g/cm^3) forms the upper layer.
 * **Step-by-Step Procedure**:
   1. Pour the mixture into the separating funnel and allow it to stand undisturbed until two distinct layers form.
   2. Remove the top glass stopper and open the stopcock carefully.
@@ -607,7 +607,7 @@ Chromatography is preferred because:
 
 #### Multi-Step Separation Flowcharts & Solutions
 
-##### Flowchart Problem 1: Separation of Sand, Salt, and Ammonium Chloride ($\text{NH}_4\text{Cl}$)
+##### Flowchart Problem 1: Separation of Sand, Salt, and Ammonium Chloride (NH_4Cl)
 
 ```
                MIXTURE: Sand + Salt + Ammonium Chloride
@@ -686,7 +686,7 @@ The symbol of Beryllium is:
 4. Br
 
 **Answer:** 3. Be  
-**Reason:** The symbol of Beryllium is $\text{Be}$. $\text{B}$ is Boron, $\text{Ba}$ is Barium, and $\text{Br}$ is Bromine.
+**Reason:** The symbol of Beryllium is Be. B is Boron, Ba is Barium, and Br is Bromine.
 
 ##### Question 1(ii)
 Which of the following is a pair of metalloids?
@@ -696,7 +696,7 @@ Which of the following is a pair of metalloids?
 4. He and Ar
 
 **Answer:** 2. B and Si  
-**Reason:** Boron ($\text{B}$) and Silicon ($\text{Si}$) display properties of both metals and non-metals and are metalloids. $\text{Na}$ and $\text{Mg}$ are metals; $\text{C}$ and $\text{P}$ are non-metals; $\text{He}$ and $\text{Ar}$ are noble gases.
+**Reason:** Boron (B) and Silicon (Si) display properties of both metals and non-metals and are metalloids. Na and Mg are metals; C and P are non-metals; He and Ar are noble gases.
 
 ##### Question 1(iii)
 Which of the following properties is not shown by compounds?
@@ -716,7 +716,7 @@ Which of the following elements has atomicity 4?
 4. Sulphur
 
 **Answer:** 3. Phosphorus  
-**Reason:** Phosphorus exists as $\text{P}_4$ (atomicity = 4). Iodine is $\text{I}_2$ (2), Ozone is $\text{O}_3$ (3), and Sulphur is $\text{S}_8$ (8).
+**Reason:** Phosphorus exists as P_4 (atomicity = 4). Iodine is I_2 (2), Ozone is O_3 (3), and Sulphur is S_8 (8).
 
 ##### Question 1(v)
 A molecule is the smallest unit of:
@@ -736,16 +736,16 @@ Which of the following substances dissolves in carbon disulphide?
 4. Iron sulphide
 
 **Answer:** 2. Sulphur  
-**Reason:** Elemental sulphur dissolves readily in organic solvent carbon disulphide ($\text{CS}_2$). Iron, sodium chloride, and iron sulphide do not dissolve in $\text{CS}_2$.
+**Reason:** Elemental sulphur dissolves readily in organic solvent carbon disulphide (CS_2). Iron, sodium chloride, and iron sulphide do not dissolve in CS_2.
 
 ##### Question 2: Name the Following
 (a) A soft metal: **Sodium (Na) / Potassium (K)**  
 (b) A metal which is brittle: **Zinc (Zn)**  
-(c) A non-metal which is lustrous: **Graphite / Iodine ($\text{I}_2$)**  
+(c) A non-metal which is lustrous: **Graphite / Iodine (I_2)**  
 (d) A liquid metal: **Mercury (Hg)**  
 (e) A metal which is a poor conductor of electricity: **Tungsten (W) / Lead (Pb)**  
 (f) A non-metal which is a good conductor of electricity: **Graphite**  
-(g) A liquid non-metal: **Bromine ($\text{Br}_2$)**  
+(g) A liquid non-metal: **Bromine (Br_2)**  
 (h) The hardest naturally occurring substance: **Diamond**  
 (i) An inert gas: **Helium (He) / Neon (Ne) / Argon (Ar)**
 
@@ -754,19 +754,19 @@ Which of the following substances dissolves in carbon disulphide?
 #### Exercise I — Short Answer Type Questions
 
 ##### Question 1: Give two examples for each:
-(a) Metals: **Gold ($\text{Au}$), Copper ($\text{Cu}$)**  
-(b) Non-metals: **Oxygen ($\text{O}_2$), Sulphur ($\text{S}$)**  
-(c) Metalloids: **Boron ($\text{B}$), Silicon ($\text{Si}$)**  
-(d) Inert gases: **Helium ($\text{He}$), Neon ($\text{Ne}$)**
+(a) Metals: **Gold (Au), Copper (Cu)**  
+(b) Non-metals: **Oxygen (O_2), Sulphur (S)**  
+(c) Metalloids: **Boron (B), Silicon (Si)**  
+(d) Inert gases: **Helium (He), Neon (Ne)**
 
 ##### Question 2: Write chemical names and molecular formulae:
 
 | Common Name | Chemical Name | Molecular Formula |
 |---|---|---|
-| (a) Baking soda | Sodium bicarbonate | $\text{NaHCO}_3$ |
-| (b) Vinegar | Acetic acid | $\text{CH}_3\text{COOH}$ |
-| (c) Marble | Calcium carbonate | $\text{CaCO}_3$ |
-| (d) Sand | Silicon dioxide | $\text{SiO}_2$ |
+| (a) Baking soda | Sodium bicarbonate | NaHCO_3 |
+| (b) Vinegar | Acetic acid | CH_3COOH |
+| (c) Marble | Calcium carbonate | CaCO_3 |
+| (d) Sand | Silicon dioxide | SiO_2 |
 
 ##### Question 3: Define:
 (a) **Element**: A pure substance that cannot be converted into anything simpler than itself by any physical or chemical process. It is composed of only one kind of atom.  
@@ -774,9 +774,9 @@ Which of the following substances dissolves in carbon disulphide?
 
 ##### Question 4: Why is iron sulphide a compound?
 **Answer:**
-Iron sulphide ($\text{FeS}$) is a compound because:
-1. It is formed by the chemical reaction of iron and sulphur on strong heating in a fixed ratio of $7:4$ by mass.
-2. Its properties are completely different from its constituent elements (e.g., iron is magnetic, but $\text{FeS}$ is non-magnetic; sulphur dissolves in $\text{CS}_2$, but $\text{FeS}$ is insoluble).
+Iron sulphide (FeS) is a compound because:
+1. It is formed by the chemical reaction of iron and sulphur on strong heating in a fixed ratio of 7:4 by mass.
+2. Its properties are completely different from its constituent elements (e.g., iron is magnetic, but FeS is non-magnetic; sulphur dissolves in CS_2, but FeS is insoluble).
 3. Energy (heat and light) is released during its formation.
 
 ---
@@ -785,7 +785,7 @@ Iron sulphide ($\text{FeS}$) is a compound because:
 
 ##### Question 1: How is sodium chloride different from its constituent elements? Explain.
 **Answer:**
-The constituent elements of sodium chloride ($\text{NaCl}$) are sodium ($\text{Na}$) and chlorine ($\text{Cl}_2$).
+The constituent elements of sodium chloride (NaCl) are sodium (Na) and chlorine (Cl_2).
 * **Sodium** is a soft, silvery, highly reactive metal that reacts explosively with water and burns in air.
 * **Chlorine** is a greenish-yellow, suffocating, highly toxic gas.
 * **Sodium Chloride** is a harmless, edible, white crystalline solid that dissolves peacefully in water and is essential for human life.
@@ -833,7 +833,7 @@ This gas is highly soluble in water:
 4. Carbon monoxide
 
 **Answer:** 1. Ammonia  
-**Reason:** Ammonia ($\text{NH}_3$) gas is extremely soluble in water forming ammonium hydroxide.
+**Reason:** Ammonia (NH_3) gas is extremely soluble in water forming ammonium hydroxide.
 
 ##### Question 1(iv)
 Which method separates potassium nitrate and sodium chloride from their mixture?
@@ -843,7 +843,7 @@ Which method separates potassium nitrate and sodium chloride from their mixture?
 4. fractional crystallisation
 
 **Answer:** 4. fractional crystallisation  
-**Reason:** Potassium nitrate and sodium chloride have different solubilities in water at different temperatures. $\text{KNO}_3$ crystallizes out first on cooling the saturated solution.
+**Reason:** Potassium nitrate and sodium chloride have different solubilities in water at different temperatures. KNO_3 crystallizes out first on cooling the saturated solution.
 
 ##### Question 1(v)
 Which method is used to separate components of crude petroleum?
@@ -908,7 +908,7 @@ Which method is used to separate components of crude petroleum?
 ##### Question 6: Classify into Compounds and Mixtures
 *Substances*: Carbon dioxide, air, water, milk, common salt, blood, fruit juice, sugar, iron sulphide, brass.
 
-* **Compounds**: Carbon dioxide ($\text{CO}_2$), Water ($\text{H}_2\text{O}$), Common salt ($\text{NaCl}$), Sugar ($\text{C}_{12}\text{H}_{22}\text{O}_{11}$), Iron sulphide ($\text{FeS}$).
+* **Compounds**: Carbon dioxide (CO_2), Water (H_2O), Common salt (NaCl), Sugar (C_{12}H_{22}O_{11}), Iron sulphide (FeS).
 * **Mixtures**: Air, Milk, Blood, Fruit juice, Brass.
 
 ---
@@ -941,7 +941,7 @@ In distillation, **both** the solid solute and the volatile liquid solvent are c
 ##### Question 4: Suggest a suitable separation technique and reason for:
 (a) **Chalk powder from water**: *Filtration*. Chalk is an insoluble solid suspended in liquid water.  
 (b) **Iron from sulphur**: *Magnetic separation*. Iron is magnetic and attracted to a magnet, while sulphur is non-magnetic.  
-(c) **Water and alcohol**: *Fractional distillation*. Water (BP $100^\circ\text{C}$) and alcohol (BP $78^\circ\text{C}$) are miscible liquids with different boiling points.  
+(c) **Water and alcohol**: *Fractional distillation*. Water (BP 100^°C) and alcohol (BP 78^°C) are miscible liquids with different boiling points.  
 (d) **Sodium chloride and potassium nitrate**: *Fractional crystallisation*. Both are soluble solids with different solubilities in water at varying temperatures.  
 (e) **Calcium carbonate and sodium chloride**: *Solvent extraction using water*. Sodium chloride dissolves in water, while calcium carbonate remains insoluble.
 

@@ -11,10 +11,10 @@
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
 **Q1.** What is the total sum of the four interior angles of any simple quadrilateral? *(Concept: Angle Sum Property)*
-- **A)** $180^\circ$
-- **B)** $270^\circ$
-- **C)** $360^\circ$
-- **D)** $540^\circ$
+- **A)** 180^°
+- **B)** 270^°
+- **C)** 360^°
+- **D)** 540^°
 
 **Q2.** Which method must always be used to rigorously prove the properties of quadrilaterals, rather than relying solely on measurement? *(Concept: Rigorous Proofs)*
 - **A)** Triangle congruence (`SSS`, `SAS`, `ASA`)
@@ -55,14 +55,14 @@
 **Q8.** Which of the following best describes the diagonals of a rectangle? *(Concept: Rectangle Diagonals)*
 - **A)** Equal and bisect each other
 - **B)** Perpendicular and unequal
-- **C)** Bisect vertex angles at $45^\circ$
+- **C)** Bisect vertex angles at 45^°
 - **D)** Do not bisect each other
 
-**Q9.** In a square, what is the measure of the angles created when the diagonals bisect the $90^\circ$ vertex angles? *(Concept: Square Diagonals)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q9.** In a square, what is the measure of the angles created when the diagonals bisect the 90^° vertex angles? *(Concept: Square Diagonals)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 **Q10.** Which of the following inclusion statements accurately represents the quadrilateral family hierarchy? *(Concept: Family Hierarchy)*
 - **A)** `square ⊂ rectangle ⊂ parallelogram`
@@ -75,7 +75,7 @@
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | The four interior angles of any simple quadrilateral always sum to $360^\circ$. |
+| 1 | **C** | The four interior angles of any simple quadrilateral always sum to 360^°. |
 | 2 | **A** | Properties are rigorously proved by drawing a diagonal and using triangle congruence criteria (`SSS`, `SAS`, `ASA`). |
 | 3 | **C** | A trapezium is defined as having exactly one pair of parallel sides. |
 | 4 | **B** | A kite is defined by having two distinct pairs of adjacent equal sides and is generally not a parallelogram. |
@@ -83,7 +83,7 @@
 | 6 | **C** | Having perpendicular diagonals does not automatically make a shape a rhombus, because a kite also has perpendicular diagonals. |
 | 7 | **C** | A rectangle whose all four sides are equal becomes a square. |
 | 8 | **A** | The diagonals of a rectangle are equal in length and bisect each other. |
-| 9 | **B** | Each diagonal in a square bisects the $90^\circ$ vertex angle into two equal angles of $45^\circ$. |
+| 9 | **B** | Each diagonal in a square bisects the 90^° vertex angle into two equal angles of 45^°. |
 | 10 | **A** | The correct subset hierarchy is `square ⊂ rectangle ⊂ parallelogram`. |
 
 ---
@@ -103,16 +103,16 @@
 - **D)** Visual scaling
 
 **Q13.** In a trapezium, what is the sum of the co-interior angles formed between the parallel sides? *(Concept: Trapezium Definition)*
-- **A)** $90^\circ$
-- **B)** $180^\circ$
-- **C)** $270^\circ$
-- **D)** $360^\circ$
+- **A)** 90^°
+- **B)** 180^°
+- **C)** 270^°
+- **D)** 360^°
 
 **Q14.** Which geometric shapes intersect to form a rhombus according to the set-theoretic family hierarchy? *(Concept: Family Hierarchy)*
-- **A)** Rectangle $\cap$ Square
-- **B)** Trapezium $\cap$ Kite
-- **C)** Parallelogram $\cap$ Kite
-- **D)** Rectangle $\cap$ Trapezium
+- **A)** Rectangle \cap Square
+- **B)** Trapezium \cap Kite
+- **C)** Parallelogram \cap Kite
+- **D)** Rectangle \cap Trapezium
 
 **Q15.** Which of the following statements represents a **common classification trap** regarding perpendicular diagonals? *(Concept: Common Classification Traps)*
 - **A)** Perpendicular diagonals always guarantee a square.
@@ -132,17 +132,17 @@
 - **C)** Equal and perpendicular bisectors
 - **D)** Unequal and non-bisecting
 
-**Q18.** In a square, what is the exact measure of the angles created when the diagonals bisect the $90^\circ$ vertex angles? *(Concept: Square Diagonals)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q18.** In a square, what is the exact measure of the angles created when the diagonals bisect the 90^° vertex angles? *(Concept: Square Diagonals)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 **Q19.** Which of the following inclusion statements accurately represents the subset relationship within the quadrilateral family hierarchy? *(Concept: Family Hierarchy)*
-- **A)** $\text{rectangle} \subset \text{square} \subset \text{parallelogram}$
-- **B)** $\text{square} \subset \text{rectangle} \subset \text{parallelogram}$
-- **C)** $\text{parallelogram} \subset \text{rectangle} \subset \text{square}$
-- **D)** $\text{square} \subset \text{parallelogram} \subset \text{rectangle}$
+- **A)** rectangle \subset square \subset parallelogram
+- **B)** square \subset rectangle \subset parallelogram
+- **C)** parallelogram \subset rectangle \subset square
+- **D)** square \subset parallelogram \subset rectangle
 
 **Q20.** What property do the diagonals of a kite possess? *(Concept: Kite Definition)*
 - **A)** Both diagonals are equal and bisect each other.
@@ -155,38 +155,38 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Drawing a single diagonal splits any quadrilateral into two triangles ($2 \times 180^\circ = 360^\circ$). |
+| 11 | **B** | Drawing a single diagonal splits any quadrilateral into two triangles (2 × 180^° = 360^°). |
 | 12 | **B** | Triangle congruence criteria (`SSS`, `SAS`, `ASA`) provide rigorous mathematical proofs rather than relying on measurement. |
-| 13 | **B** | Co-interior angles formed on the parallel sides of a trapezium always sum to $180^\circ$. |
-| 14 | **C** | The intersection of the parallelogram family and the kite family yields the rhombus family ($\text{parallelogram} \cap \text{kite} = \text{rhombus}$). |
+| 13 | **B** | Co-interior angles formed on the parallel sides of a trapezium always sum to 180^°. |
+| 14 | **C** | The intersection of the parallelogram family and the kite family yields the rhombus family (parallelogram \cap kite = rhombus). |
 | 15 | **B** | A kite also features perpendicular diagonals, so perpendicular diagonals alone do not uniquely identify a rhombus. |
 | 16 | **C** | A rectangle with all four sides equal is a square. |
 | 17 | **A** | The diagonals of a rectangle are equal in length and bisect each other, but are not necessarily perpendicular. |
-| 18 | **B** | Each diagonal of a square bisects the $90^\circ$ vertex angle into two equal parts of $45^\circ$ each. |
-| 19 | **B** | Every square is a rectangle, and every rectangle is a parallelogram, giving the hierarchy $\text{square} \subset \text{rectangle} \subset \text{parallelogram}$. |
+| 18 | **B** | Each diagonal of a square bisects the 90^° vertex angle into two equal parts of 45^° each. |
+| 19 | **B** | Every square is a rectangle, and every rectangle is a parallelogram, giving the hierarchy square \subset rectangle \subset parallelogram. |
 | 20 | **B** | In a kite, one diagonal acts as the perpendicular bisector of the other diagonal. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** A student measures the angles of a quadrilateral using a protractor and gets $85^\circ, 95^\circ, 100^\circ,$ and $80^\circ$. What must the student do next to be mathematically rigorous? *(Concept: Rigorous Proofs)*
+**Q21.** A student measures the angles of a quadrilateral using a protractor and gets 85^°, 95^°, 100^°, and 80^°. What must the student do next to be mathematically rigorous? *(Concept: Rigorous Proofs)*
 - **A)** Conclude that measurement alone is sufficient for a proof.
-- **B)** Use triangle congruence ($SSS, SAS, ASA$) after drawing a diagonal to verify properties.
+- **B)** Use triangle congruence (SSS, SAS, ASA) after drawing a diagonal to verify properties.
 - **C)** Assume the shape is a parallelogram.
-- **D)** Add the measured angles ($360^\circ$) and accept the empirical data as a theorem.
+- **D)** Add the measured angles (360^°) and accept the empirical data as a theorem.
 
-**Q22.** When proving that the interior angles of a quadrilateral sum to $360^\circ$, a diagonal is drawn to split the figure into how many triangles? *(Concept: Angle Sum Property)*
+**Q22.** When proving that the interior angles of a quadrilateral sum to 360^°, a diagonal is drawn to split the figure into how many triangles? *(Concept: Angle Sum Property)*
 - **A)** 1 triangle
 - **B)** 2 triangles
 - **C)** 3 triangles
 - **D)** 4 triangles
 
 **Q23.** In an architecture layout, a metal brace is shaped like a trapezium. If one pair of sides is parallel, what is the sum of the co-interior angles formed on the same side between the parallel lines? *(Concept: Trapezium Definition)*
-- **A)** $90^\circ$
-- **B)** $180^\circ$
-- **C)** $270^\circ$
-- **D)** $360^\circ$
+- **A)** 90^°
+- **B)** 180^°
+- **C)** 270^°
+- **D)** 360^°
 
 **Q24.** An artisan cuts a wooden tile where the adjacent sides are equal in two distinct pairs, but opposite sides are not parallel. What shape has the artisan cut? *(Concept: Kite Definition)*
 - **A)** Parallelogram
@@ -206,25 +206,25 @@
 - **C)** Because a rectangle has perpendicular diagonals.
 - **D)** Because perpendicular diagonals only occur in trapeziums.
 
-**Q27.** A window frame has diagonals that are equal in length and bisect each other, but they do NOT intersect at right angles ($90^\circ$). What is the precise shape of the window frame? *(Concept: Rectangle Diagonals)*
+**Q27.** A window frame has diagonals that are equal in length and bisect each other, but they do NOT intersect at right angles (90^°). What is the precise shape of the window frame? *(Concept: Rectangle Diagonals)*
 - **A)** Square
 - **B)** Rhombus
 - **C)** Rectangle
 - **D)** Kite
 
-**Q28.** A surveyor measures a plot of land shaped like a square. What is the exact measure of the angles formed when the diagonals bisect the $90^\circ$ vertex angles? *(Concept: Square Diagonals)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q28.** A surveyor measures a plot of land shaped like a square. What is the exact measure of the angles formed when the diagonals bisect the 90^° vertex angles? *(Concept: Square Diagonals)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 **Q29.** Which of the following hierarchical inclusion statements is entirely correct according to the set-theoretic structure of quadrilaterals? *(Concept: Family Hierarchy)*
-- **A)** $\text{square} \subset \text{rectangle} \subset \text{parallelogram}$
-- **B)** $\text{rectangle} \subset \text{square} \subset \text{kite}$
-- **C)** $\text{trapezium} \subset \text{rhombus} \subset \text{square}$
-- **D)** $\text{kite} \subset \text{rectangle} \subset \text{parallelogram}$
+- **A)** square \subset rectangle \subset parallelogram
+- **B)** rectangle \subset square \subset kite
+- **C)** trapezium \subset rhombus \subset square
+- **D)** kite \subset rectangle \subset parallelogram
 
-**Q30.** A carpenter constructs a tabletop where all four sides are equal and all angles are $90^\circ$. What dual family classifications does this tabletop satisfy? *(Concept: Special Quadrilaterals)*
+**Q30.** A carpenter constructs a tabletop where all four sides are equal and all angles are 90^°. What dual family classifications does this tabletop satisfy? *(Concept: Special Quadrilaterals)*
 - **A)** It is exclusively a kite and a trapezium.
 - **B)** It is both a rectangle and a rhombus (and thus a square and parallelogram).
 - **C)** It is a parallelogram with unequal adjacent sides.
@@ -234,22 +234,22 @@
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **B** | Measurement alone only suggests a conjecture; rigorous proofs require triangle congruence ($SSS, SAS, ASA$). |
-| 22 | **B** | Drawing a single diagonal splits any simple quadrilateral into exactly two triangles ($2 \times 180^\circ = 360^\circ$). |
-| 23 | **B** | Co-interior angles formed between the parallel sides of a trapezium always sum to $180^\circ$. |
+| 21 | **B** | Measurement alone only suggests a conjecture; rigorous proofs require triangle congruence (SSS, SAS, ASA). |
+| 22 | **B** | Drawing a single diagonal splits any simple quadrilateral into exactly two triangles (2 × 180^° = 360^°). |
+| 23 | **B** | Co-interior angles formed between the parallel sides of a trapezium always sum to 180^°. |
 | 24 | **C** | A quadrilateral with two distinct pairs of adjacent equal sides that is not a parallelogram is defined as a kite. |
 | 25 | **C** | The intersection of the parallelogram family and the kite family yields a rhombus. |
 | 26 | **B** | A kite also possesses perpendicular diagonals, meaning perpendicular diagonals alone do not guarantee a rhombus. |
 | 27 | **C** | Equal and bisecting diagonals that are not necessarily perpendicular define a rectangle. |
-| 28 | **B** | The diagonals of a square bisect the $90^\circ$ vertex angles into two equal angles of $45^\circ$ each. |
-| 29 | **A** | A square is a special type of rectangle, which in turn is a special type of parallelogram ($\text{square} \subset \text{rectangle} \subset \text{parallelogram}$). |
-| 30 | **B** | Having all sides equal makes it a rhombus, and having all angles $90^\circ$ makes it a rectangle—qualities combined in a square. |
+| 28 | **B** | The diagonals of a square bisect the 90^° vertex angles into two equal angles of 45^° each. |
+| 29 | **A** | A square is a special type of rectangle, which in turn is a special type of parallelogram (square \subset rectangle \subset parallelogram). |
+| 30 | **B** | Having all sides equal makes it a rhombus, and having all angles 90^° makes it a rectangle—qualities combined in a square. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** An investigator analyzes a quadrilateral where one diagonal measures $10\text{ cm}$ and the other measures $10\text{ cm}$, and both diagonals bisect each other at $90^\circ$. What shape is this figure? *(Concept: Rectangle and Square Diagonals)*
+**Q31.** An investigator analyzes a quadrilateral where one diagonal measures 10 cm and the other measures 10 cm, and both diagonals bisect each other at 90^°. What shape is this figure? *(Concept: Rectangle and Square Diagonals)*
 - **A)** Rhombus
 - **B)** Rectangle
 - **C)** Square
@@ -261,7 +261,7 @@
 - **C)** Kite
 - **D)** Isosceles Trapezium
 
-**Q33.** A student draws a four-sided polygon and measures its interior angles using only a protractor, finding them to be $90^\circ, 90^\circ, 90^\circ,$ and $90^\circ$. To establish this property rigorously in geometry, what must the student rely on instead of the protractor? *(Concept: Rigorous Proofs)*
+**Q33.** A student draws a four-sided polygon and measures its interior angles using only a protractor, finding them to be 90^°, 90^°, 90^°, and 90^°. To establish this property rigorously in geometry, what must the student rely on instead of the protractor? *(Concept: Rigorous Proofs)*
 - **A)** Empirical measurement and guessing
 - **B)** Triangle congruence criteria like `SSS, SAS, ASA`
 - **C)** Drawing a single line outside the figure
@@ -273,7 +273,7 @@
 - **C)** Rhombus
 - **D)** Trapezium
 
-**Q35.** A carpenter examines a wooden panel whose diagonals are equal in length, bisect each other, but do **not** intersect at $90^\circ$. What is the exact classification of this panel? *(Concept: Rectangle Diagonals)*
+**Q35.** A carpenter examines a wooden panel whose diagonals are equal in length, bisect each other, but do **not** intersect at 90^°. What is the exact classification of this panel? *(Concept: Rectangle Diagonals)*
 - **A)** Square
 - **B)** Rhombus
 - **C)** Rectangle
@@ -289,13 +289,13 @@
 - **A)** It is a type of parallelogram.
 - **B)** It has equal legs and base angles, but is not a parallelogram.
 - **C)** Its diagonals are perpendicular bisectors of each other.
-- **D)** All four of its interior angles are equal to $90^\circ$.
+- **D)** All four of its interior angles are equal to 90^°.
 
 **Q38.** When proving the angle sum property of a simple quadrilateral, a diagonal is drawn from one vertex to the opposite vertex. Into how many triangles is the quadrilateral divided, and what is the resulting total angle sum? *(Concept: Angle Sum Property)*
-- **A)** 1 triangle; sum is $180^\circ$
-- **B)** 2 triangles; sum is $360^\circ$
-- **C)** 3 triangles; sum is $540^\circ$
-- **D)** 4 triangles; sum is $720^\circ$
+- **A)** 1 triangle; sum is 180^°
+- **B)** 2 triangles; sum is 360^°
+- **C)** 3 triangles; sum is 540^°
+- **D)** 4 triangles; sum is 720^°
 
 **Q39.** A tile manufacturer produces tiles that have two distinct pairs of adjacent equal sides and whose diagonals are unequal, with one diagonal being the perpendicular bisector of the other. What shape are these tiles? *(Concept: Kite Definition)*
 - **A)** Rhombus
@@ -304,25 +304,25 @@
 - **D)** Square
 
 **Q40.** Which of the following subset inclusion hierarchies is completely accurate? *(Concept: Family Hierarchy)*
-- **A)** $\text{square} \subset \text{rectangle} \subset \text{parallelogram}$
-- **B)** $\text{rectangle} \subset \text{square} \subset \text{rhombus}$
-- **C)** $\text{kite} \subset \text{parallelogram} \subset \text{rhombus}$
-- **D)** $\text{trapezium} \subset \text{rectangle} \subset \text{square}$
+- **A)** square \subset rectangle \subset parallelogram
+- **B)** rectangle \subset square \subset rhombus
+- **C)** kite \subset parallelogram \subset rhombus
+- **D)** trapezium \subset rectangle \subset square
 
 ---
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Diagonals that are equal, bisect each other, and intersect at $90^\circ$ uniquely define a square. |
+| 31 | **C** | Diagonals that are equal, bisect each other, and intersect at 90^° uniquely define a square. |
 | 32 | **B** | A shape that satisfies both rectangle and rhombus properties is a square (`square ⊂ rectangle` and `square ⊂ rhombus`). |
 | 33 | **B** | Rigorous mathematical proofs require triangle congruence (`SSS, SAS, ASA`) rather than empirical measurement. |
 | 34 | **C** | The intersection of a parallelogram and a kite yields a rhombus (`parallelogram ∩ kite = rhombus`). |
 | 35 | **C** | Diagonals that are equal and bisect each other (without being perpendicular) define a rectangle. |
 | 36 | **B** | A kite also features perpendicular diagonals, proving that perpendicular diagonals alone do not guarantee a rhombus. |
 | 37 | **B** | An isosceles trapezium has equal legs and base angles, but it has only one pair of parallel sides and is not a parallelogram. |
-| 38 | **B** | Drawing a diagonal splits a quadrilateral into 2 triangles, giving a total sum of $2 \times 180^\circ = 360^\circ$. |
+| 38 | **B** | Drawing a diagonal splits a quadrilateral into 2 triangles, giving a total sum of 2 × 180^° = 360^°. |
 | 39 | **C** | Two distinct pairs of adjacent equal sides with one diagonal as the perpendicular bisector of the other define a kite. |
-| 40 | **A** | Squares are a special type of rectangles, which in turn are a special type of parallelograms ($\text{square} \subset \text{rectangle} \subset \text{parallelogram}$). |
+| 40 | **A** | Squares are a special type of rectangles, which in turn are a special type of parallelograms (square \subset rectangle \subset parallelogram). |
 
 ---
 
@@ -345,7 +345,7 @@
 **Q43.** Consider a quadrilateral where the diagonals are equal in length and bisect each other. Which of the following statements about this shape is **FALSE**? *(Concept: Common Classification Traps)*
 - **A)** The shape must be a rectangle.
 - **B)** The shape must be a square.
-- **C)** All four interior angles of the shape are $90^\circ$.
+- **C)** All four interior angles of the shape are 90^°.
 - **D)** The opposite sides of the shape are equal.
 - **Answer:** **B**
 
@@ -364,7 +364,7 @@
 - **Answer:** **B**
 
 **Q46. Which of the following comparisons between a rectangle and a parallelogram is completely true?** *(Concept: Rectangle vs Parallelogram)*
-- **A)** A parallelogram must have $90^\circ$ angles, whereas a rectangle does not.
+- **A)** A parallelogram must have 90^° angles, whereas a rectangle does not.
 - **B)** A rectangle has equal diagonals, whereas a general parallelogram does not necessarily have equal diagonals.
 - **C)** A parallelogram has perpendicular diagonals, whereas a rectangle never does.
 - **D)** A rectangle has only one pair of parallel sides, whereas a parallelogram has two.
@@ -374,7 +374,7 @@
 - **A)** It has exactly one pair of parallel sides.
 - **B)** Its legs and base angles are equal.
 - **C)** It is classified as a type of parallelogram.
-- **D)** The co-interior angles formed between the parallel sides sum to $180^\circ$.
+- **D)** The co-interior angles formed between the parallel sides sum to 180^°.
 - **Answer:** **C**
 
 **Q48.** In terms of rigorous geometric proofs for quadrilaterals, which statement is **CORRECT**? *(Concept: Rigorous Proofs)*
@@ -407,7 +407,7 @@
 | 42 | **D** | Rectangles and kites do not overlap in the family hierarchy (except for the trivial square case). |
 | 43 | **B** | Equal and bisecting diagonals guarantee a rectangle, but **not necessarily** a square (perpendicularity is missing). |
 | 44 | **B** | A rhombus is a type of parallelogram, whereas a general kite is not a parallelogram. |
-| 45 | **B** | A kite also has perpendicular diagonals (one bisects the other at $90^\circ$), which is a classic classification trap. |
+| 45 | **B** | A kite also has perpendicular diagonals (one bisects the other at 90^°), which is a classic classification trap. |
 | 46 | **B** | A defining feature of a rectangle is that its diagonals are equal in length, unlike a general parallelogram. |
 | 47 | **C** | An isosceles trapezium has only one pair of parallel sides, so it is **not** a parallelogram. |
 | 48 | **B** | Measurement only suggests a conjecture; rigorous proofs require triangle congruence (`SSS`, `SAS`, `ASA`). |
@@ -437,24 +437,24 @@
 - **D)** `Rectangle ∩ Rhombus`
 
 **Q54.** In a trapezium, what is the geometric relationship between the co-interior angles formed between the parallel sides? *(Concept: Trapezium Definition)*
-- **A)** They are complementary (sum to $90^\circ$).
-- **B)** They are supplementary (sum to $180^\circ$).
-- **C)** They are always equal to $90^\circ$ each.
+- **A)** They are complementary (sum to 90^°).
+- **B)** They are supplementary (sum to 180^°).
+- **C)** They are always equal to 90^° each.
 - **D)** They are equal in measure to each other. *(Note: only true for isosceles)*
 
-**Q55.** Assertion (A): Every square is both a rectangle and a rhombus. Reason (R): A square satisfies all properties of a rectangle (all angles $90^\circ$) and all properties of a rhombus (all sides equal). Which option is correct? *(Concept: Family Hierarchy)*
+**Q55.** Assertion (A): Every square is both a rectangle and a rhombus. Reason (R): A square satisfies all properties of a rectangle (all angles 90^°) and all properties of a rhombus (all sides equal). Which option is correct? *(Concept: Family Hierarchy)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q56.** What is the exact measure of the angles formed when the diagonals of a square bisect its $90^\circ$ vertex angles? *(Concept: Square Diagonals)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q56.** What is the exact measure of the angles formed when the diagonals of a square bisect its 90^° vertex angles? *(Concept: Square Diagonals)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
-**Q57.** Which of the following quadrilaterals has diagonals that are equal in length, bisect each other, but do **not** necessarily intersect at right angles ($90^\circ$)? *(Concept: Rectangle Diagonals)*
+**Q57.** Which of the following quadrilaterals has diagonals that are equal in length, bisect each other, but do **not** necessarily intersect at right angles (90^°)? *(Concept: Rectangle Diagonals)*
 - **A)** Rhombus
 - **B)** Kite
 - **C)** Rectangle
@@ -470,7 +470,7 @@
 - **A)** A kite has opposite sides parallel, whereas a rhombus does not.
 - **B)** A kite has two distinct pairs of adjacent equal sides and is generally not a parallelogram, whereas a rhombus has all four sides equal and is a parallelogram.
 - **C)** A kite has equal diagonals, whereas a rhombus has unequal diagonals.
-- **D)** A kite has all angles equal to $90^\circ$, whereas a rhombus has oblique angles.
+- **D)** A kite has all angles equal to 90^°, whereas a rhombus has oblique angles.
 
 **Q60.** When proving the angle sum property of any simple quadrilateral, a diagonal is drawn to split the figure into how many triangles? *(Concept: Angle Sum Property)*
 - **A)** 1 triangle
@@ -485,12 +485,12 @@
 | 51 | **B** | Rigorous proofs require triangle congruence criteria (`SSS`, `SAS`, `ASA`) rather than empirical measurement. |
 | 52 | **D** | A kite also has perpendicular diagonals, making the claim that perpendicular diagonals *alone* guarantee a rhombus false. |
 | 53 | **C** | Intersecting a parallelogram and a kite yields a rhombus (`parallelogram ∩ kite = rhombus`). |
-| 54 | **B** | Co-interior angles between the parallel sides of a trapezium are supplementary, summing to $180^\circ$. |
+| 54 | **B** | Co-interior angles between the parallel sides of a trapezium are supplementary, summing to 180^°. |
 | 55 | **A** | A square is a subset of both rectangles and rhombuses because it satisfies the criteria of both families. |
-| 56 | **B** | The diagonals of a square bisect the $90^\circ$ vertex angles into two equal angles of $45^\circ$ each. |
+| 56 | **B** | The diagonals of a square bisect the 90^° vertex angles into two equal angles of 45^° each. |
 | 57 | **C** | Rectangle diagonals are equal and bisect each other, but are not necessarily perpendicular. |
 | 58 | **D** | An isosceles trapezium is not a parallelogram because it has only one pair of parallel sides. |
 | 59 | **B** | A kite features adjacent equal sides and is not a parallelogram, whereas a rhombus is an equilateral parallelogram. |
-| 60 | **B** | Drawing a single diagonal splits any simple quadrilateral into exactly 2 triangles ($2 \times 180^\circ = 360^\circ$). |
+| 60 | **B** | Drawing a single diagonal splits any simple quadrilateral into exactly 2 triangles (2 × 180^° = 360^°). |
 
 ---

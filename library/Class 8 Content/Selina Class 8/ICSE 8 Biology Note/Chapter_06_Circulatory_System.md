@@ -48,8 +48,8 @@ BLOOD COMPONENTS     BLOOD VESSELS          HUMAN HEART           CIRCULATION TY
 17. **Systole**: The phase of contraction of the heart muscle (atrial systole or ventricular systole) during which blood is pumped out of a chamber.
 18. **Diastole**: The phase of relaxation of the heart muscle during which the chambers fill with blood.
 19. **Double Circulation**: A circulatory pattern in which blood passes through the heart twice during one complete circuit around the body, comprising pulmonary circulation and systemic circulation.
-20. **Pulmonary Circulation**: The pathway of blood flow between the heart and the lungs (Right Ventricle $\rightarrow$ Pulmonary Artery $\rightarrow$ Lungs $\rightarrow$ Pulmonary Veins $\rightarrow$ Left Atrium).
-21. **Systemic Circulation**: The pathway of blood flow between the heart and all body tissues except the lungs (Left Ventricle $\rightarrow$ Aorta $\rightarrow$ Body Tissues $\rightarrow$ Vena Cava $\rightarrow$ Right Atrium).
+20. **Pulmonary Circulation**: The pathway of blood flow between the heart and the lungs (Right Ventricle → Pulmonary Artery → Lungs → Pulmonary Veins → Left Atrium).
+21. **Systemic Circulation**: The pathway of blood flow between the heart and all body tissues except the lungs (Left Ventricle → Aorta → Body Tissues → Vena Cava → Right Atrium).
 22. **Pulse**: The rhythmic expansion and elastic recoil of an artery felt at specific surface points of the body corresponding to each ventricular contraction.
 23. **Blood Pressure**: The force exerted by circulating blood against the inner walls of the arteries, usually expressed as Systolic Pressure / Diastolic Pressure (normal: 120/80 mmHg).
 24. **Sphygmomanometer**: A medical instrument used to measure blood pressure.
@@ -89,14 +89,14 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
   - **Prothrombin**: Plays an active role in the clotting cascade.
   - **Albumin**: Maintains osmotic pressure of blood.
   - **Globulins**: Act as antibodies providing defense against infections.
-- **Inorganic Salts (1%)**: Sodium chloride ($\text{NaCl}$), sodium bicarbonate ($\text{NaHCO}_3$), potassium, calcium, and magnesium salts. They impart a slightly alkaline pH (7.35–7.45) and a salty taste to blood.
-- **Other Solutes**: Nutrients (glucose, amino acids, fatty acids), metabolic waste products (urea, uric acid, creatinine), hormones, dissolved gases ($\text{O}_2, \text{CO}_2$), and enzymes.
-- **Serum**: Plasma from which fibrinogen and other clotting proteins have been removed ($\text{Serum} = \text{Plasma} - \text{Fibrinogen}$).
+- **Inorganic Salts (1%)**: Sodium chloride (NaCl), sodium bicarbonate (NaHCO_3), potassium, calcium, and magnesium salts. They impart a slightly alkaline pH (7.35–7.45) and a salty taste to blood.
+- **Other Solutes**: Nutrients (glucose, amino acids, fatty acids), metabolic waste products (urea, uric acid, creatinine), hormones, dissolved gases (O_2, CO_2), and enzymes.
+- **Serum**: Plasma from which fibrinogen and other clotting proteins have been removed (Serum = Plasma - Fibrinogen).
 
 #### B. Formed Elements / Blood Corpuscles (45% of Total Blood Volume)
 1. **Red Blood Corpuscles (Erythrocytes / RBCs)**:
-   - **Structure**: Small, biconcave circular discs with a diameter of about 7.5 $\mu\text{m}$. Mature mammalian RBCs lack a nucleus, mitochondria, endoplasmic reticulum, and ribosomes.
-   - **Count**: 4.5 to 5.5 million per $\text{mm}^3$ of blood.
+   - **Structure**: Small, biconcave circular discs with a diameter of about 7.5 \mum. Mature mammalian RBCs lack a nucleus, mitochondria, endoplasmic reticulum, and ribosomes.
+   - **Count**: 4.5 to 5.5 million per mm^3 of blood.
    - **Colour & Pigment**: Red in colour due to the presence of **haemoglobin** (an iron-containing protein).
    - **Lifespan**: Approximately 120 days. Worn-out RBCs are destroyed in the spleen and liver (haemoglobin is broken down into iron and bile pigments like bilirubin and biliverdin).
    - **Site of Formation**: In the embryonic stage, RBCs are formed in the liver and spleen. After birth, they are produced in the **red bone marrow** of long bones, ribs, and sternum.
@@ -104,7 +104,7 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 
 2. **White Blood Corpuscles (Leucocytes / WBCs)**:
    - **Structure**: Irregular, amoeboid, nucleated, and colourless (lack haemoglobin).
-   - **Count**: 5,000 to 10,000 per $\text{mm}^3$ of blood.
+   - **Count**: 5,000 to 10,000 per mm^3 of blood.
    - **Lifespan**: Ranges from 5 to 20 days.
    - **Types of WBCs**:
      - **Granulocytes** (contain cytoplasm with distinct granules and lobed nuclei):
@@ -120,10 +120,10 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 
 3. **Blood Platelets (Thrombocytes)**:
    - **Structure**: Minute, non-nucleated, spherical or oval cytoplasmic fragments.
-   - **Count**: 250,000 to 400,000 per $\text{mm}^3$ of blood.
+   - **Count**: 250,000 to 400,000 per mm^3 of blood.
    - **Lifespan**: 3 to 5 days; destroyed in the spleen.
    - **Function**: Initiate blood coagulation at the site of injury by releasing **thromboplastin**, which triggers a cascade of enzymatic reactions converting soluble fibrinogen into an insoluble meshwork of **fibrin** threads that traps blood cells and forms a clot.
-   - *Clinical Note*: In diseases like **Dengue fever**, platelet counts drop drastically (down to 25,000–30,000 per $\text{mm}^3$), leading to internal bleeding and hemorrhage.
+   - *Clinical Note*: In diseases like **Dengue fever**, platelet counts drop drastically (down to 25,000–30,000 per mm^3), leading to internal bleeding and hemorrhage.
 
 ---
 
@@ -137,10 +137,10 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 | **Shape** | Biconcave circular disc | Irregular, amoeboid | Oval or round fragments |
 | **Nucleus** | Absent at maturity | Present (varied shape/lobed) | Absent |
 | **Colour & Pigment** | Red (contains Haemoglobin) | Colourless (lacks Haemoglobin) | Colourless |
-| **Average Count** | ~5 million per $\text{mm}^3$ | 5,000–10,000 per $\text{mm}^3$ | 2.5–4.5 lakh per $\text{mm}^3$ |
+| **Average Count** | ~5 million per mm^3 | 5,000–10,000 per mm^3 | 2.5–4.5 lakh per mm^3 |
 | **Average Lifespan** | ~120 days | 5–20 days | 3–5 days |
 | **Place of Formation** | Red bone marrow (Liver & Spleen in foetus) | Red bone marrow & lymph nodes | Red bone marrow (from megakaryocytes) |
-| **Primary Function** | Transport of $\text{O}_2$ and $\text{CO}_2$ | Body defense, immunity & antibody production | Blood clotting (coagulation) |
+| **Primary Function** | Transport of O_2 and CO_2 | Body defense, immunity & antibody production | Blood clotting (coagulation) |
 
 ---
 
@@ -163,7 +163,7 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 | Feature | Single Circulation | Double Circulation |
 | :--- | :--- | :--- |
 | **Definition** | Blood passes through the heart **once** per complete cycle. | Blood passes through the heart **twice** per complete cycle. |
-| **Number of Circuits** | Single circuit (Heart $\rightarrow$ Gills $\rightarrow$ Body $\rightarrow$ Heart). | Two distinct circuits: Pulmonary and Systemic. |
+| **Number of Circuits** | Single circuit (Heart → Gills → Body → Heart). | Two distinct circuits: Pulmonary and Systemic. |
 | **Heart Structure** | 2-chambered heart (1 atrium, 1 ventricle). | 4-chambered heart (2 atria, 2 ventricles in mammals & birds). |
 | **Mixing of Blood** | Heart receives only deoxygenated blood (venous heart). | Complete separation of oxygenated and deoxygenated blood. |
 | **Efficiency** | Lower efficiency of oxygen supply. | Highly efficient; supports high metabolic rates and warm-bloodedness. |
@@ -178,7 +178,7 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 | **Composition** | Contains plasma, RBCs, WBCs, and platelets. | Contains tissue fluid, plasma proteins, and lymphocytes; lacks RBCs & platelets. |
 | **Colour** | Red (due to haemoglobin in RBCs). | Colourless or light straw yellow. |
 | **Circulatory System** | Part of the closed cardiovascular system. | Part of the open lymphatic system. |
-| **Direction of Flow** | Circular loop (Heart $\rightarrow$ Arteries $\rightarrow$ Capillaries $\rightarrow$ Veins $\rightarrow$ Heart). | Unidirectional flow (Tissues $\rightarrow$ Lymphatic vessels $\rightarrow$ Veins). |
+| **Direction of Flow** | Circular loop (Heart → Arteries → Capillaries → Veins → Heart). | Unidirectional flow (Tissues → Lymphatic vessels → Veins). |
 | **Protein Content** | Higher protein concentration. | Lower protein concentration. |
 | **Oxygen & Nutrient Level** | Rich in oxygen and essential nutrients. | Poor in oxygen, but rich in absorbed fats and metabolic wastes. |
 
@@ -192,7 +192,7 @@ Water (90-92%)     Solutes (8-10%)               RBCs       WBCs     Platelets
 | **Starting Point** | Right Ventricle. | Left Ventricle. |
 | **Ending Point** | Left Atrium. | Right Atrium. |
 | **Primary Vessels** | Pulmonary Artery and Pulmonary Veins. | Aorta and Vena Cava (Superior & Inferior). |
-| **Purpose** | Oxygenation of deoxygenated blood and removal of $\text{CO}_2$. | Delivery of $\text{O}_2$ and nutrients to body tissue; collection of wastes. |
+| **Purpose** | Oxygenation of deoxygenated blood and removal of CO_2. | Delivery of O_2 and nutrients to body tissue; collection of wastes. |
 
 ---
 
@@ -298,7 +298,7 @@ Systemic Arteries → Arterioles → Capillaries → Body Tissues
 
 Mathematically / Sequentially expressed:
 
-$$\text{Body Tissues} \xrightarrow{\text{Deoxygenated}} \text{Vena Cava} \rightarrow \text{RA} \xrightarrow{\text{Tricuspid Valve}} \text{RV} \xrightarrow{\text{Pulmonary Artery}} \text{Lungs} \xrightarrow{\text{Oxygenation}} \text{Pulmonary Vein} \rightarrow \text{LA} \xrightarrow{\text{Bicuspid Valve}} \text{LV} \xrightarrow{\text{Aorta}} \text{Body Tissues}$$
+$Body Tissues \xrightarrow{Deoxygenated} Vena Cava → RA \xrightarrow{Tricuspid Valve} RV \xrightarrow{Pulmonary Artery} Lungs \xrightarrow{Oxygenation} Pulmonary Vein → LA \xrightarrow{Bicuspid Valve} LV \xrightarrow{Aorta} Body Tissues
 
 ---
 
@@ -320,9 +320,9 @@ The sequence of alternating contraction and relaxation of the heart chambers dur
 #### C. Pulse and Blood Pressure
 - **Pulse**: The rhythmic expansion and elastic recoil felt in an artery near the surface of the body (e.g., radial artery at wrist) corresponding to each heartbeat. Normal resting pulse rate: **70–72 beats per minute**.
 - **Blood Pressure (BP)**: The pressure exerted by blood on the arterial walls during heart contraction and relaxation.
-  - **Systolic Pressure**: The maximum pressure in arteries when ventricles contract during ventricular systole ($\sim 120 \text{ mmHg}$).
-  - **Diastolic Pressure**: The minimum pressure in arteries when ventricles relax during joint diastole ($\sim 80 \text{ mmHg}$).
-  - **Standard BP Reading**: $\frac{120}{80} \text{ mmHg}$.
+  - **Systolic Pressure**: The maximum pressure in arteries when ventricles contract during ventricular systole (\sim 120  mmHg).
+  - **Diastolic Pressure**: The minimum pressure in arteries when ventricles relax during joint diastole (\sim 80  mmHg).
+  - **Standard BP Reading**: 120/80  mmHg.
   - **Instrument**: Measured using a **Sphygmomanometer**.
 
 ---
@@ -372,11 +372,11 @@ Blood groups are determined by the presence or absence of specific protein molec
 - **Universal Recipient (AB Positive)**: Plasma of group AB positive contains **no anti-A, anti-B, or anti-Rh antibodies**. Therefore, it will not attack transfused red blood cells from any blood group.
 
 #### C. Rh Factor and Rh Incompatibility
-- **Rh Factor**: An inherited antigen first discovered in Rhesus monkeys. Individuals possessing this antigen are **$\text{Rh}^+$ (Rh-positive)** ($\sim 85\%$ of human population), while those lacking it are **$\text{Rh}^-$ (Rh-negative)**.
+- **Rh Factor**: An inherited antigen first discovered in Rhesus monkeys. Individuals possessing this antigen are **Rh^+ (Rh-positive)** (\sim 85\% of human population), while those lacking it are **Rh^- (Rh-negative)**.
 - **Rh Incompatibility in Pregnancy**:
-  - If an $\text{Rh}^-$ mother carries an $\text{Rh}^+$ foetus, fetal $\text{Rh}^+$ RBCs may enter mother's bloodstream during childbirth.
+  - If an Rh^- mother carries an Rh^+ foetus, fetal Rh^+ RBCs may enter mother's bloodstream during childbirth.
   - The mother's immune system produces anti-Rh antibodies.
-  - In a subsequent $\text{Rh}^+$ pregnancy, these maternal anti-Rh antibodies can cross the placenta and destroy fetal RBCs, leading to severe anemia, jaundice, or fetal death (**Erythroblastosis Fetalis**).
+  - In a subsequent Rh^+ pregnancy, these maternal anti-Rh antibodies can cross the placenta and destroy fetal RBCs, leading to severe anemia, jaundice, or fetal death (**Erythroblastosis Fetalis**).
 
 #### D. Blood Transfusion Precautions
 Blood transfusion is the intravenous transfer of whole blood or blood components from a donor to a recipient.
@@ -393,7 +393,7 @@ Blood transfusion is the intravenous transfer of whole blood or blood components
    - *Description*: Uncomfortable awareness of a abnormally fast, hard, or irregular heartbeat.
    - *Causes*: Stress, anxiety, excessive caffeine/nicotine, high fever, strenuous exercise, or underlying heart conditions.
 2. **Hypertension (High Blood Pressure)**:
-   - *Description*: Chronic elevation of arterial blood pressure persistently above $140/90 \text{ mmHg}$.
+   - *Description*: Chronic elevation of arterial blood pressure persistently above 140/90  mmHg.
    - *Consequences*: Strains heart muscles, damages vascular walls, increases risk of kidney failure, heart attack, and stroke.
 3. **Stroke (Cerebrovascular Accident)**:
    - *Description*: Sudden loss of brain function caused by interruption of blood supply to a part of the brain due to a clot (thrombosis) or rupture of a brain artery (hemorrhage).
@@ -480,7 +480,7 @@ Blood transfusion is the intravenous transfer of whole blood or blood components
 #### Question 2: Flowchart Completion Exercise
 *Complete the following schematic diagram illustrating blood flow during double circulation:*
 
-$$\text{Right Ventricle} \xrightarrow{\text{(i)}} \text{Lungs} \xrightarrow{\text{(ii)}} \text{Left Atrium} \rightarrow \text{Left Ventricle} \xrightarrow{\text{(iii)}} \text{Body Parts} \xrightarrow{\text{(iv)}} \text{Right Atrium}$$
+Right Ventricle \xrightarrow{(i)} Lungs \xrightarrow{(ii)} Left Atrium → Left Ventricle \xrightarrow{(iii)} Body Parts \xrightarrow{(iv)} Right Atrium
 
 > **Answer**:
 > - **(i)** Pulmonary Artery
@@ -491,13 +491,13 @@ $$\text{Right Ventricle} \xrightarrow{\text{(i)}} \text{Lungs} \xrightarrow{\tex
 ---
 
 #### Question 3: Clinical Application & Numerical Interpretation
-**A patient's blood pressure reading is recorded as $140/90 \text{ mmHg}$ and pulse rate is measured at $85 \text{ beats/min}$.**
+**A patient's blood pressure reading is recorded as 140/90  mmHg and pulse rate is measured at 85  beats/min.**
 
-**(a) What do the numbers $140$ and $90$ represent?**
-> **Answer**: $140 \text{ mmHg}$ represents the **Systolic Blood Pressure** (pressure during ventricular contraction), and $90 \text{ mmHg}$ represents the **Diastolic Blood Pressure** (pressure during ventricular relaxation).
+**(a) What do the numbers 140 and 90 represent?**
+> **Answer**: 140  mmHg represents the **Systolic Blood Pressure** (pressure during ventricular contraction), and 90  mmHg represents the **Diastolic Blood Pressure** (pressure during ventricular relaxation).
 
 **(b) Identify the health condition indicated by this reading.**
-> **Answer**: **Hypertension** (High Blood Pressure), as normal BP is around $120/80 \text{ mmHg}$.
+> **Answer**: **Hypertension** (High Blood Pressure), as normal BP is around 120/80  mmHg.
 
 **(c) Name the instruments used by the physician to measure blood pressure and heart sound.**
 > **Answer**: 
@@ -507,13 +507,13 @@ $$\text{Right Ventricle} \xrightarrow{\text{(i)}} \text{Lungs} \xrightarrow{\tex
 ---
 
 #### Question 4: Blood Transfusion Matrix & Compatibility Analysis
-*A victim of a road accident with blood group B Negative ($\text{B}^-$) urgently requires a blood transfusion.*
+*A victim of a road accident with blood group B Negative (B^-) urgently requires a blood transfusion.*
 
 **(a) Which blood groups can safely donate red blood cells to this patient in an emergency?**
-> **Answer**: Group $\text{B}^-$ and Group $\text{O}^-$.
+> **Answer**: Group B^- and Group O^-.
 
-**(b) What will happen if the patient is accidentally transfused with group A Positive ($\text{A}^+$) blood? Explain the biological mechanism.**
-> **Answer**: The recipient's plasma contains **Anti-A antibodies** and will produce **Anti-Rh antibodies**. These antibodies will attack and bind to the A and Rh antigens present on the donor's $\text{A}^+$ RBCs, causing rapid **agglutination** (clumping of red blood cells). This clumps and blocks blood capillaries, leads to hemolysis, kidney failure, and can be fatal.
+**(b) What will happen if the patient is accidentally transfused with group A Positive (A^+) blood? Explain the biological mechanism.**
+> **Answer**: The recipient's plasma contains **Anti-A antibodies** and will produce **Anti-Rh antibodies**. These antibodies will attack and bind to the A and Rh antigens present on the donor's A^+ RBCs, causing rapid **agglutination** (clumping of red blood cells). This clumps and blocks blood capillaries, leads to hemolysis, kidney failure, and can be fatal.
 
 ---
 
@@ -539,13 +539,13 @@ $$\text{Right Ventricle} \xrightarrow{\text{(i)}} \text{Lungs} \xrightarrow{\tex
 ---
 
 #### Question 6: Dengue Fever Case Analysis
-*A student suffering from high fever, body rash, severe backache, and joint pain undergoes a blood test. The report shows a platelet count of $30,000 \text{ per mm}^3$.*
+*A student suffering from high fever, body rash, severe backache, and joint pain undergoes a blood test. The report shows a platelet count of 30,000  per mm^3.*
 
 **(a) Identify the disease the student is likely suffering from.**
 > **Answer**: Dengue fever.
 
 **(b) What is the normal range of platelet count in a healthy adult?**
-> **Answer**: $250,000$ to $400,000 \text{ per mm}^3$ (or 2.5 to 4.5 lakhs per $\text{mm}^3$).
+> **Answer**: 250,000 to 400,000  per mm^3 (or 2.5 to 4.5 lakhs per mm^3$).
 
 **(c) What major risk does the patient face due to this low platelet count?**
 > **Answer**: Risk of internal bleeding and hemorrhage due to impaired blood clotting mechanism.

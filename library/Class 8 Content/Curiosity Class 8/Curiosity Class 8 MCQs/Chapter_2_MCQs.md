@@ -29,10 +29,10 @@
 - **D)** Organelle
 
 **Q4.** What is the correct sequence of the levels of organisation in multicellular organisms? *(Concept: Levels of Organisation)*
-- **A)** Organism $\to$ Organ System $\to$ Organ $\to$ Tissue $\to$ Cell
-- **B)** Cell $\to$ Tissue $\to$ Organ $\to$ Organ System $\to$ Organism
-- **C)** Tissue $\to$ Cell $\to$ Organ $\to$ Organism $\to$ Organ System
-- **D)** Cell $\to$ Organ $\to$ Tissue $\to$ Organism $\to$ Organ System
+- **A)** Organism \to Organ System \to Organ \to Tissue \to Cell
+- **B)** Cell \to Tissue \to Organ \to Organ System \to Organism
+- **C)** Tissue \to Cell \to Organ \to Organism \to Organ System
+- **D)** Cell \to Organ \to Tissue \to Organism \to Organ System
 
 **Q5.** Which cellular structure controls what enters and leaves the cell? *(Concept: Cell Membrane)*
 - **A)** Cell wall
@@ -219,10 +219,10 @@
 - **D)** Spindle fiber
 
 **Q29.** What is the correct chronological sequence of the levels of organisation in multicellular organisms, starting from the simplest unit? *(Concept: Levels of Organisation)*
-- **A)** Organism $\to$ Organ System $\to$ Organ $\to$ Tissue $\to$ Cell
-- **B)** Cell $\to$ Tissue $\to$ Organ $\to$ Organ System $\to$ Organism
-- **C)** Tissue $\to$ Cell $\to$ Organ $\to$ Organism $\to$ Organ System
-- **D)** Cell $\to$ Organ $\to$ Tissue $\to$ Organism $\to$ Organ System
+- **A)** Organism \to Organ System \to Organ \to Tissue \to Cell
+- **B)** Cell \to Tissue \to Organ \to Organ System \to Organism
+- **C)** Tissue \to Cell \to Organ \to Organism \to Organ System
+- **D)** Cell \to Organ \to Tissue \to Organism \to Organ System
 
 **Q30.** Why are viruses classified distinctly from typical microorganisms like bacteria and fungi? *(Concept: Acellular Nature of Viruses)*
 - **A)** They possess a rigid cell wall made of cellulose.
@@ -256,13 +256,13 @@
 - **C)** Bacterial cell
 - **D)** Viral particle
 
-**Q32.** A culinary student prepares two batches of bread dough using identical amounts of flour, water, and sugar. Batch A is kept in a warm room at $30^\circ\text{C}$, while Batch B is placed inside a refrigerator at $4^\circ\text{C}$. After two hours, Batch A has doubled in volume, whereas Batch B shows negligible change. What is the analytical reason for this difference? *(Concept: Temperature Effect on Yeast Activity)*
+**Q32.** A culinary student prepares two batches of bread dough using identical amounts of flour, water, and sugar. Batch A is kept in a warm room at 30^°C, while Batch B is placed inside a refrigerator at 4^°C. After two hours, Batch A has doubled in volume, whereas Batch B shows negligible change. What is the analytical reason for this difference? *(Concept: Temperature Effect on Yeast Activity)*
 - **A)** Yeast cells undergo rapid cell division at low temperatures, consuming all the sugar.
 - **B)** Yeast fermentation and metabolic activity slow down significantly at low refrigerator temperatures, reducing carbon dioxide production.
 - **C)** Cold temperatures cause the cell walls of yeast to rupture and release excess alcohol.
 - **D)** Yeast requires sunlight, which is absent inside the refrigerator.
 
-**Q33.** Consider the biological sequence of a multicellular organism: $\text{Cell} \to \text{Tissue} \to \text{Organ} \to \text{Organ System} \to \text{Organism}$. If a muscle cell is the primary building block, which step immediately follows the formation of muscle tissue? *(Concept: Levels of Organisation)*
+**Q33.** Consider the biological sequence of a multicellular organism: Cell \to Tissue \to Organ \to Organ System \to Organism. If a muscle cell is the primary building block, which step immediately follows the formation of muscle tissue? *(Concept: Levels of Organisation)*
 - **A)** Formation of an isolated single cell
 - **B)** Formation of an organ (such as the heart or stomach)
 - **C)** Formation of an entire ecosystem
@@ -316,7 +316,7 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 31 | **C** | Bacterial cells contain a cytoplasm and cell membrane, but feature a nucleoid instead of a true membrane-bound nucleus. |
-| 32 | **B** | Yeast metabolic and fermentative activity slows down significantly at low refrigerator temperatures, reducing $CO_2$ production. |
+| 32 | **B** | Yeast metabolic and fermentative activity slows down significantly at low refrigerator temperatures, reducing CO_2 production. |
 | 33 | **B** | According to the levels of organisation, specialised tissues combine directly to form an organ. |
 | 34 | **C** | *Rhizobium* bacteria live in symbiotic root nodules of legumes and fix atmospheric nitrogen into usable compounds. |
 | 35 | **A** | Onion peel cells (plant cells) possess a distinct cell wall and chloroplasts, whereas human cheek cells (animal cells) lack a cell wall. |
@@ -376,7 +376,7 @@
 - **A)** Cells group together to form specific tissues.
 - **B)** Tissues combine to form complex organs.
 - **C)** Organs function independently without forming organ systems.
-- **D)** The correct ascending order is $\text{Cell} \to \text{Tissue} \to \text{Organ} \to \text{Organ System} \to \text{Organism}$.
+- **D)** The correct ascending order is Cell \to Tissue \to Organ \to Organ System \to Organism.
 
 **Q49.** Which of the following statements about environmental factors affecting microbial activity is **INCORRECT**? *(Concept: Environmental Factors on Microbes)*
 - **A)** Warm temperatures accelerate the activity of *Lactobacillus*, causing curd to set faster in summer.
@@ -437,10 +437,10 @@ Reason (R): High salt or sugar draws water out of microbial cells by osmosis, pr
 - **D)** (A) is false, but (R) is true.
 
 **Q55.** What is the correct biological sequence of levels of organisation in a multicellular organism, starting from the simplest unit? *(Concept: Levels of Organisation Sequence)*
-- **A)** Tissue $\to$ Cell $\to$ Organ $\to$ Organ System $\to$ Organism
-- **B)** Cell $\to$ Tissue $\to$ Organ $\to$ Organ System $\to$ Organism
-- **C)** Organ $\to$ Tissue $\to$ Cell $\to$ Organism $\to$ Organ System
-- **D)** Cell $\to$ Organ $\to$ Tissue $\to$ Organ System $\to$ Organism
+- **A)** Tissue \to Cell \to Organ \to Organ System \to Organism
+- **B)** Cell \to Tissue \to Organ \to Organ System \to Organism
+- **C)** Organ \to Tissue \to Cell \to Organism \to Organ System
+- **D)** Cell \to Organ \to Tissue \to Organ System \to Organism
 
 **Q56.** Assertion (A): Viruses are classified as acellular microorganisms. 
 Reason (R): Viruses possess a complete cellular structure with cytoplasm and organelles, but no cell membrane. *(Concept: Acellular Nature of Viruses)*
@@ -484,7 +484,7 @@ Reason (R)**:** Lentils are legumes that host nitrogen-fixing *Rhizobium* bacter
 | 52 | **A** | Bacterial cells lack a true nucleus, housing their genetic material in a condensed nucleoid region instead. |
 | 53 | **C** | ***Lactobacillus*** is the specific bacterium responsible for fermenting milk sugar (lactose) into lactic acid to form curd. |
 | 54 | **A** | High concentrations of salt or sugar create a hypertonic environment that extracts water from microbes via **osmosis**. |
-| 55 | **B** | The correct hierarchy proceeds from the smallest unit ($\text{Cell}$) up to the complete $\text{Organism}$. |
+| 55 | **B** | The correct hierarchy proceeds from the smallest unit (Cell) up to the complete Organism. |
 | 56 | **C** | Viruses are acellular because they completely lack cellular structures like cytoplasm, organelles, and membranes. |
 | 57 | **C** | Nerve cells are long and branched specifically to transmit electrical signals efficiently over long distances. |
 | 58 | **A** | Higher ambient temperatures boost microbial enzyme activity, causing *Lactobacillus* to work much faster in summer. |

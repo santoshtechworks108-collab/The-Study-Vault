@@ -12,7 +12,7 @@
 #### Trophic Levels & Energy Flow
 - **Food Chain:** Sequential transfer of energy from producers through various consumer levels.
 - **10% Law of Energy Transfer (Lindeman):** Only **10% of the energy** available at one trophic level is transferred to the next higher trophic level. The remaining 90% is lost as metabolic heat, respiration, and digestion.
-  - *Formula:* Energy at level $n = \text{Energy at level } (n-1) \times 0.10$.
+  - *Formula:* Energy at level n = Energy at level  (n-1) × 0.10.
   - Because energy decreases progressively, food chains rarely exceed **3 to 4 trophic levels**.
 
 ---
@@ -24,11 +24,11 @@ The progressive accumulation of non-biodegradable toxic chemicals (e.g., pestici
 - *Mechanism:* Non-biodegradable chemicals washed into soil/water are absorbed by producers. Since organisms cannot metabolize or excrete these chemicals, their concentration increases at each successive trophic level, reaching **maximum concentration in top carnivores / humans**.
 
 #### Ozone Layer Depletion
-- **Ozone ($O_3$):** A gas present in the stratosphere that shields Earth from harmful solar **Ultraviolet (UV) radiation**.
-- **Ozone Formation:** High-energy UV splits $O_2$ into free oxygen atoms ($O$). Free $O$ reacts with $O_2$ to form $O_3$:
-  $$O_2 \rightarrow O + O$$
-  $$O + O_2 \rightarrow O_3$$
-- **Cause of Depletion:** Synthetic chemicals called **Chlorofluorocarbons (CFCs)** used in refrigerants and fire extinguishers release free chlorine radicals ($Cl\cdot$) under UV light, breaking down thousands of $O_3$ molecules.
+- **Ozone (O_3):** A gas present in the stratosphere that shields Earth from harmful solar **Ultraviolet (UV) radiation**.
+- **Ozone Formation:** High-energy UV splits O_2 into free oxygen atoms (O). Free O reacts with O_2 to form O_3:
+  $O_2 → O + O
+  O + O_2 → O_3
+- **Cause of Depletion:** Synthetic chemicals called **Chlorofluorocarbons (CFCs)** used in refrigerants and fire extinguishers release free chlorine radicals (Cl\cdot) under UV light, breaking down thousands of O_3 molecules.
 - **UNEP Agreement (1987):** Global treaty to freeze CFC production at 1986 levels.
 
 #### Waste Management
@@ -39,15 +39,15 @@ The progressive accumulation of non-biodegradable toxic chemicals (e.g., pestici
 
 ## Part II: Important Extra Questions & Exam Practice
 
-**Q1. (Numerical 10% Law)** If $20,000\text{ J}$ of solar energy falls on green plants, how much energy will be available to lions in the food chain: Grass $\rightarrow$ Deer $\rightarrow$ Lion?  
+**Q1. (Numerical 10% Law)** If 20,000 J of solar energy falls on green plants, how much energy will be available to lions in the food chain: Grass → Deer → Lion?  
 *Solution:*  
 1. Plants capture only **1% of solar energy** striking their leaves:  
-   $$\text{Energy in Grass} = 1\% \text{ of } 20,000\text{ J} = 200\text{ J}$$
+   Energy in Grass = 1\%  of  20,000 J = 200 J
 2. Energy transferred to Deer (10% law):  
-   $$\text{Energy in Deer} = 10\% \text{ of } 200\text{ J} = 20\text{ J}$$
+   Energy in Deer = 10\%  of  200 J = 20 J
 3. Energy transferred to Lion (10% law):  
-   $$\text{Energy in Lion} = 10\% \text{ of } 20\text{ J} = 2.0\text{ J}$$  
-*Answer:* **$2.0\text{ J}$** is available to lions.
+   Energy in Lion = 10\%  of  20 J = 2.0 J  
+*Answer:* **2.0 J$** is available to lions.
 
 **Q2. Why is damage to the ozone layer a cause for serious concern? How can it be limited?**  
 *Solution:*  

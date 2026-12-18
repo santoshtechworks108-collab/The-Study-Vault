@@ -28,25 +28,25 @@
 - **C)** Event
 - **D)** Data set
 
-**Q4.** How is empirical probability $P(E)$ calculated directly from real experimental or observational data? *(Concept: Empirical Probability Formula)*
+**Q4.** How is empirical probability P(E) calculated directly from real experimental or observational data? *(Concept: Empirical Probability Formula)*
 - **A)** (total trials) / (trials where E happened)
 - **B)** (trials where E happened) / (total trials)
 - **C)** (favourable outcomes) / (impossible outcomes)
 - **D)** (certain trials) - (total trials)
 
-**Q5.** What is the range of values that the empirical probability $P(E)$ can take? *(Concept: Probability Range)*
-- **A)** $-1 \leq P(E) \leq 1$
-- **B)** $0 < P(E) < 1$
-- **C)** $0 \leq P(E) \leq 1$
-- **D)** $1 \leq P(E) \leq Infinity$
+**Q5.** What is the range of values that the empirical probability P(E) can take? *(Concept: Probability Range)*
+- **A)** -1 \leq P(E) \leq 1
+- **B)** 0 < P(E) < 1
+- **C)** 0 \leq P(E) \leq 1
+- **D)** 1 \leq P(E) \leq Infinity
 
-**Q6.** If the empirical probability of an event $P(E) = 0$ in the data, what does it signify? *(Concept: Impossible Event)*
+**Q6.** If the empirical probability of an event P(E) = 0 in the data, what does it signify? *(Concept: Impossible Event)*
 - **A)** The event is certain
 - **B)** The event is impossible (in data)
 - **C)** The experiment was not conducted
 - **D)** The trials were infinite
 
-**Q7.** If the empirical probability of an event $P(E) = 1$ in the data, what does it signify? *(Concept: Certain Event)*
+**Q7.** If the empirical probability of an event P(E) = 1 in the data, what does it signify? *(Concept: Certain Event)*
 - **A)** The event is impossible
 - **B)** The event is certain (in data)
 - **C)** The trials are invalid
@@ -78,10 +78,10 @@
 | 1 | **B** | An experiment or trial is explicitly defined as an action with an uncertain result. |
 | 2 | **C** | An outcome is defined as a possible result of an experiment or trial. |
 | 3 | **C** | An event is defined as a collection of one or more outcomes. |
-| 4 | **B** | Empirical probability $P(E)$ is calculated as the ratio of trials where $E$ happened to the total trials. |
-| 5 | **C** | The value of $P(E)$ always lies between 0 and 1 inclusive ($0 \leq P(E) \leq 1$). |
-| 6 | **B** | A probability of $0$ indicates that the event is impossible (in data). |
-| 7 | **B** | A probability of $1$ indicates that the event is certain (in data). |
+| 4 | **B** | Empirical probability P(E) is calculated as the ratio of trials where E happened to the total trials. |
+| 5 | **C** | The value of P(E) always lies between 0 and 1 inclusive (0 \leq P(E) \leq 1). |
+| 6 | **B** | A probability of 0 indicates that the event is impossible (in data). |
+| 7 | **B** | A probability of 1 indicates that the event is certain (in data). |
 | 8 | **B** | Theoretical probability is calculated based on logical reasoning about equally likely outcomes before an event occurs. |
 | 9 | **B** | As trials increase, random variations average out, making experimental probability approach its true underlying probability. |
 | 10 | **B** | Probability in experiments is measured as the fraction of trials where the specific event occurs. |
@@ -90,25 +90,25 @@
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** According to the chapter notes, how is empirical probability $P(E)$ mathematically defined and calculated? *(Concept: Empirical Probability Formula)*
-- **A)** $P(E) = \frac{\text{Total Trials}}{\text{Trials where } E \text{ happened}}$
-- **B)** $P(E) = \frac{\text{Trials where } E \text{ happened}}{\text{Total Trials}}$
-- **C)** $P(E) = \text{Trials where } E \text{ happened} \times \text{Total Trials}$
-- **D)** $P(E) = \text{Total Trials} - \text{Trials where } E \text{ happened}$
+**Q11.** According to the chapter notes, how is empirical probability P(E) mathematically defined and calculated? *(Concept: Empirical Probability Formula)*
+- **A)** P(E) = Total Trials/Trials where  E  happened
+- **B)** P(E) = Trials where  E  happened/Total Trials
+- **C)** P(E) = Trials where  E  happened × Total Trials
+- **D)** P(E) = Total Trials - Trials where  E  happened
 
-**Q12.** Based on the revision notes, what are the lower and upper bounds for the value of empirical probability $P(E)$? *(Concept: Probability Range)*
-- **A)** $-1 \le P(E) \le 1$
-- **B)** $0 \le P(E) \le 100$
-- **C)** $0 \le P(E) \le 1$
-- **D)** $-1 \le P(E) \le 0$
+**Q12.** Based on the revision notes, what are the lower and upper bounds for the value of empirical probability P(E)? *(Concept: Probability Range)*
+- **A)** -1 ≤ P(E) ≤ 1
+- **B)** 0 ≤ P(E) ≤ 100
+- **C)** 0 ≤ P(E) ≤ 1
+- **D)** -1 ≤ P(E) ≤ 0
 
-**Q13.** In the context of empirical data, what does an empirical probability $P(E) = 0$ signify? *(Concept: Impossible Event Definition)*
+**Q13.** In the context of empirical data, what does an empirical probability P(E) = 0 signify? *(Concept: Impossible Event Definition)*
 - **A)** The event is certain to happen in future trials
 - **B)** The event is impossible in the data
 - **C)** The experiment was performed incorrectly
 - **D)** The total number of trials was zero
 
-**Q14.** In the context of empirical data, what does an empirical probability $P(E) = 1$ signify? *(Concept: Certain Event Definition)*
+**Q14.** In the context of empirical data, what does an empirical probability P(E) = 1 signify? *(Concept: Certain Event Definition)*
 - **A)** The event is certain in the data
 - **B)** The event is impossible
 - **C)** The number of favourable trials is zero
@@ -155,10 +155,10 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Empirical probability $P(E)$ is calculated as the ratio of trials where $E$ happened to total trials. |
-| 12 | **C** | The value of empirical probability $P(E)$ always lies between 0 and 1 inclusive ($0 \le P(E) \le 1$). |
-| 13 | **B** | An empirical probability of $0$ signifies that the event is impossible based on the observed data. |
-| 14 | **A** | An empirical probability of $1$ signifies that the event is certain based on the observed data. |
+| 11 | **B** | Empirical probability P(E) is calculated as the ratio of trials where E happened to total trials. |
+| 12 | **C** | The value of empirical probability P(E) always lies between 0 and 1 inclusive (0 ≤ P(E) ≤ 1). |
+| 13 | **B** | An empirical probability of 0 signifies that the event is impossible based on the observed data. |
+| 14 | **A** | An empirical probability of 1 signifies that the event is certain based on the observed data. |
 | 15 | **B** | Theoretical probability is calculated using logical reasoning about equally likely outcomes before an event occurs. |
 | 16 | **C** | Experimental probability is calculated based on actual results observed after performing a real experiment or trial. |
 | 17 | **A** | As trials increase, experimental probability becomes more reliable and aligns with the underlying probability. |
@@ -176,7 +176,7 @@
 - **C)** 6 outcomes
 - **D)** 9 outcomes
 
-**Q22.** In the tree diagram example illustrating the selection of fruits from two baskets ($3 \times 2$), what type of mathematical representation is used to show the combination of results? *(Concept: Visual Representation)*
+**Q22.** In the tree diagram example illustrating the selection of fruits from two baskets (3 × 2), what type of mathematical representation is used to show the combination of results? *(Concept: Visual Representation)*
 - **A)** Venn diagram
 - **B)** Tree diagram
 - **C)** Bar graph
@@ -190,15 +190,15 @@
 
 **Q24.** When using a tree diagram for multi-step experiments like picking a fruit from Basket A and one from Basket B, how are the total number of outcomes calculated from the individual basket options? *(Concept: Multiplication Principle in Diagrams)*
 - **A)** By adding the number of options in each basket
-- **B)** By multiplying the number of options in each basket ($3 \times 2 = 6$)
+- **B)** By multiplying the number of options in each basket (3 × 2 = 6)
 - **C)** By subtracting the smaller option from the larger option
 - **D)** By dividing the total trials by two
 
-**Q25.** In real-world observational data, if an experiment of picking pens or fruits is conducted, how is empirical probability $P(E)$ defined using trial counts? *(Concept: Empirical Probability Application)*
-- **A)** Total trials divided by trials where $E$ happened
-- **B)** Trials where $E$ happened divided by total trials
-- **C)** Trials where $E$ happened minus total trials
-- **D)** Total trials plus trials where $E$ happened
+**Q25.** In real-world observational data, if an experiment of picking pens or fruits is conducted, how is empirical probability P(E) defined using trial counts? *(Concept: Empirical Probability Application)*
+- **A)** Total trials divided by trials where E happened
+- **B)** Trials where E happened divided by total trials
+- **C)** Trials where E happened minus total trials
+- **D)** Total trials plus trials where E happened
 
 **Q26.** When performing repeated trials in a real-world experiment (such as drawing items with replacement), what happens to the reliability of the empirical probability as the number of trials increases? *(Concept: Reliability of Trials)*
 - **A)** It becomes less reliable
@@ -218,16 +218,16 @@
 - **C)** Because the total trials are artificially forced to equal zero
 - **D)** Because theoretical probabilities physically alter the physical objects
 
-**Q29.** In the context of the fruit basket tree diagram ($3 \times 2 = 6$ outcomes), if each basket selection represents an uncertain action, what is each individual branch endpoint classified as? *(Concept: Tree Diagram Outcomes)*
+**Q29.** In the context of the fruit basket tree diagram (3 × 2 = 6 outcomes), if each basket selection represents an uncertain action, what is each individual branch endpoint classified as? *(Concept: Tree Diagram Outcomes)*
 - **A)** An impossible event
 - **B)** A single trial
 - **C)** An outcome
 - **D)** A probability bound of 1
 
-**Q30.** According to the chapter's revision notes, what are the absolute boundary limits for the numerical value of empirical probability $P(E)$ in any real-world dataset? *(Concept: Probability Boundaries)*
+**Q30.** According to the chapter's revision notes, what are the absolute boundary limits for the numerical value of empirical probability P(E) in any real-world dataset? *(Concept: Probability Boundaries)*
 - **A)** Between -1 and +1
 - **B)** Between 0 and infinity
-- **C)** Between 0 and 1, inclusive ($0 \le P(E) \le 1$)
+- **C)** Between 0 and 1, inclusive (0 ≤ P(E) ≤ 1)
 - **D)** Exactly equal to 0.5 always
 
 ---
@@ -235,28 +235,28 @@
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **C** | Multiplying the options from Basket A and Basket B ($3 \times 2$) yields 6 total outcomes as shown in the tree diagram. |
+| 21 | **C** | Multiplying the options from Basket A and Basket B (3 × 2) yields 6 total outcomes as shown in the tree diagram. |
 | 22 | **B** | A tree diagram is explicitly referenced in the notes for tracking sequential selections like fruits from baskets. |
 | 23 | **C** | The tree diagram with weighted branches models sequential selections (picking a pen twice with replacement). |
-| 24 | **B** | Total outcomes in multi-step tree diagrams are found by multiplying the number of independent choices ($3 \times 2 = 6$). |
-| 25 | **B** | Empirical probability is strictly calculated as the ratio of trials where $E$ happened to the total number of trials. |
+| 24 | **B** | Total outcomes in multi-step tree diagrams are found by multiplying the number of independent choices (3 × 2 = 6). |
+| 25 | **B** | Empirical probability is strictly calculated as the ratio of trials where E happened to the total number of trials. |
 | 26 | **C** | As trials increase, experimental probability becomes more reliable and converges toward the true probability. |
 | 27 | **A** | Theoretical probability uses logical reasoning *before* an event, whereas experimental probability uses data *after* trials. |
 | 28 | **B** | Random variations average out as trials increase, connecting experimental results to the law of large numbers. |
 | 29 | **C** | Each distinct endpoint or branch combination on a tree diagram represents a possible outcome of the experiment. |
-| 30 | **C** | The empirical probability $P(E)$ always satisfies the compound inequality $0 \le P(E) \le 1$. |
+| 30 | **C** | The empirical probability P(E) always satisfies the compound inequality 0 ≤ P(E) ≤ 1. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** In an experiment involving 500 total trials, an event $E$ is observed to happen in 135 trials. What is the empirical probability $P(E)$? *(Concept: Empirical Probability Calculation)*
-- **A)** $0.135$
-- **B)** $0.270$
-- **C)** $0.350$
-- **D)** $0.500$
+**Q31.** In an experiment involving 500 total trials, an event E is observed to happen in 135 trials. What is the empirical probability P(E)? *(Concept: Empirical Probability Calculation)*
+- **A)** 0.135
+- **B)** 0.270
+- **C)** 0.350
+- **D)** 0.500
 
-**Q32.** If the empirical probability of a specific event occurring in a dataset is calculated as $0$, how must the number of favourable trials for this event relate to the total number of trials? *(Concept: Impossible Event Analysis)*
+**Q32.** If the empirical probability of a specific event occurring in a dataset is calculated as 0, how must the number of favourable trials for this event relate to the total number of trials? *(Concept: Impossible Event Analysis)*
 - **A)** Favourable trials equal total trials
 - **B)** Favourable trials equal half of total trials
 - **C)** Favourable trials equal zero
@@ -268,17 +268,17 @@
 - **C)** 9
 - **D)** 27
 
-**Q34.** An experimental dataset records that an event $E$ occurred in all 450 trials out of 450 total trials. What is the empirical probability $P(E)$, and what does it represent in the data? *(Concept: Certain Event Analysis)*
-- **A)** $P(E) = 0$; impossible event
-- **B)** $P(E) = 1$; certain event
-- **C)** $P(E) = 0.5$; neutral event
-- **D)** $P(E) = 450$; invalid probability
+**Q34.** An experimental dataset records that an event E occurred in all 450 trials out of 450 total trials. What is the empirical probability P(E), and what does it represent in the data? *(Concept: Certain Event Analysis)*
+- **A)** P(E) = 0; impossible event
+- **B)** P(E) = 1; certain event
+- **C)** P(E) = 0.5; neutral event
+- **D)** P(E) = 450; invalid probability
 
-**Q35.** Which of the following numerical values could **never** represent the empirical probability $P(E)$ of an event based on real observational data? *(Concept: Probability Range Boundaries)*
-- **A)** $0.000$
-- **B)** $1.000$
-- **C)** $0.999$
-- **D)** $1.045$
+**Q35.** Which of the following numerical values could **never** represent the empirical probability P(E) of an event based on real observational data? *(Concept: Probability Range Boundaries)*
+- **A)** 0.000
+- **B)** 1.000
+- **C)** 0.999
+- **D)** 1.045
 
 **Q36.** Based on the principles of experimental probability and trial accumulation, what happens to the reliability of empirical probability when a coin or die experiment is scaled from 50 trials to 5,000 trials? *(Concept: Trial Accumulation Effect)*
 - **A)** Reliability decreases due to data overload
@@ -298,7 +298,7 @@
 - **C)** Theoretical probability is calculated before an event occurs using logical reasoning about equally likely outcomes.
 - **D)** Experimental and theoretical probabilities are always identical regardless of trial count.
 
-**Q39.** If an experiment yields 85 favourable outcomes out of a total of 200 trials, which step correctly computes the empirical probability $P(E)$? *(Concept: Step-by-Step Probability Calculation)*
+**Q39.** If an experiment yields 85 favourable outcomes out of a total of 200 trials, which step correctly computes the empirical probability P(E)? *(Concept: Step-by-Step Probability Calculation)*
 - **A)** Divide 200 by 85
 - **B)** Divide 85 by 200
 - **C)** Subtract 85 from 200
@@ -316,15 +316,15 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | $P(E) = \frac{135}{500} = \frac{270}{1000} = 0.270$. |
-| 32 | **C** | An empirical probability of $0$ means the event never happened, so favourable trials equal zero. |
-| 33 | **C** | Multiplying the options for each independent step gives $3 \times 3 = 9$ total outcomes. |
-| 34 | **B** | When an event happens in every trial, $P(E) = \frac{450}{450} = 1$, representing a certain event in the data. |
-| 35 | **D** | Empirical probabilities must fall within the range $0 \le P(E) \le 1$, making $1.045$ impossible. |
+| 31 | **B** | P(E) = 135/500 = 270/1000 = 0.270. |
+| 32 | **C** | An empirical probability of 0 means the event never happened, so favourable trials equal zero. |
+| 33 | **C** | Multiplying the options for each independent step gives 3 × 3 = 9 total outcomes. |
+| 34 | **B** | When an event happens in every trial, P(E) = 450/450 = 1, representing a certain event in the data. |
+| 35 | **D** | Empirical probabilities must fall within the range 0 ≤ P(E) ≤ 1, making 1.045 impossible. |
 | 36 | **B** | Increasing the number of trials increases reliability because random variations average out. |
-| 37 | **D** | Combining 3 options from Basket A with 2 from Basket B produces $3 \times 2 = 6$ outcomes. |
+| 37 | **D** | Combining 3 options from Basket A with 2 from Basket B produces 3 × 2 = 6 outcomes. |
 | 38 | **C** | Theoretical probability relies on prior logical reasoning about equally likely outcomes before an event occurs. |
-| 39 | **B** | Empirical probability formula is $\frac{\text{favourable trials}}{\text{total trials}}$, which is $\frac{85}{200}$. |
+| 39 | **B** | Empirical probability formula is favourable trials/total trials, which is 85/200. |
 | 40 | **B** | Random variations average out over a large number of trials, aligning with the law of large numbers. |
 
 ---
@@ -337,7 +337,7 @@
 - **C)** An event is a collection of one or more outcomes of an experiment.
 - **D)** An outcome is a possible result of an experiment or trial.
 
-**Q42.** Consider the properties of empirical probability $P(E)$. Which of the following statements is **FALSE**? *(Concept: Probability Range Trap)*
+**Q42.** Consider the properties of empirical probability P(E). Which of the following statements is **FALSE**? *(Concept: Probability Range Trap)*
 - **A)** The empirical probability of an event can be equal to 0.
 - **B)** The empirical probability of an event can be equal to 1.
 - **C)** The empirical probability of an event can be equal to 1.5 if data has excess trials.
@@ -356,16 +356,16 @@
 - **D)** The reliability pattern of empirical probability with increasing trials is connected to the law of large numbers.
 
 **Q45.** Which of the following assertions about impossible and certain events in experimental data is **INCORRECT**? *(Concept: Impossible/Certain Events Trap)*
-- **A)** If $P(E) = 0$ in experimental data, it signifies an impossible event in that dataset.
-- **B)** If $P(E) = 1$ in experimental data, it signifies a certain event in that dataset.
-- **C)** An event with $P(E) = 0$ means the event happened in every single trial.
-- **D)** Empirical probability is calculated as the fraction of trials where $E$ happened divided by total trials.
+- **A)** If P(E) = 0 in experimental data, it signifies an impossible event in that dataset.
+- **B)** If P(E) = 1 in experimental data, it signifies a certain event in that dataset.
+- **C)** An event with P(E) = 0 means the event happened in every single trial.
+- **D)** Empirical probability is calculated as the fraction of trials where E happened divided by total trials.
 
 **Q46.** Examine the following statements about how empirical probability is structured. Which one is **INCORRECT**? *(Concept: Empirical Probability Formula Trap)*
 - **A)** Empirical probability is calculated directly from real experimental or observational data.
 - **B)** Empirical probability is expressed as a fraction of favourable trials over total trials.
 - **C)** Empirical probability can be computed purely through theoretical logic without any observational data.
-- **D)** Empirical probability values are constrained within the range $0 \le P(E) \le 1$.
+- **D)** Empirical probability values are constrained within the range 0 ≤ P(E) ≤ 1.
 
 **Q47.** Which of the following statements concerning multi-step experiments and tree diagrams is **FALSE**? *(Concept: Tree Diagram Analysis Trap)*
 - **A)** A tree diagram can be used to visually represent combined outcomes like picking a fruit from Basket A and one from Basket B.
@@ -397,10 +397,10 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 41 | **B** | An outcome is a single possible result, whereas an event is a collection of one or more outcomes. |
-| 42 | **C** | Empirical probability $P(E)$ can never exceed 1 or be less than 0 ($0 \le P(E) \le 1$). |
+| 42 | **C** | Empirical probability P(E) can never exceed 1 or be less than 0 (0 ≤ P(E) ≤ 1). |
 | 43 | **C** | Experimental probability uses actual observational data from performed trials, unlike theoretical probability. |
 | 44 | **A** | Experimental probability actually *gains* reliability as the number of trials increases, not loses it. |
-| 45 | **C** | An event with $P(E) = 0$ means it did not happen in any trial; happening in every trial gives $P(E) = 1$. |
+| 45 | **C** | An event with P(E) = 0 means it did not happen in any trial; happening in every trial gives P(E) = 1. |
 | 46 | **C** | Empirical probability requires real experimental or observational data, not pure theoretical logic. |
 | 47 | **C** | Tree diagrams are specifically designed for multi-step experiments (like sequences of choices). |
 | 48 | **C** | Experimental probability requires performing actual trials, whereas theoretical probability is calculated beforehand. |
@@ -412,7 +412,7 @@
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
 **Q51.** Consider the following statements:  
-**Assertion (A):** The empirical probability of any event $E$ always satisfies $0 \le P(E) \le 1$.  
+**Assertion (A):** The empirical probability of any event E always satisfies 0 ≤ P(E) ≤ 1.  
 **Reason (R):** The number of trials where an event happens can never exceed the total number of trials. *(Concept: Assertion-Reason Empirical Probability Range)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
@@ -420,8 +420,8 @@
 - **D)** (A) is false, but (R) is true.
 
 **Q52.** Consider the following statements:  
-**Assertion (A):** If an event has an empirical probability $P(E) = 0$ in an observational dataset, it is termed an impossible event.  
-**Reason (R):** An empirical probability of $0$ means the favourable trials count is equal to zero. *(Concept: Assertion-Reason Impossible Event)*
+**Assertion (A):** If an event has an empirical probability P(E) = 0 in an observational dataset, it is termed an impossible event.  
+**Reason (R):** An empirical probability of 0 means the favourable trials count is equal to zero. *(Concept: Assertion-Reason Impossible Event)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -467,7 +467,7 @@
 - **C)** A collection of one or more outcomes of an experiment.
 - **D)** The ratio of total trials to favourable trials.
 
-**Q58.** If a dataset shows that an event occurred in every single trial conducted (favourable trials equal total trials), what is the empirical probability $P(E)$? *(Concept: Master Revision Certain Event)*
+**Q58.** If a dataset shows that an event occurred in every single trial conducted (favourable trials equal total trials), what is the empirical probability P(E)? *(Concept: Master Revision Certain Event)*
 - **A)** 0
 - **B)** 0.5
 - **C)** 1
@@ -495,7 +495,7 @@
 | 52 | **A** | An empirical probability of 0 correctly signifies an impossible event in the data because zero trials were favourable. |
 | 53 | **A** | Larger trial counts stabilize experimental data by smoothing out random fluctuations via the law of large numbers. |
 | 54 | **D** | Assertion is false because theoretical and experimental probabilities are calculated at different times (before vs after). |
-| 55 | **A** | Both statements are true; sequential branch counts multiply to find the total outcomes in tree diagrams ($3 \times 2 = 6$). |
+| 55 | **A** | Both statements are true; sequential branch counts multiply to find the total outcomes in tree diagrams (3 × 2 = 6). |
 | 56 | **B** | An experiment or trial is formally defined as an action with an uncertain result. |
 | 57 | **C** | An event is defined as a collection of one or more outcomes of an experiment. |
 | 58 | **C** | When an event happens in every trial, the ratio becomes (Total Trials)/(Total Trials) = 1 (certain event). |

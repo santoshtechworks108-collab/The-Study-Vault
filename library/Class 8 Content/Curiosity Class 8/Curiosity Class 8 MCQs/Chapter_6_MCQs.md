@@ -22,11 +22,11 @@
 - **C)** Pascal (Pa)
 - **D)** Watt (W)
 
-**Q3.** What is the mathematical formula used to calculate pressure ($P$) for a solid surface? *(Concept: Formula for Solid Pressure)*
-- **A)** $P = F \times A$
-- **B)** $P = \frac{A}{F}$
-- **C)** $P = \frac{F}{A}$
-- **D)** $P = F + A$
+**Q3.** What is the mathematical formula used to calculate pressure (P) for a solid surface? *(Concept: Formula for Solid Pressure)*
+- **A)** P = F × A
+- **B)** P = A/F
+- **C)** P = F/A
+- **D)** P = F + A
 
 **Q4.** How does pressure change if the area decreases while the applied force remains constant? *(Concept: Effect of Area on Pressure)*
 - **A)** Pressure decreases
@@ -41,10 +41,10 @@
 - **D)** In all directions
 
 **Q6.** What is the formula for liquid pressure at rest? *(Concept: Formula for Liquid Pressure)*
-- **A)** $P = \frac{F}{A}$
-- **B)** $P = h\rho g$
-- **C)** $P = mgh$
-- **D)** $P = \frac{h}{g}$
+- **A)** P = F/A
+- **B)** P = h\rho g
+- **C)** P = mgh
+- **D)** P = h/g
 
 **Q7.** What causes atmospheric pressure around us? *(Concept: Cause of Atmospheric Pressure)*
 - **A)** The rotation of the Earth on its axis
@@ -74,11 +74,11 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 1 | **B** | Pressure is defined strictly as the force acting per unit area of a surface. |
-| 2 | **C** | The SI unit of pressure is the Pascal (Pa), equivalent to $1\text{ N/m}^2$. |
-| 3 | **C** | Pressure equals force divided by area ($P = F/A$). |
+| 2 | **C** | The SI unit of pressure is the Pascal (Pa), equivalent to 1 N/m^2. |
+| 3 | **C** | Pressure equals force divided by area (P = F/A). |
 | 4 | **B** | Decreasing the surface area for a constant force increases the pressure produced. |
 | 5 | **D** | Liquid pressure acts in all directions: downwards, sideways, and throughout the liquid. |
-| 6 | **B** | Liquid pressure at rest is calculated using $P = h\rho g$ (depth, density, gravity). |
+| 6 | **B** | Liquid pressure at rest is calculated using P = h\rho g (depth, density, gravity). |
 | 7 | **B** | Atmospheric pressure is exerted by the total weight of the air column surrounding Earth. |
 | 8 | **B** | As you go higher in altitude, atmospheric pressure progressively decreases. |
 | 9 | **B** | Wind is the natural movement of air flowing from a region of higher pressure to lower pressure. |
@@ -88,11 +88,11 @@
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** What is the formal definition and numerical equivalence of one pascal ($1\text{ Pa}$)? *(Concept: Definition of One Pascal)*
-- **A)** A force of $1\text{ N}$ acting on an area of $1\text{ cm}^2$
-- **B)** A force of $1\text{ N}$ acting on an area of $1\text{ m}^2$
-- **C)** A force of $1\text{ kg}$ acting on an area of $1\text{ m}^2$
-- **D)** A force of $10\text{ N}$ acting on an area of $1\text{ m}^2$
+**Q11.** What is the formal definition and numerical equivalence of one pascal (1 Pa)? *(Concept: Definition of One Pascal)*
+- **A)** A force of 1 N acting on an area of 1 cm^2
+- **B)** A force of 1 N acting on an area of 1 m^2
+- **C)** A force of 1 kg acting on an area of 1 m^2
+- **D)** A force of 10 N acting on an area of 1 m^2
 
 **Q12.** Why does a sharp knife cut objects much more easily than a blunt knife when the same muscular force is applied? *(Concept: Effect of Area on Pressure)*
 - **A)** The sharp edge has a larger area, reducing the pressure.
@@ -103,7 +103,7 @@
 **Q13.** Which of the following factors does liquid pressure at rest depend upon? *(Concept: Factors Affecting Liquid Pressure)*
 - **A)** Shape, width, and volume of the container
 - **B)** Colour and temperature of the liquid
-- **C)** Depth ($h$), density ($\rho$), and acceleration due to gravity ($g$)
+- **C)** Depth (h), density (\rho), and acceleration due to gravity (g)
 - **D)** Surface area of the liquid's top surface
 
 **Q14.** Why are overhead water storage tanks in buildings always placed at a significant height? *(Concept: Application of Liquid Pressure)*
@@ -153,10 +153,10 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | One pascal is defined as a force of $1\text{ N}$ acting uniformly over an area of $1\text{ m}^2$ ($1\text{ Pa} = 1\text{ N/m}^2$). |
+| 11 | **B** | One pascal is defined as a force of 1 N acting uniformly over an area of 1 m^2 (1 Pa = 1 N/m^2). |
 | 12 | **B** | A sharp knife has a much smaller surface area at its cutting edge, which creates greater pressure for the same applied force. |
-| 13 | **C** | Liquid pressure at rest is determined strictly by the formula $P = h\rho g$ (depth, density, and gravity) and is independent of container shape. |
-| 14 | **B** | Placing water tanks at a height increases the depth ($h$), generating sufficient liquid pressure for smooth water flow through plumbing. |
+| 13 | **C** | Liquid pressure at rest is determined strictly by the formula P = h\rho g (depth, density, and gravity) and is independent of container shape. |
+| 14 | **B** | Placing water tanks at a height increases the depth (h), generating sufficient liquid pressure for smooth water flow through plumbing. |
 | 15 | **C** | Internal bodily fluids and gases exert an outward pressure that perfectly balances the inward atmospheric pressure. |
 | 16 | **B** | Land possesses a lower specific heat capacity than water, causing it to heat up and cool down much faster than the sea. |
 | 17 | **B** | During the day, land heats faster than the sea creating low pressure over land, causing a sea breeze to blow from sea to land. |
@@ -181,7 +181,7 @@
 - **D)** To decrease the total weight of the backpack
 
 **Q23.** Why does a hole near the bottom of a water-filled container shoot water much farther than a hole near the top? *(Concept: Depth and Liquid Pressure)*
-- **A)** Because liquid pressure increases with depth ($P = h\rho g$), giving water at the bottom a higher exit pressure
+- **A)** Because liquid pressure increases with depth (P = h\rho g), giving water at the bottom a higher exit pressure
 - **B)** Because gravity pulls water sideways more strongly near the base of any container
 - **C)** Because the atmospheric pressure is higher at the bottom of the container
 - **D)** Because water molecules are compressed tightly at the top surface
@@ -234,8 +234,8 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 21 | **B** | Wide feet distribute weight over a larger area, reducing pressure so camels do not sink in soft sand. |
-| 22 | **C** | Broad straps increase surface area ($A$), which decreases the pressure ($P = F/A$) felt on the shoulders. |
-| 23 | **A** | Liquid pressure increases with depth ($P = h\rho g$), meaning greater height of water above produces higher exit pressure. |
+| 22 | **C** | Broad straps increase surface area (A), which decreases the pressure (P = F/A) felt on the shoulders. |
+| 23 | **A** | Liquid pressure increases with depth (P = h\rho g), meaning greater height of water above produces higher exit pressure. |
 | 24 | **C** | Greater height of the water column provides the necessary liquid pressure to push water through household pipes and taps. |
 | 25 | **A** | Pushing out air creates lower pressure inside the sucker, allowing higher surrounding atmospheric pressure to clamp it down. |
 | 26 | **B** | Holes allow wind to pass through, preventing a large pressure difference that causes solid banners to tear. |
@@ -248,19 +248,19 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** A block exerts a force of $500\text{ N}$ on the ground through a base area of $0.5\text{ m}^2$. What is the pressure exerted by the block on the ground? *(Concept: Solid Pressure Numerical)*
-- **A)** $250\text{ Pa}$
-- **B)** $1000\text{ Pa}$
-- **C)** $500\text{ Pa}$
-- **D)** $2000\text{ Pa}$
+**Q31.** A block exerts a force of 500 N on the ground through a base area of 0.5 m^2. What is the pressure exerted by the block on the ground? *(Concept: Solid Pressure Numerical)*
+- **A)** 250 Pa
+- **B)** 1000 Pa
+- **C)** 500 Pa
+- **D)** 2000 Pa
 
-**Q32.** A nail with a tiny tip area of $0.001\text{ m}^2$ is struck with a force of $50\text{ N}$. What is the pressure produced at its tip? *(Concept: High Pressure Calculation)*
-- **A)** $50\text{ Pa}$
-- **B)** $500\text{ Pa}$
-- **C)** $5000\text{ Pa}$
-- **D)** $50000\text{ Pa}$
+**Q32.** A nail with a tiny tip area of 0.001 m^2 is struck with a force of 50 N. What is the pressure produced at its tip? *(Concept: High Pressure Calculation)*
+- **A)** 50 Pa
+- **B)** 500 Pa
+- **C)** 5000 Pa
+- **D)** 50000 Pa
 
-**Q33.** Two identical vessels hold water to different heights of $20\text{ cm}$ and $40\text{ cm}$, respectively. How does the liquid pressure at the base of the $40\text{ cm}$ vessel compare to that of the $20\text{ cm}$ vessel? *(Concept: Liquid Pressure Depth Ratio)*
+**Q33.** Two identical vessels hold water to different heights of 20 cm and 40 cm, respectively. How does the liquid pressure at the base of the 40 cm vessel compare to that of the 20 cm vessel? *(Concept: Liquid Pressure Depth Ratio)*
 - **A)** It is half the pressure
 - **B)** It is equal to the pressure
 - **C)** It is twice the pressure
@@ -268,7 +268,7 @@
 
 **Q34.** Why does a hole located near the bottom of a water-filled container shoot water much farther than a hole located near the top? *(Concept: Depth and Liquid Pressure Analysis)*
 - **A)** The bottom hole has a larger width and area.
-- **B)** Liquid pressure increases with depth ($P = h\rho g$), so the lower hole experiences a greater water column height above it.
+- **B)** Liquid pressure increases with depth (P = h\rho g), so the lower hole experiences a greater water column height above it.
 - **C)** Atmospheric pressure acts only at the bottom of containers.
 - **D)** Water density is higher at the bottom of any container.
 
@@ -279,10 +279,10 @@
 - **D)** Holes make the fabric of the banner heavier and more stable.
 
 **Q36.** During a sunny afternoon at a coastal region, land heats up much faster than the sea. What is the step-by-step sequence leading to a sea breeze? *(Concept: Step-by-Step Coastal Wind Reasoning)*
-- **A)** Sea air heats up $\rightarrow$ High pressure over sea $\rightarrow$ Wind blows from land to sea.
-- **B)** Land air heats up and rises $\rightarrow$ Low pressure forms over land $\rightarrow$ Cooler air rushes in from the sea (Sea Breeze).
-- **C)** Sea water evaporates rapidly $\rightarrow$ Equal pressure everywhere $\rightarrow$ No wind is produced.
-- **D)** Land cools down $\rightarrow$ High pressure over land $\rightarrow$ Wind blows from sea to land.
+- **A)** Sea air heats up → High pressure over sea → Wind blows from land to sea.
+- **B)** Land air heats up and rises → Low pressure forms over land → Cooler air rushes in from the sea (Sea Breeze).
+- **C)** Sea water evaporates rapidly → Equal pressure everywhere → No wind is produced.
+- **D)** Land cools down → High pressure over land → Wind blows from sea to land.
 
 **Q37.** Why does an airplane passenger sometimes experience their ears "pop" during rapid takeoff or ascent? *(Concept: Altitude and Atmospheric Pressure Reasoning)*
 - **A)** Outside atmospheric pressure increases faster than the body can adjust.
@@ -302,27 +302,27 @@
 - **C)** Because ocean currents flow in opposite directions near the equator
 - **D)** Because landmasses are distributed unevenly across the globe
 
-**Q40.** If a force of $200\text{ N}$ is applied uniformly over a surface area of $4\text{ m}^2$, what is the resulting pressure? *(Concept: Basic Solid Pressure Calculation)*
-- **A)** $25\text{ Pa}$
-- **B)** $50\text{ Pa}$
-- **C)** $100\text{ Pa}$
-- **D)** $800\text{ Pa}$
+**Q40.** If a force of 200 N is applied uniformly over a surface area of 4 m^2, what is the resulting pressure? *(Concept: Basic Solid Pressure Calculation)*
+- **A)** 25 Pa
+- **B)** 50 Pa
+- **C)** 100 Pa
+- **D)** 800 Pa
 
 ---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Calculated using $P = \frac{F}{A} = \frac{500\text{ N}}{0.5\text{ m}^2} = 1000\text{ Pa}$. |
-| 32 | **D** | Calculated using $P = \frac{F}{A} = \frac{50\text{ N}}{0.001\text{ m}^2} = 50000\text{ Pa}$. |
-| 33 | **C** | Liquid pressure $P = h\rho g$ is directly proportional to depth $h$, so double the height gives double the pressure ($\frac{40}{20} = 2$). |
-| 34 | **B** | Liquid pressure increases directly with depth ($P = h\rho g$), meaning greater water column height above the lower hole produces higher exit pressure. |
+| 31 | **B** | Calculated using P = F/A = 500 N/0.5 m^2 = 1000 Pa. |
+| 32 | **D** | Calculated using P = F/A = 50 N/0.001 m^2 = 50000 Pa. |
+| 33 | **C** | Liquid pressure P = h\rho g is directly proportional to depth h, so double the height gives double the pressure (40/20 = 2). |
+| 34 | **B** | Liquid pressure increases directly with depth (P = h\rho g), meaning greater water column height above the lower hole produces higher exit pressure. |
 | 35 | **A** | Holes allow air to pass through freely, equalising pressure between the front and back of the banner and sharply reducing the net tearing force. |
 | 36 | **B** | Land heats faster than sea during the day, causing warm air to rise and create low pressure over land, drawing cooler air from the sea. |
 | 37 | **B** | As altitude increases, outside atmospheric pressure drops while middle-ear pressure stays higher until the Eustachian tube equalises it. |
 | 38 | **B** | Warm ocean water continuously supplies moisture and latent heat from condensation, which powers and intensifies tropical cyclones. |
 | 39 | **A** | The rotation of Earth on its axis (Coriolis effect) deflects moving winds, causing counterclockwise rotation in the Northern Hemisphere. |
-| 40 | **B** | Calculated using $P = \frac{F}{A} = \frac{200\text{ N}}{4\text{ m}^2} = 50\text{ Pa}$. |
+| 40 | **B** | Calculated using P = F/A = 200 N/4 m^2 = 50 Pa. |
 
 ---
 
@@ -376,7 +376,7 @@
 - **C)** The intense low-pressure vacuum at the exact center of the eye.
 - **D)** The high surface friction encountered when moving over landmasses.
 
-**Q49. Which of the following statements correctly contrasts solid pressure and liquid pressure formulas ($P = F/A$ vs $P = h\rho g$)? *(Concept: Pressure Formulas Comparison)*
+**Q49. Which of the following statements correctly contrasts solid pressure and liquid pressure formulas (P = F/A vs P = h\rho g)? *(Concept: Pressure Formulas Comparison)*
 - **A)** Solid pressure depends on depth, whereas liquid pressure depends strictly on container width.
 - **B)** Solid pressure depends on force and contact area, whereas liquid pressure depends on depth, liquid density, and gravity.
 - **C)** Both solid pressure and liquid pressure are independent of area.
@@ -398,26 +398,26 @@
 | 42 | **C** | A sea breeze occurs because land heats faster than the sea, creating low pressure over the **land** (not the sea). |
 | 43 | **B** | The eye of a cyclone is a region of very **low** atmospheric pressure, not high pressure. |
 | 44 | **B** | Atmospheric pressure **decreases** (not increases) with increasing altitude. |
-| 45 | **C** | Solid pressure ($P = F/A$) depends only on force ($F$) and area ($A$), not on the material's density. |
+| 45 | **C** | Solid pressure (P = F/A) depends only on force (F) and area (A), not on the material's density. |
 | 46 | **C** | Warm air rises and forms a **low-pressure** (not high-pressure) region near the surface. |
 | 47 | **C** | Standing under an isolated tall tree is extremely dangerous because trees attract lightning and can transmit lethal current through the ground. |
 | 48 | **A** | The Coriolis effect due to Earth's rotation dictates the spin direction (counterclockwise in the Northern Hemisphere). |
-| 49 | **B** | Solid pressure uses $P = F/A$ while liquid pressure uses $P = h\rho g$. |
+| 49 | **B** | Solid pressure uses P = F/A while liquid pressure uses P = h\rho g. |
 | 50 | **D** | Cyclones weaken over land due to lack of moisture/latent heat and increased friction; they do not strengthen over land. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** A heavy stone block of weight $1200\text{ N}$ rests on a horizontal floor. If it is turned so that its smallest face of area $0.2\text{ m}^2$ touches the floor, what pressure does it exert? *(Concept: Solid Pressure Calculation)*
-- **A)** $240\text{ Pa}$
-- **B)** $2400\text{ Pa}$
-- **C)** $6000\text{ Pa}$
-- **D)** $600\text{ Pa}$
+**Q51.** A heavy stone block of weight 1200 N rests on a horizontal floor. If it is turned so that its smallest face of area 0.2 m^2 touches the floor, what pressure does it exert? *(Concept: Solid Pressure Calculation)*
+- **A)** 240 Pa
+- **B)** 2400 Pa
+- **C)** 6000 Pa
+- **D)** 600 Pa
 
 **Q52.** Consider the following two statements:
 * **Assertion (A):** Overhead water storage tanks in residential buildings are always installed at a significant height above the ground floor.
-* **Reason (R):** Liquid pressure is directly proportional to the depth or height of the liquid column above the point of outlet ($P = h\rho g$).
+* **Reason (R):** Liquid pressure is directly proportional to the depth or height of the liquid column above the point of outlet (P = h\rho g).
 *(Concept: Assertion–Reason on Liquid Pressure)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
@@ -425,10 +425,10 @@
 - **D)** (A) is false, but (R) is true.
 
 **Q53.** Which of the following physical factors does **NOT** directly affect the pressure exerted by a liquid at rest? *(Concept: Factors Affecting Liquid Pressure Exception)*
-- **A)** The height or depth of the liquid column ($h$)
-- **B)** The density of the liquid ($\rho$)
+- **A)** The height or depth of the liquid column (h)
+- **B)** The density of the liquid (\rho)
 - **C)** The cross-sectional width or shape of the container
-- **D)** The acceleration due to gravity ($g$)
+- **D)** The acceleration due to gravity (g)
 
 **Q54.** Why do commercial banners and large hoardings have multiple small holes punched into them? *(Concept: Wind Pressure Equalisation Application)*
 - **A)** To increase the overall weight of the banner so it hangs straight
@@ -463,11 +463,11 @@
 - **C)** They rotate clockwise in the Southern Hemisphere.
 - **D)** Their direction of rotation is completely independent of Earth's rotation or the Coriolis effect.
 
-**Q59.** If a force of $400\text{ N}$ is applied uniformly over a surface area of $8\text{ m}^2$, what is the resulting pressure? *(Concept: Basic Solid Pressure Numerical)*
-- **A)** $3200\text{ Pa}$
-- **B)** $50\text{ Pa}$
-- **C)** $0.02\text{ Pa}$
-- **D)** $500\text{ Pa}$
+**Q59.** If a force of 400 N is applied uniformly over a surface area of 8 m^2, what is the resulting pressure? *(Concept: Basic Solid Pressure Numerical)*
+- **A)** 3200 Pa
+- **B)** 50 Pa
+- **C)** 0.02 Pa
+- **D)** 500 Pa
 
 **Q60.** Consider the following two statements:
 * **Assertion (A):** Tropical cyclones rapidly weaken and dissipate when they move over land.
@@ -483,15 +483,15 @@
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **C** | Pressure $P = F/A = 1200 / 0.2 = 6000\text{ Pa}$. |
-| 52 | **A** | Liquid pressure increases with depth ($P = h\rho g$), requiring elevated tanks to provide sufficient head pressure. |
+| 51 | **C** | Pressure P = F/A = 1200 / 0.2 = 6000 Pa. |
+| 52 | **A** | Liquid pressure increases with depth (P = h\rho g), requiring elevated tanks to provide sufficient head pressure. |
 | 53 | **C** | Liquid pressure at rest is independent of container shape or width. |
 | 54 | **B** | Holes allow wind to flow through, equalising pressure on both sides and preventing banners from tearing. |
 | 55 | **D** | Both statements are false; the eye is the *calmest, lowest-pressure* region, while the eyewall has the *strongest* winds. |
 | 56 | **A** | Land heats faster than sea during the day, creating low pressure over land that pulls in cooler sea air. |
 | 57 | **B** | Rapidly dropping altitude-based outside pressure creates a temporary pressure imbalance inside the ear until equalised. |
 | 58 | **D** | Cyclone spin direction is directly caused by Earth's rotation (the Coriolis effect), making option D incorrect. |
-| 59 | **B** | Pressure $P = F/A = 400 / 8 = 50\text{ Pa}$. |
+| 59 | **B** | Pressure P = F/A = 400 / 8 = 50 Pa. |
 | 60 | **A** | Land cuts off the storm's moisture/energy source and adds surface friction, causing it to weaken. |
 
 ---

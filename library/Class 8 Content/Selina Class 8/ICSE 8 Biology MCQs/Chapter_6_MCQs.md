@@ -115,7 +115,7 @@
 - **C)** Kidneys and pancreas
 - **D)** Lymph nodes and lungs
 
-**Q15.** What is the normal white blood cell (WBC) count per cubic millimeter ($\text{mm}^3$) of human blood? *(Concept: Blood Corpuscle Counts)*
+**Q15.** What is the normal white blood cell (WBC) count per cubic millimeter (mm^3) of human blood? *(Concept: Blood Corpuscle Counts)*
 - **A)** 4.5 to 5.5 million
 - **B)** 250,000 to 400,000
 - **C)** 5,000 to 10,000
@@ -146,10 +146,10 @@
 - **D)** Alveoli
 
 **Q20.** What is the standard resting blood pressure reading considered normal for a healthy adult human? *(Concept: Blood Pressure Values)*
-- **A)** $80/120 \text{ mmHg}$
-- **B)** $140/90 \text{ mmHg}$
-- **C)** $120/80 \text{ mmHg}$
-- **D)** $100/60 \text{ mmHg}$
+- **A)** 80/120  mmHg
+- **B)** 140/90  mmHg
+- **C)** 120/80  mmHg
+- **D)** 100/60  mmHg
 
 ---
 
@@ -160,12 +160,12 @@
 | 12 | **C** | Albumin is the key plasma protein responsible for maintaining the colloidal osmotic pressure of blood. |
 | 13 | **C** | Serum is defined strictly as plasma minus its clotting proteins like fibrinogen. |
 | 14 | **B** | Worn-out erythrocytes are phagocytosed and broken down primarily in the spleen and liver. |
-| 15 | **C** | Normal adult leucocyte count ranges between 5,000 and 10,000 cells per $\text{mm}^3$ of blood. |
+| 15 | **C** | Normal adult leucocyte count ranges between 5,000 and 10,000 cells per mm^3 of blood. |
 | 16 | **C** | Pericardial fluid lubricates the membrane layers, reducing friction during continuous heart contractions. |
 | 17 | **A** | Atrial systole is a brief phase lasting only about 0.1 seconds of the 0.8-second cardiac cycle. |
 | 18 | **B** | A sphygmomanometer attached to an inflatable cuff is the standard clinical instrument for measuring blood pressure. |
 | 19 | **B** | Lacteals are specialized lymphatic capillaries inside intestinal villi dedicated to lipid absorption. |
-| 20 | **C** | Normal resting systemic blood pressure is conventionally expressed as $120/80 \text{ mmHg}$ (systolic/diastolic). |
+| 20 | **C** | Normal resting systemic blood pressure is conventionally expressed as 120/80  mmHg (systolic/diastolic). |
 
 ---
 
@@ -177,7 +177,7 @@
 - **C)** Right Atrium
 - **D)** Left Ventricle
 
-**Q22.** A patient's blood pressure reading is recorded by a physician as $140/90 \text{ mmHg}$ using a sphygmomanometer. What do the numerator ($140$) and denominator ($90$) respectively represent in this clinical reading? *(Concept: Blood Pressure Measurements)*
+**Q22.** A patient's blood pressure reading is recorded by a physician as 140/90  mmHg using a sphygmomanometer. What do the numerator (140) and denominator (90) respectively represent in this clinical reading? *(Concept: Blood Pressure Measurements)*
 - **A)** Diastolic pressure / Systolic pressure
 - **B)** Pulse pressure / Mean arterial pressure
 - **C)** Systolic pressure / Diastolic pressure
@@ -189,17 +189,17 @@
 - **C)** Left Ventricle
 - **D)** Right Atrium
 
-**Q24.** During a routine medical check-up, a patient is found to have a severe drop in blood platelet count down to $30,000/\text{mm}^3$ (indicative of Dengue fever). What primary physiological complication is this patient most vulnerable to? *(Concept: Platelet Functions & Pathologies)*
+**Q24.** During a routine medical check-up, a patient is found to have a severe drop in blood platelet count down to 30,000/mm^3 (indicative of Dengue fever). What primary physiological complication is this patient most vulnerable to? *(Concept: Platelet Functions & Pathologies)*
 - **A)** Inability to transport oxygen to tissues
 - **B)** Severe internal bleeding due to impaired blood coagulation
 - **C)** Complete failure of antibody production
 - **D)** Drastic elevation of blood osmotic pressure
 
-**Q25.** A road accident victim with blood group **B Negative ($\text{B}^-$)** requires an emergency blood transfusion. Which of the following donor blood groups can safely provide red blood cells to this patient without causing agglutination? *(Concept: Blood Transfusion & Compatibility)*
-- **A)** Group $\text{A}^+$ and $\text{AB}^+$
-- **B)** Group $\text{AB}^-$ and $\text{A}^-$
-- **C)** Group $\text{B}^-$ and $\text{O}^-$
-- **D)** Group $\text{AB}^+$ only
+**Q25.** A road accident victim with blood group **B Negative (B^-)** requires an emergency blood transfusion. Which of the following donor blood groups can safely provide red blood cells to this patient without causing agglutination? *(Concept: Blood Transfusion & Compatibility)*
+- **A)** Group A^+ and AB^+
+- **B)** Group AB^- and A^-
+- **C)** Group B^- and O^-
+- **D)** Group AB^+ only
 
 **Q26.** When listening to heart sounds with a stethoscope, the second heart sound commonly described as "Dupp" is produced by the closure of which heart structures? *(Concept: Heart Sounds & Valve Mechanics)*
 - **A)** Atrioventricular (Tricuspid and Bicuspid) valves
@@ -219,7 +219,7 @@
 - **C)** Vein
 - **D)** Lymphatic lacteal
 
-**Q29.** A pregnant woman who is $\text{Rh}^-$ carries an $\text{Rh}^+$ fetus. If fetal RBCs enter her bloodstream during childbirth, her immune system produces anti-Rh antibodies. In a subsequent $\text{Rh}^+$ pregnancy, these maternal antibodies can cross the placenta and destroy fetal red blood cells, causing a condition known as: *(Concept: Rh Incompatibility & Pregnancy)*
+**Q29.** A pregnant woman who is Rh^- carries an Rh^+ fetus. If fetal RBCs enter her bloodstream during childbirth, her immune system produces anti-Rh antibodies. In a subsequent Rh^+ pregnancy, these maternal antibodies can cross the placenta and destroy fetal red blood cells, causing a condition known as: *(Concept: Rh Incompatibility & Pregnancy)*
 - **A)** Leukemia
 - **B)** Erythroblastosis Fetalis
 - **C)** Atherosclerosis
@@ -237,33 +237,33 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | **21** | **B** | The right ventricle receives deoxygenated blood from the right atrium and pumps it into the pulmonary artery toward the lungs. |
-| **22** | **C** | $140 \text{ mmHg}$ is the systolic pressure (ventricular contraction), and $90 \text{ mmHg}$ is the diastolic pressure (ventricular relaxation). |
+| **22** | **C** | 140  mmHg is the systolic pressure (ventricular contraction), and 90  mmHg is the diastolic pressure (ventricular relaxation). |
 | **23** | **D** | Deoxygenated systemic blood returns via the venae cavae directly into the right atrium. |
 | **24** | **B** | Platelets (thrombocytes) release thromboplastin for blood clotting; a sharp drop (as in Dengue) causes severe bleeding risks. |
-| **25** | **C** | $\text{B}^-$ individuals can receive red blood cells from $\text{B}^-$ and universal donor $\text{O}^-$ without antibody-antigen clumping. |
+| **25** | **C** | B^- individuals can receive red blood cells from B^- and universal donor O^- without antibody-antigen clumping. |
 | **26** | **B** | The high-pitched "Dupp" sound is produced by the snap closure of the semilunar valves at the onset of ventricular diastole. |
 | **27** | **C** | The hepatic portal system routes nutrient-rich gut blood to the liver for metabolic processing, storage, and detoxification. |
 | **28** | **C** | Veins possess wide lumens, thin walls, and internal valves because blood flows under low pressure toward the heart. |
-| **29** | **B** | Maternal anti-Rh antibodies attacking fetal $\text{Rh}^+$ RBCs across the placenta leads to hemolytic disease of the newborn (Erythroblastosis Fetalis). |
+| **29** | **B** | Maternal anti-Rh antibodies attacking fetal Rh^+ RBCs across the placenta leads to hemolytic disease of the newborn (Erythroblastosis Fetalis). |
 | **30** | **B** | Lacteals are specialized lymph capillaries in intestinal villi dedicated to absorbing and transporting digested fats. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** During a cardiac cycle lasting $0.8$ seconds, if the duration of atrial systole is $0.1$ seconds and ventricular systole is $0.3$ seconds, what is the exact duration of joint diastole (relaxation of all chambers)? *(Concept: Cardiac Cycle Timing)*
-- **A)** $0.2 \text{ seconds}$
-- **B)** $0.4 \text{ seconds}$
-- **C)** $0.5 \text{ seconds}$
-- **D)** $0.7 \text{ seconds}$
+**Q31.** During a cardiac cycle lasting 0.8 seconds, if the duration of atrial systole is 0.1 seconds and ventricular systole is 0.3 seconds, what is the exact duration of joint diastole (relaxation of all chambers)? *(Concept: Cardiac Cycle Timing)*
+- **A)** 0.2  seconds
+- **B)** 0.4  seconds
+- **C)** 0.5  seconds
+- **D)** 0.7  seconds
 
-**Q32.** An analysis of a blood sample reveals a total count of $6,000 \text{ WBCs per mm}^3$ and $5,000,000 \text{ RBCs per mm}^3$. If a sudden pathogenic bacterial infection strikes the individual, which type of leucocytes will show an immediate primary phagocytic surge? *(Concept: Leucocyte Defense Mechanisms)*
+**Q32.** An analysis of a blood sample reveals a total count of 6,000  WBCs per mm^3 and 5,000,000  RBCs per mm^3. If a sudden pathogenic bacterial infection strikes the individual, which type of leucocytes will show an immediate primary phagocytic surge? *(Concept: Leucocyte Defense Mechanisms)*
 - **A)** Basophils and Eosinophils
 - **B)** Lymphocytes and Monocytes
 - **C)** Neutrophils and Monocytes
 - **D)** Erythrocytes and Thrombocytes
 
-**Q33.** A patient’s sphygmomanometer reading indicates $140/90 \text{ mmHg}$. Which specific heart event and vessel pressure correspond to the numerator ($140 \text{ mmHg}$)? *(Concept: Blood Pressure Mechanics)*
+**Q33.** A patient’s sphygmomanometer reading indicates 140/90  mmHg. Which specific heart event and vessel pressure correspond to the numerator (140  mmHg)? *(Concept: Blood Pressure Mechanics)*
 - **A)** Ventricular diastole; minimum pressure in the arteries
 - **B)** Ventricular systole; maximum pressure in the arteries
 - **C)** Atrial systole; pressure inside the vena cava
@@ -276,10 +276,10 @@
 - **D)** Plasma filtrate
 
 **Q35.** Which precise anatomical sequence correctly traces the pathway of oxygenated blood leaving the left ventricle and returning to the right atrium? *(Concept: Systemic Circulation Pathway)*
-- **A)** $\text{Left Ventricle} \rightarrow \text{Pulmonary Artery} \rightarrow \text{Lungs} \rightarrow \text{Pulmonary Veins} \rightarrow \text{Right Atrium}$
-- **B)** $\text{Left Ventricle} \rightarrow \text{Aorta} \rightarrow \text{Body Tissues} \rightarrow \text{Vena Cava} \rightarrow \text{Right Atrium}$
-- **C)** $\text{Right Ventricle} \rightarrow \text{Aorta} \rightarrow \text{Body Tissues} \rightarrow \text{Pulmonary Artery} \rightarrow \text{Left Atrium}$
-- **D)** $\text{Left Ventricle} \rightarrow \text{Pulmonary Veins} \rightarrow \text{Body Tissues} \rightarrow \text{Vena Cava} \rightarrow \text{Right Atrium}$
+- **A)** Left Ventricle → Pulmonary Artery → Lungs → Pulmonary Veins → Right Atrium
+- **B)** Left Ventricle → Aorta → Body Tissues → Vena Cava → Right Atrium
+- **C)** Right Ventricle → Aorta → Body Tissues → Pulmonary Artery → Left Atrium
+- **D)** Left Ventricle → Pulmonary Veins → Body Tissues → Vena Cava → Right Atrium
 
 **Q36.** Why is the left ventricular wall approximately three times thicker than the right ventricular wall? *(Concept: Heart Chamber Adaptations)*
 - **A)** The left ventricle must receive blood from four pulmonary veins instead of two.
@@ -287,7 +287,7 @@
 - **C)** The left ventricle contains the bicuspid valve which requires extra muscular support.
 - **D)** The left ventricle stores oxygenated blood, whereas the right ventricle stores deoxygenated blood.
 
-**Q37.** A pregnant woman with **$\text{Rh}^-$** blood group gives birth to an **$\text{Rh}^+$** child. During a subsequent pregnancy with another $\text{Rh}^+$ fetus, maternal anti-Rh antibodies cross the placenta and destroy fetal red blood cells, resulting in a condition called: *(Concept: Rh Incompatibility Pathologies)*
+**Q37.** A pregnant woman with **Rh^-** blood group gives birth to an **Rh^+** child. During a subsequent pregnancy with another Rh^+ fetus, maternal anti-Rh antibodies cross the placenta and destroy fetal red blood cells, resulting in a condition called: *(Concept: Rh Incompatibility Pathologies)*
 - **A)** Leukopenia
 - **B)** Erythroblastosis Fetalis
 - **C)** Thrombocytopenia
@@ -317,13 +317,13 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Total cardiac cycle ($0.8\text{s}$) minus Atrial Systole ($0.1\text{s}$) and Ventricular Systole ($0.3\text{s}$) leaves $0.4\text{ seconds}$ for joint diastole. |
+| 31 | **B** | Total cardiac cycle (0.8s) minus Atrial Systole (0.1s) and Ventricular Systole (0.3s) leaves 0.4 seconds for joint diastole. |
 | 32 | **C** | Neutrophils and monocytes act as primary phagocytes that engulf and destroy invading bacteria during infections. |
-| 33 | **B** | The numerator ($140 \text{ mmHg}$) represents systolic pressure, which is the maximum arterial pressure during ventricular contraction. |
+| 33 | **B** | The numerator (140  mmHg) represents systolic pressure, which is the maximum arterial pressure during ventricular contraction. |
 | 34 | **C** | Serum is plasma from which fibrinogen and other clotting proteins have been removed. |
 | 35 | **B** | Systemic circulation carries oxygenated blood from the left ventricle through the aorta to body tissues, returning via vena cava to the right atrium. |
 | 36 | **B** | The left ventricle requires a thicker, more muscular wall to pump blood against higher resistance through the entire systemic circulation. |
-| 37 | **B** | Maternal anti-Rh antibodies crossing the placenta to destroy fetal RBCs in an $\text{Rh}^+$ pregnancy causes erythroblastosis fetalis. |
+| 37 | **B** | Maternal anti-Rh antibodies crossing the placenta to destroy fetal RBCs in an Rh^+ pregnancy causes erythroblastosis fetalis. |
 | 38 | **C** | Veins possess wide lumens, thin walls, and internal valves to facilitate low-pressure blood flow back to the heart. |
 | 39 | **B** | The hepatic portal system routes nutrient-rich blood through the liver for metabolic processing, storage, and detoxification. |
 | 40 | **B** | Lacteals are specialized lymphatic capillaries located within intestinal villi specifically adapted for absorbing digested fats. |
@@ -383,7 +383,7 @@
 **Q49.** Which of the following statements regarding **Blood Transfusion and ABO/Rh Compatibility** is **CORRECT**? *(Concept: Blood Transfusion & Incompatibility)*
 - **A)** Individuals with blood group AB positive have anti-A and anti-b antibodies in their blood plasma.
 - **B)** Group O negative red blood cells lack A, B, and Rh antigens, making them safe universal donor cells.
-- **C)** An $\text{Rh}^-$ mother carrying an $\text{Rh}^+$ fetus is immune to any immune complications during subsequent pregnancies.
+- **C)** An Rh^- mother carrying an Rh^+ fetus is immune to any immune complications during subsequent pregnancies.
 - **D)** Universal recipients possess plasma containing antibodies against antigens A, B, and Rh factor.
 
 **Q50.** Which of the following statements concerning the **Hepatic Portal System** is **INCORRECT**? *(Concept: Hepatic Portal System)*
@@ -438,10 +438,10 @@
 - **D)** Serum contains dissolved oxygen while plasma carries carbon dioxide.
 
 **Q55.** In the double circulation pathway, blood leaving the right ventricle takes which precise anatomical route before reaching the left atrium? *(Concept: Circulation Pathways)*
-- **A)** Pulmonary Artery $\rightarrow$ Lungs $\rightarrow$ Pulmonary Veins
-- **B)** Aorta $\rightarrow$ Body Tissues $\rightarrow$ Vena Cava
-- **C)** Pulmonary Veins $\rightarrow$ Lungs $\rightarrow$ Pulmonary Artery
-- **D)** Superior Vena Cava $\rightarrow$ Right Atrium $\rightarrow$ Lungs
+- **A)** Pulmonary Artery → Lungs → Pulmonary Veins
+- **B)** Aorta → Body Tissues → Vena Cava
+- **C)** Pulmonary Veins → Lungs → Pulmonary Artery
+- **D)** Superior Vena Cava → Right Atrium → Lungs
 
 **Q56.** **Assertion (A):** The left ventricular wall of the human heart is approximately three times thicker than the right ventricular wall.  
 **Reason (R):** The left ventricle must pump oxygenated blood through the extensive systemic circulation against high peripheral resistance. *(Concept: Heart Chamber Adaptations)*

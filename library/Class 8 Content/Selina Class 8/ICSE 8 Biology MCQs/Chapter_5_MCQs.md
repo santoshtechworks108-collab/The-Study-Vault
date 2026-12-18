@@ -47,8 +47,8 @@
 - **D)** Phosphorus
 
 **Q7.** Which specific cells within the pancreatic Islets of Langerhans are responsible for secreting insulin? *(Concept: Pancreatic Secretions)*
-- **A)** Alpha cells ($\alpha$-cells)
-- **B)** Beta cells ($\beta$-cells)
+- **A)** Alpha cells (\alpha-cells)
+- **B)** Beta cells (\beta-cells)
 - **C)** Trophic cells
 - **D)** Cortical cells
 
@@ -82,7 +82,7 @@
 | 4 | **B** | The pituitary secretes trophic hormones that govern the activity of other endocrine glands like the thyroid and adrenals. |
 | 5 | **C** | Hyposecretion of Growth Hormone during childhood causes stunted physical growth known as dwarfism. |
 | 6 | **C** | Iodine is an essential building block for synthesizing thyroxine; its deficiency leads to simple goitre. |
-| 7 | **B** | Insulin is produced by the beta ($\beta$) cells of the Islets of Langerhans to lower blood glucose levels. |
+| 7 | **B** | Insulin is produced by the beta (\beta) cells of the Islets of Langerhans to lower blood glucose levels. |
 | 8 | **B** | Adrenaline acts as the emergency hormone to boost heart rate, breathing, and blood sugar during stress or danger. |
 | 9 | **B** | Puberty is the distinct window during adolescence when reproductive organs attain functional maturity. |
 | 10 | **C** | Diabetes Mellitus is marked by high blood sugar and glucose in urine due to insufficient insulin activity. |
@@ -122,8 +122,8 @@
 - **D)** Myxoedema
 
 **Q16.** Which specific cells within the Islets of Langerhans of the pancreas secrete Insulin? *(Concept: Pancreatic Cell Types)*
-- **A)** Alpha ($\alpha$) cells
-- **B)** Beta ($\beta$) cells
+- **A)** Alpha (\alpha) cells
+- **B)** Beta (\beta) cells
 - **C)** Acinar cells
 - **D)** Delta cells
 
@@ -162,7 +162,7 @@
 | 13 | **B** | Hyposecretion of ADH results in Diabetes Insipidus, characterized by the excretion of copious amounts of dilute urine. |
 | 14 | **C** | Iodine is an essential raw material required by the thyroid gland to synthesize thyroxine. |
 | 15 | **C** | Acromegaly is caused by GH hypersecretion in adults, leading to abnormal enlargement of facial bones, hands, and feet. |
-| 16 | **B** | Beta ($\beta$) cells of the Islets of Langerhans secrete insulin, which lowers blood glucose levels. |
+| 16 | **B** | Beta (\beta) cells of the Islets of Langerhans secrete insulin, which lowers blood glucose levels. |
 | 17 | **B** | Adrenaline actually *dilates* bronchioles to increase respiratory airflow, rather than constricting them. |
 | 18 | **B** | Addison's disease is caused by the hyposecretion of adrenocortical hormones, leading to low blood pressure and hypoglycemia. |
 | 19 | **C** | Estrogen controls female secondary sexual characteristics and the development of the reproductive tract. |
@@ -197,8 +197,8 @@
 - **D)** Simple Goitre
 
 **Q25.** The pancreas is classified as a heterocrine (mixed) gland because it possesses both exocrine and endocrine functional parts. Which specific cells make up its endocrine component (Islets of Langerhans), and what do they secrete? *(Concept: Pancreatic Secretions)*
-- **A)** $\alpha$-cells secrete Insulin; $\beta$-cells secrete Glucagon
-- **B)** $\beta$-cells secrete Insulin; $\alpha$-cells secrete Glucagon
+- **A)** \alpha-cells secrete Insulin; \beta-cells secrete Glucagon
+- **B)** \beta-cells secrete Insulin; \alpha-cells secrete Glucagon
 - **C)** Acinar cells secrete Thyroxine; Islet cells secrete Insulin
 - **D)** Cortical cells secrete Cortisone; Medullary cells secrete Adrenaline
 
@@ -241,7 +241,7 @@
 | 22 | **C** | The butterfly-shaped gland in the neck is the thyroid gland, which requires dietary iodine to synthesize thyroxine. |
 | 23 | **B** | Adrenaline dilates bronchioles to enhance oxygen intake, rather than constricting them. |
 | 24 | **C** | Hypersecretion of thyroxine in adults leads to Exophthalmic Goitre (Grave's disease), marked by high BMR and protruding eyeballs. |
-| 25 | **B** | The Islets of Langerhans contain $\beta$-cells that secrete insulin and $\alpha$-cells that secrete glucagon. |
+| 25 | **B** | The Islets of Langerhans contain \beta-cells that secrete insulin and \alpha-cells that secrete glucagon. |
 | 26 | **B** | Hyposecretion of ADH (Vasopressin) causes Diabetes Insipidus, characterized by large volumes of dilute urine without sugar. |
 | 27 | **C** | Testosterone stimulates male secondary sexual traits, including the deepening of the voice via laryngeal enlargement. |
 | 28 | **C** | Cushing's Syndrome is caused by the hypersecretion of cortisol from the adrenal cortex. |

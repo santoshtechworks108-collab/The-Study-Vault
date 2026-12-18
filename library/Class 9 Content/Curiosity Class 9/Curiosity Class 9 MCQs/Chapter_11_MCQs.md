@@ -261,10 +261,10 @@
 *(Concept: Plant Gametes Identification)*
 
 **Q32.** A student tracks the journey of an organic cell from its site of generation in a human male to the external environment. Which sequence accurately traces the primary anatomical pathway? *(Concept: Male Reproductive Pathway)*
-- **A)** Urethra $\rightarrow$ Vas deferens $\rightarrow$ Testes $\rightarrow$ Penis
-- **B)** Testes $\rightarrow$ Urethra $\rightarrow$ Vas deferens $\rightarrow$ Penis
-- **C)** Testes $\rightarrow$ Vas deferens $\rightarrow$ Urethra $\rightarrow$ Penis
-- **D)** Vas deferens $\rightarrow$ Testes $\rightarrow$ Urethra $\rightarrow$ Penis
+- **A)** Urethra → Vas deferens → Testes → Penis
+- **B)** Testes → Urethra → Vas deferens → Penis
+- **C)** Testes → Vas deferens → Urethra → Penis
+- **D)** Vas deferens → Testes → Urethra → Penis
 *(Concept: Male Reproductive Pathway)*
 
 **Q33.** During a comparative study of gestation periods and reproductive adaptations, a biologist plots the duration of embryonic development inside the mother versus the number of offspring produced. If Species Alpha is a mammal with a ~280-day gestation and Species Beta is an external-fertilising amphibian, which pattern is biologically expected? *(Concept: Comparative Gestation & Offspring Strategy)*
@@ -352,10 +352,10 @@
 - **Explanation:** An individual organism can live its entire lifespan without reproducing; thus, reproduction is essential for the *species*, not the individual.
 
 **Q42. Identify the INCORRECT pairing concerning flowering plant structures and their post-fertilisation fates.** *(Concept: Plant Post-Fertilisation Fates)*
-- **A)** Ovule $\rightarrow$ Seed
-- **B)** Ovary $\rightarrow$ Fruit
-- **C)** Stigma $\rightarrow$ Pollen Tube
-- **D)** Zygote $\rightarrow$ Embryo
+- **A)** Ovule → Seed
+- **B)** Ovary → Fruit
+- **C)** Stigma → Pollen Tube
+- **D)** Zygote → Embryo
 - **Answer:** **C**
 - **Explanation:** The stigma is the receptive surface for pollen grains, whereas the pollen tube is a structure grown by the germinating pollen grain down through the style.
 
@@ -484,10 +484,10 @@ Reason (R): The placenta is a disc-shaped tissue connecting the foetus to the ut
 - **D)** (A) is false, but (R) is true.
 
 **Q57.** What is the exact sequence of anatomical structures through which a human sperm cell passes from its site of origin to the exterior during ejaculation? *(Concept: Male Reproductive Pathway)*
-- **A)** Urethra $\rightarrow$ Vas deferens $\rightarrow$ Testes $\rightarrow$ Penis
-- **B)** Testes $\rightarrow$ Vas deferens $\rightarrow$ Urethra $\rightarrow$ Penis
-- **C)** Penis $\rightarrow$ Urethra $\rightarrow$ Vas deferens $\rightarrow$ Testes
-- **D)** Vas deferens $\rightarrow$ Testes $\rightarrow$ Penis $\rightarrow$ Urethra
+- **A)** Urethra → Vas deferens → Testes → Penis
+- **B)** Testes → Vas deferens → Urethra → Penis
+- **C)** Penis → Urethra → Vas deferens → Testes
+- **D)** Vas deferens → Testes → Penis → Urethra
 
 **Q58.** Assertion (A): If fertilisation does not occur during a human female cycle, the thickened uterine lining breaks down and is shed along with blood via menstruation. 
 Reason (R): The human menstrual cycle lasts approximately 28 days and prepares the body repeatedly for a potential pregnancy. *(Concept: Menstrual Cycle Dynamics)*

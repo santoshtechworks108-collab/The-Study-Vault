@@ -10,7 +10,7 @@
 
 ## Exercise: Keep the Curiosity Alive
 
-**Q1. $A + B \to C$, where A and B cannot be broken down chemically. Classify A, B, and C.**  
+**Q1. A + B \to C, where A and B cannot be broken down chemically. Classify A, B, and C.**  
 **Answer:** A and B are **elements**; C is a **compound**.
 
 **Q2. Assertion (A): Air is a mixture. Reason (R): A mixture forms without chemical change.**  
@@ -43,14 +43,14 @@ Forms **iron sulphide (FeS)**, a black solid compound.
 **Q8. Can one pure substance be both an element and a compound?**  
 **Answer:** No—an element has one kind of atom; a compound has two or more chemically combined elements in a fixed ratio.
 
-**Q9. If water were a mixture of $H_2$ and $O_2$ rather than a compound?**  
+**Q9. If water were a mixture of H_2 and O_2 rather than a compound?**  
 **Answer:** Life would be impossible; a flammable/combustion-supporting gas mixture would lack liquid water’s stable life-sustaining properties.
 
 **Q10. Dilute HCl + iron filings → Gas A + iron chloride. Identify Gas A.**  
-**Answer:** **Hydrogen gas** ($Fe + 2HCl \to FeCl_2 + H_2\uparrow$). Burns with a characteristic pop sound.
+**Answer:** **Hydrogen gas** (Fe + 2HCl \to FeCl_2 + H_2\uparrow). Burns with a characteristic pop sound.
 
 **Q11. Two compounds made only of non-metals:**  
-**Carbon dioxide ($CO_2$)** (fire extinguishers, photosynthesis) and **Water ($H_2O$)** (essential for life, solvent).
+**Carbon dioxide (CO_2)** (fire extinguishers, photosynthesis) and **Water (H_2O)** (essential for life, solvent).
 
 **Q12. How is gold both a mineral and a metal?**  
 **Answer:** *Mineral* (geological): occurs naturally with definite composition. *Metal* (chemical): lustrous, malleable, ductile, good conductor.
@@ -58,6 +58,6 @@ Forms **iron sulphide (FeS)**, a black solid compound.
 ---
 
 ## Selected In-Text Questions
-* **Air:** Homogeneous mixture of gases ($N_2, O_2, CO_2$, water vapour, noble gases).
+* **Air:** Homogeneous mixture of gases (N_2, O_2, CO_2, water vapour, noble gases).
 * **Homogeneous mixtures:** Salt water, sugar solution, air, brass, steel. **Heterogeneous:** Muddy water, soil, fruit salad.
-* **Electrolysis of water:** **Chemical change** ($2H_2O \xrightarrow{\text{electricity}} 2H_2 + O_2$).
+* **Electrolysis of water:** **Chemical change** (2H_2O \xrightarrow{electricity} 2H_2 + O_2).

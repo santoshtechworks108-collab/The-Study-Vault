@@ -21,10 +21,10 @@
 **Q1. What is the Goldilocks Zone?**  
 **Answer:** The region around the Sun (Earth orbits at ~150 million km) where temperatures allow water to remain in the **liquid state**.
 
-**Q2. State the approximate percentage of $N_2$, $O_2$, and $CO_2$ in Earth's atmosphere.**  
-**Answer:** Nitrogen ($N_2$): **78%**, Oxygen ($O_2$): **21%**, Carbon dioxide ($CO_2$): **0.04%**.
+**Q2. State the approximate percentage of N_2, O_2, and CO_2 in Earth's atmosphere.**  
+**Answer:** Nitrogen (N_2): **78%**, Oxygen (O_2): **21%**, Carbon dioxide (CO_2): **0.04%**.
 
-**Q3. What is the role of the ozone layer ($O_3$)?**  
+**Q3. What is the role of the ozone layer (O_3)?**  
 **Answer:** It filters out harmful **ultraviolet (UV) radiation** from the Sun, protecting cellular DNA.
 
 **Q4. What generates Earth's magnetic field?**  
@@ -34,7 +34,7 @@
 **Answer:** It deflects harmful **solar wind** and cosmic rays that would otherwise strip atmospheric gases away.
 
 **Q6. What is Earth's axial tilt, and what stabilizes it?**  
-**Answer:** Earth's axial tilt is **$23.5^\circ$**, producing predictable seasons; the **Moon's gravity** stabilizes tilt wobble.
+**Answer:** Earth's axial tilt is **23.5^°**, producing predictable seasons; the **Moon's gravity** stabilizes tilt wobble.
 
 **Q7. Define geodiversity.**  
 **Answer:** The variety of **non-living geological features**—landforms (mountains, valleys, plateaus, caves), rocks, minerals, soils, and water bodies—that create diverse habitats for life.
@@ -65,7 +65,7 @@
 2. **Loss of magnetic field:** Mars' core cooled and its global magnetic field collapsed, allowing solar wind to strip away most of its atmosphere—leaving surface pressure too low for liquid water to persist.
 
 **Q2. Venus is similar in size to Earth, yet it is far less habitable than Mars. What does this show?**  
-**Answer:** Size and orbital distance alone do not determine habitability. Venus's extremely thick $CO_2$ atmosphere causes a **runaway greenhouse effect** (~$465^\circ\text{C}$, hot enough to melt lead). Atmosphere **composition and thickness** matter as much as—or more than—size and distance.
+**Answer:** Size and orbital distance alone do not determine habitability. Venus's extremely thick CO_2 atmosphere causes a **runaway greenhouse effect** (~465^°C, hot enough to melt lead). Atmosphere **composition and thickness** matter as much as—or more than—size and distance.
 
 **Q3. Spot the error: "Biodiversity and geodiversity mean the same thing."**  
 **Answer:** **Incorrect.** **Biodiversity** is the variety of **living** organisms (species, genes, ecosystems). **Geodiversity** is the variety of **non-living** geological features (landforms, rocks, minerals, soils). Geodiversity supports biodiversity by creating varied habitats.
@@ -82,7 +82,7 @@
 2. **Elevating or flood-proofing critical infrastructure** (roads, buildings, drainage) and establishing early-warning systems.
 
 **Q6. Explain how plate tectonics indirectly keeps Earth's climate stable over millions of years.**  
-**Answer:** Plate tectonics drives the long-term **carbon cycle**: volcanic activity releases $CO_2$, while rock weathering and subduction remove and bury $CO_2$. This acts as a natural thermostat regulating climate—a process Mars and Venus lack.
+**Answer:** Plate tectonics drives the long-term **carbon cycle**: volcanic activity releases CO_2, while rock weathering and subduction remove and bury CO_2. This acts as a natural thermostat regulating climate—a process Mars and Venus lack.
 
 ---
 
@@ -113,7 +113,7 @@
 
 **Q1 (Scale Reasoning). Earth orbits ~150 million km from the Sun and Mars orbits ~228 million km from the Sun. Roughly how many times farther from the Sun is Mars compared to Earth (to 1 decimal place)?**  
 **Solution:**
-$$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
+$228/150 = \mathbf{1.5 times farther}
 
 **Q2 (Synthesis). Why do scientists describe Earth's habitability as a "delicate balance" rather than guaranteed by any single factor?**  
 **Answer:** Habitability depends on multiple interconnected factors working together: the **Goldilocks Zone** allows liquid water temperatures (though Mars is partly in it too); the **atmosphere** must retain heat/pressure without overheating (unlike Venus); and the **magnetic field** protects that atmosphere from solar wind. If any one factor shifted significantly, the balance enabling life could break down.
@@ -127,11 +127,11 @@ $$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
 | Habitability Factor | Description & Function | Consequence if Absent |
 | :--- | :--- | :--- |
 | **Goldilocks Zone** | ~150M km from Sun; liquid water possible | Too close (Venus): boils off; Too far (Mars): freezes |
-| **Atmosphere & Ozone ($O_3$)** | 78% $N_2$, 21% $O_2$, 0.04% $CO_2$; filters UV | No $O_2$ for respiration; UV destroys cellular DNA |
+| **Atmosphere & Ozone (O_3)** | 78% N_2, 21% O_2, 0.04% CO_2; filters UV | No O_2 for respiration; UV destroys cellular DNA |
 | **Magnetic Field** | Molten iron core (geodynamo); deflects solar wind | Solar wind strips away atmosphere (as on Mars) |
-| **Mass & Gravity** | Retains gases ($O_2, N_2, H_2O$ vapour) | Gases escape into space (as on Moon/Mars) |
-| **Plate Tectonics** | Recycles $CO_2$, minerals, heat | Unregulated climate; no mineral recycling |
-| **Axial Tilt & Moon** | $23.5^\circ$ tilt gives seasons; Moon stabilizes wobble | Chaotic, extreme climate swings |
+| **Mass & Gravity** | Retains gases (O_2, N_2, H_2O vapour) | Gases escape into space (as on Moon/Mars) |
+| **Plate Tectonics** | Recycles CO_2, minerals, heat | Unregulated climate; no mineral recycling |
+| **Axial Tilt & Moon** | 23.5^° tilt gives seasons; Moon stabilizes wobble | Chaotic, extreme climate swings |
 
 ### 2. Sexual Reproduction vs. Vegetative Propagation
 
@@ -147,7 +147,7 @@ $$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
 ## SECTION F — MULTIPLE-CHOICE QUESTIONS (1 MARK EACH)
 
 **Q1. Which gas makes up about 78% of Earth's atmosphere?**  
-**Answer:** (b) Nitrogen ($N_2$)
+**Answer:** (b) Nitrogen (N_2)
 
 **Q2. What generates Earth's magnetic field?**  
 **Answer:** (c) Molten liquid iron core (geodynamo)
@@ -161,7 +161,7 @@ $$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
 **Q5. Mars is roughly how many times farther from the Sun than Earth?**  
 **Answer:** (b) 1.5 times
 
-**Q6. What stabilizes Earth's $23.5^\circ$ axial tilt?**  
+**Q6. What stabilizes Earth's 23.5^° axial tilt?**  
 **Answer:** (a) The Moon's gravity
 
 ---
@@ -170,7 +170,7 @@ $$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
 
 ### Fill in the Blanks
 1. Earth orbits inside the **Goldilocks Zone** at ~**150 million km** from the Sun.
-2. The **ozone layer ($O_3$)** protects cellular DNA from harmful **UV radiation**.
+2. The **ozone layer (O_3)** protects cellular DNA from harmful **UV radiation**.
 3. Ginger propagates vegetatively via underground stems called **rhizomes**.
 4. **Geodiversity** describes non-living landforms, rocks, minerals, and soils.
 5. **Plate tectonics** regulates climate over geological timescales via the **carbon cycle**.
@@ -185,5 +185,5 @@ $$\frac{228}{150} = \mathbf{1.5\text{ times farther}}$$
 
 ### Class 8 Science Exam Success Strategy
 * Master the **6 Habitability Factors table** (Goldilocks Zone, Atmosphere/Ozone, Magnetic Field, Gravity, Plate Tectonics, Axial Tilt/Moon).
-* Know **why Mars and Venus are uninhabitable**—Mars lost its magnetic field & atmosphere; Venus has a runaway $CO_2$ greenhouse effect.
+* Know **why Mars and Venus are uninhabitable**—Mars lost its magnetic field & atmosphere; Venus has a runaway CO_2$ greenhouse effect.
 * Memorise the **4 vegetative propagation examples**: **Potato** (eyes/tubers), **Ginger** (rhizomes), ***Bryophyllum*** (leaf margins), **Sugarcane/Money plant** (stem cuttings).

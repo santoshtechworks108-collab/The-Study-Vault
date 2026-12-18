@@ -58,9 +58,9 @@
 - **C)** Complementary angle relationships
 - **D)** Perpendicular side alignment
 
-**Q9.** In a congruence statement such as $\DeltaABC \cong \DeltaDEF$, what does the exact order of letters indicate? *(Concept: Vertex Correspondence)*
+**Q9.** In a congruence statement such as \DeltaABC \cong \DeltaDEF, what does the exact order of letters indicate? *(Concept: Vertex Correspondence)*
 - **A)** The alphabetical sequence of side lengths
-- **B)** The exact correspondence of vertices ($A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$)
+- **B)** The exact correspondence of vertices (A \leftrightarrow D, B \leftrightarrow E, C \leftrightarrow F)
 - **C)** The descending order of triangle angles
 - **D)** The drawing sequence used by the student
 
@@ -82,7 +82,7 @@
 | 6 | **C** | The RHS (Right angle–Hypotenuse–Side) criterion applies exclusively to right-angled triangles. |
 | 7 | **B** | SSA can create two different triangles with identical measurements (the ambiguous case), failing general congruence. |
 | 8 | **A** | Having all three angles equal (AAA) guarantees that the triangles have the same shape, which is similarity. |
-| 9 | **B** | The letter order in $\DeltaABC \cong \DeltaDEF$ strictly establishes the matching vertex-to-vertex correspondence. |
+| 9 | **B** | The letter order in \DeltaABC \cong \DeltaDEF strictly establishes the matching vertex-to-vertex correspondence. |
 | 10 | **C** | CPCT stands for Corresponding Parts of Congruent Triangles, used after proving triangles congruent. |
 
 ---
@@ -90,10 +90,10 @@
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
 **Q11.** Which of the following symbols is standardly used in mathematics to denote that two geometric figures are congruent? *(Concept: Congruence Symbol)*
-- **A)** $\approx$
-- **B)** $\cong$
-- **C)** $\equiv$
-- **D)** $\sim$
+- **A)** \approx
+- **B)** \cong
+- **C)** \equiv
+- **D)** \sim
 
 **Q12.** What is the exact mathematical meaning of the term "included angle" in the SAS congruence criterion? *(Concept: Included Angle Definition)*
 - **A)** Any angle inside the triangle opposite to the longest side
@@ -125,7 +125,7 @@
 - **C)** Corresponding Perimeters of Congruent Triangles
 - **D)** Congruent Parts of Corresponding Triangles
 
-**Q17.** How many different valid vertex orders can be written for a single pair of congruent triangles like $\DeltaABC \cong \DeltaDEF$? *(Concept: Vertex Order Permutations)*
+**Q17.** How many different valid vertex orders can be written for a single pair of congruent triangles like \DeltaABC \cong \DeltaDEF? *(Concept: Vertex Order Permutations)*
 - **A)** 1
 - **B)** 3
 - **C)** 6
@@ -153,7 +153,7 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | The symbol $\cong$ is universally used to denote congruence ("is congruent to"). |
+| 11 | **B** | The symbol \cong is universally used to denote congruence ("is congruent to"). |
 | 12 | **B** | The included angle is strictly the angle located directly between the two given sides. |
 | 13 | **B** | Two rectangles are congruent if and only if they share identical lengths and breadths. |
 | 14 | **B** | SAS stands for Side–Angle–Side congruence criterion. |
@@ -168,65 +168,65 @@
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Two circular metallic rings are manufactured with diameters of $14\text{ cm}$ and $14\text{ cm}$ respectively. What can be stated about their congruence? *(Concept: Congruency of Circles Application)*
+**Q21.** Two circular metallic rings are manufactured with diameters of 14 cm and 14 cm respectively. What can be stated about their congruence? *(Concept: Congruency of Circles Application)*
 - **A)** They are not congruent because circles cannot be compared by diameter.
 - **B)** They are congruent because their radii (or diameters) are identical.
 - **C)** They are similar but not congruent due to material thickness.
 - **D)** Congruency cannot be determined without knowing their centers.
 
-**Q22.** A carpenter cuts two rectangular wooden boards. Board 1 measures $12\text{ cm}$ by $5\text{ cm}$, and Board 2 measures $5\text{ cm}$ by $12\text{ cm}$. Are these two boards congruent? *(Concept: Congruency of Rectangles Application)*
+**Q22.** A carpenter cuts two rectangular wooden boards. Board 1 measures 12 cm by 5 cm, and Board 2 measures 5 cm by 12 cm. Are these two boards congruent? *(Concept: Congruency of Rectangles Application)*
 - **A)** No, because the lengths and breadths are swapped in orientation.
 - **B)** Yes, because rotation does not change shape or size, matching length to length and breadth to breadth.
 - **C)** No, one board must be flipped vertically to be congruent.
 - **D)** Yes, but only if they are placed on top of each other in a 3D space.
 
-**Q23.** In $\Delta PQR$ and $\Delta STU$, it is given that $PQ = ST = 6\text{ cm}$, $QR = TU = 8\text{ cm}$, and $\angle Q = \angle T = 55^\circ$. Why is $\Delta PQR \cong \Delta STU$ valid? *(Concept: SAS Criterion Application)*
+**Q23.** In \Delta PQR and \Delta STU, it is given that PQ = ST = 6 cm, QR = TU = 8 cm, and ∠ Q = ∠ T = 55^°. Why is \Delta PQR \cong \Delta STU valid? *(Concept: SAS Criterion Application)*
 - **A)** Because two sides and any angle are equal.
 - **B)** Because two sides and their *included* angle are equal.
 - **C)** Because three parts of the triangles are equal.
-- **D)** Because RHS criterion applies to all triangles with a $55^\circ$ angle.
+- **D)** Because RHS criterion applies to all triangles with a 55^° angle.
 
-**Q24.** A student wants to prove $\Delta ABC \cong \Delta DEF$ using the ASA criterion. They know that $\angle B = \angle E$ and $\angle C = \angle F$. Which additional side measurement is strictly required to apply ASA? *(Concept: Included Side Identification)*
-- **A)** Side $AB$
-- **B)** Side $AC$
-- **C)** Side $BC$ (the side between $\angle B$ and $\angle C$)
-- **D)** Side $DF$
+**Q24.** A student wants to prove \Delta ABC \cong \Delta DEF using the ASA criterion. They know that ∠ B = ∠ E and ∠ C = ∠ F. Which additional side measurement is strictly required to apply ASA? *(Concept: Included Side Identification)*
+- **A)** Side AB
+- **B)** Side AC
+- **C)** Side BC (the side between ∠ B and ∠ C)
+- **D)** Side DF
 
-**Q25.** Given that $\Delta XYZ \cong \Delta LMN$, which of the following angle pairs is guaranteed to be equal by CPCT? *(Concept: CPCT Application)*
-- **A)** $\angle X = \angle M$
-- **B)** $\angle Y = \angle L$
-- **C)** $\angle Z = \angle N$
-- **D)** $\angle X = \angle N$
+**Q25.** Given that \Delta XYZ \cong \Delta LMN, which of the following angle pairs is guaranteed to be equal by CPCT? *(Concept: CPCT Application)*
+- **A)** ∠ X = ∠ M
+- **B)** ∠ Y = ∠ L
+- **C)** ∠ Z = ∠ N
+- **D)** ∠ X = ∠ N
 
-**Q26.** In an isosceles triangle $ABC$, side $AB = AC$. If the vertical angle $\angle A = 50^\circ$, what is the measure of base angle $\angle B$? *(Concept: Isosceles Triangle Base Angles)*
-- **A)** $50^\circ$
-- **B)** $65^\circ$
-- **C)** $70^\circ$
-- **D)** $130^\circ$
+**Q26.** In an isosceles triangle ABC, side AB = AC. If the vertical angle ∠ A = 50^°, what is the measure of base angle ∠ B? *(Concept: Isosceles Triangle Base Angles)*
+- **A)** 50^°
+- **B)** 65^°
+- **C)** 70^°
+- **D)** 130^°
 
-**Q27.** Two right-angled triangles $\Delta ABC$ and $\Delta PQR$ have $\angle B = \angle Q = 90^\circ$, hypotenuse $AC = PR = 13\text{ cm}$, and side $BC = QR = 5\text{ cm}$. Which congruence criterion proves $\Delta ABC \cong \Delta PQR$? *(Concept: RHS Criterion Application)*
+**Q27.** Two right-angled triangles \Delta ABC and \Delta PQR have ∠ B = ∠ Q = 90^°, hypotenuse AC = PR = 13 cm, and side BC = QR = 5 cm. Which congruence criterion proves \Delta ABC \cong \Delta PQR? *(Concept: RHS Criterion Application)*
 - **A)** SAS
 - **B)** SSS
 - **C)** RHS
 - **D)** SSA
 
-**Q28.** A surveyor measures a triangular plot and finds all three angles are $60^\circ$ each. Another plot nearby also has angles measuring $60^\circ, 60^\circ,$ and $60^\circ$, but its sides are twice as long. What geometric relation holds between the two plots? *(Concept: AAA and Similarity vs Congruence)*
+**Q28.** A surveyor measures a triangular plot and finds all three angles are 60^° each. Another plot nearby also has angles measuring 60^°, 60^°, and 60^°, but its sides are twice as long. What geometric relation holds between the two plots? *(Concept: AAA and Similarity vs Congruence)*
 - **A)** They are fully congruent by AAA.
 - **B)** They are similar (same shape) but not congruent (different sizes).
 - **C)** They are congruent because equilateral triangles are always congruent.
 - **D)** They are neither similar nor congruent.
 
-**Q29.** If $\Delta DEF \cong \Delta BCA$, which side corresponds to side $EF$? *(Concept: Vertex Correspondence Application)*
-- **A)** $AB$
-- **B)** $AC$
-- **C)** $CA$
-- **D)** $BC$
+**Q29.** If \Delta DEF \cong \Delta BCA, which side corresponds to side EF? *(Concept: Vertex Correspondence Application)*
+- **A)** AB
+- **B)** AC
+- **C)** CA
+- **D)** BC
 
-**Q30.** Two line segments $AB$ and $CD$ bisect each other at point $O$ such that $AO = BO$ and $CO = DO$. To prove $\Delta AOC \cong \Delta BOD$, which angle equality must be established using vertically opposite angles? *(Concept: Angle-Chasing in Congruence Proofs)*
-- **A)** $\angle ACO = \angle BDO$
-- **B)** $\angle AOC = \angle BOD$
-- **C)** $\angle AOD = \angle BOC$
-- **D)** $\angle CAO = \angle DBO$
+**Q30.** Two line segments AB and CD bisect each other at point O such that AO = BO and CO = DO. To prove \Delta AOC \cong \Delta BOD, which angle equality must be established using vertically opposite angles? *(Concept: Angle-Chasing in Congruence Proofs)*
+- **A)** ∠ ACO = ∠ BDO
+- **B)** ∠ AOC = ∠ BOD
+- **C)** ∠ AOD = ∠ BOC
+- **D)** ∠ CAO = ∠ DBO
 
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
@@ -234,71 +234,71 @@
 | 21 | **B** | Two circles are congruent if and only if they possess identical radii or diameters. |
 | 22 | **B** | Rectangles are congruent if length equals length and breadth equals breadth, regardless of initial orientation. |
 | 23 | **B** | The given angle must lie *between* the two given sides for the SAS criterion to hold valid. |
-| 24 | **C** | ASA requires the side included between the two known angles, which is side $BC$ for angles $B$ and $C$. |
-| 25 | **C** | Vertex correspondence in $\Delta XYZ \cong \Delta LMN$ pairs $X \leftrightarrow L$, $Y \leftrightarrow M$, and $Z \leftrightarrow N$. |
-| 26 | **B** | Base angles are equal; remaining angle sum is $180^\circ - 50^\circ = 130^\circ$, split equally gives $65^\circ$ each. |
+| 24 | **C** | ASA requires the side included between the two known angles, which is side BC for angles B and C. |
+| 25 | **C** | Vertex correspondence in \Delta XYZ \cong \Delta LMN pairs X \leftrightarrow L, Y \leftrightarrow M, and Z \leftrightarrow N. |
+| 26 | **B** | Base angles are equal; remaining angle sum is 180^° - 50^° = 130^°, split equally gives 65^° each. |
 | 27 | **C** | A right angle, equal hypotenuse, and one corresponding side match the RHS criterion requirements. |
 | 28 | **B** | AAA proves similarity (same shape) but not congruence when side lengths differ. |
-| 29 | **D** | Matching indices in $\Delta DEF \leftrightarrow \Delta BCA$ show $E \leftrightarrow C$ and $F \leftrightarrow A$, making $EF$ correspond to $CA$ (or $BC$ in reverse order, matching positions $2\text{-}3$). |
-| 30 | **B** | Vertically opposite angles formed at the intersection point $O$ are $\angle AOC$ and $\angle BOD$. |
+| 29 | **D** | Matching indices in \Delta DEF \leftrightarrow \Delta BCA show E \leftrightarrow C and F \leftrightarrow A, making EF correspond to CA (or BC in reverse order, matching positions 2-3). |
+| 30 | **B** | Vertically opposite angles formed at the intersection point O are ∠ AOC and ∠ BOD. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** In $\DeltaABC$, if side $AB = AC$ and base angle $\angle B = 65^\circ$, what is the exact measure of vertical angle $\angle A$? *(Concept: Isosceles Triangle Base Angles Property)*
-- **A)** $50^\circ$
-- **B)** $65^\circ$
-- **C)** $115^\circ$
-- **D)** $130^\circ$
+**Q31.** In \DeltaABC, if side AB = AC and base angle ∠ B = 65^°, what is the exact measure of vertical angle ∠ A? *(Concept: Isosceles Triangle Base Angles Property)*
+- **A)** 50^°
+- **B)** 65^°
+- **C)** 115^°
+- **D)** 130^°
 
-**Q32.** Two right-angled triangles $\DeltaABC$ and $\DeltaPQR$ have $\angle B = \angle Q = 90^\circ$, hypotenuse $AC = PR = 10\text{ cm}$, and side $AB = PQ = 6\text{ cm}$. Which congruence criterion proves $\DeltaABC \cong \DeltaPQR$? *(Concept: RHS Criterion Application)*
+**Q32.** Two right-angled triangles \DeltaABC and \DeltaPQR have ∠ B = ∠ Q = 90^°, hypotenuse AC = PR = 10 cm, and side AB = PQ = 6 cm. Which congruence criterion proves \DeltaABC \cong \DeltaPQR? *(Concept: RHS Criterion Application)*
 - **A)** SAS
 - **B)** SSS
 - **C)** RHS
 - **D)** ASA
 
-**Q33.** Given that $\DeltaXYZ \cong \DeltaLMN$, which of the following side lengths is strictly equal to side $YZ$? *(Concept: Vertex Correspondence Application)*
-- **A)** $LM$
-- **B)** $MN$
-- **C)** $LN$
-- **D)** $XY$
+**Q33.** Given that \DeltaXYZ \cong \DeltaLMN, which of the following side lengths is strictly equal to side YZ? *(Concept: Vertex Correspondence Application)*
+- **A)** LM
+- **B)** MN
+- **C)** LN
+- **D)** XY
 
-**Q34.** A triangle has interior angles measuring $40^\circ$ and $75^\circ$, and a non-included side measuring $6\text{ cm}$. Another triangle has corresponding angles $40^\circ$ and $75^\circ$, and its corresponding non-included side measures $6\text{ cm}$. Which criterion proves they are congruent? *(Concept: AAS Criterion Application)*
+**Q34.** A triangle has interior angles measuring 40^° and 75^°, and a non-included side measuring 6 cm. Another triangle has corresponding angles 40^° and 75^°, and its corresponding non-included side measures 6 cm. Which criterion proves they are congruent? *(Concept: AAS Criterion Application)*
 - **A)** ASA
 - **B)** AAS
 - **C)** SAS
 - **D)** SSA
 
-**Q35.** In a compound geometric figure, $\DeltaABC$ is an isosceles triangle with $AB = AC$ and vertical angle $\angle A = 40^\circ$. If side $BC$ is extended to a point $D$, what is the measure of the exterior angle $\angle ACD$? *(Concept: Exterior Angle and Isosceles Properties)*
-- **A)** $70^\circ$
-- **B)** $110^\circ$
-- **C)** $140^\circ$
-- **D)** $40^\circ$
+**Q35.** In a compound geometric figure, \DeltaABC is an isosceles triangle with AB = AC and vertical angle ∠ A = 40^°. If side BC is extended to a point D, what is the measure of the exterior angle ∠ ACD? *(Concept: Exterior Angle and Isosceles Properties)*
+- **A)** 70^°
+- **B)** 110^°
+- **C)** 140^°
+- **D)** 40^°
 
-**Q36.** Two circular metallic discs are manufactured with diameters of $12\text{ cm}$ and $12\text{ cm}$ respectively. What exact geometric statement describes their relationship? *(Concept: Congruency of Circles Application)*
+**Q36.** Two circular metallic discs are manufactured with diameters of 12 cm and 12 cm respectively. What exact geometric statement describes their relationship? *(Concept: Congruency of Circles Application)*
 - **A)** They are similar but not congruent.
-- **B)** They are congruent because their radii are equal ($6\text{ cm}$).
+- **B)** They are congruent because their radii are equal (6 cm).
 - **C)** They are congruent only if their centers coincide.
 - **D)** They are neither congruent nor similar.
 
-**Q37.** A carpenter checks two rectangular wooden panels. Panel 1 measures $12\text{ cm}$ by $5\text{ cm}$, and Panel 2 measures $5\text{ cm}$ by $12\text{ cm}$. What can the carpenter conclude about these panels? *(Concept: Congruency of Rectangles Property)*
+**Q37.** A carpenter checks two rectangular wooden panels. Panel 1 measures 12 cm by 5 cm, and Panel 2 measures 5 cm by 12 cm. What can the carpenter conclude about these panels? *(Concept: Congruency of Rectangles Property)*
 - **A)** They are congruent because length and breadth match respectively after rotation.
 - **B)** They are not congruent because their orientations differ.
 - **C)** They are only similar, not congruent.
 - **D)** They have different areas.
 
-**Q38.** Two line segments $AB$ and $CD$ intersect at point $O$ such that $AO = BO$ and $CO = DO$. To prove $\DeltaAOC \cong \DeltaBOD$, which angle equality is established using vertically opposite angles? *(Concept: Angle-Chasing in Congruence Proofs)*
-- **A)** $\angle ACO = \angle BDO$
-- **B)** $\angle AOD = \angle BOC$
-- **C)** $\angle AOC = \angle BOD$
-- **D)** $\angle CAO = \angle DBO$
+**Q38.** Two line segments AB and CD intersect at point O such that AO = BO and CO = DO. To prove \DeltaAOC \cong \DeltaBOD, which angle equality is established using vertically opposite angles? *(Concept: Angle-Chasing in Congruence Proofs)*
+- **A)** ∠ ACO = ∠ BDO
+- **B)** ∠ AOD = ∠ BOC
+- **C)** ∠ AOC = ∠ BOD
+- **D)** ∠ CAO = ∠ DBO
 
-**Q39.** If $\DeltaDEF \cong \DeltaBCA$, what is the exact measure of $\angle A$ given that $\angle F = 50^\circ$ and $\angle E = 60^\circ$? *(Concept: CPCT and Angle Sum Property)*
-- **A)** $50^\circ$
-- **B)** $60^\circ$
-- **C)** $70^\circ$
-- **D)** $80^\circ$
+**Q39.** If \DeltaDEF \cong \DeltaBCA, what is the exact measure of ∠ A given that ∠ F = 50^° and ∠ E = 60^°? *(Concept: CPCT and Angle Sum Property)*
+- **A)** 50^°
+- **B)** 60^°
+- **C)** 70^°
+- **D)** 80^°
 
 **Q40.** Why is the AAA condition insufficient to prove triangle congruence, even though all three angles match? *(Concept: AAA and Similarity vs Congruence)*
 - **A)** Because angles cannot be measured accurately.
@@ -310,15 +310,15 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **A** | Since $AB = AC$, base angle $\angle C = \angle B = 65^\circ$, making $\angle A = 180^\circ - (65^\circ + 65^\circ) = 50^\circ$. |
+| 31 | **A** | Since AB = AC, base angle ∠ C = ∠ B = 65^°, making ∠ A = 180^° - (65^° + 65^°) = 50^°. |
 | 32 | **C** | RHS criterion applies because the triangles are right-angled and have equal hypotenuses and one equal side. |
-| 33 | **B** | By vertex correspondence in $\DeltaXYZ \cong \DeltaLMN$, $Y \leftrightarrow M$ and $Z \leftrightarrow N$, so $YZ = MN$. |
+| 33 | **B** | By vertex correspondence in \DeltaXYZ \cong \DeltaLMN, Y \leftrightarrow M and Z \leftrightarrow N, so YZ = MN. |
 | 34 | **B** | Two angles and a non-included side equal establish congruence via the AAS criterion. |
-| 35 | **B** | Base angles are $(180^\circ - 40^\circ)/2 = 70^\circ$, so the exterior angle is $180^\circ - 70^\circ = 110^\circ$. |
-| 36 | **B** | Circles with equal diameters (and thus equal radii of $6\text{ cm}$) are always congruent. |
-| 37 | **A** | Rectangles with the same length ($12\text{ cm}$) and breadth ($5\text{ cm}$) are congruent as one can be rotated to fit the other. |
-| 38 | **C** | Vertically opposite angles formed by intersecting line segments $AB$ and $CD$ at $O$ are $\angle AOC = \angle BOD$. |
-| 39 | **C** | By CPCT from $\DeltaDEF \cong \DeltaBCA$, $\angle A = \angle D$. In $\DeltaDEF$, $\angle D = 180^\circ - (60^\circ + 50^\circ) = 70^\circ$. |
+| 35 | **B** | Base angles are (180^° - 40^°)/2 = 70^°, so the exterior angle is 180^° - 70^° = 110^°. |
+| 36 | **B** | Circles with equal diameters (and thus equal radii of 6 cm) are always congruent. |
+| 37 | **A** | Rectangles with the same length (12 cm) and breadth (5 cm) are congruent as one can be rotated to fit the other. |
+| 38 | **C** | Vertically opposite angles formed by intersecting line segments AB and CD at O are ∠ AOC = ∠ BOD. |
+| 39 | **C** | By CPCT from \DeltaDEF \cong \DeltaBCA, ∠ A = ∠ D. In \DeltaDEF, ∠ D = 180^° - (60^° + 50^°) = 70^°. |
 | 40 | **B** | AAA ensures identical shapes (similarity) but does not restrict size, meaning triangles can be scaled versions of each other. |
 
 ---
@@ -346,30 +346,30 @@
 - **D)** RHS
 - **Answer:** **C**
 
-**Q44. A student is trying to prove $\Delta ABC \cong \Delta DEF$ using the SAS criterion. They know that $AB = DE$ and $BC = EF$. Which additional piece of information is strictly required to make the SAS criterion valid?** *(Concept: Included Angle Trap)*
-- **A)** $\angle A = \angle D$
-- **B)** $\angle B = \angle E$
-- **C)** $\angle C = \angle F$
-- **D)** $AC = DF$
+**Q44. A student is trying to prove \Delta ABC \cong \Delta DEF using the SAS criterion. They know that AB = DE and BC = EF. Which additional piece of information is strictly required to make the SAS criterion valid?** *(Concept: Included Angle Trap)*
+- **A)** ∠ A = ∠ D
+- **B)** ∠ B = ∠ E
+- **C)** ∠ C = ∠ F
+- **D)** AC = DF
 - **Answer:** **B**
 
-**Q45. Given the congruence statement $\Delta PQR \cong \Delta STU$, which of the following correspondences is **INCORRECT**?** *(Concept: Vertex Correspondence Trap)*
-- **A)** $PQ = ST$
-- **B)** $\angle Q = \angle T$
-- **C)** $PR = SU$
-- **D)** $QR = US$
+**Q45. Given the congruence statement \Delta PQR \cong \Delta STU, which of the following correspondences is **INCORRECT**?** *(Concept: Vertex Correspondence Trap)*
+- **A)** PQ = ST
+- **B)** ∠ Q = ∠ T
+- **C)** PR = SU
+- **D)** QR = US
 - **Answer:** **D**
 
 **Q46. Under which specific condition does the SSA (Side-Side-Angle) condition become a **VALID** criterion for triangle congruence?** *(Concept: RHS Exception to SSA)*
 - **A)** When the triangles are equilateral.
-- **B)** When the given angle is an acute angle measuring $45^\circ$.
-- **C)** When the given angle is a right angle ($90^\circ$), which forms the RHS criterion.
+- **B)** When the given angle is an acute angle measuring 45^°.
+- **C)** When the given angle is a right angle (90^°), which forms the RHS criterion.
 - **D)** When the two sides are equal in length to each other.
 - **Answer:** **C**
 
-**Q47. A student writes: "Since $\Delta ABC \cong \Delta PQR$, therefore side $AB$ corresponds to side $QR$." What is the fundamental error in this statement?** *(Concept: Vertex Order Correspondence)*
-- **A)** Side $AB$ cannot equal side $QR$ because sides must be measured in millimeters.
-- **B)** The vertex order in $\Delta ABC \cong \Delta PQR$ shows that $A \leftrightarrow P$ and $B \leftrightarrow Q$, so side $AB$ corresponds to $PQ$, not $QR$.
+**Q47. A student writes: "Since \Delta ABC \cong \Delta PQR, therefore side AB corresponds to side QR." What is the fundamental error in this statement?** *(Concept: Vertex Order Correspondence)*
+- **A)** Side AB cannot equal side QR because sides must be measured in millimeters.
+- **B)** The vertex order in \Delta ABC \cong \Delta PQR shows that A \leftrightarrow P and B \leftrightarrow Q, so side AB corresponds to PQ, not QR.
 - **C)** The student should have used the AAA criterion instead.
 - **D)** CPCT only applies to angles, not sides.
 - **Answer:** **B**
@@ -381,8 +381,8 @@
 - **D)** A right angle, hypotenuse, and one side are equal (RHS).
 - **Answer:** **C**
 
-**Q49. Consider two equilateral triangles. Triangle 1 has side lengths of $5\text{ cm}$ each, and Triangle 2 has side lengths of $10\text{ cm}$ each. Which statement accurately describes their relationship?** *(Concept: Equilateral Triangle Exception)*
-- **A)** They are congruent because all their interior angles are equal ($60^\circ$ each).
+**Q49. Consider two equilateral triangles. Triangle 1 has side lengths of 5 cm each, and Triangle 2 has side lengths of 10 cm each. Which statement accurately describes their relationship?** *(Concept: Equilateral Triangle Exception)*
+- **A)** They are congruent because all their interior angles are equal (60^° each).
 - **B)** They are not congruent because their sizes (side lengths) differ, even though their shapes are identical.
 - **C)** They are congruent by the RHS criterion.
 - **D)** They are congruent by the SSS criterion.
@@ -403,9 +403,9 @@
 | 42 | **B** | AAA proves identical shape (similarity) but allows different sizes, failing congruence. |
 | 43 | **C** | SSA is the ambiguous case where non-included angles fail to uniquely determine triangle size/shape. |
 | 44 | **B** | SAS requires the equal angle to be the *included* angle lying strictly between the two given sides. |
-| 45 | **D** | In $\Delta PQR \cong \Delta STU$, $QR$ corresponds to $TU$, not $US$. |
-| 46 | **C** | SSA works exclusively when the angle is $90^\circ$, transforming into the RHS criterion. |
-| 47 | **B** | Vertex correspondence requires $A \leftrightarrow P$ and $B \leftrightarrow Q$, meaning $AB$ maps to $PQ$. |
+| 45 | **D** | In \Delta PQR \cong \Delta STU, QR corresponds to TU, not US. |
+| 46 | **C** | SSA works exclusively when the angle is 90^°, transforming into the RHS criterion. |
+| 47 | **B** | Vertex correspondence requires A \leftrightarrow P and B \leftrightarrow Q, meaning AB maps to PQ. |
 | 48 | **C** | AAA guarantees similarity (same shape), but lacks any side constraint to guarantee identical size (congruence). |
 | 49 | **B** | Equal angles alone (equilateral triangles) do not override different side lengths when determining congruence. |
 | 50 | **C** | CPCT is a *consequence* of congruence, not a criterion used to *prove* triangles congruent. |
@@ -420,23 +420,23 @@
 - **D)** They must have equal circumferences and identical weights
 - **A)** They must have equal center points
 
-**Q52.** In a congruence statement such as $\DeltaPQR \cong \DeltaXYZ$, which side is guaranteed to be equal to side $QR$ by CPCT? *(Concept: Vertex Correspondence)*
-- **A)** $XY$
-- **B)** $XZ$
-- **C)** $YZ$
-- **D)** $YX$
+**Q52.** In a congruence statement such as \DeltaPQR \cong \DeltaXYZ, which side is guaranteed to be equal to side QR by CPCT? *(Concept: Vertex Correspondence)*
+- **A)** XY
+- **B)** XZ
+- **C)** YZ
+- **D)** YX
 
 **Q53.** Why does the AAA (Angle–Angle–Angle) criterion fail to prove that two triangles are congruent? *(Concept: AAA and Similarity)*
 - **A)** It only proves that the triangles have equal areas
 - **B)** It guarantees the same shape (similarity) but permits different sizes
 - **C)** It only applies to equilateral triangles and fails for right triangles
-- **D)** It violates the triangle angle sum property of $180^\circ$
+- **D)** It violates the triangle angle sum property of 180^°
 
-**Q54.** A student wants to prove $\DeltaABC \cong \DeltaDEF$ using the SAS criterion. They know that $AB = DE$ and $\angle B = \angle E$. Which additional side must be equal for the SAS criterion to be valid? *(Concept: Included Angle Trap)*
-- **A)** $AC = DF$
-- **B)** $BC = EF$
-- **C)** $AB = EF$
-- **D)** $BC = DE$
+**Q54.** A student wants to prove \DeltaABC \cong \DeltaDEF using the SAS criterion. They know that AB = DE and ∠ B = ∠ E. Which additional side must be equal for the SAS criterion to be valid? *(Concept: Included Angle Trap)*
+- **A)** AC = DF
+- **B)** BC = EF
+- **C)** AB = EF
+- **D)** BC = DE
 
 **Q55.** Which of the following congruence criteria is restricted exclusively to right-angled triangles? *(Concept: RHS Applicability)*
 - **A)** ASA
@@ -450,11 +450,11 @@
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q57.** In an isosceles triangle $\DeltaABC$, side $AB = AC$. If the vertical angle $\angle A = 50^\circ$, what is the measure of base angle $\angle B$? *(Concept: Isosceles Triangle Base Angles)*
-- **A)** $50^\circ$
-- **B)** $65^\circ$
-- **C)** $70^\circ$
-- **D)** $130^\circ$
+**Q57.** In an isosceles triangle \DeltaABC, side AB = AC. If the vertical angle ∠ A = 50^°, what is the measure of base angle ∠ B? *(Concept: Isosceles Triangle Base Angles)*
+- **A)** 50^°
+- **B)** 65^°
+- **C)** 70^°
+- **D)** 130^°
 
 **Q58.** Assertion (A): The SSA (Side–Side–Angle) condition is a valid general criterion for proving triangle congruence. Reason (R): SSA can produce two different triangles with the exact same measurements, known as the ambiguous case. *(Concept: SSA Failure / Ambiguous Case)*
 - **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
@@ -462,7 +462,7 @@
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q59.** How many different valid vertex orders can be written for a single pair of congruent triangles like $\DeltaABC \cong \DeltaDEF$? *(Concept: Vertex Order Permutations)*
+**Q59.** How many different valid vertex orders can be written for a single pair of congruent triangles like \DeltaABC \cong \DeltaDEF? *(Concept: Vertex Order Permutations)*
 - **A)** 1
 - **B)** 3
 - **C)** 6
@@ -478,14 +478,14 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | Two circles are congruent if and only if they have the same radius or diameter. |
-| 52 | **C** | Vertex order in $\DeltaPQR \cong \DeltaXYZ$ matches $Q \leftrightarrow Y$ and $R \leftrightarrow Z$, making $QR = YZ$. |
+| 52 | **C** | Vertex order in \DeltaPQR \cong \DeltaXYZ matches Q \leftrightarrow Y and R \leftrightarrow Z, making QR = YZ. |
 | 53 | **B** | AAA proves similarity (identical shape) but allows scaling in size, failing to ensure congruence. |
-| 54 | **B** | SAS requires the equal angle to be *included* between the two equal sides ($BC$ and $EF$). |
+| 54 | **B** | SAS requires the equal angle to be *included* between the two equal sides (BC and EF). |
 | 55 | **D** | RHS stands for Right angle–Hypotenuse–Side, which applies exclusively to right-angled triangles. |
 | 56 | **C** | Rectangles need matching length *and* breadth, not just matching areas, to be congruent. |
-| 57 | **B** | Base angles are equal; remaining angle sum is $180^\circ - 50^\circ = 130^\circ$, divided by $2$ gives $65^\circ$. |
+| 57 | **B** | Base angles are equal; remaining angle sum is 180^° - 50^° = 130^°, divided by 2 gives 65^°. |
 | 58 | **D** | SSA fails in general due to the ambiguous case, making Assertion (A) false and Reason (R) true. |
-| 59 | **C** | There are $3! = 6$ possible vertex permutations that preserve correct triangle correspondence. |
+| 59 | **C** | There are 3! = 6 possible vertex permutations that preserve correct triangle correspondence. |
 | 60 | **A** | CPCT (Corresponding Parts of Congruent Triangles) correctly explains why remaining parts are equal. |
 
 ---

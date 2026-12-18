@@ -64,7 +64,7 @@
 * (ii) Letters with vertical-line symmetry (**A, H, I, M, O, T, U, V, W, X, Y**) look unchanged after being flipped left-to-right, even though lateral inversion still occurs.
 
 **Q11. Can a bent tube fitted with two small mirrors be used to see over an obstacle, such as a wall? Describe how such a device should be arranged.**  
-**Answer:** Yes — this describes a **periscope**. Two plane mirrors, each fixed at a **$45^\circ$ angle** to the tube and facing each other (parallel) at the two bends, redirect light: entering light turns $90^\circ$ downward through the tube at the top mirror, strikes the bottom mirror, and turns another $90^\circ$ into the observer’s eye.
+**Answer:** Yes — this describes a **periscope**. Two plane mirrors, each fixed at a **45^° angle** to the tube and facing each other (parallel) at the two bends, redirect light: entering light turns 90^° downward through the tube at the top mirror, strikes the bottom mirror, and turns another 90^° into the observer’s eye.
 
 **Q12. Explain why we rarely notice the shadow of a bird flying very high in the sky, even though the bird itself may be fairly large.**  
 **Answer:** A bird flying very high is far from the ground (its “screen”), so the small patch of light it blocks spreads out over a large, very faint, poorly-defined area by the time it reaches the ground — making the shadow too diluted to notice. A low-flying bird casts a concentrated, sharp, noticeable shadow.
@@ -103,4 +103,4 @@ The image forms as far behind the mirror as the object is in front of it, and wr
 Pointing a box with a tiny pinhole and tracing-paper screen at a bright object produces a **small, inverted real image** because straight-line rays cross at the pinhole.
 
 ### Activity 11.10: Building a working periscope
-Two small plane mirrors fixed at **$45^\circ$** at opposite ends of a tube redirect light around corners or over obstacles.
+Two small plane mirrors fixed at **45^°** at opposite ends of a tube redirect light around corners or over obstacles.

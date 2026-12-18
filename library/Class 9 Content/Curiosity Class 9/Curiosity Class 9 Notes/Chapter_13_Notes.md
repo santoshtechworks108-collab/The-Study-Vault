@@ -65,7 +65,7 @@
 **Answer:** Differential heating causes some regions of Earth’s surface (and the air above them) to become warmer than others. Warm air is less dense and creates lower pressure, while cooler air creates higher pressure; air then flows from high-pressure to low-pressure areas to balance this difference, and this moving air is what we experience as wind.
 
 **Q5. How do nitrogen-fixing bacteria contribute to the nitrogen cycle?**  
-**Answer:** Nitrogen gas ($\text{N}_2$) in the atmosphere cannot be used directly by most living organisms. Nitrogen-fixing bacteria convert this atmospheric nitrogen into forms (like nitrates) that plants can absorb and use, making nitrogen available to enter the food chain and support life.
+**Answer:** Nitrogen gas (N_2) in the atmosphere cannot be used directly by most living organisms. Nitrogen-fixing bacteria convert this atmospheric nitrogen into forms (like nitrates) that plants can absorb and use, making nitrogen available to enter the food chain and support life.
 
 **Q6. Differentiate between the Hydrosphere and the Cryosphere.**
 
@@ -79,7 +79,7 @@
 ## SECTION C — HIGHER-ORDER THINKING / APPLICATION QUESTIONS
 
 **Q1. A region experiences large-scale deforestation over several decades. Predict the likely effects on both the carbon cycle and the water cycle in that region, explaining your reasoning.**  
-**Answer:** For the carbon cycle: with fewer trees, less $\text{CO}_2$ is absorbed through photosynthesis, so atmospheric $\text{CO}_2$ levels in and around the region would likely rise. For the water cycle: trees release water vapour into the air through transpiration, so fewer trees mean less local evaporation/transpiration, which can reduce local rainfall (precipitation) and disrupt the region’s water cycle, potentially leading to drier conditions over time.
+**Answer:** For the carbon cycle: with fewer trees, less CO_2 is absorbed through photosynthesis, so atmospheric CO_2 levels in and around the region would likely rise. For the water cycle: trees release water vapour into the air through transpiration, so fewer trees mean less local evaporation/transpiration, which can reduce local rainfall (precipitation) and disrupt the region’s water cycle, potentially leading to drier conditions over time.
 
 **Q2. Explain how the five spheres of Earth interact using a specific example, such as a volcanic eruption, tracing its effects across at least three spheres.**  
 **Answer:** A volcanic eruption originates in the geosphere (solid Earth, releasing rock, ash, and gases). The released gases and ash enter the atmosphere, potentially affecting sunlight reaching the surface and altering weather patterns. If the eruption is near an ocean, ash and heat can also affect the hydrosphere (changing water temperature or chemistry). These atmospheric and water changes can in turn affect the biosphere, disrupting plant growth (from reduced sunlight) or marine life, showing how a single event in one sphere ripples outward and affects the others.

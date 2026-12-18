@@ -245,7 +245,7 @@
 | 27 | **B** | Since 62 full Moons exceed 60 calendar months, the pigeonhole principle guarantees at least one month has two. |
 | 28 | **C** | Luni-solar calendars combine lunar months with solar years using intercalary months. |
 | 29 | **B** | Lunar eclipses occur at Full Moon (not New Moon) and are rare because the Moon's orbit is tilted. |
-| 30 | **B** | Dividing 365 by 29.5 yields 12 complete lunar months with an 11-day leftover ($365 - 354 = 11$). |
+| 30 | **B** | Dividing 365 by 29.5 yields 12 complete lunar months with an 11-day leftover (365 - 354 = 11). |
 
 ---
 
@@ -301,7 +301,7 @@
 
 **Q39.** If a luni-solar calendar has accumulated an 11-day shortfall each year compared to the solar year, approximately how many years will pass before the accumulated shortfall reaches roughly 30 days (requiring the insertion of an intercalary month)? *(Concept: Intercalary Month Mathematical Interval)*
 - **A)** Exactly 1 year
-- **B)** Nearly 3 years ($3 \times 11 = 33$ days)
+- **B)** Nearly 3 years (3 × 11 = 33 days)
 - **C)** Exactly 12 years
 - **D)** Exactly 30 years
 
@@ -316,13 +316,13 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Multiplying the 3-year drift interval by 90 days of total seasonal drift yields 270 years ($90 \times 3$). |
+| 31 | **C** | Multiplying the 3-year drift interval by 90 days of total seasonal drift yields 270 years (90 × 3). |
 | 32 | **B** | Dividing 1826 days by 29.5 gives ~62 full Moons across 60 calendar months, triggering the pigeonhole principle. |
 | 33 | **C** | Twelve lunar months equal 354 days; subtracting this from 365 days yields an exact difference of 11 days. |
 | 34 | **C** | A Full Moon rises around sunset and sets around sunrise because it is positioned opposite the Sun. |
 | 35 | **B** | A geostationary satellite requires a 24-hour orbital period matching Earth's rotation period and direction. |
 | 36 | **C** | Eclipses happen at Full Moon (not New Moon), and they don't happen every month because the Moon's orbit is tilted. |
-| 37 | **B** | Dividing 365 by 29.5 gives 12 complete months ($12 \times 29.5 = 354$), leaving an 11-day leftover. |
+| 37 | **B** | Dividing 365 by 29.5 gives 12 complete months (12 × 29.5 = 354), leaving an 11-day leftover. |
 | 38 | **B** | Weather satellites track cloud patterns, storm systems, and cyclones to help authorities issue early warnings. |
 | 39 | **B** | An 11-day yearly gap builds up to ~33 days over roughly 3 years, necessitating an intercalary month. |
 | 40 | **B** | The extra ~2.2 days in a phase cycle occur because Earth moves along its orbit around the Sun during the Moon's orbit. |

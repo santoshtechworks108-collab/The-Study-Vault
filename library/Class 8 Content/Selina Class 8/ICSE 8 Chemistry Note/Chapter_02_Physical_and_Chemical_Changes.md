@@ -53,9 +53,9 @@ Conditions Required for Reaction                                   Key Indicator
 5. **Periodic Change**: A change that repeats itself at regular, fixed intervals of time (e.g., change of day and night, rotation of Earth, phases of the Moon).
 6. **Non-Periodic Change**: A change that does not repeat itself at regular intervals of time and occurs randomly (e.g., landslides, earthquakes, sudden rainfall).
 7. **Exothermic Change / Reaction**: A physical or chemical change accompanied by the evolution (release) of energy, usually in the form of heat or light.
-   $$\text{Reactants} \longrightarrow \text{Products} + \text{Energy (Heat/Light)}$$
+   $Reactants \longrightarrow Products + Energy (Heat/Light)
 8. **Endothermic Change / Reaction**: A physical or chemical change accompanied by the absorption of energy, usually in the form of heat or light.
-   $$\text{Reactants} + \text{Energy (Heat/Light)} \longrightarrow \text{Products}$$
+   Reactants + Energy (Heat/Light) \longrightarrow Products
 9. **Catalyst**: A chemical substance that alters (speeds up or slows down) the rate of a chemical reaction without itself undergoing any permanent chemical change.
 10. **Effervescence**: The rapid formation and evolution of gas bubbles in a liquid medium during a chemical reaction.
 11. **Precipitate**: An insoluble solid substance that separates out from a liquid solution during a chemical reaction.
@@ -95,7 +95,7 @@ Changes around us can be categorized based on speed, periodicity, reversibility,
 A **physical change** affects only the physical properties of a substance (such as shape, size, state, or appearance) without altering its chemical identity.
 
 #### Key Characteristics of Physical Changes:
-1. **No New Substance Formed**: Molecules retain their chemical identity throughout the process. Water ($H_2O$) remains $H_2O$ whether it is solid ice, liquid water, or gaseous steam.
+1. **No New Substance Formed**: Molecules retain their chemical identity throughout the process. Water (H_2O) remains H_2O whether it is solid ice, liquid water, or gaseous steam.
 2. **Temporary and Reversible**: Most physical changes can be undone by changing conditions (e.g., cooling or heating).
 3. **Constant Chemical Composition**: The atomic arrangement and mass composition of the substance stay identical.
 4. **Conservation of Mass**: The total mass of the substance before and after the physical change remains unchanged.
@@ -103,8 +103,8 @@ A **physical change** affects only the physical properties of a substance (such 
 
 #### Detailed Examples of Physical Changes:
 * **Change of State (Melting, Freezing, Evaporation, Condensation, Sublimation)**:
-  * Freezing water into ice: $\text{Water (Liquid)} \xrightarrow{\text{Cooling}} \text{Ice (Solid)}$
-  * Sublimation of Camphor / Ammonium Chloride: $\text{Solid Camphor} \xrightleftharpoons[\text{Cooling}]{\text{Heating}} \text{Camphor Vapour}$
+  * Freezing water into ice: Water (Liquid) \xrightarrow{Cooling} Ice (Solid)
+  * Sublimation of Camphor / Ammonium Chloride: Solid Camphor \xrightleftharpoons[Cooling]{Heating} Camphor Vapour
 * **Dissolution**: Dissolving sugar or salt in water. Sugar molecules disperse between water molecules without forming a new chemical compound and can be recovered by evaporating the water.
 * **Mechanical Alteration**: Cutting glass, tearing paper, chopping wood. The size/shape changes, but the material composition remains identical.
 * **Electrical Heating**: Glowing of an electric bulb. Electric current heats the tungsten filament white-hot; on turning off the switch, the filament returns to its initial state without any chemical transformation.
@@ -123,13 +123,13 @@ A **chemical change** is a process in which one or more substances undergo chemi
 
 #### Detailed Examples of Chemical Changes:
 * **Rusting of Iron**: When iron is exposed to moist air containing oxygen and water vapour for an extended period, it reacts to form a reddish-brown flaky substance called rust (hydrated iron(III) oxide).
-  $$\text{Iron (Fe)} + \text{Oxygen (O}_2\text{)} + \text{Moisture (H}_2\text{O)} \longrightarrow \text{Hydrated Iron(III) Oxide (Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O)}$$
-* **Burning of Magnesium Ribbon**: When magnesium ribbon is ignited in air, it burns with a dazzling white light to form a white powder of magnesium oxide ($\text{MgO}$).
-  $$2\text{Mg (s)} + \text{O}_2\text{ (g)} \xrightarrow{\text{Heat}} 2\text{MgO (s)}$$
+  Iron (Fe) + Oxygen (O_2) + Moisture (H_2O) \longrightarrow Hydrated Iron(III) Oxide (Fe_2O_3 \cdot xH_2O)
+* **Burning of Magnesium Ribbon**: When magnesium ribbon is ignited in air, it burns with a dazzling white light to form a white powder of magnesium oxide (MgO).
+  2Mg (s) + O_2 (g) \xrightarrow{Heat} 2MgO (s)
   *(Note: There is an increase in mass of the solid product because oxygen from the air combines chemically with magnesium.)*
 * **Curdling of Milk**: Bacteria (*Lactobacillus*) ferment milk sugar (lactose) into lactic acid, causing milk proteins to coagulate into curd. This process cannot be reversed.
 * **Photosynthesis**: Green plants absorb solar energy to synthesize glucose and release oxygen from carbon dioxide and water.
-  $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow[\text{Chlorophyll}]{\text{Sunlight}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$
+  6CO_2 + 6H_2O \xrightarrow[Chlorophyll]{Sunlight} C_6H_{12}O_6 + 6O_2
 
 ---
 
@@ -143,11 +143,11 @@ When a wax candle is lit, two distinct processes occur simultaneously:
 1. **Physical Change**:
    * The heat of the flame melts the solid wax near the wick into liquid wax.
    * Molten wax drips down and solidifies on cooling.
-   * *Reasoning*: No new substance is formed; solid wax $\rightleftharpoons$ liquid wax is a reversible state change.
+   * *Reasoning*: No new substance is formed; solid wax \rightleftharpoons liquid wax is a reversible state change.
 
 2. **Chemical Change**:
    * Liquid wax is drawn up through the wick by capillary action, vaporizes, and burns in the presence of atmospheric oxygen.
-   * *Products formed*: Carbon dioxide ($\text{CO}_2$), water vapour ($\text{H}_2\text{O}$), soot (carbon), heat, and light.
+   * *Products formed*: Carbon dioxide (CO_2), water vapour (H_2O), soot (carbon), heat, and light.
    * *Reasoning*: New substances are produced, energy is evolved, and the burnt wax cannot be recovered.
 
 ---
@@ -195,17 +195,17 @@ When a wax candle is lit, two distinct processes occur simultaneously:
 For chemical reactions to take place, specific conditions are required to facilitate the breaking of existing bonds and formation of new ones:
 
 1. **Close Contact**: Reactants must be brought into direct contact with each other (e.g., adding sodium metal to water).
-2. **Solution Form (Aqueous State)**: Many solid substances do not react in dry form but react rapidly when dissolved in water (e.g., dry sodium carbonate and dry tartaric acid do not react, but produce brisk effervescence of $\text{CO}_2$ when water is added).
+2. **Solution Form (Aqueous State)**: Many solid substances do not react in dry form but react rapidly when dissolved in water (e.g., dry sodium carbonate and dry tartaric acid do not react, but produce brisk effervescence of CO_2 when water is added).
 3. **Heat Energy (Thermal Reaction)**: Many chemical reactions occur only when heat is supplied.
-   $$\text{CaCO}_3\text{ (Calcium Carbonate)} \xrightarrow{\Delta} \text{CaO (Quicklime)} + \text{CO}_2\uparrow$$
+   CaCO_3 (Calcium Carbonate) \xrightarrow{\Delta} CaO (Quicklime) + CO_2\uparrow
 4. **Light Energy (Photochemical Reaction)**: Reactions triggered by light absorption.
-   $$\text{H}_2 + \text{Cl}_2 \xrightarrow{\text{Sunlight}} 2\text{HCl}$$
+   H_2 + Cl_2 \xrightarrow{Sunlight} 2HCl
 5. **Electricity (Electrochemical Reaction / Electrolysis)**: Passing an electric current causes decomposition of compounds.
-   $$2\text{H}_2\text{O (l)} \xrightarrow{\text{Electricity}} 2\text{H}_2\uparrow + \text{O}_2\uparrow$$
+   2H_2O (l) \xrightarrow{Electricity} 2H_2\uparrow + O_2\uparrow
 6. **Pressure**: High pressure brings gaseous molecules closer, enabling reactions that do not proceed at atmospheric pressure (e.g., synthesis of ammonia in Haber's process).
 7. **Catalyst**: A catalyst speeds up or slows down a reaction without being consumed.
-   * *Example*: Manganese dioxide ($\text{MnO}_2$) accelerates the decomposition of hydrogen peroxide ($\text{H}_2\text{O}_2$) into water and oxygen.
-     $$2\text{H}_2\text{O}_2 \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O} + \text{O}_2\uparrow$$
+   * *Example*: Manganese dioxide (MnO_2) accelerates the decomposition of hydrogen peroxide (H_2O_2) into water and oxygen.
+     2H_2O_2 \xrightarrow{MnO_2} 2H_2O + O_2\uparrow
 
 ---
 
@@ -227,14 +227,14 @@ For chemical reactions to take place, specific conditions are required to facili
 #### Question 1: Freezing of water is a physical change.
 **Answer:**
 Freezing of water is classified as a physical change because:
-1. No new chemical substance is formed; water ($H_2O$) in liquid state simply changes into solid ice ($H_2O$).
+1. No new chemical substance is formed; water (H_2O) in liquid state simply changes into solid ice (H_2O).
 2. The change is temporary and reversible; ice melts back into liquid water at room temperature.
 3. The chemical composition and total mass of water remain identical before and after freezing.
 
 #### Question 2: Evaporation of water is a physical change.
 **Answer:**
 Evaporation of water is a physical change because:
-1. No new substance is formed; liquid water transforms into gaseous water vapour ($H_2O$).
+1. No new substance is formed; liquid water transforms into gaseous water vapour (H_2O).
 2. The change is reversible; water vapour can be condensed back to liquid water by cooling.
 3. The chemical properties and molecular structure of water remain unchanged.
 
@@ -275,11 +275,11 @@ Burning of a candle involves both changes simultaneously:
 
 #### Question 9: Iron undergoes a chemical change when exposed to moist air.
 **Answer:**
-When iron is exposed to moist air, it reacts with atmospheric oxygen and water vapour to form a new reddish-brown compound, hydrated iron(III) oxide ($\text{Fe}_2\text{O}_3 \cdot x\text{H}_2\text{O}$), commonly known as rust. Rust has completely different chemical properties from metallic iron and cannot be converted back into iron by simple physical means, making it a permanent chemical change.
+When iron is exposed to moist air, it reacts with atmospheric oxygen and water vapour to form a new reddish-brown compound, hydrated iron(III) oxide (Fe_2O_3 \cdot xH_2O), commonly known as rust. Rust has completely different chemical properties from metallic iron and cannot be converted back into iron by simple physical means, making it a permanent chemical change.
 
 #### Question 10: A gain in mass takes place when magnesium burns in air.
 **Answer:**
-When magnesium ribbon burns in air, it reacts chemically with atmospheric oxygen gas to form solid magnesium oxide powder ($2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$). The mass of the resulting magnesium oxide is greater than the initial mass of the magnesium ribbon because oxygen atoms from the surrounding air have chemically combined with the magnesium atoms.
+When magnesium ribbon burns in air, it reacts chemically with atmospheric oxygen gas to form solid magnesium oxide powder (2Mg + O_2 → 2MgO). The mass of the resulting magnesium oxide is greater than the initial mass of the magnesium ribbon because oxygen atoms from the surrounding air have chemically combined with the magnesium atoms.
 
 ---
 
@@ -292,10 +292,10 @@ When magnesium ribbon burns in air, it reacts chemically with atmospheric oxygen
 | (a) Drying of wet clothes | **Physical change** | Water evaporates into vapour; no new substance formed; reversible. |
 | (b) Curdling of milk | **Chemical change** | Milk turns into curd via bacterial action; new substance formed; irreversible. |
 | (c) Butter getting rancid | **Chemical change** | Oxidation of fats produces foul-smelling new chemical compounds; irreversible. |
-| (d) Boiling of water | **Physical change** | State change from liquid to vapour; chemical composition ($H_2O$) unchanged. |
+| (d) Boiling of water | **Physical change** | State change from liquid to vapour; chemical composition (H_2O) unchanged. |
 | (e) Burning of paper | **Chemical change** | Ash and gases formed; energy evolved; irreversible. |
 | (f) Melting of wax | **Physical change** | State change from solid to liquid; reversible on cooling; no new substance. |
-| (g) Burning of coal | **Chemical change** | Coal reacts with oxygen to form $\text{CO}_2$, ash, and heat; irreversible. |
+| (g) Burning of coal | **Chemical change** | Coal reacts with oxygen to form CO_2, ash, and heat; irreversible. |
 | (h) Formation of clouds | **Physical change** | Evaporation and condensation of water vapour; phase change only. |
 | (i) Rusting of iron | **Chemical change** | Hydrated iron oxide (rust) formed; permanent and irreversible. |
 | (j) Roasting of potatoes | **Chemical change** | Complex carbohydrates break down and caramelize; new taste and texture; irreversible. |
@@ -319,11 +319,11 @@ When magnesium ribbon burns in air, it reacts chemically with atmospheric oxygen
 
 | Column A | Column B | Correct Matching |
 |---|---|---|
-| (a) Freezing of water | (i) Natural change | **(a) $\rightarrow$ (iii) Physical change** |
-| (b) Change of seasons | (ii) Chemical change | **(b) $\rightarrow$ (i) Natural change** |
-| (c) Burning of wood | (iii) Physical change | **(c) $\rightarrow$ (v) Fast process** |
-| (d) Permanent change | (iv) Sublimation | **(d) $\rightarrow$ (ii) Chemical change** |
-| (e) Heating of solid camphor | (v) Fast process | **(e) $\rightarrow$ (iv) Sublimation** |
+| (a) Freezing of water | (i) Natural change | **(a) → (iii) Physical change** |
+| (b) Change of seasons | (ii) Chemical change | **(b) → (i) Natural change** |
+| (c) Burning of wood | (iii) Physical change | **(c) → (v) Fast process** |
+| (d) Permanent change | (iv) Sublimation | **(d) → (ii) Chemical change** |
+| (e) Heating of solid camphor | (v) Fast process | **(e) → (iv) Sublimation** |
 
 ---
 
@@ -331,9 +331,9 @@ When magnesium ribbon burns in air, it reacts chemically with atmospheric oxygen
 1. **The solid formed when vapours of a sublimable substance cool down.**
    * *Answer*: Sublimate
 2. **The compound formed when magnesium burns in air.**
-   * *Answer*: Magnesium oxide ($\text{MgO}$)
+   * *Answer*: Magnesium oxide (MgO)
 3. **The gas released when green plants perform photosynthesis.**
-   * *Answer*: Oxygen ($\text{O}_2$)
+   * *Answer*: Oxygen (O_2)
 4. **The chemical substance that alters the speed of a reaction without being consumed.**
    * *Answer*: Catalyst
 
@@ -468,8 +468,8 @@ Consider an experiment where solid camphor is placed in a china dish, covered wi
 ```
 
 1. **Identify the processes marked A and B:**
-   * **Process A (Solid Camphor $\longrightarrow$ Vapours)**: Sublimation
-   * **Process B (Vapours $\longrightarrow$ Solid Camphor on cool walls)**: Deposition (or Condensation of sublimate)
+   * **Process A (Solid Camphor \longrightarrow Vapours)**: Sublimation
+   * **Process B (Vapours \longrightarrow Solid Camphor on cool walls)**: Deposition (or Condensation of sublimate)
 2. **What is the solid collected on the cool walls of the funnel called?**
    * *Answer*: Sublimate (Pure solid camphor).
 3. **Is this process a physical or chemical change? Explain.**
@@ -483,8 +483,8 @@ A piece of magnesium ribbon is cleaned with sandpaper, held with a pair of tongs
 1. **What observation is recorded during the burning of magnesium?**
    * *Answer*: Magnesium ribbon burns with a dazzling, brilliant white flame, leaving behind a white powdery ash.
 2. **Write the balanced word equation and chemical equation for this reaction.**
-   * *Word Equation*: $\text{Magnesium} + \text{Oxygen} \xrightarrow{\text{Heat}} \text{Magnesium Oxide}$
-   * *Chemical Equation*: $2\text{Mg (s)} + \text{O}_2\text{ (g)} \xrightarrow{\Delta} 2\text{MgO (s)}$
+   * *Word Equation*: Magnesium + Oxygen \xrightarrow{Heat} Magnesium Oxide
+   * *Chemical Equation*: 2Mg (s) + O_2 (g) \xrightarrow{\Delta} 2MgO (s)
 3. **Does a gain or loss in mass of the solid product occur? Why?**
    * *Answer*: A **gain in mass** occurs. The mass of the white magnesium oxide ash is greater than the initial mass of the magnesium ribbon because oxygen gas from the surrounding air chemically combines with magnesium to form the product.
 
@@ -498,9 +498,9 @@ During a power outage, Vihaan lights a candle and observes:
 **Questions:**
 1. **Classify events (1) and (2) as physical or chemical with justification.**
    * *Event (1)*: **Physical change**. Melting and resolidifying of wax involves only a change of state. No new substance is created, and the change is reversible.
-   * *Event (2)*: **Chemical change**. Burning of wax at the wick reacts with oxygen to form new gaseous products ($\text{CO}_2$, $\text{H}_2\text{O}$ vapour) along with heat and light.
+   * *Event (2)*: **Chemical change**. Burning of wax at the wick reacts with oxygen to form new gaseous products (CO_2, H_2O vapour) along with heat and light.
 2. **Name the primary gases produced when molten wax burns.**
-   * *Answer*: Carbon dioxide ($\text{CO}_2$) and water vapour ($\text{H}_2\text{O}$).
+   * *Answer*: Carbon dioxide (CO_2) and water vapour (H_2O).
 3. **Burning of wax is an exothermic reaction. Name an exothermic reaction occurring continuously in living organisms.**
    * *Answer*: **Cellular Respiration**. Glucose reacts with inhaled oxygen inside body cells to release energy, carbon dioxide, and water:
-     $$\text{C}_6\text{H}_{12}\text{O}_6\text{ (Glucose)} + 6\text{O}_2 \longrightarrow 6\text{CO}_2 + 6\text{H}_2\text{O} + \text{Energy (ATP)}$$
+     C_6H_{12}O_6 (Glucose) + 6O_2 \longrightarrow 6CO_2 + 6H_2O + Energy (ATP)$

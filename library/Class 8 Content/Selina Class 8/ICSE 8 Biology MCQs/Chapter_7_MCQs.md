@@ -187,10 +187,10 @@
 - **D)** Meningeal connective tissue membranes
 
 **Q24.** When a person touches a sharp thorn accidentally, they instantly pull their hand away even before their brain consciously registers the pain. What is the correct sequence of the anatomical pathway traveled by the nerve impulse during this reflex? *(Concept: Reflex Arc Pathway)*
-- **A)** Effector $\rightarrow$ Motor Neuron $\rightarrow$ Spinal Cord $\rightarrow$ Sensory Neuron $\rightarrow$ Receptor
-- **B)** Receptor $\rightarrow$ Motor Neuron $\rightarrow$ Interneuron $\rightarrow$ Sensory Neuron $\rightarrow$ Effector
-- **C)** Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Spinal Cord/Interneuron $\rightarrow$ Motor Neuron $\rightarrow$ Effector
-- **D)** Spinal Cord $\rightarrow$ Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Motor Neuron $\rightarrow$ Effector
+- **A)** Effector → Motor Neuron → Spinal Cord → Sensory Neuron → Receptor
+- **B)** Receptor → Motor Neuron → Interneuron → Sensory Neuron → Effector
+- **C)** Receptor → Sensory Neuron → Spinal Cord/Interneuron → Motor Neuron → Effector
+- **D)** Spinal Cord → Receptor → Sensory Neuron → Motor Neuron → Effector
 
 **Q25.** A patient is diagnosed with a condition where their cranial nerves transmit visual signals exclusively from the retina to the brain. What specific classification applies to these cranial nerves? *(Concept: Sensory Nerves Classification)*
 - **A)** Motor Nerves
@@ -237,7 +237,7 @@
 | 21 | **B** | The cerebellum coordinates voluntary muscle movements and bodily equilibrium, which is impaired by alcohol. |
 | 22 | **C** | The sympathetic nervous system prepares the body for emergency "fight or flight" situations. |
 | 23 | **C** | The white matter in both brain and spinal cord consists of bundles of myelinated nerve fibers (axons). |
-| 24 | **C** | A reflex arc strictly follows: Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Spinal Cord $\rightarrow$ Motor Neuron $\rightarrow$ Effector. |
+| 24 | **C** | A reflex arc strictly follows: Receptor → Sensory Neuron → Spinal Cord → Motor Neuron → Effector. |
 | 25 | **B** | Nerves composed entirely of sensory fibers carrying impulses from receptors to the CNS are sensory nerves. |
 | 26 | **C** | Dendrites conduct nerve impulses centripetally, meaning *towards* the cell body (cyton). |
 | 27 | **C** | Unidirectional flow is due to vesicles being at axon terminals and receptors being on dendrites. |
@@ -250,10 +250,10 @@
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
 **Q31.** An investigator maps out the anatomical structures involved in a spinal reflex action after a pinprick on the fingertip. What is the precise, uninterrupted sequence of structures that the electrical impulse traverses from initiation to execution? *(Concept: Reflex Arc Pathway Analysis)*
-- **A)** Effector $\rightarrow$ Motor Neuron $\rightarrow$ Interneuron $\rightarrow$ Sensory Neuron $\rightarrow$ Receptor
-- **B)** Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Spinal Cord/Interneuron $\rightarrow$ Motor Neuron $\rightarrow$ Effector
-- **C)** Sensory Neuron $\rightarrow$ Receptor $\rightarrow$ Motor Neuron $\rightarrow$ Effector $\rightarrow$ Spinal Cord
-- **D)** Spinal Cord $\rightarrow$ Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Effector $\rightarrow$ Motor Neuron
+- **A)** Effector → Motor Neuron → Interneuron → Sensory Neuron → Receptor
+- **B)** Receptor → Sensory Neuron → Spinal Cord/Interneuron → Motor Neuron → Effector
+- **C)** Sensory Neuron → Receptor → Motor Neuron → Effector → Spinal Cord
+- **D)** Spinal Cord → Receptor → Sensory Neuron → Effector → Motor Neuron
 
 **Q32.** A neuropharmacological study reveals that a specific toxin blocks acetylcholine receptors exclusively on the postsynaptic membrane of nerve synapses. What immediate functional consequence will this produce? *(Concept: Synaptic Transmission Failure)*
 - **A)** The neurotransmitter will be unable to diffuse across the synaptic gap.
@@ -315,7 +315,7 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **31** | **B** | Reflex arcs always flow sequentially from Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Spinal Cord/Interneuron $\rightarrow$ Motor Neuron $\rightarrow$ Effector. |
+| **31** | **B** | Reflex arcs always flow sequentially from Receptor → Sensory Neuron → Spinal Cord/Interneuron → Motor Neuron → Effector. |
 | **32** | **C** | Binding of acetylcholine to postsynaptic receptors is mandatory to depolarize and trigger a fresh impulse in the adjacent neuron. |
 | **33** | **C** | The cerebrum features outer gray matter (cortex) and inner white matter, whereas the spinal cord features an inner H-shaped gray core with outer white matter. |
 | **34** | **C** | The cerebellum coordinates voluntary muscular movements, equilibrium, and posture; damage impairs skilled physical tasks. |
@@ -349,10 +349,10 @@
 - **D)** The cerebrum is primarily responsible for maintaining body posture, equilibrium, and muscular coordination.
 
 **Q44. In tracing the anatomical pathway of a simple spinal reflex arc, which sequence contains an **ERROR**? *(Concept: Reflex Arc Sequence Trap)*
-- **A)** Stimulus $\rightarrow$ Receptor (Sense Organ)
-- **B)** Receptor $\rightarrow$ Motor Neuron $\rightarrow$ Spinal Cord
-- **C)** Spinal Cord (Interneuron) $\rightarrow$ Motor Neuron $\rightarrow$ Effector
-- **D)** Effector $\rightarrow$ Response (Muscle Contraction or Gland Secretion)
+- **A)** Stimulus → Receptor (Sense Organ)
+- **B)** Receptor → Motor Neuron → Spinal Cord
+- **C)** Spinal Cord (Interneuron) → Motor Neuron → Effector
+- **D)** Effector → Response (Muscle Contraction or Gland Secretion)
 
 **Q45. Which of the following functional characteristics is strictly unique to a **Conditioned (Acquired) Reflex** as opposed to a Natural Reflex? *(Concept: Reflex Types Exception)*
 - **A)** It is an instantaneous, automatic response to a stimulus.

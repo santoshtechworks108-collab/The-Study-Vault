@@ -23,7 +23,7 @@
 **Answer:** (iii) a and c.  
 * **Explanation:** The Tyndall effect (the scattering of a beam of light by particles) is exhibited exclusively by colloidal dispersions and suspensions, whose particle sizes are large enough to deflect light waves. 
   * *(a) Air and dust particles:* Dust in air forms a colloidal aerosol, which clearly scatters light.
-  * *(b) Copper sulphate and water:* Forms a true solution where solute particles are less than $1\text{ nm}$ in diameter, too small to scatter light.
+  * *(b) Copper sulphate and water:* Forms a true solution where solute particles are less than 1 nm in diameter, too small to scatter light.
   * *(c) Starch and water:* Forms a colloidal solution, which exhibits a prominent Tyndall effect.
   * *(d) Acetone and water:* Forms a true homogeneous solution, showing no light scattering.
 
@@ -44,23 +44,23 @@
 (ii) A brass alloy contains 70% copper by mass. Calculate the quantities of copper and zinc present in 120 g of brass.**  
 **Answer:**  
 **(i)**  
-* Total mass of the solid mixture = $\text{Mass of sugar} + \text{Mass of flour} + \text{Mass of sodium hydrogencarbonate}$
-  $$\text{Total Mass} = 75\text{ g} + 420\text{ g} + 5\text{ g} = 500\text{ g}$$
-* Mass percentage ($\% \text{ m/m}$) of each component:
-  $$\text{Mass } \% \text{ of sugar} = \left(\frac{75\text{ g}}{500\text{ g}}\right) \times 100 = 15\%$$
-  $$\text{Mass } \% \text{ of flour} = \left(\frac{420\text{ g}}{500\text{ g}}\right) \times 100 = 84\%$$
-  $$\text{Mass } \% \text{ of sodium hydrogencarbonate} = \left(\frac{5\text{ g}}{500\text{ g}}\right) \times 100 = 1\%$$
+* Total mass of the solid mixture = Mass of sugar + Mass of flour + Mass of sodium hydrogencarbonate
+  $Total Mass = 75 g + 420 g + 5 g = 500 g
+* Mass percentage (\%  m/m) of each component:
+  Mass  \%  of sugar = \left(75 g/500 g\right) × 100 = 15\%
+  Mass  \%  of flour = \left(420 g/500 g\right) × 100 = 84\%
+  Mass  \%  of sodium hydrogencarbonate = \left(5 g/500 g\right) × 100 = 1\%
 
 **(ii)**  
-* Total mass of brass alloy = $120\text{ g}$
-* Mass of copper = $70\%$ of $120\text{ g} = \left(\frac{70}{100}\right) \times 120\text{ g} = 84\text{ g}$
-* Mass of zinc = $\text{Total mass} - \text{Mass of copper} = 120\text{ g} - 84\text{ g} = 36\text{ g}$
+* Total mass of brass alloy = 120 g
+* Mass of copper = 70\% of 120 g = \left(70/100\right) × 120 g = 84 g
+* Mass of zinc = Total mass - Mass of copper = 120 g - 84 g = 36 g
 
 **Q5. The label on a cooking oil pack says one litre (910 g). If this oil is mixed with water, will it form a separate layer? If so, which substance will be on top? How will you separate the two layers? Also, draw the diagram of the apparatus used.**  
 **Answer:**  
 * **Layer Formation:** Yes, cooking oil and water will form two separate layers because they are immiscible liquids that do not dissolve in one another.
 * **Top Layer:** Oil will form the top layer. 
-* **Reason:** Oil has a density of $\frac{910\text{ g}}{1000\text{ mL}} = 0.91\text{ g/mL}$, which is less than the density of water ($1.0\text{ g/mL}$). Since substances of lower density float on higher density fluids, oil rests on top of water.
+* **Reason:** Oil has a density of 910 g/1000 mL = 0.91 g/mL, which is less than the density of water (1.0 g/mL). Since substances of lower density float on higher density fluids, oil rests on top of water.
 * **Separation Method:** A **separating funnel**. The mixture is poured into the funnel and left undisturbed until clear layers form. The stopcock is then opened to drain out the lower, denser water layer into a beaker, closing the valve precisely as the oil-water interface reaches the stopcock.
 
 !Separating funnel apparatus for immiscible liquids
@@ -71,7 +71,7 @@
 (iii) A is true, but R is false.  
 (iv) A is false, but R is true.**  
 **Answer:** (iii) A is true, but R is false.  
-* **Explanation:** The assertion is correct—true solutions never show the Tyndall effect. However, the reason is entirely false because particles in a true solution are extremely small (less than $1\text{ nm}$ in diameter), not larger than $100\text{ nm}$. It is precisely their sub-nanometre dimensions that prevent them from scattering light waves.
+* **Explanation:** The assertion is correct—true solutions never show the Tyndall effect. However, the reason is entirely false because particles in a true solution are extremely small (less than 1 nm in diameter), not larger than 100 nm. It is precisely their sub-nanometre dimensions that prevent them from scattering light waves.
 
 **Q7. How would you separate the mixtures given in Table 5.3? Mention the reason for choosing your method. If a mixture cannot be separated, explain why. *(Mud from muddy water; Plasma from other components in a blood sample; Naphthalene and sand; Chalk powder and common salt; Common salt and water; Oil from water; Pigments of a flower.)***  
 **Answer:**
@@ -89,8 +89,8 @@
 **Q8. Two miscible liquids, A and B, are present in a mixture. The boiling point of A is 60°C and the boiling point of B is 90°C. Suggest a method to separate them. Also, draw a labelled diagram of the method suggested.**  
 **Answer:**  
 * **Method:** **Simple distillation**. 
-* **Justification:** The difference in their boiling points is $90^\circ\text{C} - 60^\circ\text{C} = 30^\circ\text{C}$, which is greater than $25^\circ\text{C}$, making simple distillation effective.
-* **Working:** Upon heating the mixture in a distillation flask, liquid A (lower boiling point, $60^\circ\text{C}$) vaporises first. The vapours pass into a water-cooled condenser, liquefy, and are collected in a receiver flask as pure distillate. Liquid B remains behind in the boiling flask.
+* **Justification:** The difference in their boiling points is 90^°C - 60^°C = 30^°C, which is greater than 25^°C, making simple distillation effective.
+* **Working:** Upon heating the mixture in a distillation flask, liquid A (lower boiling point, 60^°C) vaporises first. The vapours pass into a water-cooled condenser, liquefy, and are collected in a receiver flask as pure distillate. Liquid B remains behind in the boiling flask.
 
 !Simple distillation apparatus: flask, thermometer, condenser, receiver
 
@@ -109,7 +109,7 @@
 
 **Q11. You are given a mixture of sand, common salt and naphthalene. A figure depicts various steps used to separate the components of this mixture. Identify and write down the correct sequence of separation techniques.**  
 **Answer:**  
-* **Correct Sequence:** **Sublimation $\rightarrow$ Dissolution and Filtration $\rightarrow$ Evaporation**.
+* **Correct Sequence:** **Sublimation → Dissolution and Filtration → Evaporation**.
 * **Step-by-step Execution:** 
   1. *Sublimation:* Heat the dry mixture gently; naphthalene sublimes directly into vapour and condenses on a cool surface, leaving sand and salt behind.
   2. *Dissolution & Filtration:* Add water to the remaining sand-salt mixture and stir. Salt dissolves to form an aqueous solution, whereas sand remains insoluble and is separated via filter paper as residue.
@@ -118,23 +118,23 @@
 !Sublimation apparatus: inverted funnel over a heated dish
 
 **Q12. Why is distillation an effective method for separating a mixture of water and acetone?**  
-**Answer:** Distillation works effectively here because acetone (boiling point $\approx 56^\circ\text{C}$) and water (boiling point $100^\circ\text{C}$) are miscible liquids with a large boiling point difference ($44^\circ\text{C}$). When heated, acetone vaporises well before water, allowing it to be selectively condensed and collected in a separate vessel, cleanly isolating both components.
+**Answer:** Distillation works effectively here because acetone (boiling point \approx 56^°C) and water (boiling point 100^°C) are miscible liquids with a large boiling point difference (44^°C). When heated, acetone vaporises well before water, allowing it to be selectively condensed and collected in a separate vessel, cleanly isolating both components.
 
 **Q13. Answer the following questions with the help of the data given in Table 5.4 (solubility, in g per 100 g of water): Potassium nitrate — 21 (10°C), 32 (20°C), 45 (30°C), 62 (40°C), 106 (60°C), 167 (80°C); Sodium chloride — 36, 36, 36.3, 36.5, 37, 37; Potassium chloride — 35, 35, 37.4, 40, 46, 54; Ammonium chloride — 24, 37, 41, 41, 55, 66.  
 (i) What mass of potassium nitrate would be needed to prepare its saturated solution in 50 g of water at 40°C?  
 (ii) A student makes a saturated solution of potassium chloride in water at 80°C and leaves the solution to cool at room temperature (25°C). What would she observe as the solution cools? Explain.  
 (iii) What is the effect of a change in temperature on the solubility of salts? Also, compare the changes in the solubility of the four given salts with increasing temperature from 10°C to 80°C.**  
 **Answer:**  
-**(i)** From Table 5.4, solubility of $\text{KNO}_3$ at $40^\circ\text{C} = 62\text{ g}$ per $100\text{ g}$ of water.  
-$$\text{Mass of }\text{KNO}_3\text{ required for } 50\text{ g of water} = \frac{62\text{ g}}{100\text{ g}} \times 50\text{ g} = 31\text{ g}$$
+**(i)** From Table 5.4, solubility of KNO_3 at 40^°C = 62 g per 100 g of water.  
+Mass of KNO_3 required for  50 g of water = 62 g/100 g × 50 g = 31 g
 
-**(ii)** The student will observe white crystals of potassium chloride precipitating out of the solution. As the solution cools from $80^\circ\text{C}$ to room temperature ($25^\circ\text{C}$), its solubility drops sharply (from $54\text{ g}$ to under $35\text{ g}$ per $100\text{ g}$ of water). The solution becomes supersaturated, forcing the excess dissolved salt to crystallise out.
+**(ii)** The student will observe white crystals of potassium chloride precipitating out of the solution. As the solution cools from 80^°C to room temperature (25^°C), its solubility drops sharply (from 54 g to under 35 g per 100 g of water). The solution becomes supersaturated, forcing the excess dissolved salt to crystallise out.
 
 **(iii)** **General Effect:** For most solid solutes, solubility increases with rising temperature, though the magnitude of increase varies significantly. 
-* *Potassium nitrate ($\text{KNO}_3$):* Exhibits an extraordinary surge in solubility, rising nearly eight-fold from $21\text{ g}$ to $167\text{ g}$.
-* *Ammonium chloride ($\text{NH}_4\text{Cl}$):* Shows a substantial increase from $24\text{ g}$ to $66\text{ g}$.
-* *Potassium chloride ($\text{KCl}$):* Displays a moderate increase from $35\text{ g}$ to $54\text{ g}$.
-* *Sodium chloride ($\text{NaCl}$):* Shows minimal sensitivity to temperature changes, creeping up only slightly from $36\text{ g}$ to $37\text{ g}$.
+* *Potassium nitrate (KNO_3):* Exhibits an extraordinary surge in solubility, rising nearly eight-fold from 21 g to 167 g.
+* *Ammonium chloride (NH_4Cl):* Shows a substantial increase from 24 g to 66 g.
+* *Potassium chloride (KCl):* Displays a moderate increase from 35 g to 54 g.
+* *Sodium chloride (NaCl):* Shows minimal sensitivity to temperature changes, creeping up only slightly from 36 g to 37 g.
 
 !Solubility curves of four salts vs temperature
 
@@ -142,36 +142,36 @@ $$\text{Mass of }\text{KNO}_3\text{ required for } 50\text{ g of water} = \frac{
 (i) Calculate the mass percentage (% m/m) concentration of sugar in each student’s solution.  
 (ii) Whose solution is the most concentrated? Explain why.**  
 **Answer:**  
-**(i)** Formula: $\text{Mass } \% \text{ m/m} = \left(\frac{\text{Mass of Solute}}{\text{Mass of Solution}}\right) \times 100$
-* **Student A:** Mass of solution $= 20 + 80 = 100\text{ g}$. 
-  $$\text{Concentration} = \left(\frac{20}{100}\right) \times 100 = 20\%$$
-* **Student B:** Mass of solution $= 20 + 100 = 120\text{ g}$. 
-  $$\text{Concentration} = \left(\frac{20}{120}\right) \times 100 = 16.67\%$$
-* **Student C:** Mass of solution $= 30 + 80 = 110\text{ g}$. 
-  $$\text{Concentration} = \left(\frac{30}{110}\right) \times 100 = 27.27\%$$
+**(i)** Formula: Mass  \%  m/m = \left(Mass of Solute/Mass of Solution\right) × 100
+* **Student A:** Mass of solution = 20 + 80 = 100 g. 
+  Concentration = \left(20/100\right) × 100 = 20\%
+* **Student B:** Mass of solution = 20 + 100 = 120 g. 
+  Concentration = \left(20/120\right) × 100 = 16.67\%
+* **Student C:** Mass of solution = 30 + 80 = 110 g. 
+  Concentration = \left(30/110\right) × 100 = 27.27\%
 
-**(ii)** **Student C’s solution** is the most concentrated ($27.27\%$) because it contains the highest mass of solute dissolved per unit mass of the total solution.
+**(ii)** **Student C’s solution** is the most concentrated (27.27\%) because it contains the highest mass of solute dissolved per unit mass of the total solution.
 
 **Q15. Examine a figure showing a distillation setup marked ‘S’. (i) Identify the separation technique marked as ‘S’. (ii) Label the apparatus A, B and C. (iii) Which of the following mixtures can be separated by the technique identified above? Use the boiling-point data given in Table 5.5 (Water 100°C, Acetone 56°C, Alcohol 78°C, Chloroform 61°C, Benzene 80°C): (a) water–acetone (b) water–salt (c) acetone–alcohol (d) sand–salt (e) alcohol–chloroform (f) alcohol–benzene.**  
 **Answer:**  
 **(i)** Simple distillation.  
 **(ii)** A = Distillation flask, B = Water condenser, C = Receiver flask (or conical flask).  
-**(iii)** Simple distillation is applicable for a solid dissolved in a liquid, or miscible liquids with a boiling point difference $> 25^\circ\text{C}$.  
-* *(a) Water–acetone:* Boiling point difference $= 100^\circ\text{C} - 56^\circ\text{C} = 44^\circ\text{C}$ **(Separable)**.
+**(iii)** Simple distillation is applicable for a solid dissolved in a liquid, or miscible liquids with a boiling point difference > 25^°C.  
+* *(a) Water–acetone:* Boiling point difference = 100^°C - 56^°C = 44^°C **(Separable)**.
 * *(b) Water–salt:* Salt is non-volatile; water is recovered as distillate **(Separable)**.
-* *(c) Acetone–alcohol:* Difference $= 78^\circ\text{C} - 56^\circ\text{C} = 22^\circ\text{C}$ (Requires fractional distillation).
+* *(c) Acetone–alcohol:* Difference = 78^°C - 56^°C = 22^°C (Requires fractional distillation).
 * *(d) Sand–salt:* Both are solids (Requires dissolution, filtration, and evaporation).
-* *(e) Alcohol–chloroform:* Difference $= 78^\circ\text{C} - 61^\circ\text{C} = 17^\circ\text{C}$ (Requires fractional distillation).
-* *(f) Alcohol–benzene:* Difference $= 80^\circ\text{C} - 78^\circ\text{C} = 2^\circ\text{C}$ (Requires fractional distillation).  
+* *(e) Alcohol–chloroform:* Difference = 78^°C - 61^°C = 17^°C (Requires fractional distillation).
+* *(f) Alcohol–benzene:* Difference = 80^°C - 78^°C = 2^°C (Requires fractional distillation).  
 * **Correct Mixtures:** **(a) and (b)**.  
-*(Note: Care must be taken to distinguish simple distillation from fractional distillation based on the $25^\circ\text{C}$ threshold).*
+*(Note: Care must be taken to distinguish simple distillation from fractional distillation based on the 25^°C threshold).*
 
 ---
 
 ## In-Text Questions & Activities
 
 **Q16. Why do suspended particles settle in muddy water over time but not in milk? (Think It Over, Page 72)**  
-* **Answer:** Muddy water is a suspension whose particles exceed $1000\text{ nm}$ in diameter; gravity pulls these large, heavy particles downward, causing them to settle. Milk is a colloidal dispersion containing intermediate particles ($1\text{–}1000\text{ nm}$) subjected to continuous random thermal motion (Brownian motion) and electrical repulsion, preventing them from settling.
+* **Answer:** Muddy water is a suspension whose particles exceed 1000 nm in diameter; gravity pulls these large, heavy particles downward, causing them to settle. Milk is a colloidal dispersion containing intermediate particles (1–1000 nm) subjected to continuous random thermal motion (Brownian motion) and electrical repulsion, preventing them from settling.
 
 **Q17. How is evaporation different from boiling? (Think It Over, Page 72)**  
 * **Answer:** Evaporation is a slow, surface-only phenomenon occurring at any temperature without forming bubbles. Boiling is a rapid, bulk phenomenon occurring throughout the liquid at a single fixed temperature (the boiling point) characterised by vigorous bubble formation.
@@ -180,16 +180,16 @@ $$\text{Mass of }\text{KNO}_3\text{ required for } 50\text{ g of water} = \frac{
 * **Answer:** This is a classic demonstration of the Tyndall effect. Airborne aerosol particles (dust, moisture, and pollen) scatter the incident sunlight, making the beam's path clearly visible.
 
 **Q19. A common talcum powder contains 4% m/m zinc oxide, which acts as an antiseptic. How much zinc oxide is present in 300 g of the talcum powder? (Pause and Ponder, Page 76)**  
-* **Answer:** $4\%\text{ m/m}$ indicates $4\text{ g}$ of zinc oxide per $100\text{ g}$ of powder.
-  $$\text{Mass of zinc oxide} = \left(\frac{4}{100}\right) \times 300\text{ g} = 12\text{ g}$$
+* **Answer:** 4\% m/m indicates 4 g of zinc oxide per 100 g of powder.
+  Mass of zinc oxide = \left(4/100\right) × 300 g = 12 g
 
 **Q20. Your mother asks you to mix two tablespoons of orange juice concentrate (15 mL each) with water to make 150 mL of juice per person. What is the % v/v of concentrate in the prepared mixture? (Pause and Ponder, Page 76)**  
 * **Answer:** 
-  $$\text{Total volume of solute (concentrate)} = 2 \times 15\text{ mL} = 30\text{ mL}$$
-  $$\text{Volume } \% \text{ v/v} = \left(\frac{\text{Volume of solute}}{\text{Total volume of solution}}\right) \times 100 = \left(\frac{30\text{ mL}}{150\text{ mL}}\right) \times 100 = 20\%$$
+  Total volume of solute (concentrate) = 2 × 15 mL = 30 mL
+  Volume  \%  v/v = \left(Volume of solute/Total volume of solution\right) × 100 = \left(30 mL/150 mL\right) × 100 = 20\%
 
 **Q21. Vinegar contains 5% v/v acetic acid, while glacial acetic acid is 100% acetic acid. How would you prepare vinegar from glacial acetic acid? (Pause and Ponder, Page 76)**  
-* **Answer:** Measure $5\text{ mL}$ of pure glacial acetic acid into a volumetric flask and slowly add distilled water with constant swirling until the total volume reaches $100\text{ mL}$. *(Safety note: Always add acid to water slowly due to exothermic dilution risks).*
+* **Answer:** Measure 5 mL of pure glacial acetic acid into a volumetric flask and slowly add distilled water with constant swirling until the total volume reaches 100 mL. *(Safety note: Always add acid to water slowly due to exothermic dilution risks).*
 
 **Q22. Refer to the solubility curves of compounds A and B (Activity 5.2). If equal masses of hot, saturated solutions of A and B are cooled from 80°C to 60°C, which solution deposits more solid? (Pause and Ponder, Page 79)**  
 * **Answer:** **Compound B** deposits more solid. A steeper downward slope on a solubility curve indicates a greater decrease in solubility with temperature drop, resulting in more crystalline precipitation.
@@ -213,7 +213,7 @@ $$\text{Mass of }\text{KNO}_3\text{ required for } 50\text{ g of water} = \frac{
 * **Answer:** Yes. Sublimation is the direct transition of a substance from solid to gas (and vice versa) without passing through the liquid phase. Evaporation is strictly the vaporization of a liquid from its surface into gas below its boiling point.
 
 **Q27. Clouds are made of tiny water droplets or ice crystals floating in air. What type of mixture are clouds, and why? (Pause and Ponder, Page 88)**  
-* **Answer:** Clouds are **colloids** (specifically aerosols, liquid/solid dispersed in gas). The droplets are colloidal in size ($1\text{–}1000\text{ nm}$), remain suspended indefinitely, and scatter sunlight.
+* **Answer:** Clouds are **colloids** (specifically aerosols, liquid/solid dispersed in gas). The droplets are colloidal in size (1–1000 nm), remain suspended indefinitely, and scatter sunlight.
 
 **Q28. Why do cities with a lot of smoke and dust in the air often look hazy? (Pause and Ponder, Page 88)**  
 * **Answer:** Smoke and dust form aerosol colloids in the troposphere. These suspended microscopic particles scatter light extensively via the Tyndall effect, reducing atmospheric clarity and creating a hazy appearance.
@@ -246,17 +246,17 @@ $$\text{Mass of }\text{KNO}_3\text{ required for } 50\text{ g of water} = \frac{
 ## Key Exam Summary & Core Concepts
 
 * **Classification of Mixtures:** 
-  * *Solutions:* Homogeneous, particle size $< 1\text{ nm}$, transparent, filterable only via advanced membranes, no Tyndall effect.
-  * *Colloids:* Heterogeneous appearance but functionally stable, particle size $1\text{–}1000\text{ nm}$, exhibits Tyndall effect (e.g., milk, smoke, fog).
-  * *Suspensions:* Heterogeneous, particle size $> 1000\text{ nm}$, particles settle out, separable by filter paper.
+  * *Solutions:* Homogeneous, particle size < 1 nm, transparent, filterable only via advanced membranes, no Tyndall effect.
+  * *Colloids:* Heterogeneous appearance but functionally stable, particle size 1–1000 nm, exhibits Tyndall effect (e.g., milk, smoke, fog).
+  * *Suspensions:* Heterogeneous, particle size > 1000 nm, particles settle out, separable by filter paper.
 * **Concentration Expressions:**
-  * $\text{Mass } \% \text{ (m/m)} = \left(\frac{\text{Mass of Solute}}{\text{Mass of Solution}}\right) \times 100$
-  * $\text{Mass-Volume } \% \text{ (m/v)} = \left(\frac{\text{Mass of Solute}}{\text{Volume of Solution}}\right) \times 100$
-  * $\text{Volume } \% \text{ (v/v)} = \left(\frac{\text{Volume of Solute}}{\text{Volume of Solution}}\right) \times 100$
+  * Mass  \%  (m/m) = \left(Mass of Solute/Mass of Solution\right) × 100
+  * Mass-Volume  \%  (m/v) = \left(Mass of Solute/Volume of Solution\right) × 100
+  * Volume  \%  (v/v) = \left(Volume of Solute/Volume of Solution\right) × 100
 * **Master Separation Matrix:**
   * *Sublimation:* Volatile solid + non-volatile solid (e.g., ammonium chloride + salt).
   * *Centrifugation:* Colloidal/suspended particles differing in density (e.g., blood cells from plasma).
   * *Separating Funnel:* Immiscible liquids of different densities (e.g., oil + water).
   * *Chromatography:* Solutes with different affinities for mobile and stationary phases (e.g., ink pigments).
-  * *Simple Distillation:* Miscible liquids with boiling point differences $> 25^\circ\text{C}$ or solid dissolved in liquid.
-  * *Fractional Distillation:* Miscible liquids with boiling point differences $< 25^\circ\text{C}$ (e.g., petroleum fractions, liquid air).
+  * *Simple Distillation:* Miscible liquids with boiling point differences > 25^°C or solid dissolved in liquid.
+  * *Fractional Distillation:* Miscible liquids with boiling point differences < 25^°C$ (e.g., petroleum fractions, liquid air).

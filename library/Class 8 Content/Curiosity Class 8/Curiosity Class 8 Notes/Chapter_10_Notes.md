@@ -20,14 +20,14 @@
 
 **Q1. State the two laws of reflection.**  
 **Answer:**
-1. The **angle of incidence** equals the **angle of reflection** ($\angle i = \angle r$).
+1. The **angle of incidence** equals the **angle of reflection** (∠ i = ∠ r).
 2. The incident ray, reflected ray, and normal at the point of incidence lie in the **same plane**.
 
 **Q2. From what line are the angle of incidence and angle of reflection measured?**  
 **Answer:** From the **normal**, not from the mirror surface.
 
 **Q3. If a ray strikes a mirror along the normal, what are its angles of incidence and reflection?**  
-**Answer:** Both are **$0^\circ$**.
+**Answer:** Both are **0^°**.
 
 **Q4. List the properties of an image formed by a plane mirror.**  
 **Answer:** Virtual and erect, same size as the object, image distance = object distance, and **laterally inverted** (left–right interchanged).
@@ -78,7 +78,7 @@
 **Answer:** When the bulb is placed at the **focus** of a concave parabolic reflector, reflected rays travel forward as a strong, approximately **parallel beam**, illuminating the road over a greater distance.
 
 **Q3. Spot the error: "Since a plane mirror shows a same-size image, the image distance from the mirror must be less than the object distance."**  
-**Answer:** **Incorrect.** In a plane mirror, the image forms as far behind the mirror as the object is in front of it ($\text{Image distance} = \text{Object distance}$).
+**Answer:** **Incorrect.** In a plane mirror, the image forms as far behind the mirror as the object is in front of it (Image distance = Object distance).
 
 **Q4. Why does a swimming pool appear shallower than it actually is when viewed from above?**  
 **Answer:** Light rays from the pool bottom bend (**refract**) **away from the normal** when passing from water (denser) to air (rarer). Because the brain assumes light travels in straight lines, the bottom appears higher/shallower than its actual depth—the same principle as a bent pencil in water.
@@ -115,20 +115,20 @@
 ## SECTION D — SOLVED NUMERICALS (ANGLE & REFLECTION CALCULATIONS)
 
 **Q1. A ray strikes a plane mirror so that the reflected ray is perpendicular to the incident ray. Find the angle of incidence.**  
-**Solution:** Let angle of incidence = angle of reflection = $\theta$.
-$$\theta + \theta = 90^\circ \implies 2\theta = 90^\circ \implies \theta = \mathbf{45^\circ}$$
+**Solution:** Let angle of incidence = angle of reflection = θ.
+$θ + θ = 90^° \implies 2θ = 90^° \implies θ = \mathbf{45^°}
 
-**Q2. Two plane mirrors face each other at $90^\circ$. A ray strikes the first mirror at $30^\circ$ to its normal, reflects, and strikes the second mirror. Find the angle it makes with the second mirror's normal.**  
+**Q2. Two plane mirrors face each other at 90^°. A ray strikes the first mirror at 30^° to its normal, reflects, and strikes the second mirror. Find the angle it makes with the second mirror's normal.**  
 **Solution:**
-* Angle of reflection at the first mirror $= 30^\circ$.
-* Because the mirrors (and their normals) are perpendicular ($90^\circ$):
-$$\text{Angle at second normal} = 90^\circ - 30^\circ = \mathbf{60^\circ}$$
+* Angle of reflection at the first mirror = 30^°.
+* Because the mirrors (and their normals) are perpendicular (90^°):
+Angle at second normal = 90^° - 30^° = \mathbf{60^°}
 
-**Q3. The angle between an incident ray and the mirror surface (not the normal) is $35^\circ$. Find the angle between the incident and reflected rays.**  
+**Q3. The angle between an incident ray and the mirror surface (not the normal) is 35^°. Find the angle between the incident and reflected rays.**  
 **Solution:**
-* Angle of incidence (from normal) $= 90^\circ - 35^\circ = 55^\circ$
-* Angle of reflection $= 55^\circ$
-* Angle between incident and reflected rays $= 55^\circ + 55^\circ = \mathbf{110^\circ}$
+* Angle of incidence (from normal) = 90^° - 35^° = 55^°
+* Angle of reflection = 55^°
+* Angle between incident and reflected rays = 55^° + 55^° = \mathbf{110^°}
 
 ---
 
@@ -144,9 +144,9 @@ $$\text{Angle at second normal} = 90^\circ - 30^\circ = \mathbf{60^\circ}$$
 
 ## SECTION F — KEY CONCEPTS & QUICK REVISION SUMMARY
 
-* **Laws of reflection:** $\angle i = \angle r$ (measured from the **normal**); incident ray, reflected ray, and normal lie in the same plane.
-* **Plane mirror:** Virtual, erect, same size, $\text{image distance} = \text{object distance}$, laterally inverted.
-* **Refraction bending:** Rarer $\to$ Denser (**towards** normal); Denser $\to$ Rarer (**away** from normal).
+* **Laws of reflection:** ∠ i = ∠ r (measured from the **normal**); incident ray, reflected ray, and normal lie in the same plane.
+* **Plane mirror:** Virtual, erect, same size, image distance = object distance, laterally inverted.
+* **Refraction bending:** Rarer \to Denser (**towards** normal); Denser \to Rarer (**away** from normal).
 * **Uses:** Concave mirror (dentist, shaving, headlights, torches); Convex mirror (side-view, security); Convex lens (camera, magnifying glass, microscope, telescope, projector); Concave lens (myopia).
 
 ---
@@ -180,8 +180,8 @@ $$\text{Angle at second normal} = 90^\circ - 30^\circ = \mathbf{60^\circ}$$
 **Q1. Angle of incidence and reflection are measured from the:**  
 **Answer:** (b) Normal
 
-**Q2. If incident and reflected rays are perpendicular ($90^\circ$), the angle of incidence is:**  
-**Answer:** (c) $45^\circ$
+**Q2. If incident and reflected rays are perpendicular (90^°), the angle of incidence is:**  
+**Answer:** (c) 45^°
 
 **Q3. Which mirror is used as a vehicle rear-view/side mirror?**  
 **Answer:** (b) Convex mirror
@@ -195,14 +195,14 @@ $$\text{Angle at second normal} = 90^\circ - 30^\circ = \mathbf{60^\circ}$$
 **Q6. A camera uses a:**  
 **Answer:** (a) Convex lens
 
-**Q7. An incident ray makes $35^\circ$ with the mirror surface. The angle between incident and reflected rays is:**  
-**Answer:** (c) $110^\circ$
+**Q7. An incident ray makes 35^° with the mirror surface. The angle between incident and reflected rays is:**  
+**Answer:** (c) 110^°
 
 ---
 
 ## SECTION I — FILL IN THE BLANKS
 
-1. The angle of incidence equals the angle of **reflection** ($\angle i = \angle r$).
+1. The angle of incidence equals the angle of **reflection** (∠ i = ∠ r).
 2. In a plane mirror, image distance equals **object distance**.
 3. A **convex** mirror provides a wider field of view.
 4. A **concave** lens is used to correct **myopia** (short-sightedness).
@@ -222,6 +222,6 @@ $$\text{Angle at second normal} = 90^\circ - 30^\circ = \mathbf{60^\circ}$$
 ---
 
 ### Class 8 Science Exam Success Strategy
-* Always check whether a given angle is measured from the **normal** or the **mirror surface** ($90^\circ - \text{surface angle}$).
+* Always check whether a given angle is measured from the **normal** or the **mirror surface** (90^° - surface angle$).
 * Keep **mirror vs lens** uses distinct: **Dentist/shaving = Concave mirror**; **Magnifying glass/camera = Convex lens**; **Side/security = Convex mirror**; **Myopia = Concave lens**.
 * Remember refraction bending: **Rarer → Denser = Towards**; **Denser → Rarer = Away**.

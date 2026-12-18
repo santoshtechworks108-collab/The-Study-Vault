@@ -209,7 +209,7 @@
 **Q27.** Which of the following statements correctly classifies as a **measurement** rather than a general observation? *(Concept: Observation vs Measurement Examples)*
 - **A)** "The water in the beaker became cloudy after stirring."
 - **B)** "The puri puffed up unevenly on one side."
-- **C)** "The temperature of the frying oil reached $180^\circ\text{C}$."
+- **C)** "The temperature of the frying oil reached 180^°C."
 - **D)** "The leaf of the plant looked wilted and dry."
 
 **Q28.** A student places two identical plants in different amounts of sunlight and also gives them different amounts of water. Why is this experiment considered poorly designed? *(Concept: Multiple Uncontrolled Variables)*
@@ -241,7 +241,7 @@
 | 24 | **B** | Varying container size and water volume introduces an unwanted second variable, ruining fairness. |
 | 25 | **C** | The dependent variable is the measured outcome or effect (how much the puri puffs up). |
 | 26 | **B** | Pricking a puri releases trapped steam just as piercing a balloon releases trapped air. |
-| 27 | **C** | A measurement expresses information in numerical values with standard units ($180^\circ\text{C}$). |
+| 27 | **C** | A measurement expresses information in numerical values with standard units (180^°C). |
 | 28 | **A** | Changing sunlight and water simultaneously means you cannot tell which factor caused the growth difference. |
 | 29 | **C** | Grade 8 focuses specifically on structuring experiments, identifying variables, and fair testing. |
 | 30 | **A** | The Root represents practical grounding/tradition, while the Kite represents imagination and wonder. |
@@ -250,22 +250,22 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** A student conducts an experiment to test if water temperature affects sugar dissolving time. He uses $50\text{ mL}$ of cold water in a small beaker and $100\text{ mL}$ of warm water in a large beaker. What is the primary analytical flaw in this experimental design? *(Concept: Spotting Flaws in Experimental Design)*
+**Q31.** A student conducts an experiment to test if water temperature affects sugar dissolving time. He uses 50 mL of cold water in a small beaker and 100 mL of warm water in a large beaker. What is the primary analytical flaw in this experimental design? *(Concept: Spotting Flaws in Experimental Design)*
 - **A)** He measured dissolving time in seconds instead of minutes.
 - **B)** He changed both temperature and water volume/container size simultaneously.
 - **C)** He used sugar crystals instead of powdered sugar.
 - **D)** He failed to record the temperature values.
 
-**Q32.** In an experiment measuring plant growth over three weeks, a student changes the amount of fertilizer given to four identical plants ($2\text{ g}$, $4\text{ g}$, $6\text{ g}$, and $8\text{ g}$), while keeping sunlight, water, and pot size identical. What is the dependent variable in this setup? *(Concept: Identifying Dependent Variable in Experiments)*
+**Q32.** In an experiment measuring plant growth over three weeks, a student changes the amount of fertilizer given to four identical plants (2 g, 4 g, 6 g, and 8 g), while keeping sunlight, water, and pot size identical. What is the dependent variable in this setup? *(Concept: Identifying Dependent Variable in Experiments)*
 - **A)** The amount of fertilizer added
 - **B)** The daily hours of sunlight
 - **C)** The height or growth of the plants over time
 - **D)** The size of the pots used
 
-**Q33.** A young investigator measures that a plant grew $4.5\text{ cm}$ in $7$ days, while the room temperature remained constant at $28^\circ\text{C}$. Which of these recorded details represents a **measurement** rather than a general observation? *(Concept: Observation vs Measurement Analysis)*
+**Q33.** A young investigator measures that a plant grew 4.5 cm in 7 days, while the room temperature remained constant at 28^°C. Which of these recorded details represents a **measurement** rather than a general observation? *(Concept: Observation vs Measurement Analysis)*
 - **A)** The leaves looked bright green and healthy.
 - **B)** The soil felt slightly damp to the touch.
-- **C)** The plant grew $4.5\text{ cm}$ over $7$ days.
+- **C)** The plant grew 4.5 cm over 7 days.
 - **D)** The stem appeared to bend toward the window light.
 
 **Q34.** If Rohan fries six puri discs in the exact same pan of hot oil, keeping oil temperature, dough thickness, and frying time identical, but changes only whether a hole is pricked in the dough, what is the primary purpose of keeping the oil temperature constant? *(Concept: Purpose of Controlled Variables)*
@@ -275,10 +275,10 @@
 - **D)** To eliminate the need for recording numerical measurements
 
 **Q35.** A student writes down four statements after observing a chemical reaction in a beaker. Which statement is correctly classified as an **observation**? *(Concept: Qualitative Observation Recognition)*
-- **A)** The final temperature of the solution was $42^\circ\text{C}$.
-- **B)** Exactly $5\text{ grams}$ of solid reactant were consumed.
+- **A)** The final temperature of the solution was 42^°C.
+- **B)** Exactly 5 grams of solid reactant were consumed.
 - **C)** The clear liquid turned into a cloudy white mixture.
-- **D)** The reaction took $120\text{ seconds}$ to complete.
+- **D)** The reaction took 120 seconds to complete.
 
 **Q36.** Consider the progression of scientific learning outlined in the curriculum: Grade 6 focuses on curiosity and wonder-questions; Grade 7 focuses on how answers lead to new questions; and Grade 8 focuses on designing structured experiments and identifying variables. Based on this, a student who is systematically isolating variables in a laboratory is applying skills primarily emphasized in which grade level? *(Concept: Grade-Level Inquiry Progression)*
 - **A)** Grade 6
@@ -317,7 +317,7 @@
 | :--- | :---: | :--- |
 | 31 | **B** | Changing volume and container size along with temperature creates multiple uncontrolled variables, ruining the fair test. |
 | 32 | **C** | The plant growth measured over time represents the dependent variable responding to the independent variable (fertilizer). |
-| 33 | **C** | Numerical values ($4.5\text{ cm}$ and $7$ days) classify the statement as a measurement rather than a qualitative observation. |
+| 33 | **C** | Numerical values (4.5 cm and 7 days) classify the statement as a measurement rather than a qualitative observation. |
 | 34 | **B** | Keeping oil temperature constant ensures a fair test by isolating the pricked hole as the sole independent variable. |
 | 35 | **C** | Describing a color or appearance change without numerical units is a qualitative observation. |
 | 36 | **C** | Designing controlled experiments and identifying variables is the core curriculum focus specifically assigned to Grade 8. |
@@ -346,7 +346,7 @@
 - **A)** An observation describes a quality, appearance, or change without necessarily using numbers.
 - **B)** A measurement expresses information in numerical form, usually with standard units.
 - **C)** "The water turned cloudy" is a classic example of a measurement.
-- **D)** "The temperature reached $45^\circ\text{C}$" is an example of a measurement rather than a basic observation.
+- **D)** "The temperature reached 45^°C" is an example of a measurement rather than a basic observation.
 
 **Q44.** In the investigation of why puris puff up in hot oil, several factors are at play. Which of the following statements about the puri phenomenon is **INCORRECT**? *(Concept: Puri Frying Exceptions)*
 - **A)** The primary gas that causes a puri to puff up is water vapour or steam formed from moisture inside the dough.

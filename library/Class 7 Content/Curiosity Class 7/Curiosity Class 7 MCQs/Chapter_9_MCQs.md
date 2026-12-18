@@ -234,7 +234,7 @@
 | 21 | **B** | Salivary amylase breaks starch down into simpler sugars, preventing the characteristic blue-black iodine reaction. |
 | 22 | **A** | At high altitudes with thin air, the body increases breathing and heart rates to maintain cellular oxygen supply. |
 | 23 | **B** | Gill filaments need water support to stay spread out; in air, they collapse and dry out, stopping oxygen uptake. |
-| 24 | **A** | Exhaled breath contains higher $\text{CO}_2$, which reacts with clear lime water to form insoluble calcium carbonate (milky white). |
+| 24 | **A** | Exhaled breath contains higher CO_2, which reacts with clear lime water to form insoluble calcium carbonate (milky white). |
 | 25 | **B** | Cows are ruminants that bring up cud to re-chew it thoroughly, aiding the breakdown of tough plant cellulose. |
 | 26 | **C** | The diaphragm is the dome-shaped muscular sheet that drives chest cavity volume changes during breathing. |
 | 27 | **B** | Hair and mucus inside the nasal passages trap dust and foreign particles to protect the lower respiratory system. |
@@ -283,7 +283,7 @@
 - **D)** There is no functional difference; both systems use blood capillaries exclusively.
 
 **Q37.** A student writes down a sequence representing the exact anatomical pathway that an air molecule travels during inhalation:
-$$\text{Nostrils} \rightarrow \text{Nasal Passages} \rightarrow \text{Windpipe} \rightarrow \text{X} \rightarrow \text{Alveoli}$$
+$Nostrils → Nasal Passages → Windpipe → X → Alveoli
 What anatomical structure does letter **X** correctly represent in this pathway? *(Concept: Pathway of Inhaled Air)*
 - **A)** Diaphragm
 - **B)** Lungs (Bronchi / Bronchioles)
@@ -405,7 +405,7 @@ What anatomical structure does letter **X** correctly represent in this pathway?
 | :--- | :---: | :--- |
 | 41 | **B** | Starch digestion actually begins in the *mouth* via salivary amylase, not the stomach. |
 | 42 | **C** | Breathing is mechanical/physical, whereas cellular respiration is biochemical; they are distinct. |
-| 43 | **D** | Exhaled air turns lime water milky much *faster* because it has a higher concentration of $\text{CO}_2$. |
+| 43 | **D** | Exhaled air turns lime water milky much *faster* because it has a higher concentration of CO_2. |
 | 44 | **D** | Insects do not have lungs; they use a tracheal system with spiracles for gas exchange. |
 | 45 | **C** | Gas exchange occurs across the thin walls of microscopic alveoli, not inside the diaphragm. |
 | 46 | **B** | Ruminants do not digest grass completely on the first swallow; they regurgitate cud for re-chewing. |
@@ -477,10 +477,10 @@ What anatomical structure does letter **X** correctly represent in this pathway?
 - **D)** Both A and R are false.
 
 **Q60.** Which anatomical sequence correctly traces the complete pathway of an inhaled air molecule from the external environment to the site of gas exchange? *(Concept: Pathway of Inhaled Air)*
-- **A)** Lungs $\rightarrow$ Windpipe $\rightarrow$ Nasal passages $\rightarrow$ Nostrils
-- **B)** Nostrils $\rightarrow$ Nasal passages $\rightarrow$ Windpipe $\rightarrow$ Alveoli (Lungs)
-- **C)** Windpipe $\rightarrow$ Alveoli $\rightarrow$ Nostrils $\rightarrow$ Nasal passages
-- **D)** Nasal passages $\rightarrow$ Alveoli $\rightarrow$ Windpipe $\rightarrow$ Nostrils
+- **A)** Lungs → Windpipe → Nasal passages → Nostrils
+- **B)** Nostrils → Nasal passages → Windpipe → Alveoli (Lungs)
+- **C)** Windpipe → Alveoli → Nostrils → Nasal passages
+- **D)** Nasal passages → Alveoli → Windpipe →$ Nostrils
 
 ---
 

@@ -80,10 +80,10 @@ Changes such as melting ice, boiling water, drying clothes involve only a change
 Folding paper into shapes and unfolding it, inflating/deflating a balloon by loosening its neck — all reversible, only shape/size change (physical changes). Pricking an inflated balloon or crushing chalk into powder cannot be undone — though the underlying material composition doesn’t change, the original form is permanently lost. **Conclusion:** these are physical changes since no new substance forms, even though some are irreversible.
 
 ### Activity 5.3: Testing exhaled air with lime water
-Blowing exhaled air ($CO_2$) into plain water causes no colour change. Blowing it into lime water (calcium hydroxide) turns it milky, as calcium carbonate forms. **Conclusion:** this is a chemical change.
+Blowing exhaled air (CO_2) into plain water causes no colour change. Blowing it into lime water (calcium hydroxide) turns it milky, as calcium carbonate forms. **Conclusion:** this is a chemical change.
 
 ### Activity 5.4: Baking soda and vinegar
-Adding baking soda (sodium hydrogen carbonate) to vinegar or lemon juice produces fizzing $CO_2$ bubbles. Passing this gas into lime water turns it milky. **Conclusion:** new substances are formed, confirming a chemical change.
+Adding baking soda (sodium hydrogen carbonate) to vinegar or lemon juice produces fizzing CO_2 bubbles. Passing this gas into lime water turns it milky. **Conclusion:** new substances are formed, confirming a chemical change.
 
 ### Activity 5.5: Candle and oxygen supply
 An uncovered candle keeps burning with continuous air (oxygen) supply. A candle covered with a glass tumbler goes out as oxygen is cut off. **Conclusion:** oxygen is required for combustion.
@@ -92,7 +92,7 @@ An uncovered candle keeps burning with continuous air (oxygen) supply. A candle 
 A substance catches fire only once it reaches its **ignition temperature**. **Requirements for combustion:** (1) a combustible substance/fuel, (2) oxygen, (3) reaching ignition temperature.
 
 ### Activity 5.7: Burning a candle (physical + chemical)
-Melting, evaporating, and resolidifying wax are **physical changes**. Burning wax vapour to produce $CO_2$ and other products is a **chemical change**.
+Melting, evaporating, and resolidifying wax are **physical changes**. Burning wax vapour to produce CO_2 and other products is a **chemical change**.
 
 ### Activity 5.8: Reversibility of everyday changes
 Changes are classified as **reversible** (melting ice, boiling water, drying clothes, shaping dough) or **irreversible** (chopping vegetables, making popcorn, cutting paper, burning wood, cooking food).

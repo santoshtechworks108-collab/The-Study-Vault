@@ -22,17 +22,17 @@
 
 ## Exercise: Keep the Curiosity Alive
 
-**Q1. Incident ray makes $40^\circ$ with normal. Angle between reflected ray and mirror surface?**  
-Angle of reflection = $40^\circ \implies 90^\circ - 40^\circ = \mathbf{50^\circ}$.
+**Q1. Incident ray makes 40^° with normal. Angle between reflected ray and mirror surface?**  
+Angle of reflection = 40^° \implies 90^° - 40^° = \mathbf{50^°}.
 
-**Q2. Angle of reflection when (i) along normal to flat mirror, (ii) along normal to tilted mirror, (iii) $20^\circ$ from normal on tilted mirror:**  
-(i) **$0^\circ$**, (ii) **$0^\circ$** (retraces path), (iii) **$20^\circ$**.
+**Q2. Angle of reflection when (i) along normal to flat mirror, (ii) along normal to tilted mirror, (iii) 20^° from normal on tilted mirror:**  
+(i) **0^°**, (ii) **0^°** (retraces path), (iii) **20^°**.
 
 **Q3. Mirror types from image:** Plane (upright, same size); Concave (enlarged/diminished, upright/inverted); Convex (always upright, diminished).
 
 **Q4. Lens/glass types from image:** Flat glass (unchanged size, upright); Convex lens (enlarged upright within focal length; inverted real beyond); Concave lens (always diminished, upright, virtual).
 
-**Q5. Light incident along normal:** **(ii) Angle of incidence is $0^\circ$**.
+**Q5. Light incident along normal:** **(ii) Angle of incidence is 0^°**.
 
 **Q6. Mirrors from graph sheet:** Plane (same size/shape); Concave (enlarged/diminished); Convex (diminished).
 

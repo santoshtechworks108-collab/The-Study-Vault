@@ -65,10 +65,10 @@
 - **D)** It serves as the definitive final step of the scientific method.
 
 **Q10.** What is the correct general progression of steps in a standard scientific investigation cycle? *(Concept: Scientific Investigation Cycle)*
-- **A)** Testing $\rightarrow$ Hypothesis $\rightarrow$ Observation $\rightarrow$ Theory
-- **B)** Theory $\rightarrow$ Testing $\rightarrow$ Observation $\rightarrow$ Hypothesis
-- **C)** Observation $\rightarrow$ Hypothesis $\rightarrow$ Testing $\rightarrow$ Theory / Model
-- **D)** Hypothesis $\rightarrow$ Theory $\rightarrow$ Observation $\rightarrow$ Testing
+- **A)** Testing → Hypothesis → Observation → Theory
+- **B)** Theory → Testing → Observation → Hypothesis
+- **C)** Observation → Hypothesis → Testing → Theory / Model
+- **D)** Hypothesis → Theory → Observation → Testing
 
 ---
 
@@ -188,7 +188,7 @@
 - **C)** Controlled variables
 - **D)** Hypothesized variables
 
-**Q24.** Newton’s Law of Gravitation mathematically predicts the attractive force between two masses ($F = G \frac{m_1 m_2}{r^2}$). This equation is a classic example of what scientific component? *(Concept: Nature of Scientific Laws)*
+**Q24.** Newton’s Law of Gravitation mathematically predicts the attractive force between two masses (F = G m_1 m_2/r^2). This equation is a classic example of what scientific component? *(Concept: Nature of Scientific Laws)*
 - **A)** A hypothesis that requires testing
 - **B)** A scientific model of an atom
 - **C)** A law describing a regular mathematical pattern in nature
@@ -250,19 +250,19 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** An investigator measures the mass of a chemical sample three times using a digital balance and records values of $5.02\text{ g}$, $5.03\text{ g}$, and $5.02\text{ g}$. Before recording, the investigator intuitively predicted the mass would be around $5\text{ g}$. What specific role does this initial prediction play in the scientific investigation? *(Concept: Role of Estimation)*
+**Q31.** An investigator measures the mass of a chemical sample three times using a digital balance and records values of 5.02 g, 5.03 g, and 5.02 g. Before recording, the investigator intuitively predicted the mass would be around 5 g. What specific role does this initial prediction play in the scientific investigation? *(Concept: Role of Estimation)*
 - **A)** It replaces the need for precise digital balance measurements entirely.
 - **B)** It serves as a sanity-check to catch gross errors and verify if the digital measurements are reasonable.
 - **C)** It acts as the final scientific theory for the chemical sample's properties.
 - **D)** It functions as a controlled variable within the experimental setup.
 
-**Q32. A student designs an experiment to test the effect of temperature on the solubility of salt. The student heats water to $20^\circ\text{C}$, $40^\circ\text{C}$, $60^\circ\text{C}$, and $80^\circ\text{C}$, measuring the maximum grams of salt dissolved in $100\text{ mL}$ at each temperature. Which component represents the dependent variable in this study? *(Concept: Independent vs Dependent Variables)*
-- **A)** The volume of water ($100\text{ mL}$)
-- **B)** The temperature of the water ($20^\circ\text{C}$ to $80^\circ\text{C}$)
+**Q32. A student designs an experiment to test the effect of temperature on the solubility of salt. The student heats water to 20^°C, 40^°C, 60^°C, and 80^°C, measuring the maximum grams of salt dissolved in 100 mL at each temperature. Which component represents the dependent variable in this study? *(Concept: Independent vs Dependent Variables)*
+- **A)** The volume of water (100 mL)
+- **B)** The temperature of the water (20^°C to 80^°C)
 - **C)** The maximum grams of salt dissolved
 - **D)** The type of salt used in the beaker
 
-**Q33. Consider two statements regarding the investigation of nature: Statement X states that objects drop toward Earth with an acceleration of approximately $9.8\text{ m/s}^2$ ($s = \frac{1}{2}gt^2$). Statement Y states that this gravitational attraction is caused by the warping of spacetime mass-energy fields. According to secondary science definitions, how should Statement X and Statement Y be classified? *(Concept: Law vs Theory Distinction)*
+**Q33. Consider two statements regarding the investigation of nature: Statement X states that objects drop toward Earth with an acceleration of approximately 9.8 m/s^2 (s = 1/2gt^2). Statement Y states that this gravitational attraction is caused by the warping of spacetime mass-energy fields. According to secondary science definitions, how should Statement X and Statement Y be classified? *(Concept: Law vs Theory Distinction)*
 - **A)** X is a Scientific Theory; Y is a Scientific Law.
 - **B)** X is a Scientific Law; Y is a Scientific Theory.
 - **C)** Both X and Y are Scientific Laws.
@@ -298,7 +298,7 @@
 - **C)** An everyday guess describes *what* happens, while a theory describes *why* it happens.
 - **D)** There is no difference; everyday guesses and scientific theories are identical in science.
 
-**Q39. In an investigative laboratory report, a student writes: "The temperature of the liquid rose by $15.4^\circ\text{C}$ over five minutes." Which phase of the secondary science learning paradigm does this specific entry primarily exemplify? *(Concept: Quantitative Measurement & SI Units)*
+**Q39. In an investigative laboratory report, a student writes: "The temperature of the liquid rose by 15.4^°C over five minutes." Which phase of the secondary science learning paradigm does this specific entry primarily exemplify? *(Concept: Quantitative Measurement & SI Units)*
 - **A)** Formulating an unverified everyday hunch
 - **B)** Qualitative primary school observation
 - **C)** Quantitative measurement and systematic data collection
@@ -337,10 +337,10 @@
 - **D)** A scientific theory explains *why* a natural phenomenon occurs.
 
 **Q42.** When analyzing the standard progression of a scientific investigation cycle, which of the following sequences contains an **INCORRECT** order of steps? *(Concept: Scientific Investigation Cycle Trap)*
-- **A)** Observation $\rightarrow$ Hypothesis $\rightarrow$ Testing $\rightarrow$ Theory / Model
-- **B)** Formulation of Hypothesis $\rightarrow$ Controlled Experimentation $\rightarrow$ Data Analysis $\rightarrow$ Conclusion
-- **C)** Theory Formulation $\rightarrow$ Initial Observation $\rightarrow$ Hypothesis Testing $\rightarrow$ Data Collection
-- **D)** Observation $\rightarrow$ Formulating an educated guess $\rightarrow$ Designing a controlled test $\rightarrow$ Evaluating models
+- **A)** Observation → Hypothesis → Testing → Theory / Model
+- **B)** Formulation of Hypothesis → Controlled Experimentation → Data Analysis → Conclusion
+- **C)** Theory Formulation → Initial Observation → Hypothesis Testing → Data Collection
+- **D)** Observation → Formulating an educated guess → Designing a controlled test → Evaluating models
 
 **Q43. Which of the following statements about scientific models is INCORRECT?** *(Concept: Scientific Models Exception)*
 - **A)** Models are simplified representations of real-world systems, objects, or processes.
@@ -465,10 +465,10 @@
 - **D)** (A) is false, but (R) is true.
 
 **Q60.** Which of the following represents the correct general progression of steps in a standard scientific investigation cycle? *(Concept: Scientific Investigation Cycle)*
-- **A)** Hypothesis $\rightarrow$ Observation $\rightarrow$ Testing $\rightarrow$ Theory
-- **B)** Testing $\rightarrow$ Theory $\rightarrow$ Observation $\rightarrow$ Hypothesis
-- **C)** Observation $\rightarrow$ Hypothesis $\rightarrow$ Testing $\rightarrow$ Theory / Model
-- **D)** Theory $\rightarrow$ Testing $\rightarrow$ Hypothesis $\rightarrow$ Observation
+- **A)** Hypothesis → Observation → Testing → Theory
+- **B)** Testing → Theory → Observation → Hypothesis
+- **C)** Observation → Hypothesis → Testing → Theory / Model
+- **D)** Theory → Testing → Hypothesis → Observation
 
 ---
 

@@ -232,9 +232,9 @@ SER (Lipid Synthesis)                 /
 **15. What would happen if gametes are formed by mitotic divisions?**  
 
 **Answer:**  
-Gametes (sperm and egg cells) are normally produced via **meiosis**, a reductional division that halves the somatic chromosome number ($2n \rightarrow n$). 
-* If gametes were produced by mitosis instead of meiosis, they would retain the full somatic chromosome number ($2n$).
-* Upon fertilization, the fusion of two diploid ($2n$) gametes would produce a zygote with a doubled chromosome count ($4n$), leading to genomic instability, lethal developmental abnormalities, and rapid polyploid escalation across generations.
+Gametes (sperm and egg cells) are normally produced via **meiosis**, a reductional division that halves the somatic chromosome number (2n → n). 
+* If gametes were produced by mitosis instead of meiosis, they would retain the full somatic chromosome number (2n).
+* Upon fertilization, the fusion of two diploid (2n) gametes would produce a zygote with a doubled chromosome count (4n), leading to genomic instability, lethal developmental abnormalities, and rapid polyploid escalation across generations.
 * Furthermore, mitotic division produces genetically identical clones, eliminating the genetic recombination and crossing-over provided by meiosis, which is vital for evolutionary adaptation.
 
 ---
@@ -269,6 +269,6 @@ Gametes (sperm and egg cells) are normally produced via **meiosis**, a reduction
 * **Why is a cell wall necessary in plants versus animals?**  
   Plant cells require a rigid cellulose extracellular matrix for mechanical support and turgor resistance since they lack skeletal locomotion. Animal cells require flexibility and migratory freedom, precluding rigid enclosing walls.
 * **Why do we use many small mitochondria rather than one giant mitochondrion?**  
-  Multiple small mitochondria maximize the total inner membrane surface area ($cristae$), optimizing enzyme-substrate contact rates and significantly increasing ATP production efficiency.
+  Multiple small mitochondria maximize the total inner membrane surface area (cristae), optimizing enzyme-substrate contact rates and significantly increasing ATP production efficiency.
 * **What if skin cells divided by meiosis instead of mitosis?**  
   Meiosis produces haploid cells with genetic variation, failing to generate identical copies of somatic tissue. Wound healing would fail, and tissue integrity would collapse.

@@ -256,10 +256,10 @@
 - **D)** Gravel > Clay > Sand
 
 **Q32.** A coastal meteorologist records wind movements across a beach. At 2:00 PM (daytime), the land absorbs solar radiation much faster than the ocean. Which step-by-step causal chain accurately explains why a sea breeze develops? *(Concept: Step-by-Step Sea Breeze Mechanism)*
-- **A)** Land cools faster $\rightarrow$ dense air rises over land $\rightarrow$ cooler air rushes from sea to land.
-- **B)** Water heats faster than land $\rightarrow$ warm air sinks over the ocean $\rightarrow$ wind blows from land to sea.
-- **C)** Land heats faster than water $\rightarrow$ warm air rises over land $\rightarrow$ cooler, denser air flows from sea to land.
-- **D)** Water heats faster than land $\rightarrow$ warm air rises over water $\rightarrow$ cooler air flows from sea to land.
+- **A)** Land cools faster → dense air rises over land → cooler air rushes from sea to land.
+- **B)** Water heats faster than land → warm air sinks over the ocean → wind blows from land to sea.
+- **C)** Land heats faster than water → warm air rises over land → cooler, denser air flows from sea to land.
+- **D)** Water heats faster than land → warm air rises over water → cooler air flows from sea to land.
 
 **Q33.** A student sets up an experiment comparing heat transfer. Rod X transfers heat particle-to-particle without particle relocation (solid state), Rod Y transfers heat via rising and sinking fluid particles, and Source Z transfers heat across empty space without any medium. What are X, Y, and Z respectively? *(Concept: Analytical Classification of Heat Modes)*
 - **A)** Conduction, Convection, Radiation
@@ -280,10 +280,10 @@
 - **D)** Water has zero thermal conductivity, preventing any heat exchange with the atmosphere.
 
 **Q36.** During a midnight camping trip near a calm lake, a camper notices a gentle breeze blowing outward from the shore toward the water. Which analytical sequence explains this nighttime phenomenon? *(Concept: Nighttime Land Breeze Logic)*
-- **A)** Land cools faster than water $\rightarrow$ air above land becomes cooler and denser $\rightarrow$ wind flows from land to sea.
-- **B)** Water cools faster than land $\rightarrow$ air above water becomes warmer and rises $\rightarrow$ wind blows from sea to land.
-- **C)** Land heats faster than water $\rightarrow$ air above land rises $\rightarrow$ wind blows from sea to land.
-- **D)** Water retains heat longer than land $\rightarrow$ air above water rises $\rightarrow$ wind flows from land to water.
+- **A)** Land cools faster than water → air above land becomes cooler and denser → wind flows from land to sea.
+- **B)** Water cools faster than land → air above water becomes warmer and rises → wind blows from sea to land.
+- **C)** Land heats faster than water → air above land rises → wind blows from sea to land.
+- **D)** Water retains heat longer than land → air above water rises → wind flows from land to water.
 
 **Q37.** In an investigation of underground hydrology, rainwater infiltrates downward through soil and porous rock layers until it reaches an underground storage layer. What is the geological term for this subterranean reservoir layer? *(Concept: Aquifer Identification)*
 - **A)** Infiltration basin
@@ -297,7 +297,7 @@
 - **C)** Black surfaces undergo internal convection due to trapped air pockets in the paint.
 - **D)** White surfaces emit radiation at a slower rate than black surfaces.
 
-**Q39.** A student writes down a sequence for the natural water cycle: "Evaporation $\rightarrow$ Condensation $\rightarrow$ Precipitation $\rightarrow$ Infiltration." Which step specifically describes rainwater moving downward through soil and porous rock to replenish groundwater? *(Concept: Infiltration Step Analysis)*
+**Q39.** A student writes down a sequence for the natural water cycle: "Evaporation → Condensation → Precipitation → Infiltration." Which step specifically describes rainwater moving downward through soil and porous rock to replenish groundwater? *(Concept: Infiltration Step Analysis)*
 - **A)** Evaporation
 - **B)** Condensation
 - **C)** Precipitation

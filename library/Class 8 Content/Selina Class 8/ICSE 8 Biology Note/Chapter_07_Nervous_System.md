@@ -90,7 +90,7 @@ NATURAL           CONDITIONED                                 SENSORY NEURON
 16. **Cerebellum**: The second largest portion of the brain situated at the base of the skull behind the cerebrum, responsible for maintaining posture, equilibrium, and coordinating voluntary muscle movements.
 17. **Medulla Oblongata**: The lowest part of the brain stem connecting the brain to the spinal cord; it contains vital involuntary centers controlling cardiac function, respiration, blood pressure, and reflexes like swallowing.
 18. **Reflex Action**: An immediate, automatic, involuntary, and rapid response of an effector organ to a specific sensory stimulus, mediated primarily through the spinal cord without conscious brain involvement.
-19. **Reflex Arc**: The anatomical pathway followed by nerve impulses during a reflex action (Receptor $\rightarrow$ Sensory Neuron $\rightarrow$ Spinal Cord/Interneuron $\rightarrow$ Motor Neuron $\rightarrow$ Effector).
+19. **Reflex Arc**: The anatomical pathway followed by nerve impulses during a reflex action (Receptor → Sensory Neuron → Spinal Cord/Interneuron → Motor Neuron → Effector).
 20. **Stimulus**: Any physical or chemical change in the internal or external environment that triggers a response in a sensory receptor or nerve tissue.
 21. **Response**: The reaction or action exhibited by an organism (via muscle contraction or gland secretion) following the reception of a stimulus.
 22. **Receptor**: A specialized cell, tissue, or sense organ that detects environmental stimuli and converts them into nerve impulses.
@@ -145,7 +145,7 @@ The neuron is the basic building block of the nervous system. The human body con
 | Feature | Sensory Nerves (Afferent) | Motor Nerves (Efferent) | Mixed Nerves |
 |---|---|---|---|
 | **Composition** | Made up entirely of sensory nerve fibers (axons of sensory neurons). | Made up entirely of motor nerve fibers (axons of motor neurons). | Contains both sensory and motor nerve fibers bundled together. |
-| **Direction of Impulse** | Carries impulses from Sense Organs (Receptors) $\rightarrow$ CNS. | Carries impulses from CNS $\rightarrow$ Muscles/Glands (Effectors). | Conducts impulses in both directions (To CNS & From CNS). |
+| **Direction of Impulse** | Carries impulses from Sense Organs (Receptors) → CNS. | Carries impulses from CNS → Muscles/Glands (Effectors). | Conducts impulses in both directions (To CNS & From CNS). |
 | **Primary Function** | Transmits sensory data (pain, sight, sound, temperature) to brain/cord. | Transmits action commands to trigger muscle contraction or gland secretion. | Handles dual communication between CNS and organs/limbs. |
 | **Examples** | Optic nerve (eye), Olfactory nerve (nose), Auditory nerve (ear). | Oculomotor nerve (eyeball movement), Motor roots of spinal nerves. | All 31 pairs of Spinal Nerves, Facial nerve, Vagus nerve. |
 
@@ -336,7 +336,7 @@ A **Reflex Arc** is the specific anatomical path traveled by a nerve impulse fro
      - (c) Insulate the nerve fiber: **Myelin Sheath**
      - (d) Contain protein-synthesizing machinery: **Nissl's granules in Cyton**
   2. Trace the correct pathway of a nerve impulse through a single neuron:
-     * **Pathway**: Dendrites $\rightarrow$ Cyton (Cell body) $\rightarrow$ Axon $\rightarrow$ Axon Terminals $\rightarrow$ Synapse.
+     * **Pathway**: Dendrites → Cyton (Cell body) → Axon → Axon Terminals → Synapse.
 
 ---
 
@@ -356,7 +356,7 @@ A **Reflex Arc** is the specific anatomical path traveled by a nerve impulse fro
 
 * **Complete the missing components (A, B, C) in the following reflex arc sequence**:
 
-$$\text{Stimulus (Pin Prick)} \longrightarrow \text{[A]} \longrightarrow \text{Sensory Neuron} \longrightarrow \text{[B]} \longrightarrow \text{Motor Neuron} \longrightarrow \text{[C]} \longrightarrow \text{Response (Hand Pulled Away)}$$
+$Stimulus (Pin Prick) \longrightarrow [A] \longrightarrow Sensory Neuron \longrightarrow [B] \longrightarrow Motor Neuron \longrightarrow [C] \longrightarrow Response (Hand Pulled Away)$
 
 * **Answer**:
   * **[A]**: **Receptor** (Pain/Touch Receptors in the Skin)

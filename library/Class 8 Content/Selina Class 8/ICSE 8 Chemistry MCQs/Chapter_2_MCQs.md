@@ -77,7 +77,7 @@
 | :--- | :---: | :--- |
 | 1 | **B** | Physical changes are temporary, reversible, and do not alter the chemical composition of the substance. |
 | 2 | **C** | The formation of new substances with distinct chemical compositions is the hallmark of a chemical change. |
-| 3 | **C** | Melting and freezing are reversible phase transitions where water ($H_2O$) retains its chemical identity, making it physical. |
+| 3 | **C** | Melting and freezing are reversible phase transitions where water (H_2O) retains its chemical identity, making it physical. |
 | 4 | **B** | Change of seasons repeats at regular fixed time intervals (periodic), whereas earthquakes occur randomly (non-periodic). |
 | 5 | **C** | Sublimation is the direct conversion of a solid into gas on heating without an intermediate liquid state. |
 | 6 | **B** | Effervescence refers specifically to the rapid bubbling caused by gas evolution in a liquid medium. |
@@ -91,10 +91,10 @@
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
 **Q11.** Which of the following equations correctly represents an **endothermic process** where energy is absorbed? *(Concept: Endothermic Reactions)*
-- **A)** $\text{Reactants} \longrightarrow \text{Products} + \text{Energy}$
-- **B)** $\text{Reactants} + \text{Energy} \longrightarrow \text{Products}$
-- **C)** $\text{Reactants} \longrightarrow \text{Products} + \text{Heat} + \text{Light}$
-- **D)** $\text{Reactants} \longrightarrow \text{Energy (Released)}$
+- **A)** Reactants \longrightarrow Products + Energy
+- **B)** Reactants + Energy \longrightarrow Products
+- **C)** Reactants \longrightarrow Products + Heat + Light
+- **D)** Reactants \longrightarrow Energy (Released)
 
 **Q12.** What is the term given to a chemical substance that alters the rate of a chemical reaction without itself undergoing any permanent chemical change? *(Concept: Catalyst Definition)*
 - **A)** Precipitate
@@ -102,7 +102,7 @@
 - **C)** Catalyst
 - **D)** Reactant
 
-**Q13.** Which of the following conditions is specifically required for the rapid decomposition of hydrogen peroxide into water and oxygen using manganese dioxide ($\text{MnO}_2$)? *(Concept: Conditions for Chemical Change)*
+**Q13.** Which of the following conditions is specifically required for the rapid decomposition of hydrogen peroxide into water and oxygen using manganese dioxide (MnO_2)? *(Concept: Conditions for Chemical Change)*
 - **A)** Close contact of dry powders
 - **B)** Presence of a catalyst
 - **C)** High atmospheric pressure
@@ -133,10 +133,10 @@
 - **D)** Burning of a magnesium ribbon
 
 **Q18.** Which of the following correctly pairs a chemical change with its primary condition or method of initiation? *(Concept: Reaction Conditions)*
-- **A)** Electrolysis of water $\rightarrow$ Sunlight
-- **B)** Thermal decomposition of calcium carbonate $\rightarrow$ Heat Energy ($\Delta$)
-- **C)** Photosynthesis $\rightarrow$ Electric Current
-- **D)** Reaction of dry sodium carbonate and dry tartaric acid $\rightarrow$ Close contact without water
+- **A)** Electrolysis of water → Sunlight
+- **B)** Thermal decomposition of calcium carbonate → Heat Energy (\Delta)
+- **C)** Photosynthesis → Electric Current
+- **D)** Reaction of dry sodium carbonate and dry tartaric acid → Close contact without water
 
 **Q19.** An insoluble solid substance that separates out from a liquid solution during a chemical reaction is known as a: *(Concept: Precipitate Definition)*
 - **A)** Sublimate
@@ -155,10 +155,10 @@
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Endothermic reactions absorb energy, written on the reactant side ($\text{Reactants} + \text{Energy} \longrightarrow \text{Products}$). |
+| 11 | **B** | Endothermic reactions absorb energy, written on the reactant side (Reactants + Energy \longrightarrow Products). |
 | 12 | **C** | A catalyst alters (speeds up or slows down) a reaction rate without being permanently consumed itself. |
-| 13 | **B** | Manganese dioxide ($\text{MnO}_2$) acts as a catalyst to speed up the decomposition of $\text{H}_2\text{O}_2$. |
-| 14 | **C** | Solid magnesium oxide ($\text{MgO}$) weighs more because atmospheric oxygen atoms chemically bond with magnesium. |
+| 13 | **B** | Manganese dioxide (MnO_2) acts as a catalyst to speed up the decomposition of H_2O_2. |
+| 14 | **C** | Solid magnesium oxide (MgO) weighs more because atmospheric oxygen atoms chemically bond with magnesium. |
 | 15 | **C** | Effervescence is defined as the rapid evolution of gas bubbles within a liquid reaction medium. |
 | 16 | **B** | The solid deposited from cooled vapours of a sublimable substance is known as the sublimate. |
 | 17 | **C** | Sublimation of camphor requires an absorption of thermal energy to transform from solid to gas (endothermic phase change). |
@@ -189,10 +189,10 @@
 - **D)** Because carbon dioxide from the air precipitates onto the ribbon
 
 **Q24.** Which of the following equations correctly represents the chemical change that occurs when magnesium ribbon is heated in air? *(Concept: Magnesium Burning Equation)*
-- **A)** $\text{Mg (s)} + \text{H}_2\text{O (l)} \longrightarrow \text{MgO (s)} + \text{H}_2\text{ (g)}$
-- **B)** $2\text{Mg (s)} + \text{O}_2\text{ (g)} \xrightarrow{\Delta} 2\text{MgO (s)}$
-- **C)** $\text{Mg (s)} + \text{CO}_2\text{ (g)} \longrightarrow \text{C (s)} + \text{MgO}_2\text{ (s)}$
-- **D)** $\text{Mg (s)} + \text{Cl}_2\text{ (g)} \xrightarrow{\text{Sunlight}} \text{MgCl}_2\text{ (s)}$
+- **A)** Mg (s) + H_2O (l) \longrightarrow MgO (s) + H_2 (g)
+- **B)** 2Mg (s) + O_2 (g) \xrightarrow{\Delta} 2MgO (s)
+- **C)** Mg (s) + CO_2 (g) \longrightarrow C (s) + MgO_2 (s)
+- **D)** Mg (s) + Cl_2 (g) \xrightarrow{Sunlight} MgCl_2 (s)
 
 **Q25.** A lighted wax candle demonstrates a dual nature by exhibiting simultaneous physical and chemical changes. Which of the following correctly pairs these respective changes? *(Concept: Dual Nature of Candle Burning)*
 - **A)** Physical: Burning of wick; Chemical: Melting of solid wax
@@ -206,9 +206,9 @@
 - **C)** Transpiration of water through stomata
 - **D)** Osmosis of water across root hair cells
 
-**Q27.** Which of the following conditions is specifically required to accelerate the decomposition of hydrogen peroxide ($\text{H}_2\text{O}_2$) into water and oxygen without the catalyst itself being consumed? *(Concept: Catalyst Application)*
+**Q27.** Which of the following conditions is specifically required to accelerate the decomposition of hydrogen peroxide (H_2O_2) into water and oxygen without the catalyst itself being consumed? *(Concept: Catalyst Application)*
 - **A)** Passing high-voltage electricity through the solution
-- **B)** Adding manganese dioxide ($\text{MnO}_2$) powder
+- **B)** Adding manganese dioxide (MnO_2) powder
 - **C)** Cooling the solution to freezing point
 - **D)** Burning the hydrogen peroxide in pure nitrogen gas
 
@@ -237,11 +237,11 @@
 | :--- | :---: | :--- |
 | 21 | **B** | Solid camphor turns directly into vapour upon heating without passing through a liquid state, which is sublimation. |
 | 22 | **C** | The purified solid deposited on the cool inner walls of the funnel during sublimation is termed the *sublimate*. |
-| 23 | **B** | The solid residue's mass increases because atmospheric oxygen atoms chemically bond with magnesium to form solid magnesium oxide ($2\text{MgO}$). |
-| 24 | **B** | Heating magnesium ribbon in the presence of oxygen gas yields solid magnesium oxide: $2\text{Mg} + \text{O}_2 \xrightarrow{\Delta} 2\text{MgO}$. |
+| 23 | **B** | The solid residue's mass increases because atmospheric oxygen atoms chemically bond with magnesium to form solid magnesium oxide (2MgO). |
+| 24 | **B** | Heating magnesium ribbon in the presence of oxygen gas yields solid magnesium oxide: 2Mg + O_2 \xrightarrow{\Delta} 2MgO. |
 | 25 | **B** | Melting and resolidifying of wax is a reversible physical change, whereas vaporizing and burning wax at the wick is an irreversible chemical change. |
-| 26 | **B** | Cellular respiration breaks down glucose with oxygen inside living cells, releasing energy, $\text{CO}_2$, and water exothermically. |
-| 27 | **B** | Manganese dioxide ($\text{MnO}_2$) acts as a chemical catalyst that accelerates the decomposition of $\text{H}_2\text{O}_2$ without being consumed. |
+| 26 | **B** | Cellular respiration breaks down glucose with oxygen inside living cells, releasing energy, CO_2, and water exothermically. |
+| 27 | **B** | Manganese dioxide (MnO_2) acts as a chemical catalyst that accelerates the decomposition of H_2O_2 without being consumed. |
 | 28 | **B** | Many solid reactants require dissolution in water (aqueous state) to bring reactant particles into close enough contact for a chemical reaction. |
 | 29 | **B** | The rotation of the Earth causing day and night repeats regularly at fixed, predictable time intervals, making it a periodic change. |
 | 30 | **B** | Heating increases the kinetic energy and pressure of enclosed air molecules, causing the latex balloon to stretch and burst physically. |
@@ -256,19 +256,19 @@
 - **C)** The reaction between sodium carbonate and tartaric acid is purely physical because water was added.
 - **D)** Water lowers the boiling point of the mixture, turning it into an endothermic physical change.
 
-**Q32.** Consider the thermal decomposition of calcium carbonate represented by the equation: $\text{CaCO}_3\text{ (s)} \xrightarrow{\Delta} \text{CaO (s)} + \text{CO}_2\text{ (g)}$. Which type of energy flow and change classification does this process represent? *(Concept: Endothermic Thermal Decomposition)*
+**Q32.** Consider the thermal decomposition of calcium carbonate represented by the equation: CaCO_3 (s) \xrightarrow{\Delta} CaO (s) + CO_2 (g). Which type of energy flow and change classification does this process represent? *(Concept: Endothermic Thermal Decomposition)*
 - **A)** Exothermic physical change
 - **B)** Endothermic physical change
 - **C)** Exothermic chemical change
 - **D)** Endothermic chemical change
 
-**Q33.** When 24 g of magnesium ribbon burns completely in an excess of oxygen, it produces 40 g of white magnesium oxide powder ($2\text{Mg} + \text{O}_2 \xrightarrow{\Delta} 2\text{MgO}$). Based on the Law of Conservation of Mass in a closed system, what mass of oxygen gas reacted with the magnesium ribbon? *(Concept: Mass Calculation in Reactions)*
+**Q33.** When 24 g of magnesium ribbon burns completely in an excess of oxygen, it produces 40 g of white magnesium oxide powder (2Mg + O_2 \xrightarrow{\Delta} 2MgO). Based on the Law of Conservation of Mass in a closed system, what mass of oxygen gas reacted with the magnesium ribbon? *(Concept: Mass Calculation in Reactions)*
 - **A)** 12 g
 - **B)** 16 g
 - **C)** 24 g
 - **D)** 40 g
 
-**Q34.** A student places solid ammonium chloride ($\text{NH}_4\text{Cl}$) in a test tube and heats it strongly. Dense white vapours rise up and condense on the cooler upper walls of the test tube to form a solid crust. How should this overall sublimation process be classified? *(Concept: Sublimation Classification)*
+**Q34.** A student places solid ammonium chloride (NH_4Cl) in a test tube and heats it strongly. Dense white vapours rise up and condense on the cooler upper walls of the test tube to form a solid crust. How should this overall sublimation process be classified? *(Concept: Sublimation Classification)*
 - **A)** Irreversible chemical change involving effervescence
 - **B)** Reversible physical change involving phase transition
 - **C)** Irreversible chemical change involving precipitation
@@ -280,19 +280,19 @@
 - **C)** Condensation of steam, rusting of iron, burning of magnesium
 - **D)** Cellular respiration, freezing of water, condensation
 
-**Q36.** During a laboratory demonstration, concentrated hydrogen peroxide ($\text{H}_2\text{O}_2$) is treated with a pinch of manganese dioxide ($\text{MnO}_2$), resulting in vigorous evolution of oxygen gas. If the mass of $\text{MnO}_2$ recovered after the reaction is exactly identical to the initial mass taken, what role does $\text{MnO}_2$ play? *(Concept: Catalyst Function and Mass)*
+**Q36.** During a laboratory demonstration, concentrated hydrogen peroxide (H_2O_2) is treated with a pinch of manganese dioxide (MnO_2), resulting in vigorous evolution of oxygen gas. If the mass of MnO_2 recovered after the reaction is exactly identical to the initial mass taken, what role does MnO_2 play? *(Concept: Catalyst Function and Mass)*
 - **A)** It acts as an endothermic reactant that gets converted into oxygen gas.
 - **B)** It acts as an irreversible chemical product of precipitation.
 - **C)** It acts as a catalyst that alters the rate of the reaction without undergoing any permanent chemical change or mass loss.
 - **D)** It acts as a physical solvent to dissolve the hydrogen peroxide molecules.
 
-**Q37.** A closed rigid glass container holds a mixture of hydrogen gas ($\text{H}_2$) and chlorine gas ($\text{Cl}_2$) in the dark, and no reaction takes place. However, when exposed to direct sunlight, a violent chemical reaction occurs, producing hydrogen chloride gas ($H_2 + Cl_2 \xrightarrow{\text{Sunlight}} 2HCl$). What condition and type of reaction does this illustrate? *(Concept: Photochemical Reaction Condition)*
+**Q37.** A closed rigid glass container holds a mixture of hydrogen gas (H_2) and chlorine gas (Cl_2) in the dark, and no reaction takes place. However, when exposed to direct sunlight, a violent chemical reaction occurs, producing hydrogen chloride gas (H_2 + Cl_2 \xrightarrow{Sunlight} 2HCl). What condition and type of reaction does this illustrate? *(Concept: Photochemical Reaction Condition)*
 - **A)** Thermal condition; Endothermic chemical change
 - **B)** Light energy (Photochemical) condition; Chemical change
 - **C)** Pressure condition; Physical state change
 - **D)** Solution condition; Reversible physical change
 
-**Q38.** When an electric current is passed through acidified water during an electrolysis experiment, bubbles of hydrogen gas and oxygen gas are evolved at the electrodes ($2\text{H}_2\text{O (l)} \xrightarrow{\text{Electricity}} 2\text{H}_2\uparrow + \text{O}_2\uparrow$). How is this transformation classified? *(Concept: Electrochemical Decomposition)*
+**Q38.** When an electric current is passed through acidified water during an electrolysis experiment, bubbles of hydrogen gas and oxygen gas are evolved at the electrodes (2H_2O (l) \xrightarrow{Electricity} 2H_2\uparrow + O_2\uparrow). How is this transformation classified? *(Concept: Electrochemical Decomposition)*
 - **A)** Reversible physical change of state
 - **B)** Permanent chemical change via electrical energy
 - **C)** Periodic physical change
@@ -318,12 +318,12 @@
 | :--- | :---: | :--- |
 | **31** | **B** | Dissolving reactants in a liquid medium (water) provides the necessary condition for mobile ions to interact and initiate rapid chemical change. |
 | **32** | **D** | Thermal decomposition requires heat absorption (endothermic) and creates new chemical substances (chemical change). |
-| **33** | **B** | By the Law of Conservation of Mass, Total Mass of Reactants = Total Mass of Products; $40\text{ g (MgO)} - 24\text{ g (Mg)} = 16\text{ g of }\text{O}_2$. |
+| **33** | **B** | By the Law of Conservation of Mass, Total Mass of Reactants = Total Mass of Products; 40 g (MgO) - 24 g (Mg) = 16 g of O_2. |
 | **34** | **B** | Sublimation is a temporary, reversible physical change where molecules transition between solid and gas states without altering their chemical composition. |
 | **35** | **B** | Melting, boiling, and photosynthesis all require absorption of energy (heat/light) from the surroundings, making them endothermic. |
 | **36** | **C** | A catalyst alters the rate of a chemical reaction without itself undergoing any permanent chemical change or net consumption. |
-| **37** | **B** | The reaction between $\text{H}_2$ and $\text{Cl}_2$ requires light energy (photochemical reaction) to form a new chemical compound ($\text{HCl}$). |
-| **38** | **B** | Electrolysis uses electrical energy to break water down into new elements ($\text{H}_2$ and $\text{O}_2$), representing a permanent chemical change. |
+| **37** | **B** | The reaction between H_2 and Cl_2 requires light energy (photochemical reaction) to form a new chemical compound (HCl). |
+| **38** | **B** | Electrolysis uses electrical energy to break water down into new elements (H_2 and O_2), representing a permanent chemical change. |
 | **39** | **B** | Combustion/burning reactions release heat and light (exothermic) and yield entirely new chemical substances (chemical change). |
 | **40** | **C** | A burning candle demonstrates dual nature: wax melting is a physical change, while wax burning at the wick is a chemical change. |
 
@@ -351,7 +351,7 @@
 
 **Q44.** Which of the following statements is **INCORRECT** regarding the **burning of a magnesium ribbon** in air? *(Concept: Magnesium Burning Trap)*
 - **A)** It is a permanent chemical change accompanied by the emission of a dazzling white light.
-- **B)** The white powdery ash formed is magnesium oxide ($\text{MgO}$).
+- **B)** The white powdery ash formed is magnesium oxide (MgO).
 - **C)** The mass of the solid ash formed is lesser than the initial mass of the magnesium ribbon due to sublimation of metal.
 - **D)** Oxygen gas from the surrounding air chemically combines with magnesium during the reaction.
 
@@ -364,13 +364,13 @@
 **Q46.** Which of the following pairs correctly identifies an **endothermic physical change** and an **exothermic chemical change** respectively? *(Concept: Energy Flow Exceptions)*
 - **A)** Sublimation of camphor and Cellular respiration
 - **B)** Freezing of water and Photosynthesis
-- **C)** Melting of ice and Thermal decomposition of $\text{CaCO}_3$
+- **C)** Melting of ice and Thermal decomposition of CaCO_3
 - **D)** Condensation of steam and Melting of wax
 
 **Q47.** Which of the following conditions or catalysts is **INCORRECTLY** matched with its specific chemical reaction type? *(Concept: Reaction Conditions Trap)*
 - **A)** Solution form (Aqueous): Dry sodium carbonate and dry tartaric acid reacting only after adding water.
 - **B)** Light energy (Photochemical): Direct sunlight initiating the reaction between hydrogen and chlorine.
-- **C)** Catalyst ($\text{MnO}_2$): Speeds up the decomposition of hydrogen peroxide without being consumed.
+- **C)** Catalyst (MnO_2): Speeds up the decomposition of hydrogen peroxide without being consumed.
 - **D)** Pressure: Atmospheric pressure alone is sufficient to synthesize ammonia directly without high pressure.
 
 **Q48.** Which of the following statements regarding **periodic and non-periodic changes** is **INCORRECT**? *(Concept: Periodic vs Non-Periodic Trap)*
@@ -400,7 +400,7 @@
 | **41** | **B** | Physical changes are generally **temporary and reversible**, though certain physical alterations (like cutting cloth) can be irreversible without being chemical. |
 | **42** | **C** | Irreversibility alone does **not** make a change chemical; cutting cloth is irreversible yet purely physical because no new substance forms. |
 | **43** | **B** | Cutting cloth and tearing paper are physical changes that are **irreversible**, serving as classic exceptions to standard reversibility. |
-| **44** | **C** | There is a **gain in mass** (not a decrease) because atmospheric oxygen chemically combines with magnesium to form heavier magnesium oxide ($2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$). |
+| **44** | **C** | There is a **gain in mass** (not a decrease) because atmospheric oxygen chemically combines with magnesium to form heavier magnesium oxide (2Mg + O_2 → 2MgO). |
 | **45** | **C** | Burning a candle is **not strictly physical**; it is a dual-nature process containing simultaneous physical (melting wax) and chemical (burning wax) changes. |
 | **46** | **A** | Sublimation of camphor absorbs heat (**endothermic physical**), while cellular respiration releases energy (**exothermic chemical**). |
 | **47** | **D** | High pressure is strictly required for Haber's process; atmospheric pressure alone is **insufficient** to synthesize ammonia effectively. |
@@ -426,11 +426,11 @@
 
 **Q53.** Which of the following industrial or laboratory processes correctly demonstrates the application of a **catalyst**? *(Concept: Catalyst Application)*
 - **A)** Heating calcium carbonate to produce quicklime and carbon dioxide
-- **B)** Adding manganese dioxide ($\text{MnO}_2$) to decompose hydrogen peroxide into water and oxygen rapidly
+- **B)** Adding manganese dioxide (MnO_2) to decompose hydrogen peroxide into water and oxygen rapidly
 - **C)** Passing electric current through acidified water to evolve hydrogen and oxygen gases
 - **D)** Exposing a mixture of hydrogen and chlorine gases to direct sunlight
 
-**Q54.** When 24 g of magnesium ribbon burns completely in excess oxygen, it produces 40 g of white magnesium oxide powder ($2\text{Mg} + \text{O}_2 \xrightarrow{\Delta} 2\text{MgO}$). What mass of oxygen gas reacted with the magnesium ribbon? *(Concept: Mass Calculation in Reactions)*
+**Q54.** When 24 g of magnesium ribbon burns completely in excess oxygen, it produces 40 g of white magnesium oxide powder (2Mg + O_2 \xrightarrow{\Delta} 2MgO). What mass of oxygen gas reacted with the magnesium ribbon? *(Concept: Mass Calculation in Reactions)*
 - **A)** 8 g
 - **B)** 12 g
 - **C)** 16 g
@@ -485,8 +485,8 @@
 | :--- | :---: | :--- |
 | 51 | **C** | Sublimation (solid to gas) absorbs heat energy, making it an endothermic physical phase transition. |
 | 52 | **B** | Solution form (aqueous medium) is a necessary condition for many solid reactants to interact chemically. |
-| 53 | **B** | Manganese dioxide ($\text{MnO}_2$) acts as a catalyst that accelerates the decomposition of hydrogen peroxide. |
-| 54 | **C** | By the Law of Conservation of Mass, Mass of Reactants = Mass of Products ($24\text{ g Mg} + \text{Mass of O}_2 = 40\text{ g MgO}$, so $\text{O}_2 = 16\text{ g}$). |
+| 53 | **B** | Manganese dioxide (MnO_2) acts as a catalyst that accelerates the decomposition of hydrogen peroxide. |
+| 54 | **C** | By the Law of Conservation of Mass, Mass of Reactants = Mass of Products (24 g Mg + Mass of O_2 = 40 g MgO, so O_2 = 16 g). |
 | 55 | **A** | Photosynthesis and thermal decomposition both require and absorb energy (light/heat) to proceed. |
 | 56 | **A** | Sublimation of ammonium chloride involves only a phase change without creating new chemical species (both A and R are true with correct explanation). |
 | 57 | **C** | Cutting cloth is physical because no new substance forms; irreversibility alone does not classify a change as chemical. |

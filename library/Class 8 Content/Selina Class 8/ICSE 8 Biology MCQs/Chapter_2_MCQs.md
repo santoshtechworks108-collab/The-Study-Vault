@@ -59,10 +59,10 @@
 - **D)** Hydrophily
 
 **Q9.** During double fertilization in angiosperms, what is the precise genetic result of the process known as syngamy? *(Concept: Double Fertilization - Syngamy)*
-- **A)** A triploid endosperm ($3n$)
-- **B)** A diploid zygote ($2n$)
-- **C)** A haploid gamete ($n$)
-- **D)** A tetraploid spore ($4n$)
+- **A)** A triploid endosperm (3n)
+- **B)** A diploid zygote (2n)
+- **C)** A haploid gamete (n)
+- **D)** A tetraploid spore (4n)
 
 **Q10.** Which type of seed germination is characterized by the rapid elongation of the hypocotyl, pushing the cotyledons above the soil surface? *(Concept: Epigeal vs Hypogeal Germination)*
 - **A)** Epigeal Germination
@@ -83,7 +83,7 @@
 | 6 | **B** | The explant divides rapidly on nutrient media to form an unorganized mass of cells called a callus. |
 | 7 | **C** | The calyx consists of sepals which protect the floral bud and can photosynthesize when green. |
 | 8 | **D** | Hydrophily designates pollination mediated by water currents in aquatic angiosperms. |
-| 9 | **B** | Syngamy is the fusion of one male gamete ($n$) with the egg cell ($n$) to produce a diploid zygote ($2n$). |
+| 9 | **B** | Syngamy is the fusion of one male gamete (n) with the egg cell (n) to produce a diploid zygote (2n). |
 | 10 | **A** | Epigeal germination features hypocotyl elongation, lifting cotyledons above ground into the air. |
 
 ---
@@ -114,11 +114,11 @@
 - **C)** Hydrophily
 - **D)** Ornithophily
 
-**Q15.** During the process of double fertilization in angiosperms, what is the precise genetic result of the fusion between the second male gamete ($n$) and the central secondary nucleus ($2n$)? *(Concept: Double Fertilization - Triple Fusion)*
-- **A)** Diploid Zygote ($2n$)
-- **B)** Haploid Spore ($n$)
-- **C)** Triploid Endosperm Nucleus ($3n$)
-- **D)** Tetraploid Aleurone Layer ($4n$)
+**Q15.** During the process of double fertilization in angiosperms, what is the precise genetic result of the fusion between the second male gamete (n) and the central secondary nucleus (2n)? *(Concept: Double Fertilization - Triple Fusion)*
+- **A)** Diploid Zygote (2n)
+- **B)** Haploid Spore (n)
+- **C)** Triploid Endosperm Nucleus (3n)
+- **D)** Tetraploid Aleurone Layer (4n)
 
 **Q16.** Which type of seed germination is characterized by the rapid elongation of the epicotyl while the hypocotyl remains short, leaving the cotyledons safely below the soil surface? *(Concept: Hypogeal Germination)*
 - **A)** Epigeal Germination
@@ -159,7 +159,7 @@
 | 12 | **C** | The rooted, disease-resistant base plant in grafting is called the stock, whereas the desired shoot is the scion. |
 | 13 | **D** | The calyx is the outermost accessory whorl composed of sepals that protect the bud and perform photosynthesis when green. |
 | 14 | **B** | Anemophily is wind pollination, characterized by light, dry pollen and feathery hanging stigmas. |
-| 15 | **C** | Triple fusion involves a male gamete ($n$) fusing with the secondary nucleus ($2n$) to form the triploid endosperm ($3n$). |
+| 15 | **C** | Triple fusion involves a male gamete (n) fusing with the secondary nucleus (2n) to form the triploid endosperm (3n). |
 | 16 | **B** | Hypogeal germination features rapid epicotyl elongation, keeping the non-green cotyledons below the soil. |
 | 17 | **B** | Small tissue samples extracted from shoot tips for tissue culture are called explants. |
 | 18 | **C** | *Bryophyllum* and *Begonia* produce epiphyllous adventitious buds along leaf margins for vegetative propagation. |
@@ -189,10 +189,10 @@
 - **D)** Vallisneria and Hydrilla
 
 **Q24.** During double fertilization in angiosperms, what is the precise genetic result of the process known as triple fusion? *(Concept: Double Fertilization - Triple Fusion Result)*
-- **A)** Diploid zygote ($2n$)
-- **B)** Triploid primary endosperm nucleus ($3n$)
-- **C)** Haploid gamete ($n$)
-- **D)** Tetraploid aleurone layer ($4n$)
+- **A)** Diploid zygote (2n)
+- **B)** Triploid primary endosperm nucleus (3n)
+- **C)** Haploid gamete (n)
+- **D)** Tetraploid aleurone layer (4n)
 
 **Q25.** Which of the following plant parts transforms directly into the pericarp (fruit wall) following fertilization? *(Concept: Post-Fertilization Changes - Ovary)*
 - **A)** Ovule wall
@@ -238,7 +238,7 @@
 | 21 | **B** | Potato is a tuber, Ginger is a rhizome, and Gladiolus is a corm modified for natural vegetative propagation. |
 | 22 | **C** | The scion is the desired superior stem cut joined to the rootstock during grafting. |
 | 23 | **A** | Sunflower is insect-pollinated (entomophilous) while maize is wind-pollinated (anemophilous). |
-| 24 | **B** | Triple fusion involves a male gamete ($n$) fusing with the secondary nucleus ($2n$), yielding a triploid endosperm ($3n$). |
+| 24 | **B** | Triple fusion involves a male gamete (n) fusing with the secondary nucleus (2n), yielding a triploid endosperm (3n). |
 | 25 | **C** | The ovary wall transforms directly into the pericarp (fruit wall) post-fertilization. |
 | 26 | **C** | An apple is a false fruit because the main edible fleshy part develops from the swollen thalamus rather than the ovary. |
 | 27 | **B** | Epigeal germination (seen in beans and castor) involves hypocotyl elongation pushing cotyledons above ground. |
@@ -262,13 +262,13 @@
 - **C)** 3
 - **D)** 4
 
-**Q33.** A plant breeder performs artificial vegetative propagation by grafting an elite apple scion onto a disease-resistant rootstock. If the scion plant cell has a somatic chromosome number of $2n = 34$, what is the exact somatic chromosome number of the rootstock tissue immediately below the graft union? *(Concept: Genetic Identity in Grafting)*
-- **A)** $17$
-- **B)** $34$
-- **C)** $51$
-- **D)** $68$
+**Q33.** A plant breeder performs artificial vegetative propagation by grafting an elite apple scion onto a disease-resistant rootstock. If the scion plant cell has a somatic chromosome number of 2n = 34, what is the exact somatic chromosome number of the rootstock tissue immediately below the graft union? *(Concept: Genetic Identity in Grafting)*
+- **A)** 17
+- **B)** 34
+- **C)** 51
+- **D)** 68
 
-**Q34.** In a controlled laboratory germination experiment, four sets of maize grains are subjected to different environmental conditions. Set 1: Water + Oxygen + Warmth ($30^\circ\text{C}$). Set 2: Dry air + Oxygen + Warmth ($30^\circ\text{C}$). Set 3: Water + Nitrogen gas absence of oxygen + Warmth ($30^\circ\text{C}$). Set 4: Water + Oxygen + Freezing temperature ($2^\circ\text{C}$). Which experimental set will successfully undergo active seed germination? *(Concept: Essential Germination Conditions Analysis)*
+**Q34.** In a controlled laboratory germination experiment, four sets of maize grains are subjected to different environmental conditions. Set 1: Water + Oxygen + Warmth (30^°C). Set 2: Dry air + Oxygen + Warmth (30^°C). Set 3: Water + Nitrogen gas absence of oxygen + Warmth (30^°C). Set 4: Water + Oxygen + Freezing temperature (2^°C). Which experimental set will successfully undergo active seed germination? *(Concept: Essential Germination Conditions Analysis)*
 - **A)** Set 1 only
 - **B)** Sets 1 and 2 only
 - **C)** Sets 1, 2, and 3 only
@@ -286,16 +286,16 @@
 3. Acclimatization and transfer of **Plantlets** to soil pots
 4. Culture on a sterile nutrient medium containing auxins and cytokinins
 What is the correct chronological sequence of these steps? *(Concept: Micropropagation Step-by-Step Sequencing)*
-- **A)** $2 \rightarrow 4 \rightarrow 1 \rightarrow 3$
-- **B)** $2 \rightarrow 1 \rightarrow 4 \rightarrow 3$
-- **C)** $1 \rightarrow 2 \rightarrow 4 \rightarrow 3$
-- **D)** $2 \rightarrow 4 \rightarrow 3 \rightarrow 1$
+- **A)** 2 → 4 → 1 → 3
+- **B)** 2 → 1 → 4 → 3
+- **C)** 1 → 2 → 4 → 3
+- **D)** 2 → 4 → 3 → 1
 
 **Q37.** A botanist analyzes the ploidy levels of various tissues inside a newly fertilized angiosperm seed. What are the precise ploidy levels of the Zygote, the Primary Endosperm Nucleus (PEN), and the Seed Testa (derived from the integument) respectively? *(Concept: Ploidy Level Analysis in Seeds)*
-- **A)** $2n$, $3n$, $2n$
-- **B)** $n$, $2n$, $3n$
-- **C)** $3n$, $2n$, $n$
-- **D)** $2n$, $n$, $3n$
+- **A)** 2n, 3n, 2n
+- **B)** n, 2n, 3n
+- **C)** 3n, 2n, n
+- **D)** 2n, n, 3n
 
 **Q38.** Which of the following correctly pairs an artificial vegetative propagation method with its classic plant example as outlined in the chapter notes? *(Concept: Artificial Propagation Method-Example Matching)*
 - **A)** Cutting — Jasmine and Bougainvillea
@@ -321,13 +321,13 @@ What is the correct chronological sequence of these steps? *(Concept: Micropropa
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Each pollen grain discharges 2 male gametes; 15 pollen grains discharge a total of $15 \times 2 = 30$ male gametes, with exactly 2 male gametes consumed per ovule ($15 \times 2 = 30$ used, but since each pollen grain brings 2 and there are 15 pollen grains for 15 ovules, total male gametes = 30; wait: 1 pollen grain brings 2 male gametes. For 15 ovules, 15 pollen grains deliver $15 \times 2 = 30$ male gametes, all of which are consumed in syngamy and triple fusion). *Correction*: Choice C is 45 if counting total cells, but wait: 1 pollen = 2 male gametes. 15 pollen grains = 30 male gametes. Thus Answer is **B** (30 male gametes). |
+| 31 | **C** | Each pollen grain discharges 2 male gametes; 15 pollen grains discharge a total of 15 × 2 = 30 male gametes, with exactly 2 male gametes consumed per ovule (15 × 2 = 30 used, but since each pollen grain brings 2 and there are 15 pollen grains for 15 ovules, total male gametes = 30; wait: 1 pollen grain brings 2 male gametes. For 15 ovules, 15 pollen grains deliver 15 × 2 = 30 male gametes, all of which are consumed in syngamy and triple fusion). *Correction*: Choice C is 45 if counting total cells, but wait: 1 pollen = 2 male gametes. 15 pollen grains = 30 male gametes. Thus Answer is **B** (30 male gametes). |
 | 32 | **B** | Samples B (bright petals/sticky pollen) and C (nectaries/fragrance) are insect-pollinated (entomophilous), while A, D, and E are wind-pollinated (anemophilous). |
-| 33 | **B** | Grafting unites two plants physically without altering their individual genetic constitutions; therefore, the rootstock retains its own independent somatic chromosome number ($2n = 34$). |
-| 34 | **A** | Set 1 possesses all three essential conditions: moisture (water), oxygen, and suitable warmth ($30^\circ\text{C}$), whereas sets 2, 3, and 4 lack one or more critical factors. |
+| 33 | **B** | Grafting unites two plants physically without altering their individual genetic constitutions; therefore, the rootstock retains its own independent somatic chromosome number (2n = 34). |
+| 34 | **A** | Set 1 possesses all three essential conditions: moisture (water), oxygen, and suitable warmth (30^°C), whereas sets 2, 3, and 4 lack one or more critical factors. |
 | 35 | **C** | The scutellum, fused pericarp/seed coat, and aleurone layer are diagnostic anatomical hallmarks of albuminous monocot grains like maize. |
-| 36 | **A** | Micropropagation starts with explant extraction ($2$), culturing on sterile media ($4$), callus formation ($1$), followed by plantlet acclimatization to soil ($3$). |
-| 37 | **A** | The zygote is formed by syngamy ($2n$), the primary endosperm nucleus by triple fusion ($3n$), and the testa develops from maternal integument tissue ($2n$). |
+| 36 | **A** | Micropropagation starts with explant extraction (2), culturing on sterile media (4), callus formation (1), followed by plantlet acclimatization to soil (3). |
+| 37 | **A** | The zygote is formed by syngamy (2n), the primary endosperm nucleus by triple fusion (3n), and the testa develops from maternal integument tissue (2n). |
 | 38 | **C** | Grafting is correctly exemplified by Mango and Apple, whereas cutting applies to Rose/Sugarcane and layering to Jasmine/Bougainvillea. |
 | 39 | **B** | Strawberries and lawn grass reproduce naturally via sub-aerial horizontal running stems (runners/offsets). |
 | 40 | **C** | Coleoptile (plumule sheath) and coleorhiza (radicle sheath) are protective sheaths unique to monocot grass embryos like maize. |
@@ -373,8 +373,8 @@ What is the correct chronological sequence of these steps? *(Concept: Micropropa
 - **D)** Wind-pollinated flowers produce heavy, barbed, and sticky pollen grains to ensure they stick firmly to animal fur.
 
 **Q47.** Which of the following statements regarding double fertilization and post-fertilization changes is INCORRECT? *(Concept: Double Fertilization Traps)*
-- **A)** Syngamy is the fusion of a male gamete ($n$) with an egg cell ($n$) to form a diploid zygote ($2n$).
-- **B)** Triple fusion is the fusion of a second male gamete ($n$) with the diploid secondary nucleus ($2n$) to form a triploid primary endosperm nucleus ($3n$).
+- **A)** Syngamy is the fusion of a male gamete (n) with an egg cell (n) to form a diploid zygote (2n).
+- **B)** Triple fusion is the fusion of a second male gamete (n) with the diploid secondary nucleus (2n) to form a triploid primary endosperm nucleus (3n).
 - **C)** Following fertilization, the entire ovule transforms directly into the fruit wall (pericarp), while the ovary transforms into the seed.
 - **D)** The outer and inner integuments of the ovule transform into the testa and tegmen seed coats respectively.
 
@@ -440,11 +440,11 @@ What is the correct chronological sequence of these steps? *(Concept: Micropropa
 - **C)** Anemophily
 - **D)** Ornithophily
 
-**Q55.** During the process of double fertilization in angiosperms, what is the precise genetic result of the fusion between the second male gamete ($n$) and the central secondary nucleus ($2n$)? *(Concept: Double Fertilization - Triple Fusion)*
-- **A)** Diploid Zygote ($2n$)
-- **B)** Triploid Primary Endosperm Nucleus ($3n$)
-- **C)** Tetraploid Endosperm ($4n$)
-- **D)** Haploid Spore ($n$)
+**Q55.** During the process of double fertilization in angiosperms, what is the precise genetic result of the fusion between the second male gamete (n) and the central secondary nucleus (2n)? *(Concept: Double Fertilization - Triple Fusion)*
+- **A)** Diploid Zygote (2n)
+- **B)** Triploid Primary Endosperm Nucleus (3n)
+- **C)** Tetraploid Endosperm (4n)
+- **D)** Haploid Spore (n)
 
 **Q56.** Which type of seed germination is characterized by the rapid elongation of the epicotyl while the hypocotyl remains short, leaving the cotyledons safely below the soil surface? *(Concept: Hypogeal Germination)*
 - **A)** Epigeal Germination
@@ -486,7 +486,7 @@ What is the correct chronological sequence of these steps? *(Concept: Micropropa
 | 52 | **B** | The scion is the upper stem cut containing desirable shoots/buds joined to the rooted stock. |
 | 53 | **C** | The calyx is the outermost protective non-reproductive whorl composed of sepals. |
 | 54 | **C** | Anemophily refers specifically to pollination brought about by the agency of wind. |
-| 55 | **B** | Triple fusion between a male gamete ($n$) and the secondary nucleus ($2n$) yields a triploid PEN ($3n$). |
+| 55 | **B** | Triple fusion between a male gamete (n) and the secondary nucleus (2n) yields a triploid PEN (3n). |
 | 56 | **B** | Hypogeal germination involves rapid epicotyl elongation, keeping cotyledons below the soil. |
 | 57 | **C** | Explants are the small tissue pieces extracted for culturing in micropropagation. |
 | 58 | **C** | *Bryophyllum* and *Begonia* utilize epiphyllous adventitious buds along notched leaves for propagation. |

@@ -28,7 +28,7 @@
 **(iv) The Earth’s environment is heated only by the solar radiation reflected by the clouds.**  
 **Answer:**  
 **(iii) The Earth’s surface absorbs solar radiation, which is then re-radiated and trapped by greenhouse gases.**  
-*Reasoning:* Most incoming shortwave solar radiation passes through the atmosphere and is absorbed by the Earth's land and water surfaces. The warmed surface then re-emits this energy as longwave infrared (heat) radiation. Greenhouse gases ($\text{CO}_2$, methane, water vapour) absorb and trap a portion of this outgoing infrared radiation, which is what primarily warms the lower atmosphere (the natural greenhouse effect).
+*Reasoning:* Most incoming shortwave solar radiation passes through the atmosphere and is absorbed by the Earth's land and water surfaces. The warmed surface then re-emits this energy as longwave infrared (heat) radiation. Greenhouse gases (CO_2, methane, water vapour) absorb and trap a portion of this outgoing infrared radiation, which is what primarily warms the lower atmosphere (the natural greenhouse effect).
 
 ---
 
@@ -46,7 +46,7 @@ Rising global temperatures accelerate the rate of evaporation from oceans, river
 **Q4. Describe how albedo affects the Earth’s surface temperature and its climate.**  
 **Answer:**  
 Albedo is the fraction of incoming solar radiation reflected by a surface compared to the total radiation received.
-* **High Albedo:** Surfaces like fresh snow and ice reflect most sunlight ($80–90\%$) and remain cool.
+* **High Albedo:** Surfaces like fresh snow and ice reflect most sunlight (80–90\%) and remain cool.
 * **Low Albedo:** Dark surfaces like oceans, forests, and dark soils absorb most solar radiation and warm up rapidly.
 * **Climatic Impact:** Uneven absorption of solar energy creates temperature gradients between latitudes and regions, driving winds and ocean currents. Furthermore, albedo acts as a feedback loop: as global temperatures rise and melt reflective snow/ice, darker underlying surfaces are exposed, which absorb more heat and accelerate further warming.
 
@@ -72,18 +72,18 @@ Albedo is the fraction of incoming solar radiation reflected by a surface compar
 **Q7. Explain the processes involved in the nitrogen cycle. How would life on Earth be affected if nitrogen were not cycled?**  
 **Answer:**  
 The nitrogen cycle involves five key stages:
-1. **Nitrogen Fixation:** Conversion of inert atmospheric $\text{N}_2$ gas into usable ammonia/ammonium compounds by nitrogen-fixing bacteria (e.g., *Rhizobium* in legume root nodules, *Azotobacter*) or by lightning.
+1. **Nitrogen Fixation:** Conversion of inert atmospheric N_2 gas into usable ammonia/ammonium compounds by nitrogen-fixing bacteria (e.g., *Rhizobium* in legume root nodules, *Azotobacter*) or by lightning.
 2. **Nitrification:** Conversion of ammonia into nitrites by *Nitrosomonas*, and subsequently into nitrates by *Nitrobacter*.
 3. **Assimilation:** Plants absorb soil nitrates to synthesize essential proteins and nucleic acids; animals acquire nitrogen by consuming plants or other animals.
 4. **Ammonification:** Decomposers break down dead organic matter and animal wastes, returning nitrogen to the soil as ammonia.
-5. **Denitrification:** Soil bacteria (e.g., *Pseudomonas*) convert nitrates back into $\text{N}_2$ gas, returning it to the atmosphere.
+5. **Denitrification:** Soil bacteria (e.g., *Pseudomonas*) convert nitrates back into N_2 gas, returning it to the atmosphere.
 * **Impact of Disruption:** Without nitrogen cycling, plants cannot synthesize proteins or nucleic acids, leading to stunted growth. This failure cascades up the food chain, ultimately causing ecosystem collapse.
 
 ---
 
 **Q8. What are the impacts of deforestation on the Earth’s oxygen and carbon cycles? What are the other consequences of deforestation?**  
 **Answer:**  
-* **Impact on Cycles:** Trees absorb carbon dioxide and release oxygen via photosynthesis. Deforestation reduces this vital gas exchange, increasing atmospheric $\text{CO}_2$ and depleting oxygen production. Burning or decaying cleared biomass releases massive amounts of stored carbon back into the air as $\text{CO}_2$, exacerbating global warming.
+* **Impact on Cycles:** Trees absorb carbon dioxide and release oxygen via photosynthesis. Deforestation reduces this vital gas exchange, increasing atmospheric CO_2 and depleting oxygen production. Burning or decaying cleared biomass releases massive amounts of stored carbon back into the air as CO_2, exacerbating global warming.
 * **Other Consequences:** Soil erosion (loss of root binding), disruption of local transpiration and rainfall patterns, loss of biodiversity and natural habitats, and increased risks of landslides and flooding.
 
 ---
@@ -91,16 +91,16 @@ The nitrogen cycle involves five key stages:
 **Q9. Explain with suitable diagram the path that carbon takes to go back to the atmosphere. You may start from plants using CO2 from the atmosphere.**  
 **Answer:**  
 The carbon path is driven by biological and geological processes:
-$$\text{Atmospheric CO}_2 \xrightarrow{\text{Photosynthesis}} \text{Plants (Glucose/Tissues)} \xrightarrow{\text{Feeding}} \text{Animals}$$
-$$\downarrow \text{Respiration \& Decomposition}$$
-$$\text{Atmospheric CO}_2 \longleftarrow \text{Combustion of Fossil Fuels} \longleftarrow \text{Buried Organic Matter (Millions of years)}$$
-*Detailed Flow:* Plants take in atmospheric $\text{CO}_2$ during photosynthesis. Herbivores and carnivores consume plants, incorporating carbon into their bodies. Both plants and animals release $\text{CO}_2$ back into the air via cellular respiration. Upon death, decomposers break down organic remains, releasing more $\text{CO}_2$. Over geological time scales, some buried carbon transforms into fossil fuels, which release rapid bursts of $\text{CO}_2$ when combusted by human activities.
+$Atmospheric CO_2 \xrightarrow{Photosynthesis} Plants (Glucose/Tissues) \xrightarrow{Feeding} Animals
+\downarrow Respiration \& Decomposition
+Atmospheric CO_2 \longleftarrow Combustion of Fossil Fuels \longleftarrow Buried Organic Matter (Millions of years)
+*Detailed Flow:* Plants take in atmospheric CO_2 during photosynthesis. Herbivores and carnivores consume plants, incorporating carbon into their bodies. Both plants and animals release CO_2 back into the air via cellular respiration. Upon death, decomposers break down organic remains, releasing more CO_2. Over geological time scales, some buried carbon transforms into fossil fuels, which release rapid bursts of CO_2 when combusted by human activities.
 
 ---
 
 **Q10. Why is an excess of CO2 in the atmosphere considered undesirable even though it is required by plants?**  
 **Answer:**  
-While plants require $\text{CO}_2$ for photosynthesis, they only utilize ambient, balanced concentrations. Human activities have artificially elevated $\text{CO}_2$ levels beyond the absorption capacity of natural sinks (forests and oceans). Excess $\text{CO}_2$ intensifies the greenhouse effect, trapping excessive thermal energy, driving global climate change, melting polar ice, raising sea levels, and triggering extreme weather events that threaten global agriculture and ecosystems.
+While plants require CO_2 for photosynthesis, they only utilize ambient, balanced concentrations. Human activities have artificially elevated CO_2 levels beyond the absorption capacity of natural sinks (forests and oceans). Excess CO_2 intensifies the greenhouse effect, trapping excessive thermal energy, driving global climate change, melting polar ice, raising sea levels, and triggering extreme weather events that threaten global agriculture and ecosystems.
 
 ---
 
@@ -129,7 +129,7 @@ On our spherical Earth, sunlight strikes at varying angles (direct at the equato
 **Answer:**  
 The atmosphere maintains habitable temperatures through two primary mechanisms:
 1. **Filtering Radiation:** The ozone layer absorbs harmful solar ultraviolet (UV) radiation, while clouds and atmospheric gases scatter and reflect a portion of incoming solar energy.
-2. **The Greenhouse Effect:** Greenhouse gases ($\text{CO}_2$, water vapour, methane) absorb outgoing infrared radiation re-emitted by the Earth's surface and radiate part of it back downward. This insulating blanket prevents extreme temperature drops at night, maintaining stable, life-supporting surface temperatures.
+2. **The Greenhouse Effect:** Greenhouse gases (CO_2, water vapour, methane) absorb outgoing infrared radiation re-emitted by the Earth's surface and radiate part of it back downward. This insulating blanket prevents extreme temperature drops at night, maintaining stable, life-supporting surface temperatures.
 
 ---
 
@@ -153,7 +153,7 @@ The Earth system comprises five interconnected spheres: **Geosphere, Hydrosphere
 **Answer:** Continued melting raises global sea levels, leading to the inundation of low-lying coastal areas, increased vulnerability to storm surges, erosion of coastlines, and saltwater intrusion into coastal freshwater aquifers, displacing millions of residents.
 
 **Think It Over (Page 252) — How would increasing carbon dioxide levels in the atmosphere affect the ocean plankton?**  
-**Answer:** Oceans absorb excess atmospheric $\text{CO}_2$, leading to ocean acidification. Acidic waters hinder calcifying plankton and shell-forming organisms from building calcium carbonate structures, threatening their survival and destabilising the base of the marine food web.
+**Answer:** Oceans absorb excess atmospheric CO_2, leading to ocean acidification. Acidic waters hinder calcifying plankton and shell-forming organisms from building calcium carbonate structures, threatening their survival and destabilising the base of the marine food web.
 
 **Pause and Ponder (Page 258) — Visit the PhET simulation and study the effect of greenhouse gas concentration on surface temperature.**  
 **Answer:** *(Observational Activity)* Increasing greenhouse gas concentration in the simulation increases the retention of outgoing thermal infrared radiation, directly demonstrating how enhanced greenhouse gas levels elevate global surface temperatures.
@@ -174,7 +174,7 @@ The Earth system comprises five interconnected spheres: **Geosphere, Hydrosphere
 **Answer:** Burning fossil fuels (coal, petroleum), large-scale deforestation, and industrial waste generation elevate greenhouse gases. As an individual, I can reduce emissions by using public transport, walking or cycling, conserving electrical energy, planting trees, minimizing waste generation, and avoiding the burning of organic refuse or crop residues.
 
 **What If… (Page 265) — If photosynthesis stopped, what would happen to the Earth?**  
-**Answer:** Without photosynthesis, plants would die, cutting off the primary source of food and oxygen for heterotrophs. Herbivores and carnivores would perish rapidly, atmospheric oxygen would be exhausted through respiration, and $\text{CO}_2$ would accumulate unchecked, ending all complex life on Earth.
+**Answer:** Without photosynthesis, plants would die, cutting off the primary source of food and oxygen for heterotrophs. Herbivores and carnivores would perish rapidly, atmospheric oxygen would be exhausted through respiration, and CO_2 would accumulate unchecked, ending all complex life on Earth.
 
 **Activity 13.1 (Page 253) — Identify examples of the geosphere, hydrosphere, cryosphere, atmosphere and biosphere in the given landscape figure.**  
 * **Geosphere:** Rocks, soil, and mountain terrain.
@@ -193,9 +193,9 @@ The Earth system comprises five interconnected spheres: **Geosphere, Hydrosphere
 **Answer:** The spheres form an interdependent network. A climatic shift affecting the cryosphere alters hydrological runoff, which modifies soil moisture in the geosphere and impacts primary productivity in the biosphere, demonstrating that environmental changes are systemic rather than isolated.
 
 **Activity 13.2 (Page 256) — Complete the table on the reflection (albedo) of solar radiation by different surfaces: light coloured soil, black soil, and ocean water.**  
-* **Light-coloured soil:** Reflects approx. $30–40\%$ of solar radiation (Albedo $\approx 0.30 - 0.40$).
-* **Black soil:** Reflects approx. $10–20\%$ of solar radiation, absorbing most heat (Albedo $\approx 0.10 - 0.20$).
-* **Ocean water:** Reflects approx. $5–10\%$ of solar radiation, having a very low albedo (Albedo $\approx 0.05 - 0.10$).
+* **Light-coloured soil:** Reflects approx. 30–40\% of solar radiation (Albedo \approx 0.30 - 0.40).
+* **Black soil:** Reflects approx. 10–20\% of solar radiation, absorbing most heat (Albedo \approx 0.10 - 0.20).
+* **Ocean water:** Reflects approx. 5–10\% of solar radiation, having a very low albedo (Albedo \approx 0.05 - 0.10$).
 
 ---
 

@@ -74,7 +74,7 @@ AGRICULTURE & CROPS                  AGRICULTURAL PRACTICES                     
 - **Apiculture**: The commercial practice of maintaining and managing honeybee colonies in artificial beehives (apiaries) for the production of honey and beeswax.
 - **Apiary**: A location where multiple artificial beehives are established and maintained for commercial honey harvesting and crop pollination.
 - **Sericulture**: The commercial breeding and management of silkworms (primarily *Bombyx mori*) on mulberry leaves to extract raw silk from their cocoons.
-- **Fermentation**: An anaerobic biochemical process in which microorganisms (such as yeast or bacteria) breakdown sugars into alcohol, organic acids, and carbon dioxide gas ($CO_2$).
+- **Fermentation**: An anaerobic biochemical process in which microorganisms (such as yeast or bacteria) breakdown sugars into alcohol, organic acids, and carbon dioxide gas (CO_2).
 - **Aquaculture**: The systematic cultivation and harvesting of useful aquatic organisms—including fish, prawns, lobsters, crabs, edible molluscs (oysters), and seaweed—in freshwater, brackish, or marine environments.
 - **Hatcheries**: Controlled industrial or biological facilities where animal eggs (fish eggs/fry or poultry eggs) are incubated and hatched under regulated environmental conditions.
 - **Organic Farming**: An eco-friendly farming system that excludes synthetic chemical fertilizers, pesticides, and growth hormones, relying instead on organic manures, compost, bio-fertilizers, crop rotation, and natural biological pest control.
@@ -220,9 +220,9 @@ Crops are vulnerable to damage from pests (insects, rodents) and micro-pathogens
 - **Winnowing**: Separating heavy grain seeds from light chaff using wind. The mixture is dropped from a height; wind blows away the light chaff while heavy grains fall vertically.
 
 #### Step 8: Storage of Grains
-Freshly harvested grains contain high moisture ($>18\%$) which promotes fungal growth and insect infestation.
+Freshly harvested grains contain high moisture (>18\%) which promotes fungal growth and insect infestation.
 - **Steps for Safe Storage**:
-  1. *Drying*: Grains are sun-dried to reduce moisture content below $14\%$.
+  1. *Drying*: Grains are sun-dried to reduce moisture content below 14\%.
   2. *Treatment*: Dry neem leaves, turmeric, or chemical fumigants are added to kill pests.
   3. *Structures*:
      - *Granaries*: Large brick warehouses storing grains in gunny bags stacked away from walls.
@@ -257,7 +257,7 @@ Cattle are reared for milk and agricultural labor.
 - **Cattle Breeds**:
   - *Indigenous (Desi) Cow Breeds*: **Gir**, **Sahiwal**, **Red Sindhi**. Highly resistant to tropical heat and local diseases.
   - *Exotic (Foreign) Cow Breeds*: **Jersey** (high milk fat content), **Holstein-Friesian** (exceptionally high milk yield), **Brown Swiss**.
-  - *Crossbreeds*: **Frieswal** (Holstein-Friesian $\times$ Sahiwal), **Karan Swiss**. Combine high milk yield with local disease resistance.
+  - *Crossbreeds*: **Frieswal** (Holstein-Friesian × Sahiwal), **Karan Swiss**. Combine high milk yield with local disease resistance.
   - *Buffalo Breeds*: **Murrah**, **Surti**, **Mehsana**. Buffalo milk has higher fat content than cow milk.
 - **Cattle Feed**:
   - **Roughage**: Coarse, high-fibre, low-nutrient fodder that aids digestion (e.g., Hay, cereal straw, berseem, cowpea, lucerne, silage).
@@ -369,13 +369,13 @@ Microorganisms play a vital role in processing, fermenting, and preserving food 
 - **Bread Making (Baking Industry)**:
   1. Wheat flour, water, sugar, and baker's yeast (*Saccharomyces cerevisiae*) are kneaded into dough.
   2. The dough is kept in a warm environment. Yeast ferments the sugars anaerobically:
-     $$\text{Glucose } (C_6H_{12}O_6) \xrightarrow{\text{Yeast}} 2\,\text{Ethyl Alcohol } (C_2H_5OH) + 2\,\text{Carbon Dioxide } (CO_2) \uparrow$$
-  3. The released $CO_2$ gas gets trapped inside the elastic dough, causing it to swell and rise (leavening).
-  4. During baking in an oven ($>180^\circ\text{C}$), the trapped $CO_2$ expands further and escapes, alcohol evaporates, and the yeast dies, leaving behind a porous, soft, and fluffy bread structure.
+     $Glucose  (C_6H_{12}O_6) \xrightarrow{Yeast} 2\,Ethyl Alcohol  (C_2H_5OH) + 2\,Carbon Dioxide  (CO_2) \uparrow
+  3. The released CO_2 gas gets trapped inside the elastic dough, causing it to swell and rise (leavening).
+  4. During baking in an oven (>180^°C), the trapped CO_2 expands further and escapes, alcohol evaporates, and the yeast dies, leaving behind a porous, soft, and fluffy bread structure.
 
 - **Alcohol and Wine Making (Brewing Industry)**:
   1. Crushed fruit juices (e.g., grapes) or malted cereal grains containing sugars are mixed with brewer's yeast.
-  2. Under anaerobic conditions, yeast ferments the sugars into ethanol and $CO_2$.
+  2. Under anaerobic conditions, yeast ferments the sugars into ethanol and CO_2.
   3. The fermented liquid is filtered, aged, and processed into wine, beer, or distilled spirits.
 
 #### 3. Cultivation of Edible Mushrooms
@@ -384,7 +384,7 @@ Mushrooms are edible fruiting bodies of macro-fungi. They are rich in proteins, 
 ##### 5 Major Steps of Mushroom Cultivation:
 1. **Composting**: Preparing an organic substrate by mixing wheat or paddy straw with organic manure (chicken manure) and urea. The mixture undergoes controlled microbial decomposition for 2–3 weeks.
 2. **Spawning**: Introducing mushroom **spawn** (cereal grains inoculated with mushroom mycelium) into the prepared compost bed.
-3. **Casing**: Spreading a thin layer ($2\text{--}3\text{ cm}$) of sterilized soil or peat moss over the mycelium-covered compost. Casing maintains humidity, regulates temperature, and supports mushroom upright growth.
+3. **Casing**: Spreading a thin layer (2--3 cm) of sterilized soil or peat moss over the mycelium-covered compost. Casing maintains humidity, regulates temperature, and supports mushroom upright growth.
 4. **Cropping & Harvesting**: Within 15–20 days of casing, tiny pinheads appear and develop into button-shaped mushrooms. They are carefully harvested by twisting them off the bed.
 5. **Preservation**: Because mushrooms are highly perishable, they are preserved via refrigeration, vacuum packing, freeze-drying, or canning.
 
@@ -407,7 +407,7 @@ Mushrooms are edible fruiting bodies of macro-fungi. They are rich in proteins, 
    - **Answer**: Sowing seeds too deep deprives them of atmospheric oxygen required for germination; sowing them too shallow leaves them exposed to birds. Proper spacing prevents overcrowding and ensures each seedling gets adequate sunlight, water, space, and soil nutrients.
 
 5. **Give Reason: Broilers are fed a diet rich in proteins and vitamins A & K, whereas layers are fed calcium-rich diet.**
-   - **Answer**: Broilers are reared for meat yield and require high dietary protein and fat for rapid muscle development. Layers are reared for egg production and require high calcium and phosphorus to form strong eggshells composed of calcium carbonate ($CaCO_3$).
+   - **Answer**: Broilers are reared for meat yield and require high dietary protein and fat for rapid muscle development. Layers are reared for egg production and require high calcium and phosphorus to form strong eggshells composed of calcium carbonate (CaCO_3).
 
 6. **Give Reason: Dry neem leaves are added to stored food grains in domestic granaries.**
    - **Answer**: Neem leaves contain natural bio-pesticidal compounds (such as azadirachtin) that act as insect repellents, anti-feedants, and antifungal agents, preventing pest infestations in stored grains without chemical contamination.
@@ -499,7 +499,7 @@ Mushrooms are edible fruiting bodies of macro-fungi. They are rich in proteins, 
 | Parameter | Drip Irrigation System | Sprinkler Irrigation System |
 | :--- | :--- | :--- |
 | **Mechanism** | Water applied drop-by-drop near roots via pipes & emitters. | Water sprayed under high pressure via rotating nozzles like rain. |
-| **Water Efficiency** | Up to $90\text{--}95\%$ efficiency; minimal evaporation. | Around $75\text{--}80\%$ efficiency; slight wind/evaporation loss. |
+| **Water Efficiency** | Up to 90--95\% efficiency; minimal evaporation. | Around 75--80\%$ efficiency; slight wind/evaporation loss. |
 | **Ideal Land Type** | Flat land, water-scarce regions, saline soils. | Uneven/sloping land, sandy soils where water drains quickly. |
 | **Best Suited Crops** | Fruit orchards, grapes, sugarcane, garden vegetables. | Coffee, tea plantations, wheat, lawn grass, leafy crops. |
 

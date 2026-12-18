@@ -54,10 +54,10 @@
 **Answer:** **Full Moon** (when Earth comes between the Sun and the Moon).
 
 **Q12. How many days are in 12 lunar months?**  
-**Answer:** $12 \times 29.5 = \mathbf{354\text{ days}}$.
+**Answer:** 12 × 29.5 = \mathbf{354 days}.
 
 **Q13. What is the difference between a 365-day solar year and 12 lunar months?**  
-**Answer:** $365 - 354 = \mathbf{11\text{ days}}$.
+**Answer:** 365 - 354 = \mathbf{11 days}.
 
 **Q14. What is an intercalary month?**  
 **Answer:** An extra month added periodically in a **luni-solar calendar** to keep it aligned with the seasons.
@@ -118,18 +118,18 @@
 
 **Q1 (Pigeonhole Reasoning). Over 5 years (≈ 1826 days), approximately how many full Moons occur? Can you guarantee at least one calendar month has two full Moons?**  
 **Solution:**
-$$\text{Full Moons} = \frac{1826}{29.5} \approx 61.9 \approx \mathbf{62\text{ full Moons}}$$
-$$\text{Calendar months in 5 years} = 5 \times 12 = 60\text{ months}$$
-Since $62 > 60$, by the **pigeonhole principle**, **yes**—at least one calendar month must contain two full Moons.
+$Full Moons = 1826/29.5 \approx 61.9 \approx \mathbf{62 full Moons}
+Calendar months in 5 years = 5 × 12 = 60 months
+Since 62 > 60, by the **pigeonhole principle**, **yes**—at least one calendar month must contain two full Moons.
 
 **Q2 (Calendar Drift). If a calendar drifts by 1 day every 3 years, how many years will it take to drift by 90 days (about a season)?**  
 **Solution:**
-$$90 \times 3 = \mathbf{270\text{ years}}$$
+90 × 3 = \mathbf{270 years}
 
 **Q3 (Days & Months). How many whole 29.5-day lunar months fit into a 365-day solar year, and what is the leftover in days?**  
 **Solution:**
-$$\frac{365}{29.5} \approx 12.37 \implies \mathbf{12\text{ complete lunar months}}$$
-$$12 \times 29.5 = 354\text{ days} \implies \text{Leftover} = 365 - 354 = \mathbf{11\text{ days}}$$
+365/29.5 \approx 12.37 \implies \mathbf{12 complete lunar months}
+12 × 29.5 = 354 days \implies Leftover = 365 - 354 = \mathbf{11 days}$
 
 ---
 

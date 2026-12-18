@@ -109,7 +109,7 @@
 **Answer:** Sugar particles separate and spread throughout the water to form a solution. Sand's particle structure is not broken apart by water under ordinary conditions, so sand grains remain undissolved and settle at the bottom.
 
 **Q6. What happens when camphor is left in an open dish? Name the process and give one other example.**  
-**Answer:** Camphor disappears without leaving liquid by **sublimation** (solid → gas directly). Another example is **dry ice** (solid $CO_2$).
+**Answer:** Camphor disappears without leaving liquid by **sublimation** (solid → gas directly). Another example is **dry ice** (solid CO_2).
 
 **Q7. Why does a gas fill its entire container while a solid keeps its fixed shape?**  
 **Answer:** Gas particles have very weak attraction and move freely at high speed, spreading out to fill all available space. Solid particles are held tightly in fixed positions.
@@ -134,7 +134,7 @@
 
 **Q2. Explain why a gas exerts pressure on the walls of any container, while a solid in a box does not press on the walls the same way.**  
 **Answer:**
-* **Gas particles** move rapidly and randomly in all directions, continuously colliding with and exerting force per unit area ($P = F/A$) on the container walls.
+* **Gas particles** move rapidly and randomly in all directions, continuously colliding with and exerting force per unit area (P = F/A) on the container walls.
 * **Solid particles** stay in fixed positions and only vibrate; they do not travel across the container to collide repeatedly with the walls.
 
 **Q3. Write three Assertion–Reason explanations from this chapter.**  
@@ -178,11 +178,11 @@
 
 ## SECTION F — KEY CONCEPTS & QUICK REVISION SUMMARY
 
-* **Pressure Formula:** $\text{Pressure} = \frac{\text{Force}}{\text{Area}}$ (gas pressure = particle collisions on container walls).
-* **Packing Order:** $\text{Solid} > \text{Liquid} > \text{Gas}$ (closest to most spread out).
-* **Attraction Order:** $\text{Solid} > \text{Liquid} > \text{Gas}$ (strongest to weakest).
-* **Diffusion Speed:** $\text{Gas} > \text{Liquid} > \text{Solid}$ (fastest in gases).
-* **Sublimation Examples:** Camphor, dry ice (solid $CO_2$).
+* **Pressure Formula:** Pressure = Force/Area (gas pressure = particle collisions on container walls).
+* **Packing Order:** Solid > Liquid > Gas (closest to most spread out).
+* **Attraction Order:** Solid > Liquid > Gas (strongest to weakest).
+* **Diffusion Speed:** Gas > Liquid > Solid (fastest in gases).
+* **Sublimation Examples:** Camphor, dry ice (solid CO_2).
 
 ---
 

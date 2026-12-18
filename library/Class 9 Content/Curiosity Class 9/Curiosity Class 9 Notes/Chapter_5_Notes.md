@@ -31,7 +31,7 @@
 **Answer:** A mixture of sand and water (or chalk powder in water).
 
 **Q5. Do particles of a true solution scatter light?**  
-**Answer:** No, because their particle size is extremely small (less than $1\text{ nm}$).
+**Answer:** No, because their particle size is extremely small (less than 1 nm).
 
 **Q6. Name the phenomenon by which colloidal particles scatter a beam of light.**  
 **Answer:** The Tyndall effect.
@@ -120,7 +120,7 @@
 
 | Property | Solution | Suspension | Colloid |
 | :--- | :--- | :--- | :--- |
-| **Particle Size** | Less than $1\text{ nm}$ | Greater than $100\text{ nm}$ | Between $1\text{ nm}$ and $100\text{ nm}$ |
+| **Particle Size** | Less than 1 nm | Greater than 100 nm | Between 1 nm and 100 nm |
 | **Stability** | Very stable; particles never settle. | Unstable; particles settle down. | Quite stable; particles do not settle. |
 | **Tyndall Effect** | Does not show Tyndall effect. | May scatter light if particles are large. | Always shows Tyndall effect. |
 
@@ -157,7 +157,7 @@
 ## SECTION C — HIGHER-ORDER THINKING & APPLICATION QUESTIONS (HOTS)
 
 **Q1. A student heats a mixture of iron filings and sulphur powder in a china dish. Will the product formed be a mixture or a compound? Justify.**  
-**Answer:** The product formed is iron sulphide ($\text{FeS}$), which is a **compound**. 
+**Answer:** The product formed is iron sulphide (FeS), which is a **compound**. 
 * *Justification:* Heating causes a chemical reaction between iron and sulphur, forming a new substance with entirely different properties (it does not respond to a magnet like iron, and does not dissolve in carbon disulphide like sulphur). Its composition is fixed.
 
 **Q2. Two clear liquids look identical to the naked eye. One is sugar syrup and the other is soapy water (colloid). How would you distinguish between them without tasting or touching?**  
@@ -166,7 +166,7 @@
 * The **sugar syrup** (true solution) will allow the light to pass straight through without making its path visible.
 
 **Q3. Explain why fractional distillation is used instead of simple distillation to separate a mixture of two miscible liquids like acetone and water.**  
-**Answer:** Simple distillation is used when the boiling point difference between two liquids is very large ($>25\text{ K}$). Fractional distillation is used when the boiling point difference is small ($<25\text{ K}$). In a fractionating column packed with glass beads, vapours condense and re-evaporate multiple times, allowing efficient separation of closely boiling liquids.
+**Answer:** Simple distillation is used when the boiling point difference between two liquids is very large (>25 K). Fractional distillation is used when the boiling point difference is small (<25 K). In a fractionating column packed with glass beads, vapours condense and re-evaporate multiple times, allowing efficient separation of closely boiling liquids.
 
 **Q4. Can a solution be heterogeneous? Explain.**  
 **Answer:** No. By definition, a solution is a **homogeneous mixture** at the molecular or ionic level. Every part of a true solution has identical composition and properties throughout.

@@ -277,10 +277,10 @@
 - **D)** The basic compound evaporates the liquid waste completely.
 
 **Q36.** A person experiencing severe indigestion feels a burning sensation caused by excess acid in the stomach. They take an antacid tablet containing a basic compound. Which of the following equations best represents the step-by-step chemical interaction happening inside their stomach? *(Concept: Neutralisation in the Human Body)*
-- **A)** Acid + Base $\rightarrow$ Salt + Water
-- **B)** Acid + Acid $\rightarrow$ Increased Acidity
-- **C)** Base + Base $\rightarrow$ Stronger Base
-- **D)** Acid + Neutral Substance $\rightarrow$ Gas + Heat
+- **A)** Acid + Base → Salt + Water
+- **B)** Acid + Acid → Increased Acidity
+- **C)** Base + Base → Stronger Base
+- **D)** Acid + Neutral Substance → Gas + Heat
 
 **Q37.** A chemistry student mixes equal volumes of a strong tamarind water solution (acidic) and a strong washing powder solution (basic). If the student tests the resulting mixture with red rose extract, which of the following outcomes is most scientifically consistent with a successful neutralisation reaction? *(Concept: Neutralisation Outcome Analysis)*
 - **A)** The red rose extract will instantly turn bright green, proving the mixture is strongly basic.

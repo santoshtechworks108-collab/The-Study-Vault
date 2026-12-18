@@ -12,7 +12,7 @@
 * Understand **digestion** starting in the mouth (**salivary amylase**), the **iodine test for starch**, and **rumination** in cows.
 * Distinguish clearly between **breathing** (mechanical) and **respiration** (cellular biochemical process).
 * Trace the **pathway of inhaled air** and explain the role of the **diaphragm**, **ribcage**, and **nostril hair/mucus**.
-* Compare respiratory organs across animals (**gills**, **tracheae**, **lungs**) and apply the **lime water test** for $\text{CO}_2$.
+* Compare respiratory organs across animals (**gills**, **tracheae**, **lungs**) and apply the **lime water test** for CO_2.
 
 ---
 
@@ -23,10 +23,10 @@
 * **Rumination (Cud-Chewing):** Cows and other ruminants have a multi-chambered stomach and specialised microbes to break down tough plant cellulose efficiently.
 * **Breathing vs. Respiration:**
   * **Breathing:** Mechanical process of inhaling and exhaling air.
-  * **Respiration:** Cellular biochemical process using oxygen to release energy from food, producing $\text{CO}_2$.
+  * **Respiration:** Cellular biochemical process using oxygen to release energy from food, producing CO_2.
 * **Pathway of Inhaled Air:** Nostrils (hair & mucus filter dust) → Nasal passages → Windpipe → Lungs (**alveoli** — gas exchange). Protected by the **ribcage**. The **diaphragm** changes chest cavity volume to drive inhalation and exhalation.
 * **Respiratory Organs:** **Gills** (fish), **tracheae** (insects), **lungs** (mammals).
-* **Air Composition & Test:** Inhaled air has ~21% oxygen; exhaled air has more $\text{CO}_2$ and turns **lime water milky** (forming calcium carbonate).
+* **Air Composition & Test:** Inhaled air has ~21% oxygen; exhaled air has more CO_2 and turns **lime water milky** (forming calcium carbonate).
 
 ---
 
@@ -70,7 +70,7 @@
 **Answer:** Fish gills extract dissolved oxygen from water. Out of water, gill filaments collapse and dry out, preventing oxygen absorption so the fish suffocates.
 
 **Q4. Describe a simple test using lime water and a straw to tell exhaled breath from fresh outdoor air.**
-**Answer:** Bubble each sample through clear lime water using a straw. The sample that turns lime water **milky** has more $\text{CO}_2$, indicating **exhaled breath**; fresh air keeps it clear.
+**Answer:** Bubble each sample through clear lime water using a straw. The sample that turns lime water **milky** has more CO_2, indicating **exhaled breath**; fresh air keeps it clear.
 
 **Q5. Why might someone feel dizzy or short of breath at very high altitudes?**
 **Answer:** At high altitudes, air is thinner and contains less oxygen per breath, reducing the oxygen delivered to cells until the body adapts.
@@ -99,7 +99,7 @@
 | Basis | Breathing | Respiration |
 | :--- | :--- | :--- |
 | **Type of process** | Mechanical / physical | Cellular biochemical |
-| **What happens** | Inhaling and exhaling air | Oxygen breaks down glucose to release energy & $\text{CO}_2$ |
+| **What happens** | Inhaling and exhaling air | Oxygen breaks down glucose to release energy & CO_2 |
 | **Where it happens** | Respiratory system (nostrils, windpipe, lungs) | Inside living cells |
 
 ---
@@ -122,10 +122,10 @@
 
 #### 3. True or False
 1. The excretory system removes waste to maintain internal balance. — **True.**
-2. Exhaled air contains less carbon dioxide than inhaled air. — **False.** *(Exhaled air contains more $\text{CO}_2$.)*
+2. Exhaled air contains less carbon dioxide than inhaled air. — **False.** *(Exhaled air contains more CO_2.)*
 
 ---
 
 ### Quick Revision & Exam Success Strategy
 * **Air Path:** Nostrils → Nasal passages → Windpipe → Lungs (**Alveoli**).
-* **Tests:** Starch + Iodine → **Blue-black** | $\text{CO}_2$ + Lime water → **Milky white**.
+* **Tests:** Starch + Iodine → **Blue-black** | CO_2 + Lime water → **Milky white**.

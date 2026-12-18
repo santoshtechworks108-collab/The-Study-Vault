@@ -37,7 +37,7 @@
 **Answer:** **Biotic** (living) and **abiotic** (non-living) components.
 
 **Q7. Give four examples of abiotic components.**  
-**Answer:** Sunlight, temperature, water, soil, minerals, and air ($O_2$ and $CO_2$) (any four).
+**Answer:** Sunlight, temperature, water, soil, minerals, and air (O_2 and CO_2) (any four).
 
 **Q8. What are producers (autotrophs)?**  
 **Answer:** Green plants and algae that make organic food from carbon dioxide and water using sunlight via **photosynthesis**.
@@ -119,7 +119,7 @@
 
 **Q1 (Ecological Pyramid). In a grassland, there are 10,000 kg of grass, 1,000 kg of grasshoppers, and 100 kg of frogs. What pattern does this show, and roughly what fraction of energy transfers between levels?**  
 **Solution:**
-$$\frac{1,000}{10,000} = 10\% \qquad \text{and} \qquad \frac{100}{1,000} = 10\%$$
+$1,000/10,000 = 10\% \qquad and \qquad 100/1,000 = 10\%$
 Each level has about **10%** of the mass/energy of the level below it, demonstrating the **Ten Percent Law** (the remaining 90% is lost as heat and life processes).
 
 **Q2 (Pond Trophic Cascade — Base). In: Phytoplankton → Zooplankton → Small Fish → Large Fish, if pollution eliminates 80% of Phytoplankton, explain the sequential impact.**  

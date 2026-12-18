@@ -421,7 +421,7 @@ Give reasons:
 When magnesium is burnt in air, it forms magnesium oxide. The mass of magnesium oxide is found to be more than the mass of magnesium because the mass of oxygen used is not taken into consideration. If the mass of oxygen is also considered, the total mass of the reactants is found to be equal to the total mass of the products.
 
 \[
-2Mg + O_2 \xrightarrow{\text{heat}} 2MgO
+2Mg + O_2 \xrightarrow{heat} 2MgO
 \]
 
 ## Question 4(e)
@@ -586,7 +586,7 @@ Explain the change of state of water for the above two conditions with the help 
 When water is kept in a deep freezer, it gets cooled and changes into ice at 0°C.
 
 \[
-\text{Water} \xrightarrow{\text{cooling/freezing}} \text{Ice (0°C)}
+Water \xrightarrow{cooling/freezing} Ice (0°C)
 \]
 
 **Phenomenon of change of state of water:**
@@ -598,7 +598,7 @@ When water is kept in a deep freezer, it changes into ice at 0°C. This is becau
 When water is heated, it changes into steam at 100°C.
 
 \[
-\text{Water} \xrightarrow{\text{heating}} \text{Steam (100°C)}
+Water \xrightarrow{heating} Steam (100°C)
 \]
 
 **Phenomenon of change of state of water:**

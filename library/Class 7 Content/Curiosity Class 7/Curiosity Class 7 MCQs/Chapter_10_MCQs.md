@@ -82,7 +82,7 @@
 | 5 | **B** | Transpiration is the loss of water as vapour through the stomata of leaves. |
 | 6 | **C** | Unlike photosynthesis, respiration occurs in all living cells continuously, both day and night. |
 | 7 | **B** | The iodine test turns starch a characteristic blue-black colour. |
-| 8 | **B** | Stomata facilitate gas exchange ($\text{CO}_2$ in, $\text{O}_2$ out) and the loss of water vapour. |
+| 8 | **B** | Stomata facilitate gas exchange (CO_2 in, O_2 out) and the loss of water vapour. |
 | 9 | **C** | Respiration breaks down glucose and oxygen to release carbon dioxide, water, and energy. |
 | 10 | **C** | Potato tubers act as underground storage organs that accumulate reserve starch. |
 
@@ -200,7 +200,7 @@
 - **C)** High temperatures destroy all the chlorophyll present in the leaves.
 - **D)** Wind blocks the stomata, preventing carbon dioxide entry.
 
-**Q26.** In a laboratory setup investigating photosynthesis, caustic soda ($\text{NaOH}$) is placed inside a bell jar to absorb carbon dioxide. What does this experiment prove about photosynthesis? *(Concept: Carbon Dioxide Necessity)*
+**Q26.** In a laboratory setup investigating photosynthesis, caustic soda (NaOH) is placed inside a bell jar to absorb carbon dioxide. What does this experiment prove about photosynthesis? *(Concept: Carbon Dioxide Necessity)*
 - **A)** Carbon dioxide is released as a byproduct during respiration.
 - **B)** Removing carbon dioxide prevents starch formation, proving it is an essential raw material for photosynthesis.
 - **C)** Caustic soda replaces sunlight as an energy source for chlorophyll.
@@ -240,7 +240,7 @@
 | 23 | **A** | Plant A receives more sunlight, which drives higher rates of photosynthesis and greater starch accumulation. |
 | 24 | **B** | Water is vital for photosynthesis and structure, whereas minerals supply building blocks for plant molecules. |
 | 25 | **B** | Heat and wind accelerate transpiration water loss beyond what xylem transport can immediately replace, causing wilting. |
-| 26 | **B** | Absorbing $\text{CO}_2$ with caustic soda stops starch production, proving carbon dioxide is mandatory for photosynthesis. |
+| 26 | **B** | Absorbing CO_2 with caustic soda stops starch production, proving carbon dioxide is mandatory for photosynthesis. |
 | 27 | **C** | Glucose made in leaves travels via vascular tissues to accumulate as starch inside underground potato tubers. |
 | 28 | **A** | Stomata are located primarily on leaves for gas exchange, not on roots for mineral absorption. |
 | 29 | **C** | Respiration releases carbon dioxide, which reacts with lime water to form a milky precipitate. |
@@ -250,9 +250,9 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** An investigator sets up an experiment where a green plant is placed in a bell jar alongside caustic soda ($\text{NaOH}$). After 48 hours, an iodine test on the leaves shows no blue-black colour. What is the analytical deduction for this outcome? *(Concept: Carbon Dioxide Necessity Analysis)*
+**Q31.** An investigator sets up an experiment where a green plant is placed in a bell jar alongside caustic soda (NaOH). After 48 hours, an iodine test on the leaves shows no blue-black colour. What is the analytical deduction for this outcome? *(Concept: Carbon Dioxide Necessity Analysis)*
 - **A)** Caustic soda blocked all sunlight from reaching the leaves inside the bell jar.
-- **B)** Caustic soda absorbed the carbon dioxide, proving $\text{CO}_2$ is essential for starch formation.
+- **B)** Caustic soda absorbed the carbon dioxide, proving CO_2 is essential for starch formation.
 - **C)** Caustic soda directly reacted with the chlorophyll and destroyed it completely.
 - **D)** Caustic soda stimulated excessive transpiration, causing the leaf cells to collapse.
 
@@ -287,10 +287,10 @@
 - **D)** It blocks transpiration completely to prevent water stress during hot weather.
 
 **Q37.** A biology teacher asks students to trace the journey of a water molecule absorbed by a root hair cell until it reaches the leaf's stomata. Which sequential pathway correctly maps this transport? *(Concept: Plant Transport Pathway)*
-- **A)** Stomata $\rightarrow$ Xylem tissue $\rightarrow$ Root cells $\rightarrow$ Soil
-- **B)** Soil $\rightarrow$ Root cells $\rightarrow$ Xylem tissue $\rightarrow$ Stomata (via transpiration pull)
-- **C)** Leaf surface $\rightarrow$ Chlorophyll $\rightarrow$ Stem $\rightarrow$ Root hairs
-- **D)** Potato tuber $\rightarrow$ Xylem $\rightarrow$ Stomata $\rightarrow$ Atmosphere
+- **A)** Stomata → Xylem tissue → Root cells → Soil
+- **B)** Soil → Root cells → Xylem tissue → Stomata (via transpiration pull)
+- **C)** Leaf surface → Chlorophyll → Stem → Root hairs
+- **D)** Potato tuber → Xylem → Stomata → Atmosphere
 
 **Q38.** A tuber like a potato serves as an underground storage organ for plants. How does the plant manage to accumulate large quantities of starch inside this underground stem? *(Concept: Storage Organ Mechanism)*
 - **A)** Roots absorb starch directly from the soil and push it upward into the potato tuber.
@@ -315,11 +315,11 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Caustic soda absorbs $\text{CO}_2$, proving that carbon dioxide is an indispensable raw material for photosynthesis. |
+| 31 | **B** | Caustic soda absorbs CO_2, proving that carbon dioxide is an indispensable raw material for photosynthesis. |
 | 32 | **A** | Without sunlight, photosynthesis cannot occur, preventing glucose production and subsequent starch accumulation. |
 | 33 | **B** | Wilting happens when transpiration water loss outpaces the xylem's replenishment capacity from the roots. |
-| 34 | **C** | During daylight, $\text{CO}_2$ from respiration is recycled into photosynthesis, and extra oxygen is expelled. |
-| 35 | **B** | Germinating seeds respire, releasing $\text{CO}_2$ which turns lime water milky due to a chemical reaction. |
+| 34 | **C** | During daylight, CO_2 from respiration is recycled into photosynthesis, and extra oxygen is expelled. |
+| 35 | **B** | Germinating seeds respire, releasing CO_2 which turns lime water milky due to a chemical reaction. |
 | 36 | **B** | Loosening soil enhances aeration, supplying vital oxygen for cellular respiration in underground root cells. |
 | 37 | **B** | Water moves sequentially from soil into root cells, travels up via xylem, and exits through stomata via transpiration pull. |
 | 38 | **B** | Leaf-synthesized glucose is transported to underground tubers like potatoes and stored as starch reserves. |
@@ -358,13 +358,13 @@
 - **A)** Glucose produced during photosynthesis is stored in plants as starch.
 - **B)** A positive iodine test for starch is indicated by a blue-black colour change.
 - **C)** Potato tubers function as underground storage organs where starch accumulates.
-- **D)** Caustic soda ($\text{NaOH}$) is used to test leaves directly for the presence of stored starch.
+- **D)** Caustic soda (NaOH) is used to test leaves directly for the presence of stored starch.
 
-**Q46.** Which statement about the caustic soda ($\text{NaOH}$) experiment (Activity 10.4) is **INCORRECT**? *(Concept: Carbon Dioxide Experiment Trap)*
+**Q46.** Which statement about the caustic soda (NaOH) experiment (Activity 10.4) is **INCORRECT**? *(Concept: Carbon Dioxide Experiment Trap)*
 - **A)** Caustic soda is placed inside the bell jar to absorb carbon dioxide gas.
 - **B)** Leaves enclosed in the bell jar with caustic soda still turn blue-black with iodine.
 - **C)** The experiment demonstrates that carbon dioxide is necessary for photosynthesis.
-- **D)** Control leaves outside the $\text{NaOH}$ setup test positive for starch.
+- **D)** Control leaves outside the NaOH setup test positive for starch.
 
 **Q47.** Regarding the environmental factors affecting plant life processes, which statement is **INCORRECT**? *(Concept: Transpiration & Environmental Factors Trap)*
 - **A)** A hot and windy day accelerates the rate of transpiration in plants.
@@ -399,8 +399,8 @@
 | 42 | **D** | Photosynthesis requires sunlight and occurs only in the day, whereas respiration occurs **day and night**. |
 | 43 | **B** | Stomata handle gas exchange and transpiration; **roots** absorb water and minerals from the soil. |
 | 44 | **C** | Xylem transports water and minerals upward; food transport involves other vascular tissues. |
-| 45 | **D** | Iodine is used to test for starch, while caustic soda ($\text{NaOH}$) is used to **absorb carbon dioxide**. |
-| 46 | **B** | Leaves with $\text{CO}_2$ removed by $\text{NaOH}$ **do not** form starch and fail the iodine test (no blue-black colour). |
+| 45 | **D** | Iodine is used to test for starch, while caustic soda (NaOH) is used to **absorb carbon dioxide**. |
+| 46 | **B** | Leaves with CO_2 removed by NaOH **do not** form starch and fail the iodine test (no blue-black colour). |
 | 47 | **C** | Darkness halts photosynthesis, causing plants to use up reserves and turn pale yellow, **reducing** starch. |
 | 48 | **B** | Oxygen is an **output** (product) of photosynthesis, not a raw material input. |
 | 49 | **D** | Plants absorb oxygen and release carbon dioxide during respiration; oxygen is a product of photosynthesis. |
@@ -443,7 +443,7 @@
 **Q56.** Which chemical substance is intentionally utilized inside a bell jar setup to absorb carbon dioxide gas when testing its necessity in plant photosynthesis? *(Concept: Carbon Dioxide Absorption)*
 - **A)** Lime water
 - **B)** Iodine solution
-- **C)** Caustic soda ($\text{NaOH}$)
+- **C)** Caustic soda (NaOH)
 - **D)** Distilled water
 
 **Q57.** Assertion (A): Lime water turns milky when connected to an airtight flask containing actively respiring germinating seeds.  
@@ -482,8 +482,8 @@ Reason (R): High heat and wind increase the rate of transpiration, causing water
 | 53 | **C** | Xylem is the specialized plant tissue that transports water and minerals upward from the roots. |
 | 54 | **C** | Plant respiration occurs continuously in all living cells, both day and night. |
 | 55 | **B** | Glucose produced during photosynthesis is stored inside plants in the form of starch. |
-| 56 | **C** | Caustic soda ($\text{NaOH}$) is used in experimental setups to absorb carbon dioxide gas. |
-| 57 | **A** | Respiration releases $\text{CO}_2$, which reacts with lime water to produce a milky precipitate. |
+| 56 | **C** | Caustic soda (NaOH) is used in experimental setups to absorb carbon dioxide gas. |
+| 57 | **A** | Respiration releases CO_2, which reacts with lime water to produce a milky precipitate. |
 | 58 | **A** | Hot, windy conditions accelerate transpiration beyond xylem replacement, leading to wilting. |
 | 59 | **D** | Respiration does not require sunlight or chlorophyll; it breaks down glucose using oxygen anytime. |
 | 60 | **B** | Loosening soil enhances aeration, providing roots with necessary oxygen for respiration. |

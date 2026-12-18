@@ -47,7 +47,7 @@ Factors      Nutrients     (Autotrophs)  (Heterotrophs)  (Saprophytes) (Unidirec
 3. **Biotic Components**: The living biological organisms within an ecosystem, classified according to their nutritional roles as producers, consumers, and decomposers.
 4. **Flora**: The collective plant life occurring naturally in a specific geographical region or habitat.
 5. **Fauna**: The collective animal life occurring naturally in a specific geographical region or habitat.
-6. **Autotrophs / Producers**: Organisms (green plants, algae, cyanobacteria) that synthesize their own organic food from simple inorganic raw materials ($CO_2$ and $H_2O$) using sunlight energy through **photosynthesis**.
+6. **Autotrophs / Producers**: Organisms (green plants, algae, cyanobacteria) that synthesize their own organic food from simple inorganic raw materials (CO_2 and H_2O) using sunlight energy through **photosynthesis**.
 7. **Heterotrophs / Consumers**: Organisms that cannot synthesize their own food and rely directly or indirectly on producers for nutrition.
 8. **Primary Consumers (Herbivores)**: Organisms that feed directly on producers or plant products (e.g., grasshoppers, rabbits, deer, cows).
 9. **Secondary Consumers (Primary Carnivores)**: Carnivorous organisms that feed on primary consumers (herbivores) (e.g., frogs, lizards, small fish).
@@ -71,15 +71,15 @@ Factors      Nutrients     (Autotrophs)  (Heterotrophs)  (Saprophytes) (Unidirec
 
 #### 1. Lindeman's 10% Energy Transfer Formula
 
-$$\text{Energy at Trophic Level } (T_{n+1}) = \text{Energy at Trophic Level } (T_n) \times 0.10$$
+$Energy at Trophic Level  (T_{n+1}) = Energy at Trophic Level  (T_n) × 0.10
 
-$$\text{Energy Lost at Trophic Level } (T_n) = \text{Energy at } T_n \times 0.90$$
+Energy Lost at Trophic Level  (T_n) = Energy at  T_n × 0.90
 
 Where:
-- $T_1$ = Producers (First Trophic Level)
-- $T_2$ = Primary Consumers (Second Trophic Level)
-- $T_3$ = Secondary Consumers (Third Trophic Level)
-- $T_4$ = Tertiary Consumers (Fourth Trophic Level)
+- T_1 = Producers (First Trophic Level)
+- T_2 = Primary Consumers (Second Trophic Level)
+- T_3 = Secondary Consumers (Third Trophic Level)
+- T_4 = Tertiary Consumers (Fourth Trophic Level)
 
 #### 2. Percentage Energy Available from Solar Radiation
 - **Incident Solar Energy fixed by green plants (Producers)**: Approx. **1% to 2%** of PAR (Photosynthetically Active Radiation).
@@ -113,8 +113,8 @@ The non-living factors control the structure, species diversity, and distributio
 | **Light (Sunlight)** | - Primary source of energy for the biosphere.<br>- Essential for **photosynthesis** in producers.<br>- Influences plant germination, flowering (**photoperiodism**), and animal behaviors (diurnal/nocturnal activity). |
 | **Temperature** | - Determines enzyme activity and metabolic rates of organisms.<br>- Dictates geographical distribution of flora and fauna (tropical, temperate, polar species). |
 | **Water / Moisture** | - Essential biochemical solvent and universal medium for cellular processes.<br>- Key reactant in photosynthesis.<br>- Acts as a physical habitat for aquatic organisms. |
-| **Soil (Edaphic Factors)**| - Provides mechanical anchorage for plant root systems.<br>- Reservoir of moisture, air, and mineral ions ($N, P, K, Ca, Mg$).<br>- Soil texture, pH, and organic content (**humus**) determine soil fertility. |
-| **Air / Atmospheric Gases**| - $CO_2$ is required by plants for photosynthesis.<br>- $O_2$ is essential for cellular respiration in plants, animals, and aerobic microbes.<br>- Atmospheric $N_2$ is converted into usable nitrates by nitrogen-fixing soil bacteria. |
+| **Soil (Edaphic Factors)**| - Provides mechanical anchorage for plant root systems.<br>- Reservoir of moisture, air, and mineral ions (N, P, K, Ca, Mg).<br>- Soil texture, pH, and organic content (**humus**) determine soil fertility. |
+| **Air / Atmospheric Gases**| - CO_2 is required by plants for photosynthesis.<br>- O_2 is essential for cellular respiration in plants, animals, and aerobic microbes.<br>- Atmospheric N_2 is converted into usable nitrates by nitrogen-fixing soil bacteria. |
 | **Inorganic & Organic Compounds**| - **Inorganic**: Nitrates, phosphates, sulfates, chlorides, water, carbon dioxide.<br>- **Organic**: Carbohydrates, proteins, lipids, and humus formed from decaying organic matter. |
 
 ---
@@ -137,9 +137,9 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 ```
 
 #### 1. Producers (Autotrophs / T1)
-- Synthesize organic nutrients from inorganic compounds ($CO_2, H_2O$) using solar energy absorbed by **chlorophyll**.
+- Synthesize organic nutrients from inorganic compounds (CO_2, H_2O) using solar energy absorbed by **chlorophyll**.
 - **Chemical Equation of Photosynthesis**:
-  $$6CO_2 + 6H_2O \xrightarrow[\text{Chlorophyll}]{\text{Sunlight}} C_6H_{12}O_6 + 6O_2$$
+  6CO_2 + 6H_2O \xrightarrow[Chlorophyll]{Sunlight} C_6H_{12}O_6 + 6O_2
 - Examples: Green plants, mosses, ferns, broad-leaved trees, phytoplankton, algae.
 
 #### 2. Consumers (Heterotrophs / T2, T3, T4)
@@ -167,7 +167,7 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 | **Definition** | Organisms that produce their own organic food from simple inorganic materials. | Organisms that cannot produce their own food and consume other organisms. |
 | **Energy Source** | Solar energy (Photosynthesis) or chemical energy (Chemosynthesis). | Chemical energy derived from ingestion of organic matter. |
 | **Chlorophyll** | Present in green autotrophs. | Absent in all heterotrophs. |
-| **Trophic Position** | Occupy the first trophic level ($T_1$). | Occupy higher trophic levels ($T_2, T_3, T_4$). |
+| **Trophic Position** | Occupy the first trophic level (T_1). | Occupy higher trophic levels (T_2, T_3, T_4). |
 | **Examples** | Grass, wheat plants, algae, *Hydrilla*, phytoplankton. | Grasshoppers, frogs, snakes, lions, humans. |
 
 #### Table 2: Food Chain vs Food Web
@@ -178,7 +178,7 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 | **Members Involved** | Contains a limited number of organisms (usually 3 to 5 steps). | Contains many organisms spanning various trophic levels. |
 | **Alternative Food Sources** | No alternative food options if one species declines. | Provides multiple alternative food choices for organisms. |
 | **Ecosystem Stability** | Vulnerable; instability in one organism affects the entire chain. | High stability; loss of one species is balanced by alternative feeding links. |
-| **Representation** | Grass $\rightarrow$ Deer $\rightarrow$ Tiger | A interconnected graph of grassland or forest organisms. |
+| **Representation** | Grass → Deer → Tiger | A interconnected graph of grassland or forest organisms. |
 
 #### Table 3: Producer vs Decomposer
 
@@ -188,7 +188,7 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 | **Chlorophyll** | Present. | Absent. |
 | **Energy Action** | Traps solar energy and stores it as chemical energy. | Releases energy trapped in complex organic waste, returning nutrients to soil. |
 | **Organism Types** | Green plants, algae, phytoplankton. | Microscopic fungi, actinomycetes, soil bacteria. |
-| **Trophic Level** | First Trophic Level ($T_1$). | Operates across all trophic levels upon death of organisms. |
+| **Trophic Level** | First Trophic Level (T_1). | Operates across all trophic levels upon death of organisms. |
 
 #### Table 4: Symbiosis (Mutualism) vs Parasitism
 
@@ -207,7 +207,7 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 #### 1. The Principle of Energy Flow
 1. **Solar Energy Absorption**: Green plants trap only **1% to 2%** of total incident solar energy to convert it into stored chemical energy via photosynthesis.
 2. **Unidirectional Flow**: Energy flows strictly in one direction:
-   $$\text{Sun} \longrightarrow \text{Producers} \longrightarrow \text{Primary Consumers} \longrightarrow \text{Secondary Consumers} \longrightarrow \text{Tertiary Consumers}$$
+   Sun \longrightarrow Producers \longrightarrow Primary Consumers \longrightarrow Secondary Consumers \longrightarrow Tertiary Consumers
    *Energy lost as heat can never return to the sun or be reused by producers.*
 
 ```
@@ -229,10 +229,10 @@ Trophic Level 1 (T1)  -->  Producers (Autotrophs)                     [e.g., Gra
 #### 2. Raymond Lindeman's 10% Law (1942)
 - **Concept**: At each trophic transfer, only **10%** of energy is passed to the next higher level. The remaining **90%** is consumed during vital metabolic activities (respiration, digestion, locomotion, heat loss) or left unconsumed as waste.
 - **Example Calculation**:
-  - Solar energy captured by Green Plants ($T_1$) = $10,000 \text{ Joules}$
-  - Energy transferred to Herbivores / Primary Consumers ($T_2$) = $10,000 \times 10\% = 1,000 \text{ Joules}$
-  - Energy transferred to Carnivores / Secondary Consumers ($T_3$) = $1,000 \times 10\% = 100 \text{ Joules}$
-  - Energy transferred to Top Carnivores / Tertiary Consumers ($T_4$) = $100 \times 10\% = 10 \text{ Joules}$
+  - Solar energy captured by Green Plants (T_1) = 10,000  Joules
+  - Energy transferred to Herbivores / Primary Consumers (T_2) = 10,000 × 10\% = 1,000  Joules
+  - Energy transferred to Carnivores / Secondary Consumers (T_3) = 1,000 × 10\% = 100  Joules
+  - Energy transferred to Top Carnivores / Tertiary Consumers (T_4) = 100 × 10\% = 10  Joules
 
 ---
 
@@ -243,13 +243,13 @@ Introduced by **Charles Elton** (1927), ecological pyramids represent trophic st
 #### 1. Pyramid of Numbers
 - Shows the total number of individual organisms present at each trophic level.
 - **Upright Pyramid of Numbers**: Typical of grasslands and aquatic ecosystems.
-  - *Base*: Massive number of grass plants ($T_1$).
-  - *Middle*: Moderate number of herbivores ($T_2$).
-  - *Apex*: Few top carnivores ($T_4$).
+  - *Base*: Massive number of grass plants (T_1).
+  - *Middle*: Moderate number of herbivores (T_2).
+  - *Apex*: Few top carnivores (T_4).
 - **Inverted Pyramid of Numbers**: Observed in a **Single Tree Ecosystem**.
-  - *Base*: One single large tree ($T_1$).
-  - *Middle*: Hundreds of herbivorous birds/insects ($T_2$).
-  - *Apex*: Thousands of ectoparasites/lice ($T_3$).
+  - *Base*: One single large tree (T_1).
+  - *Middle*: Hundreds of herbivorous birds/insects (T_2).
+  - *Apex*: Thousands of ectoparasites/lice (T_3).
 
 #### 2. Pyramid of Biomass
 - Represents the total dry weight (biomass) of organic matter present per unit area at each trophic level.
@@ -257,8 +257,8 @@ Introduced by **Charles Elton** (1927), ecological pyramids represent trophic st
   - *Base*: Biomass of trees/grasses is highest.
   - *Apex*: Biomass of top carnivores is lowest.
 - **Inverted Pyramid of Biomass**: Typical of **Aquatic Ecosystems (Ponds / Oceans)**.
-  - *Base*: Small biomass of phytoplankton ($T_1$) due to their tiny size and short lifespan.
-  - *Apex*: Larger biomass of zooplankton, small fish, and huge predatory fish ($T_4$).
+  - *Base*: Small biomass of phytoplankton (T_1) due to their tiny size and short lifespan.
+  - *Apex*: Larger biomass of zooplankton, small fish, and huge predatory fish (T_4).
 
 #### 3. Pyramid of Energy
 - Represents the rate of energy flow per unit area per unit time at each trophic level.
@@ -278,7 +278,7 @@ Introduced by **Charles Elton** (1927), ecological pyramids represent trophic st
 #### 2. Aquatic Ecosystem: Pond Ecosystem
 A self-sustaining freshwater ecosystem consisting of clear abiotic-biotic zones:
 
-- **Abiotic Components**: Water, dissolved oxygen ($O_2$), dissolved $CO_2$, mineral nutrients, sunlight, and bottom soil sediment.
+- **Abiotic Components**: Water, dissolved oxygen (O_2), dissolved CO_2, mineral nutrients, sunlight, and bottom soil sediment.
 - **Biotic Components**:
   1. **Producers**:
      - *Phytoplankton*: Microscopic floating algae (*Volvox*, *Spirogyra*, diatoms).
@@ -306,7 +306,7 @@ Decomposers (bacteria and fungi) break down complex organic compounds found in d
 The flow of energy is unidirectional because:
 1. Solar energy captured by autotrophs (producers) is converted into chemical energy during photosynthesis and passed to herbivores and carnivores.
 2. Energy transferred to higher trophic levels cannot flow backward to lower trophic levels or return to the Sun.
-3. At each trophic level, a large portion of energy is lost as metabolic heat to the surroundings. Heat energy cannot be reused by green plants for photosynthesis. Hence, energy moves strictly in a one-way direction: **Sun $\rightarrow$ Producers $\rightarrow$ Primary Consumers $\rightarrow$ Secondary Consumers $\rightarrow$ Tertiary Consumers**.
+3. At each trophic level, a large portion of energy is lost as metabolic heat to the surroundings. Heat energy cannot be reused by green plants for photosynthesis. Hence, energy moves strictly in a one-way direction: **Sun → Producers → Primary Consumers → Secondary Consumers → Tertiary Consumers**.
 
 #### Question 3: Why do food chains usually consist of only 3 to 4 trophic levels?
 **Answer:**  
@@ -314,7 +314,7 @@ According to Lindeman’s 10% Law, only **10%** of the energy present at one tro
 
 #### Question 4: Why are top carnivores (like lions, tigers, eagles) always few in number in an ecosystem?
 **Answer:**  
-Top carnivores occupy the highest trophic level ($T_4$ or $T_5$) in a food chain. Because **90%** of energy is lost at each preceding trophic level, top carnivores receive the smallest fraction of the original solar energy trapped by producers. Since a large amount of biomass and energy is required to support a single top predator, the ecosystem can sustain only a small population of top carnivores.
+Top carnivores occupy the highest trophic level (T_4 or T_5) in a food chain. Because **90%** of energy is lost at each preceding trophic level, top carnivores receive the smallest fraction of the original solar energy trapped by producers. Since a large amount of biomass and energy is required to support a single top predator, the ecosystem can sustain only a small population of top carnivores.
 
 #### Question 5: Why is the Pyramid of Energy ALWAYS upright, while the Pyramid of Biomass in a pond is inverted?
 **Answer:**  
@@ -331,35 +331,35 @@ Cattle visit the pond temporarily solely to drink water and then return to their
 
 #### Practice Numerical 1 (10% Law)
 **Question:**  
-In a grassland ecosystem, green plants absorb solar radiation and trap $40,000 \text{ Joules}$ of energy as chemical energy. Calculate the amount of energy available at the 4th trophic level in the following food chain:  
-$$\text{Grass} \longrightarrow \text{Grasshopper} \longrightarrow \text{Frog} \longrightarrow \text{Snake}$$
+In a grassland ecosystem, green plants absorb solar radiation and trap 40,000  Joules of energy as chemical energy. Calculate the amount of energy available at the 4th trophic level in the following food chain:  
+Grass \longrightarrow Grasshopper \longrightarrow Frog \longrightarrow Snake
 
 **Solution:**  
-- **Trophic Level 1 ($T_1$ - Grass / Producers)**: $40,000 \text{ J}$
-- **Trophic Level 2 ($T_2$ - Grasshopper / Primary Consumer)**:  
-  $$\text{Energy} = 40,000 \times \frac{10}{100} = 4,000 \text{ J}$$
-- **Trophic Level 3 ($T_3$ - Frog / Secondary Consumer)**:  
-  $$\text{Energy} = 4,000 \times \frac{10}{100} = 400 \text{ J}$$
-- **Trophic Level 4 ($T_4$ - Snake / Tertiary Consumer)**:  
-  $$\text{Energy} = 400 \times \frac{10}{100} = 40 \text{ J}$$
+- **Trophic Level 1 (T_1 - Grass / Producers)**: 40,000  J
+- **Trophic Level 2 (T_2 - Grasshopper / Primary Consumer)**:  
+  Energy = 40,000 × 10/100 = 4,000  J
+- **Trophic Level 3 (T_3 - Frog / Secondary Consumer)**:  
+  Energy = 4,000 × 10/100 = 400  J
+- **Trophic Level 4 (T_4 - Snake / Tertiary Consumer)**:  
+  Energy = 400 × 10/100 = 40  J
 
-**Final Answer:** The energy available to the Snake at the 4th trophic level is **$40 \text{ Joules}$**.
+**Final Answer:** The energy available to the Snake at the 4th trophic level is **40  Joules**.
 
 ---
 
 #### Practice Numerical 2 (Reverse 10% Law Calculation)
 **Question:**  
-If $5 \text{ Joules}$ of energy is available to a Peacock at the tertiary consumer level, how much energy was originally produced by plants at the autotrophic level?  
-$$\text{Plant} \longrightarrow \text{Mouse} \longrightarrow \text{Snake} \longrightarrow \text{Peacock}$$
+If 5  Joules of energy is available to a Peacock at the tertiary consumer level, how much energy was originally produced by plants at the autotrophic level?  
+Plant \longrightarrow Mouse \longrightarrow Snake \longrightarrow Peacock
 
 **Solution:**  
-Let the energy at the producer level ($T_1$) be $E \text{ Joules}$.
-- Energy at $T_4$ (Peacock) = $E \times 10\% \times 10\% \times 10\% = E \times \left(\frac{1}{10}\right)^3 = \frac{E}{1000}$
-- Given: Energy at $T_4 = 5 \text{ J}$
+Let the energy at the producer level (T_1) be E  Joules.
+- Energy at T_4 (Peacock) = E × 10\% × 10\% × 10\% = E × \left(1/10\right)^3 = E/1000
+- Given: Energy at T_4 = 5  J
 - Therefore:  
-  $$\frac{E}{1000} = 5 \implies E = 5 \times 1000 = 5,000 \text{ Joules}$$
+  E/1000 = 5 \implies E = 5 × 1000 = 5,000  Joules
 
-**Final Answer:** The energy originally produced by plants was **$5,000 \text{ Joules}$**.
+**Final Answer:** The energy originally produced by plants was **5,000  Joules**.
 
 ---
 
@@ -368,10 +368,10 @@ Let the energy at the producer level ($T_1$) be $E \text{ Joules}$.
 Construct a food web using the following list of organisms: Green Grass, Rabbit, Grasshopper, Mouse, Frog, Snake, Hawk.
 
 **Solution:**  
-- **Producers ($T_1$)**: Green Grass
-- **Primary Consumers ($T_2$)**: Rabbit, Grasshopper, Mouse
-- **Secondary Consumers ($T_3$)**: Frog (eats Grasshopper), Snake (eats Mouse/Frog), Hawk (eats Mouse/Rabbit)
-- **Tertiary / Top Consumer ($T_4$)**: Hawk (eats Snake/Frog)
+- **Producers (T_1)**: Green Grass
+- **Primary Consumers (T_2)**: Rabbit, Grasshopper, Mouse
+- **Secondary Consumers (T_3)**: Frog (eats Grasshopper), Snake (eats Mouse/Frog), Hawk (eats Mouse/Rabbit)
+- **Tertiary / Top Consumer (T_4)**: Hawk (eats Snake/Frog)
 
 ```
                        +-------------> [ HAWK ] <------------+
@@ -412,7 +412,7 @@ Construct a food web using the following list of organisms: Green Grass, Rabbit,
 3. Primary consumer  
 4. Producer  
 **Answer:** **3. Primary consumer**  
-*Explanation:* Rats feed directly on plant materials, seeds, and grains (producers), placing them as herbivores or primary consumers ($T_2$).
+*Explanation:* Rats feed directly on plant materials, seeds, and grains (producers), placing them as herbivores or primary consumers (T_2).
 
 **(c) Evergreen broad-leaved trees are characteristic of:**  
 1. Tropical rain forests  
@@ -451,26 +451,26 @@ Construct a food web using the following list of organisms: Green Grass, Rabbit,
 
 | Column I | Column II | Correct Match |
 | :--- | :--- | :--- |
-| (a) Producers | 1. Fungi and Bacteria | **(a) $\rightarrow$ 3. Green plants** |
-| (b) Primary Consumers | 2. Eagle / Peacock | **(b) $\rightarrow$ 4. Grasshoppers and Deer** |
-| (c) Decomposers | 3. Green plants | **(c) $\rightarrow$ 1. Fungi and Bacteria** |
-| (d) Top Carnivores | 4. Grasshoppers and Deer | **(d) $\rightarrow$ 2. Eagle / Peacock** |
+| (a) Producers | 1. Fungi and Bacteria | **(a) → 3. Green plants** |
+| (b) Primary Consumers | 2. Eagle / Peacock | **(b) → 4. Grasshoppers and Deer** |
+| (c) Decomposers | 3. Green plants | **(c) → 1. Fungi and Bacteria** |
+| (d) Top Carnivores | 4. Grasshoppers and Deer | **(d) → 2. Eagle / Peacock** |
 
 ---
 
 **3. Rewrite the following in their correct sequence in a food chain.**
 
-**(a) Snake $\rightarrow$ Grasshopper $\rightarrow$ Grass $\rightarrow$ Frog**  
+**(a) Snake → Grasshopper → Grass → Frog**  
 **Correct Sequence:**  
-$$\text{Grass} \longrightarrow \text{Grasshopper} \longrightarrow \text{Frog} \longrightarrow \text{Snake}$$
+Grass \longrightarrow Grasshopper \longrightarrow Frog \longrightarrow Snake
 
-**(b) Grass $\rightarrow$ Tiger $\rightarrow$ Deer**  
+**(b) Grass → Tiger → Deer**  
 **Correct Sequence:**  
-$$\text{Grass} \longrightarrow \text{Deer} \longrightarrow \text{Tiger}$$
+Grass \longrightarrow Deer \longrightarrow Tiger
 
-**(c) Snake $\rightarrow$ Peacock $\rightarrow$ Rat $\rightarrow$ Wheat**  
+**(c) Snake → Peacock → Rat → Wheat**  
 **Correct Sequence:**  
-$$\text{Wheat} \longrightarrow \text{Rat} \longrightarrow \text{Snake} \longrightarrow \text{Peacock}$$
+Wheat \longrightarrow Rat \longrightarrow Snake \longrightarrow Peacock
 
 ---
 
@@ -486,12 +486,12 @@ $$\text{Wheat} \longrightarrow \text{Rat} \longrightarrow \text{Snake} \longrigh
 
 | Consumer Type | Definition / Mode of Nutrition | Examples |
 | :--- | :--- | :--- |
-| **Primary Consumers ($T_2$)** | Animals that feed directly on autotrophs (producers). | Grasshopper, Deer, Rabbit, Cow, Pigeons |
-| **Secondary Consumers ($T_3$)** | Animals that feed on primary consumers (herbivores). | Frog, Wall Lizard, Jackal, Small Fish |
-| **Tertiary Consumers ($T_4$)** | Animals that feed on secondary consumers (carnivores). | Peacock, Eagle, Snake (eating frogs) |
+| **Primary Consumers (T_2)** | Animals that feed directly on autotrophs (producers). | Grasshopper, Deer, Rabbit, Cow, Pigeons |
+| **Secondary Consumers (T_3)** | Animals that feed on primary consumers (herbivores). | Frog, Wall Lizard, Jackal, Small Fish |
+| **Tertiary Consumers (T_4)** | Animals that feed on secondary consumers (carnivores). | Peacock, Eagle, Snake (eating frogs) |
 
 **Example of a Continuous Food Chain:**  
-$$\text{Grass (Producer)} \longrightarrow \text{Grasshopper (Primary Consumer)} \longrightarrow \text{Frog (Secondary Consumer)} \longrightarrow \text{Snake (Tertiary Consumer)}$$
+Grass (Producer) \longrightarrow Grasshopper (Primary Consumer) \longrightarrow Frog (Secondary Consumer) \longrightarrow Snake (Tertiary Consumer)$
 
 ---
 

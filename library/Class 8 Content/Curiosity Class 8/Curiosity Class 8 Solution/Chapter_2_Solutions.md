@@ -59,7 +59,7 @@
 **Q9. In a set-up where yeast + sugar solution (flask A) is connected to limewater (test tube B):**
 * **(i) What happens to the sugar solution?** Yeast ferments the sugar and produces carbon dioxide and a small amount of alcohol.
 * **(ii) What happens in tube B after four hours, and why?** The limewater turns milky because carbon dioxide from flask A reacts with limewater to form calcium carbonate.
-* **(iii) What if yeast wasn’t added?** Without yeast, fermentation would not take place, little or no $CO_2$ would be produced, and the limewater would remain clear.
+* **(iii) What if yeast wasn’t added?** Without yeast, fermentation would not take place, little or no CO_2 would be produced, and the limewater would remain clear.
 
 ---
 
@@ -81,7 +81,7 @@
 **Answer:** Dead plants and animals would not decompose normally, organic waste would accumulate, nutrients would not recycle efficiently, soil fertility would decline, and ecological balance would be seriously disturbed.
 
 **Q6. What is the role of yeast in making bread dough rise, and why do we add sugar and warm water?**  
-**Answer:** Yeast ferments sugar and releases $CO_2$ gas and a small amount of alcohol; trapped $CO_2$ makes the dough expand and become soft and fluffy. Sugar feeds the yeast; warm water provides favourable conditions (water too hot kills yeast).
+**Answer:** Yeast ferments sugar and releases CO_2 gas and a small amount of alcohol; trapped CO_2 makes the dough expand and become soft and fluffy. Sugar feeds the yeast; warm water provides favourable conditions (water too hot kills yeast).
 
 **Q7. Why does milk turn into curd?**  
 **Answer:** *Lactobacillus* bacteria in the starter feed on milk sugar (lactose) in warm conditions and convert it into lactic acid, which coagulates milk proteins into curd. Cold conditions slow down bacterial activity.

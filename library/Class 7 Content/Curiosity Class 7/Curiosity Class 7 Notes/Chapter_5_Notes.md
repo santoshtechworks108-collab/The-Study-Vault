@@ -11,7 +11,7 @@
 ### Study Objectives & Exam Guidelines
 * Differentiate clearly between **physical changes** and **chemical changes**, and between **reversible** and **irreversible** changes.
 * Identify the **three requirements of combustion** and define **ignition temperature**.
-* Explain the **lime water test** for carbon dioxide ($\text{CO}_2$).
+* Explain the **lime water test** for carbon dioxide (CO_2).
 * Analyse real-life processes (burning a candle, soil formation) that involve **both** physical and chemical changes simultaneously.
 
 ---
@@ -25,7 +25,7 @@
   2. **Oxygen**
   3. Reaching the **ignition temperature** (minimum temperature at which a substance catches fire)
 * **Simultaneous Changes:** A **burning candle** involves both physical change (melting/evaporating wax) and chemical change (burning wax vapour). **Soil formation** involves physical weathering (breaking rocks) and chemical weathering (altering mineral composition).
-* **Lime Water Test for $\text{CO}_2$:** Passing $\text{CO}_2$ through clear lime water (calcium hydroxide) turns it **milky white** due to calcium carbonate formation.
+* **Lime Water Test for CO_2:** Passing CO_2 through clear lime water (calcium hydroxide) turns it **milky white** due to calcium carbonate formation.
 
 ---
 
@@ -44,7 +44,7 @@
 **Answer:** A combustible substance (fuel), oxygen, and ignition temperature.
 
 **Q5. Which gas turns clear lime water milky?**
-**Answer:** Carbon dioxide ($\text{CO}_2$).
+**Answer:** Carbon dioxide (CO_2).
 
 **Q6. What new substance is formed when iron rusts?**
 **Answer:** Iron oxide (rust).
@@ -72,7 +72,7 @@
 **Answer:** Dissolving does not change the substance's chemical makeup—it can be recovered by evaporation. Burning breaks sugar down into completely new substances (carbon, water vapour) that cannot be turned back into sugar.
 
 **Q3. Describe the lime water test to confirm carbon dioxide gas.**
-**Answer:** Pass the gas through a delivery tube into clear **lime water** (calcium hydroxide solution). If it turns **milky white** (forming calcium carbonate), the gas is confirmed to be carbon dioxide ($\text{CO}_2$).
+**Answer:** Pass the gas through a delivery tube into clear **lime water** (calcium hydroxide solution). If it turns **milky white** (forming calcium carbonate), the gas is confirmed to be carbon dioxide (CO_2).
 
 **Q4. Once milk turns into curd, it cannot be turned back into milk. What type of change is this, and why?**
 **Answer:** It is a **chemical change**. Curdling forms a new substance (curd) with different properties through a reaction with acid or bacteria, and it is irreversible.
@@ -145,5 +145,5 @@ Removing any one requirement extinguishes the fire.
 
 ### Quick Revision & Exam Success Strategy
 * **Fire Triangle:** **Fuel + Oxygen + Ignition Temperature**.
-* **Gas Test:** $\text{CO}_2$ + Lime water → **Milky white** (calcium carbonate).
+* **Gas Test:** CO_2 + Lime water → **Milky white** (calcium carbonate).
 * **Dual-Change Classics:** Burning candle & soil formation both have **physical + chemical** changes.

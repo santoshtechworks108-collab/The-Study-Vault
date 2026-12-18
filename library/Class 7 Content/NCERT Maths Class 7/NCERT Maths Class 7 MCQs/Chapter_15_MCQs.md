@@ -249,34 +249,34 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** When solving the multi-step linear equation $3(u - 2) + 4 = 2(u + 5)$, what is the mandatory first step before combining like terms or isolating variables? *(Concept: Order of Operations in Equations)*
-- **A)** Subtract $4$ from both sides
+**Q31.** When solving the multi-step linear equation 3(u - 2) + 4 = 2(u + 5), what is the mandatory first step before combining like terms or isolating variables? *(Concept: Order of Operations in Equations)*
+- **A)** Subtract 4 from both sides
 - **B)** Distribute the numbers outside the brackets to every term inside
-- **C)** Divide the entire equation by $3$
-- **D)** Transpose $2u$ to the left-hand side
+- **C)** Divide the entire equation by 3
+- **D)** Transpose 2u to the left-hand side
 
-**Q32.** A student attempts to solve the equation $4(m + 6) = 40$ and writes $4m + 6 = 40$, ultimately concluding that $m = 8.5$. What specific error was committed in the first step? *(Concept: Common Algebraic Expansion Mistakes)*
-- **A)** The student forgot to change the sign of $6$ when moving it across the equals sign.
-- **B)** The student multiplied $4$ by $m$ but forgot to multiply $4$ by $6$ using the distributive property.
+**Q32.** A student attempts to solve the equation 4(m + 6) = 40 and writes 4m + 6 = 40, ultimately concluding that m = 8.5. What specific error was committed in the first step? *(Concept: Common Algebraic Expansion Mistakes)*
+- **A)** The student forgot to change the sign of 6 when moving it across the equals sign.
+- **B)** The student multiplied 4 by m but forgot to multiply 4 by 6 using the distributive property.
 - **C)** The student performed division instead of multiplication on the right-hand side.
-- **D)** The student subtracted $4$ from both sides instead of dividing.
+- **D)** The student subtracted 4 from both sides instead of dividing.
 
-**Q33.** Consider the algebraic equation $x + 10 = x - 3$. If you attempt to solve it by subtracting $x$ from both sides, you arrive at $10 = -3$. What mathematical conclusion must be drawn? *(Concept: Identifying Equations with No Solution)*
-- **A)** The solution is $x = 0$ because the variable vanishes.
-- **B)** The solution is $x = 13$ after transposition.
+**Q33.** Consider the algebraic equation x + 10 = x - 3. If you attempt to solve it by subtracting x from both sides, you arrive at 10 = -3. What mathematical conclusion must be drawn? *(Concept: Identifying Equations with No Solution)*
+- **A)** The solution is x = 0 because the variable vanishes.
+- **B)** The solution is x = 13 after transposition.
 - **C)** The equation has no solution because it simplifies to a false numerical statement.
-- **D)** The equation has infinite solutions because $x$ can be any real number.
+- **D)** The equation has infinite solutions because x can be any real number.
 
-**Q34.** In a classic "heads and feet" puzzle, a farmer counts $10$ heads and $28$ feet among hens ($2$ feet each) and cows ($4$ feet each). If $h$ represents hens and $c$ represents cows, what is the exact algebraic substitution used after establishing $h + c = 10$? *(Concept: Two-Unknown Puzzles and Substitution)*
-- **A)** Replace $c$ with $10 - h$ in the feet equation $2h + 4c = 28$
-- **B)** Replace $h$ with $28 - c$ in the head equation
-- **C)** Replace $h$ with $4c$ in the feet equation
-- **D)** Replace $2h$ with $10 - 4c$ directly
+**Q34.** In a classic "heads and feet" puzzle, a farmer counts 10 heads and 28 feet among hens (2 feet each) and cows (4 feet each). If h represents hens and c represents cows, what is the exact algebraic substitution used after establishing h + c = 10? *(Concept: Two-Unknown Puzzles and Substitution)*
+- **A)** Replace c with 10 - h in the feet equation 2h + 4c = 28
+- **B)** Replace h with 28 - c in the head equation
+- **C)** Replace h with 4c in the feet equation
+- **D)** Replace 2h with 10 - 4c directly
 
-**Q35.** A student solves the equation $x - 8 = 12$ by writing $x = 12 - 8 = 4$. What foundational rule of transposition was violated? *(Concept: Transposition Rules and Sign Reversal)*
+**Q35.** A student solves the equation x - 8 = 12 by writing x = 12 - 8 = 4. What foundational rule of transposition was violated? *(Concept: Transposition Rules and Sign Reversal)*
 - **A)** The student multiplied instead of dividing when moving the constant across.
 - **B)** The student moved the variable instead of the numerical constant.
-- **C)** The student moved a negative term ($\le -8$) across the equals sign without reversing its sign to positive.
+- **C)** The student moved a negative term (≤ -8) across the equals sign without reversing its sign to positive.
 - **D)** The student performed an operation on only one side of the equation.
 
 **Q36.** Why is it strictly recommended to substitute your final calculated value of an unknown back into the **original** equation rather than a simplified intermediate step during the check phase? *(Concept: Verification Strategy and Error Detection)*
@@ -285,29 +285,29 @@
 - **C)** Because the original equation is shorter and requires fewer arithmetic calculations.
 - **D)** Because teachers do not award marks if you check using an intermediate step.
 
-**Q37.** A rectangle has a perimeter of $44\text{ cm}$. Its length is $4\text{ cm}$ more than its breadth ($b$). Which algebraic equation correctly models this geometric word problem? *(Concept: Translating Perimeter Word Problems)*
-- **A)** $b + (b + 4) = 44$
-- **B)** $2(b + 4) = 44$
-- **C)** $2(b + (b + 4)) = 44$
-- **D)** $4b + 4 = 44$
+**Q37.** A rectangle has a perimeter of 44 cm. Its length is 4 cm more than its breadth (b). Which algebraic equation correctly models this geometric word problem? *(Concept: Translating Perimeter Word Problems)*
+- **A)** b + (b + 4) = 44
+- **B)** 2(b + 4) = 44
+- **C)** 2(b + (b + 4)) = 44
+- **D)** 4b + 4 = 44
 
-**Q38.** A father's present age is three times his son's present age ($3x$ and $x$). In $12$ years, the father's age will be twice his son's age. Which equation correctly models this age scenario? *(Concept: Age Word Problems Setup)*
-- **A)** $3x + 12 = x + 12$
-- **B)** $3x + 12 = 2(x + 12)$
-- **C)** $3(x + 12) = 2x + 12$
-- **D)** $3x = 2(x + 12)$
+**Q38.** A father's present age is three times his son's present age (3x and x). In 12 years, the father's age will be twice his son's age. Which equation correctly models this age scenario? *(Concept: Age Word Problems Setup)*
+- **A)** 3x + 12 = x + 12
+- **B)** 3x + 12 = 2(x + 12)
+- **C)** 3(x + 12) = 2x + 12
+- **D)** 3x = 2(x + 12)
 
-**Q39.** Two pens and three notebooks cost $\text{₹}110$. If a notebook costs $\text{₹}10$ more than a pen ($n = p + 10$), what is the resulting linear equation in one variable when substituting $n$ into the total cost equation? *(Concept: Multi-Step Word Problems)*
-- **A)** $2p + 3p = 110$
-- **B)** $2p + 3(p + 10) = 110$
-- **C)** $3p + 2(p + 10) = 110$
-- **D)** $2(p + 10) + 3p = 110$
+**Q39.** Two pens and three notebooks cost ₹110. If a notebook costs ₹10 more than a pen (n = p + 10), what is the resulting linear equation in one variable when substituting n into the total cost equation? *(Concept: Multi-Step Word Problems)*
+- **A)** 2p + 3p = 110
+- **B)** 2p + 3(p + 10) = 110
+- **C)** 3p + 2(p + 10) = 110
+- **D)** 2(p + 10) + 3p = 110
 
-**Q40.** When solving the equation $\frac{x}{3} + 5 = 9$, what is the correct sequence of inverse operations required to isolate $x$? *(Concept: Order of Inverse Operations)*
-- **A)** Multiply by $3$ first, then subtract $5$.
-- **B)** Subtract $5$ first, then multiply by $3$.
-- **C)** Add $5$ first, then divide by $3$.
-- **D)** Divide by $3$ first, then add $5$.
+**Q40.** When solving the equation x/3 + 5 = 9, what is the correct sequence of inverse operations required to isolate x? *(Concept: Order of Inverse Operations)*
+- **A)** Multiply by 3 first, then subtract 5.
+- **B)** Subtract 5 first, then multiply by 3.
+- **C)** Add 5 first, then divide by 3.
+- **D)** Divide by 3 first, then add 5.
 
 ---
 
@@ -316,14 +316,14 @@
 | :--- | :---: | :--- |
 | **31** | **B** | Brackets must always be expanded via the distributive property before any terms are collected or transposed. |
 | **32** | **B** | A common mistake is multiplying the outer coefficient by only the first term inside the brackets, forgetting the second term. |
-| **33** | **C** | When an equation simplifies to a contradictory false statement like $10 = -3$, it has no solution. |
-| **34** | **A** | Expressing one variable in terms of the other ($h = 10 - c$ or $c = 10 - h$) allows direct substitution into the second equation. |
-| **35** | **C** | When a negative term ($-\text{number}$) crosses the equals sign, its sign must reverse to positive ($+\text{number}$). |
+| **33** | **C** | When an equation simplifies to a contradictory false statement like 10 = -3, it has no solution. |
+| **34** | **A** | Expressing one variable in terms of the other (h = 10 - c or c = 10 - h) allows direct substitution into the second equation. |
+| **35** | **C** | When a negative term (-number) crosses the equals sign, its sign must reverse to positive (+number). |
 | **36** | **B** | Substituting into the original equation verifies all steps, whereas checking an intermediate step might mask an earlier expansion error. |
-| **37** | **C** | Perimeter equals $2 \times (\text{Length} + \text{Breadth})$, which translates to $2(b + (b + 4)) = 44$. |
-| **38** | **B** | In $12$ years, both ages increase by $12$, and the father's future age equals twice the son's future age: $3x + 12 = 2(x + 12)$. |
-| **39** | **B** | Substituting $n = p + 10$ into $2p + 3n = 110$ yields $2p + 3(p + 10) = 110$. |
-| **40** | **B** | Undo addition/subtraction first (subtract $5$), then undo division by multiplying by $3$. |
+| **37** | **C** | Perimeter equals 2 × (Length + Breadth), which translates to 2(b + (b + 4)) = 44. |
+| **38** | **B** | In 12 years, both ages increase by 12, and the father's future age equals twice the son's future age: 3x + 12 = 2(x + 12). |
+| **39** | **B** | Substituting n = p + 10 into 2p + 3n = 110 yields 2p + 3(p + 10) = 110. |
+| **40** | **B** | Undo addition/subtraction first (subtract 5), then undo division by multiplying by 3. |
 
 ---
 
@@ -416,29 +416,29 @@
 - **C)** An expression can be solved for a single numerical value, whereas an equation cannot.
 - **D)** An equation always has multiple variables, whereas an expression has only one.
 
-**Q52.** When applying the balancing method to solve an equation, if you choose to divide the Left-Hand Side (LHS) by a non-zero number $k$, what mandatory action must be taken on the Right-Hand Side (RHS)? *(Concept: The Balancing Method)*
-- **A)** Multiply the RHS by $k$
-- **B)** Add $k$ to the RHS
-- **C)** Divide the RHS by $k$
+**Q52.** When applying the balancing method to solve an equation, if you choose to divide the Left-Hand Side (LHS) by a non-zero number k, what mandatory action must be taken on the Right-Hand Side (RHS)? *(Concept: The Balancing Method)*
+- **A)** Multiply the RHS by k
+- **B)** Add k to the RHS
+- **C)** Divide the RHS by k
 - **D)** Leave the RHS unchanged
 
-**Q53.** A student attempts to solve the equation $5 - x = 12$ by moving $-x$ across the equals sign and writing $5 = 12 + x$. Which transposition principle was correctly followed here? *(Concept: Transposition Rules)*
+**Q53.** A student attempts to solve the equation 5 - x = 12 by moving -x across the equals sign and writing 5 = 12 + x. Which transposition principle was correctly followed here? *(Concept: Transposition Rules)*
 - **A)** A negative term (`−`) moved across the equals sign becomes positive (`+`).
 - **B)** A multiplication term moved across becomes division.
 - **C)** A positive term moved across becomes negative.
 - **D)** Constants and variables are swapped without changing signs.
 
-**Q54.** What is the completely expanded form of the algebraic expression $3(2u - 5) + 4$? *(Concept: Equations with Brackets)*
-- **A)** $6u - 5 + 4$
-- **B)** $6u - 15 + 4$
-- **C)** $6u - 15 + 12$
-- **D)** $2u - 15 + 4$
+**Q54.** What is the completely expanded form of the algebraic expression 3(2u - 5) + 4? *(Concept: Equations with Brackets)*
+- **A)** 6u - 5 + 4
+- **B)** 6u - 15 + 4
+- **C)** 6u - 15 + 12
+- **D)** 2u - 15 + 4
 
 **Q55.** Which of the following linear equations results in a mathematical contradiction and therefore has **no solution**? *(Concept: Equations with No Solution)*
-- **A)** $3x + 5 = 3x + 5$
-- **B)** $2x - 4 = 10$
-- **C)** $7x + 2 = 7x - 8$
-- **D)** $4x = 0$
+- **A)** 3x + 5 = 3x + 5
+- **B)** 2x - 4 = 10
+- **C)** 7x + 2 = 7x - 8
+- **D)** 4x = 0
 
 **Q56.** Why is it strictly recommended to substitute your final calculated value of an unknown variable back into the **original** equation rather than an intermediate simplified step? *(Concept: Verification Strategy)*
 - **A)** Because the original equation is shorter to write down.
@@ -447,29 +447,29 @@
 - **D)** Because intermediate steps do not contain variables.
 
 **Q57.** When translating the word problem statement *"The sum of three consecutive integers is 51"* into an algebraic equation, which setup is correct? *(Concept: Word Problem Translation)*
-- **A)** $x + x + x = 51$
-- **B)** $x + (x + 2) + (x + 4) = 51$
-- **C)** $x + (x + 1) + (x + 2) = 51$
-- **D)** $3x + 51 = 0$
+- **A)** x + x + x = 51
+- **B)** x + (x + 2) + (x + 4) = 51
+- **C)** x + (x + 1) + (x + 2) = 51
+- **D)** 3x + 51 = 0
 
-**Q58.** In a classic "heads and feet" puzzle involving hens ($2$ feet) and cows ($4$ feet) with a total of $H$ heads and $F$ feet, if we set up the equation $h + c = H$, what does the substitution method achieve when combined with the feet equation? *(Concept: Two-Unknown Puzzles)*
+**Q58.** In a classic "heads and feet" puzzle involving hens (2 feet) and cows (4 feet) with a total of H heads and F feet, if we set up the equation h + c = H, what does the substitution method achieve when combined with the feet equation? *(Concept: Two-Unknown Puzzles)*
 - **A)** It eliminates one variable, allowing us to solve a linear equation in one unknown.
 - **B)** It proves that the puzzle has no solution.
 - **C)** It converts the linear equation into a quadratic expression.
 - **D)** It equates the number of hens directly to the number of cows.
 
 **Q59.** Consider the following Assertion and Reason:
-**Assertion (A):** The equation $2(x + 3) = 2x + 6$ has infinitely many solutions (any real number for $x$).
-**Reason (R):** Expanding the LHS yields $2x + 6$, making both sides identically equal for all values of $x$.
+**Assertion (A):** The equation 2(x + 3) = 2x + 6 has infinitely many solutions (any real number for x).
+**Reason (R):** Expanding the LHS yields 2x + 6, making both sides identically equal for all values of x.
 Which of the following is correct? *(Concept: Identical Equations / Infinite Solutions)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
 - **C)** A is true, but R is false.
 - **D)** Both A and R are false.
 
-**Q60.** Which of the following represents the most frequent mechanical error when solving equations with brackets, such as $3(x - 4) = 15$? *(Concept: Common Mistakes)*
-- **A)** Multiplying $3$ by $x$ but forgetting to multiply $3$ by $-4$.
-- **B)** Dividing both sides by $3$ as the first step.
+**Q60.** Which of the following represents the most frequent mechanical error when solving equations with brackets, such as 3(x - 4) = 15? *(Concept: Common Mistakes)*
+- **A)** Multiplying 3 by x but forgetting to multiply 3 by -4.
+- **B)** Dividing both sides by 3 as the first step.
 - **C)** Changing the equals sign into a plus sign.
 - **D)** Swapping the LHS and RHS without altering signs.
 
@@ -482,12 +482,12 @@ Which of the following is correct? *(Concept: Identical Equations / Infinite Sol
 | 51 | **B** | An equation strictly requires an equals sign connecting two expressions, whereas an expression has no `=` sign. |
 | 52 | **C** | The balancing method dictates that whatever operation is performed on one side must be performed identically on the other. |
 | 53 | **A** | Transposing a negative term across the equals sign reverses its sign to positive (`−` becomes `+`). |
-| 54 | **B** | Distributing $3$ gives $3(2u) - 3(5) + 4 = 6u - 15 + 4$. |
-| 55 | **C** | Subtracting $7x$ from both sides of $7x + 2 = 7x - 8$ leaves $2 = -8$, a false statement indicating no solution. |
+| 54 | **B** | Distributing 3 gives 3(2u) - 3(5) + 4 = 6u - 15 + 4. |
+| 55 | **C** | Subtracting 7x from both sides of 7x + 2 = 7x - 8 leaves 2 = -8, a false statement indicating no solution. |
 | 56 | **B** | Substituting into the original equation ensures that any arithmetic or expansion error made early on is successfully caught. |
-| 57 | **C** | Consecutive integers advance by $1$, represented as $x$, $x+1$, and $x+2$. |
+| 57 | **C** | Consecutive integers advance by 1, represented as x, x+1, and x+2. |
 | 58 | **A** | Substitution reduces a two-variable system into a single linear equation in one unknown. |
-| 59 | **A** | An equation that simplifies to an identity ($2x + 6 = 2x + 6$) is true for all possible values of the variable. |
+| 59 | **A** | An equation that simplifies to an identity (2x + 6 = 2x + 6) is true for all possible values of the variable. |
 | 60 | **A** | Failing to distribute the outer multiplier to every term inside the brackets is the most common student error. |
 
 ---

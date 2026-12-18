@@ -40,7 +40,7 @@
 **Q1. Arrange the following in order of increasing density:**  
 **Air, exhaust from chimneys, honey, water, chalk, cotton, and iron.**  
 **Answer:** 
-$$\text{Air} < \text{Exhaust from chimneys} < \text{Cotton} < \text{Water} < \text{Honey} < \text{Chalk} < \text{Iron}$$
+$Air < Exhaust from chimneys < Cotton < Water < Honey < Chalk < Iron
 
 * **Reasoning:** Gases (air, exhaust) are the least dense because their particles have enormous empty spaces between them. Cotton is a fibrous solid trapping large pockets of air, making its bulk density lower than water. Liquids (water, honey) have moderate density. Dense solids like chalk and iron have tightly packed particles, with iron possessing the highest mass per unit volume among the listed substances.
 
@@ -61,8 +61,8 @@ $$\text{Air} < \text{Exhaust from chimneys} < \text{Cotton} < \text{Water} < \te
 * **Fluidity:** The ability to flow or stream; exhibited by both liquids and gases due to particle mobility.
 * **Filling a gas container:** Gas particles possess high random velocities and negligible mutual attraction, causing them to expand uniformly and fill any container completely.
 * **Shape:** A geometric boundary condition; solids maintain independent shapes, whereas liquids and gases conform to their vessels.
-* **Kinetic energy:** Energy possessed due to motion ($KE \propto \text{Temperature}$); lowest in solids (vibrational only) and highest in gases (rapid translational motion).
-* **Density:** Mass per unit volume ($\rho = \frac{m}{V}$); solids are generally the densest, followed by liquids, with gases being the least dense.
+* **Kinetic energy:** Energy possessed due to motion (KE \propto Temperature); lowest in solids (vibrational only) and highest in gases (rapid translational motion).
+* **Density:** Mass per unit volume (\rho = m/V); solids are generally the densest, followed by liquids, with gases being the least dense.
 
 **Q3. Give reasons:**  
 **(a) A gas fills its container completely.**  
@@ -76,27 +76,27 @@ $$\text{Air} < \text{Exhaust from chimneys} < \text{Cotton} < \text{Water} < \te
 * **(d)** Air molecules are widely separated by large intermolecular spaces with minimal attractive force, allowing your hand to push them aside effortlessly. In contrast, wood has tightly packed particles held together by powerful forces, requiring immense force to break or displace.
 
 **Q4. Liquids generally have lower density than solids, but ice floats on water. Why?**  
-**Answer:** When water freezes into ice (solid phase), its molecules form an open, cage-like hexagonal crystal lattice structured via hydrogen bonding. This unique crystalline arrangement contains relatively larger empty spaces between molecules compared to liquid water. Consequently, the volume of a given mass of ice is greater than that of liquid water, making ice less dense than liquid water ($\rho_{\text{ice}} < \rho_{\text{water}}$). Therefore, ice floats.
+**Answer:** When water freezes into ice (solid phase), its molecules form an open, cage-like hexagonal crystal lattice structured via hydrogen bonding. This unique crystalline arrangement contains relatively larger empty spaces between molecules compared to liquid water. Consequently, the volume of a given mass of ice is greater than that of liquid water, making ice less dense than liquid water (\rho_{ice} < \rho_{water}). Therefore, ice floats.
 
 ---
 
 ## In-Text Questions (Section 3: Effect of Temperature and Pressure)
 
 **Q1. Convert the following temperatures to the Celsius scale:**  
-**(a) $300\text{ K}$**  
-**(b) $573\text{ K}$**  
+**(a) 300 K**  
+**(b) 573 K**  
 **Answer:**  
-The conversion formula between Kelvin ($K$) and Celsius ($^\circ\text{C}$) is:
-$$T(^\circ\text{C}) = T(\text{K}) - 273$$
-* **(a)** $300\text{ K} = 300 - 273 = \mathbf{27^\circ\text{C}}$
-* **(b)** $573\text{ K} = 573 - 273 = \mathbf{300^\circ\text{C}}$
+The conversion formula between Kelvin (K) and Celsius (^°C) is:
+T(^°C) = T(K) - 273
+* **(a)** 300 K = 300 - 273 = \mathbf{27^°C}
+* **(b)** 573 K = 573 - 273 = \mathbf{300^°C}
 
 **Q2. What is the physical state of water at:**  
-**(a) $250^\circ\text{C}$?**  
-**(b) $100^\circ\text{C}$?**  
+**(a) 250^°C?**  
+**(b) 100^°C?**  
 **Answer:**
-* **(a) $250^\circ\text{C}$:** Since this temperature is well above water's boiling point ($100^\circ\text{C}$), water exists entirely as a **gas (steam / water vapour)**.
-* **(b) $100^\circ\text{C}$:** At this exact boiling point, water exists in **equilibrium as both a liquid and a gas (steam)**, as added heat energy (latent heat) is utilized to change state rather than raise temperature.
+* **(a) 250^°C:** Since this temperature is well above water's boiling point (100^°C), water exists entirely as a **gas (steam / water vapour)**.
+* **(b) 100^°C:** At this exact boiling point, water exists in **equilibrium as both a liquid and a gas (steam)**, as added heat energy (latent heat) is utilized to change state rather than raise temperature.
 
 **Q3. Why does temperature remain constant during the change of state?**  
 **Answer:** During a phase transition (melting or boiling), all heat energy supplied—known as **latent heat** (latent heat of fusion or latent heat of vaporization)—is consumed entirely to overcome and break the intermolecular forces holding the particles together. Because this energy is used for structural reconfiguration rather than increasing particle speed, the average kinetic energy (and thus the temperature) remains constant until the phase change is complete.
@@ -128,20 +128,20 @@ $$T(^\circ\text{C}) = T(\text{K}) - 273$$
 ## End-of-Chapter Exercises
 
 **Q1. Convert the following temperatures to the Celsius scale:**  
-**(a) $293\text{ K}$**  
-**(b) $470\text{ K}$**  
+**(a) 293 K**  
+**(b) 470 K**  
 **Answer:**  
-Using $T(^\circ\text{C}) = T(\text{K}) - 273$:
-* **(a)** $293\text{ K} = 293 - 273 = \mathbf{20^\circ\text{C}}$
-* **(b)** $470\text{ K} = 470 - 273 = \mathbf{197^\circ\text{C}}$
+Using T(^°C) = T(K) - 273:
+* **(a)** 293 K = 293 - 273 = \mathbf{20^°C}
+* **(b)** 470 K = 470 - 273 = \mathbf{197^°C}
 
 **Q2. Convert the following temperatures to the Kelvin scale:**  
-**(a) $25^\circ\text{C}$**  
-**(b) $373^\circ\text{C}$**  
+**(a) 25^°C**  
+**(b) 373^°C**  
 **Answer:**  
-Using $T(\text{K}) = T(^\circ\text{C}) + 273$:
-* **(a)** $25^\circ\text{C} = 25 + 273 = \mathbf{298\text{ K}}$
-* **(b)** $373^\circ\text{C} = 373 + 273 = \mathbf{646\text{ K}}$
+Using T(K) = T(^°C) + 273:
+* **(a)** 25^°C = 25 + 273 = \mathbf{298 K}
+* **(b)** 373^°C = 373 + 273 = \mathbf{646 K}
 
 **Q3. Give reasons for the following observations:**  
 **(a) Naphthalene balls disappear with time without leaving any solid residue.**  
@@ -153,38 +153,38 @@ Using $T(\text{K}) = T(^\circ\text{C}) + 273$:
 **Q4. Arrange the following substances in increasing order of forces of attraction between the particles:**  
 **Water, sugar, oxygen.**  
 **Answer:** 
-$$\text{Oxygen (Gas)} < \text{Water (Liquid)} < \text{Sugar (Solid)}$$
+Oxygen (Gas) < Water (Liquid) < Sugar (Solid)
 * **Reasoning:** Gases have the weakest intermolecular forces, liquids have intermediate forces, and solids possess the strongest forces of attraction.
 
 **Q5. What is the physical state of water at:**  
-**(a) $25^\circ\text{C}$**  
-**(b) $0^\circ\text{C}$**  
-**(c) $100^\circ\text{C}$**  
+**(a) 25^°C**  
+**(b) 0^°C**  
+**(c) 100^°C**  
 **Answer:**
-* **(a) $25^\circ\text{C}$:** **Liquid** (since it lies between water's melting point of $0^\circ\text{C}$ and boiling point of $100^\circ\text{C}$).
-* **(b) $0^\circ\text{C}$:** **Solid and Liquid coexist** (at the freezing/melting point).
-* **(c) $100^\circ\text{C}$:** **Liquid and Gas (steam) coexist** (at the boiling point).
+* **(a) 25^°C:** **Liquid** (since it lies between water's melting point of 0^°C and boiling point of 100^°C).
+* **(b) 0^°C:** **Solid and Liquid coexist** (at the freezing/melting point).
+* **(c) 100^°C:** **Liquid and Gas (steam) coexist** (at the boiling point).
 
 **Q6. Give two reasons to justify:**  
 **(a) Water at room temperature is a liquid.**  
 **(b) An iron almirah is a solid at room temperature.**  
 **Answer:**
-* **(a)** Water is a liquid at room temperature ($25^\circ\text{C}$) because: (1) its melting point is $0^\circ\text{C}$ and boiling point is $100^\circ\text{C}$ (room temperature falls between them); and (2) it has a fixed volume but takes the shape of its container and can flow.
+* **(a)** Water is a liquid at room temperature (25^°C) because: (1) its melting point is 0^°C and boiling point is 100^°C (room temperature falls between them); and (2) it has a fixed volume but takes the shape of its container and can flow.
 * **(b)** An iron almirah is a solid at room temperature because: (1) its melting point is extremely high (far above room temperature); and (2) it maintains a fixed shape, fixed volume, and high rigidity under normal conditions.
 
-**Q7. Why is ice at $273\text{ K}$ more effective in cooling than water at the same temperature?**  
-**Answer:** Ice at $273\text{ K}$ ($0^\circ\text{C}$) must first absorb an additional amount of heat energy equal to its **latent heat of fusion** ($3.34 \times 10^5\text{ J/kg}$) to convert into liquid water at $273\text{ K}$. Because ice draws this extra thermal energy from the substance it is cooling, it extracts more heat per gram than water already at the same temperature, making it far more effective at cooling.
+**Q7. Why is ice at 273 K more effective in cooling than water at the same temperature?**  
+**Answer:** Ice at 273 K (0^°C) must first absorb an additional amount of heat energy equal to its **latent heat of fusion** (3.34 × 10^5 J/kg) to convert into liquid water at 273 K. Because ice draws this extra thermal energy from the substance it is cooling, it extracts more heat per gram than water already at the same temperature, making it far more effective at cooling.
 
 **Q8. What produces more severe burns, boiling water or steam?**  
-**Answer:** **Steam** produces more severe burns. While both boiling water and steam are at $100^\circ\text{C}$, steam possesses additional heat energy in the form of the **latent heat of vaporization**. When steam hits the skin, it condenses into liquid water at $100^\circ\text{C}$, releasing this extra latent heat energy along with standard thermal energy, causing deeper and more severe tissue damage.
+**Answer:** **Steam** produces more severe burns. While both boiling water and steam are at 100^°C, steam possesses additional heat energy in the form of the **latent heat of vaporization**. When steam hits the skin, it condenses into liquid water at 100^°C, releasing this extra latent heat energy along with standard thermal energy, causing deeper and more severe tissue damage.
 
 **Q9. Name the physical state processes A, B, C, D, E, and F in the interconversion of states of matter cycle:**  
-* **Solid $\xrightarrow{\text{A}}$ Liquid**  
-* **Liquid $\xrightarrow{\text{B}}$ Gas**  
-* **Gas $\xrightarrow{\text{C}}$ Liquid**  
-* **Liquid $\xrightarrow{\text{D}}$ Solid**  
-* **Solid $\xrightarrow{\text{E}}$ Gas**  
-* **Gas $\xrightarrow{\text{F}}$ Solid**  
+* **Solid \xrightarrow{A} Liquid**  
+* **Liquid \xrightarrow{B} Gas**  
+* **Gas \xrightarrow{C} Liquid**  
+* **Liquid \xrightarrow{D} Solid**  
+* **Solid \xrightarrow{E} Gas**  
+* **Gas \xrightarrow{F} Solid**  
 
 **Answer:**
 * **A = Fusion / Melting** (Solid to Liquid)
@@ -201,11 +201,11 @@ $$\text{Oxygen (Gas)} < \text{Water (Liquid)} < \text{Sugar (Solid)}$$
 ### Key Definitions to Memorize:
 1. **Matter:** Anything that has mass and occupies space.
 2. **Diffusion:** The spontaneous intermixing of particles of two different types of matter on their own.
-3. **Latent Heat of Fusion:** The amount of heat energy required to change $1\text{ kg}$ of solid into liquid at atmospheric pressure at its melting point.
-4. **Latent Heat of Vaporization:** The amount of heat energy required to change $1\text{ kg}$ of liquid into gas at atmospheric pressure at its boiling point.
+3. **Latent Heat of Fusion:** The amount of heat energy required to change 1 kg of solid into liquid at atmospheric pressure at its melting point.
+4. **Latent Heat of Vaporization:** The amount of heat energy required to change 1 kg of liquid into gas at atmospheric pressure at its boiling point.
 5. **Sublimation:** The direct phase transition of a substance from solid to gas without entering the liquid state (e.g., camphor, naphthalene, dry ice).
 
 ### Important Formulae:
 * **Temperature Conversions:**
-  $$\text{Temperature in Kelvin (K)} = \text{Temperature in Celsius } (^\circ\text{C}) + 273$$
-  $$\text{Temperature in Celsius } (^\circ\text{C}) = \text{Temperature in Kelvin (K)} - 273$$
+  Temperature in Kelvin (K) = Temperature in Celsius  (^°C) + 273
+  Temperature in Celsius  (^°C) = Temperature in Kelvin (K) - 273$

@@ -50,15 +50,15 @@ Chapter 8, “Journey Inside the Atom,” takes Class 9 Science students from Da
 **(ii) Z and X**  
 
 **Answer:**  
-**(i) Y and Z:** Both species have the same number of protons ($17$), meaning they belong to the same element (Chlorine), but they have different numbers of neutrons ($18$ and $20$). Therefore, **Y and Z are isotopes**.  
-**(ii) Z and X:** Species Z has $17$ protons and a mass number of $37$, while species X has $18$ protons and a mass number of $37$. Since they have different atomic numbers (protons) but the same mass number, **Z and X are isobars**.
+**(i) Y and Z:** Both species have the same number of protons (17), meaning they belong to the same element (Chlorine), but they have different numbers of neutrons (18 and 20). Therefore, **Y and Z are isotopes**.  
+**(ii) Z and X:** Species Z has 17 protons and a mass number of 37, while species X has 18 protons and a mass number of 37. Since they have different atomic numbers (protons) but the same mass number, **Z and X are isobars**.
 
 ---
 
 **Q4. What conclusion did Rutherford draw about the position and characteristics of the atom’s positively charged part based on the few alpha particles that bounced back or were deflected at large angles in the gold foil experiment?**  
 
 **Answer:**  
-Rutherford concluded that the positive charge and nearly all the mass of an atom are concentrated in an extremely small, dense region at its centre, termed the **nucleus**. Since only a tiny fraction ($\approx 1$ in $12,000$) of alpha particles experienced severe deflection or reflection, he inferred that the nucleus occupies an infinitesimally small fraction of the atom’s total volume, with the rest being vast empty space.
+Rutherford concluded that the positive charge and nearly all the mass of an atom are concentrated in an extremely small, dense region at its centre, termed the **nucleus**. Since only a tiny fraction (\approx 1 in 12,000) of alpha particles experienced severe deflection or reflection, he inferred that the nucleus occupies an infinitesimally small fraction of the atom’s total volume, with the rest being vast empty space.
 
 ---
 
@@ -71,9 +71,9 @@ Rutherford concluded that the positive charge and nearly all the mass of an atom
 **Answer:**  
 **Correct chronological order:**  
 **(iv) Dalton’s model** (Atoms are indivisible hard spheres, ~1808)  
-$\rightarrow$ **(ii) Thomson’s model** (Plum pudding model, electrons embedded in positive matter, ~1898)  
-$\rightarrow$ **(iii) Rutherford’s model** (Nuclear model, dense central positive nucleus with orbiting electrons, ~1911)  
-$\rightarrow$ **(i) Bohr’s model** (Quantised fixed-energy orbits, ~1913).
+→ **(ii) Thomson’s model** (Plum pudding model, electrons embedded in positive matter, ~1898)  
+→ **(iii) Rutherford’s model** (Nuclear model, dense central positive nucleus with orbiting electrons, ~1911)  
+→ **(i) Bohr’s model** (Quantised fixed-energy orbits, ~1913).
 
 ---
 
@@ -101,15 +101,15 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 **Q8. Magnesium is essential for many biological processes, including muscle contraction. For an atom of magnesium with a mass number of 24 and atomic number 12, determine the number of (i) protons, (ii) neutrons, (iii) electrons, and also illustrate the arrangement of electrons in a magnesium atom.**  
 
 **Answer:**  
-* **(i) Number of protons** = Atomic number ($Z$) = **$12$**  
-* **(ii) Number of neutrons** = Mass number ($A$) $-$ Protons = $24 - 12 =$ **$12$**  
-* **(iii) Number of electrons** = Number of protons (in a neutral atom) = **$12$**  
+* **(i) Number of protons** = Atomic number (Z) = **12**  
+* **(ii) Number of neutrons** = Mass number (A) - Protons = 24 - 12 = **12**  
+* **(iii) Number of electrons** = Number of protons (in a neutral atom) = **12**  
 
 **Electronic Configuration of Magnesium:**  
-* $K$ shell = $2$ electrons  
-* $L$ shell = $8$ electrons  
-* $M$ shell = $2$ electrons  
-* **Configuration:** **$2, 8, 2$**
+* K shell = 2 electrons  
+* L shell = 8 electrons  
+* M shell = 2 electrons  
+* **Configuration:** **2, 8, 2**
 
 ---
 
@@ -117,10 +117,10 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 
 **Answer:**  
 *(Note: Evaluated across standard representative textbook elements listed in Fig. 8.17)*  
-* **(a) Lithium:** Symbol: $\text{Li}$ | Total $e^-$: $3$ | Valence $e^-$: $1$ | Valency: $1$ | Protons: $3$ | Atomic Number: $3$ (Configuration: $2, 1$)  
-* **(b) Nitrogen:** Symbol: $\text{N}$ | Total $e^-$: $7$ | Valence $e^-$: $5$ | Valency: $3$ ($8 - 5$) | Protons: $7$ | Atomic Number: $7$ (Configuration: $2, 5$)  
-* **(c) Aluminium:** Symbol: $\text{Al}$ | Total $e^-$: $13$ | Valence $e^-$: $3$ | Valency: $3$ | Protons: $13$ | Atomic Number: $13$ (Configuration: $2, 8, 3$)  
-* **(d) Fluorine:** Symbol: $\text{F}$ | Total $e^-$: $9$ | Valence $e^-$: $7$ | Valency: $1$ ($8 - 7$) | Protons: $9$ | Atomic Number: $9$ (Configuration: $2, 7$)
+* **(a) Lithium:** Symbol: Li | Total e^-: 3 | Valence e^-: 1 | Valency: 1 | Protons: 3 | Atomic Number: 3 (Configuration: 2, 1)  
+* **(b) Nitrogen:** Symbol: N | Total e^-: 7 | Valence e^-: 5 | Valency: 3 (8 - 5) | Protons: 7 | Atomic Number: 7 (Configuration: 2, 5)  
+* **(c) Aluminium:** Symbol: Al | Total e^-: 13 | Valence e^-: 3 | Valency: 3 | Protons: 13 | Atomic Number: 13 (Configuration: 2, 8, 3)  
+* **(d) Fluorine:** Symbol: F | Total e^-: 9 | Valence e^-: 7 | Valency: 1 (8 - 7) | Protons: 9 | Atomic Number: 9 (Configuration: 2, 7)
 
 ---
 
@@ -135,17 +135,17 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 **Q11. An atom X-70 has 31 electrons. How many neutrons are there in its nucleus?**  
 
 **Answer:**  
-* Mass number ($A$) = $70$  
-* Number of electrons = $31 \implies$ Number of protons ($Z$) = $31$ (for a neutral atom).  
-* Number of neutrons = $A - Z = 70 - 31 =$ **$39$**.
+* Mass number (A) = 70  
+* Number of electrons = 31 \implies Number of protons (Z) = 31 (for a neutral atom).  
+* Number of neutrons = A - Z = 70 - 31 = **39**.
 
 ---
 
 **Q12. An atom has 79 protons and a mass number of 197. Calculate (i) the number of neutrons, and (ii) the number of electrons.**  
 
 **Answer:**  
-* **(i) Number of neutrons** = Mass number $-$ Protons = $197 - 79 =$ **$118$**.  
-* **(ii) Number of electrons** = Number of protons = **$79$** (element is Gold, $\text{Au}$).
+* **(i) Number of neutrons** = Mass number - Protons = 197 - 79 = **118**.  
+* **(ii) Number of electrons** = Number of protons = **79** (element is Gold, Au).
 
 ---
 
@@ -153,13 +153,13 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 
 **Answer:**  
 
-| Atomic Number ($Z$) | Mass Number ($A$) | Neutrons ($n$) | Protons ($p$) | Electrons ($e^-$) | Element Name |
+| Atomic Number (Z) | Mass Number (A) | Neutrons (n) | Protons (p) | Electrons (e^-) | Element Name |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| $5$ | $11$ | $6$ | $5$ | $5$ | Boron ($\text{B}$) |
-| $7$ | $14$ | $7$ | $7$ | $7$ | Nitrogen ($\text{N}$) |
-| $12$ | $24$ | $12$ | $12$ | $12$ | Magnesium ($\text{Mg}$) |
-| $15$ | $31$ | $16$ | $15$ | $15$ | Phosphorus ($\text{P}$) |
-| $1$ | $1$ | $0$ | $1$ | $1$ | Hydrogen ($\text{H}$) |
+| 5 | 11 | 6 | 5 | 5 | Boron (B) |
+| 7 | 14 | 7 | 7 | 7 | Nitrogen (N) |
+| 12 | 24 | 12 | 12 | 12 | Magnesium (Mg) |
+| 15 | 31 | 16 | 15 | 15 | Phosphorus (P) |
+| 1 | 1 | 0 | 1 | 1 | Hydrogen (H) |
 
 ---
 
@@ -173,13 +173,13 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 **(vii) What will be the relation of X with the new atom?**  
 
 **Answer:**  
-* **(i)** Protons = Mass Number $-$ Neutrons = $35 - 18 = 17$. Electrons = $17$ (neutral atom).  
-* **(ii)** Atomic number = Number of protons = **$17$**.  
-* **(iii)** Element X is **Chlorine ($\text{Cl}$)**.  
-* **(iv)** Electronic configuration ($2, 8, 7$).  
-* **(v)** Valence electrons = **$7$**.  
-* **(vi)** New mass number = $35 + 2 =$ **$37$**.  
-* **(vii)** The new atom ($\text{Cl-37}$) and original atom ($\text{Cl-35}$) have the same atomic number ($17$) but different mass numbers; hence, they are **isotopes**.
+* **(i)** Protons = Mass Number - Neutrons = 35 - 18 = 17. Electrons = 17 (neutral atom).  
+* **(ii)** Atomic number = Number of protons = **17**.  
+* **(iii)** Element X is **Chlorine (Cl)**.  
+* **(iv)** Electronic configuration (2, 8, 7).  
+* **(v)** Valence electrons = **7**.  
+* **(vi)** New mass number = 35 + 2 = **37**.  
+* **(vii)** The new atom (Cl-37) and original atom (Cl-35) have the same atomic number (17) but different mass numbers; hence, they are **isotopes**.
 
 ---
 
@@ -190,10 +190,10 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 **(iv) Overall charge?**  
 
 **Answer:**  
-* **(i) Atomic number:** Remains **unchanged** ($12$), as atomic number depends strictly on the number of protons.  
-* **(ii) Atomic mass:** **Increases**, because the replacement particles carry $500\times$ more mass than normal electrons, adding measurable mass to the total atomic weight.  
-* **(iii) Mass number:** Remains **unchanged** ($24$), since mass number is formally defined as the sum of protons and neutrons only (it excludes electron contributions).  
-* **(iv) Overall charge:** Remains **neutral**, because the total number of unit negative charges from the replacement particles ($12$) equals the positive charge of the protons ($12$).
+* **(i) Atomic number:** Remains **unchanged** (12), as atomic number depends strictly on the number of protons.  
+* **(ii) Atomic mass:** **Increases**, because the replacement particles carry 500× more mass than normal electrons, adding measurable mass to the total atomic weight.  
+* **(iii) Mass number:** Remains **unchanged** (24), since mass number is formally defined as the sum of protons and neutrons only (it excludes electron contributions).  
+* **(iv) Overall charge:** Remains **neutral**, because the total number of unit negative charges from the replacement particles (12) equals the positive charge of the protons (12).
 
 ---
 
@@ -229,40 +229,40 @@ The nucleus contains positively charged protons, whereas electrons carry negativ
 
 ### What If…?
 * **What if an atom had no empty space? How would this have affected the size of various objects? (Page No. 147)**  
-  *Answer:* Since atoms are $>99.99\%$ empty space, removing this empty space would collapse matter infinitely. The entire human race, for instance, could fit into a volume the size of a sugar cube.
+  *Answer:* Since atoms are >99.99\% empty space, removing this empty space would collapse matter infinitely. The entire human race, for instance, could fit into a volume the size of a sugar cube.
 
 ### Pause and Ponder (Naming & Isotopes)
 * **Imagine you are a scientist who has discovered a new element. Name this element after yourself and justify that the symbol you have chosen follows the IUPAC rules. (Page No. 149)**  
-  *Answer:* Sample: Element named *"Santoshium"* with symbol $\text{St}$, following standard IUPAC convention (first letter capitalised, second lowercase derived from the name).
+  *Answer:* Sample: Element named *"Santoshium"* with symbol St, following standard IUPAC convention (first letter capitalised, second lowercase derived from the name).
 * **What problems could arise if every scientist used different symbols for the same element? (Page No. 149)**  
   *Answer:* Absolute chaos in global scientific literature, misinterpretation of chemical equations, and communication barriers across languages and research labs.
 * **An atom with an atomic number of 26 has 56 nucleons. Find its number of electrons, protons, and neutrons. (Page No. 150)**  
-  *Answer:* Protons = $26$, Electrons = $26$, Neutrons = $56 - 26 =$ **$30$** (Iron, $\text{Fe}$).
+  *Answer:* Protons = 26, Electrons = 26, Neutrons = 56 - 26 = **30** (Iron, Fe).
 * **The nucleus of an atom contains 20 protons. If its mass number is 41, find the number of neutrons in it. (Page No. 150)**  
-  *Answer:* Neutrons = $41 - 20 =$ **$21$** (Calcium isotope, $\text{Ca}$).
+  *Answer:* Neutrons = 41 - 20 = **21** (Calcium isotope, Ca).
 * **An atom has 18 neutrons and an atomic number of 17. What is its mass number? (Page No. 150)**  
-  *Answer:* Mass Number = Protons ($17$) $+$ Neutrons ($18$) = **$35$** (Chlorine).
+  *Answer:* Mass Number = Protons (17) + Neutrons (18) = **35** (Chlorine).
 * **An atom A-23 has 11 electrons. Find the number of neutrons in it. (Page No. 150)**  
-  *Answer:* Protons = $11$; Neutrons = $23 - 11 =$ **$12$** (Sodium).
-* **Identify the number of electrons in the outermost shell of the following: (i) Carbon ($Z=6$) (ii) Fluorine ($Z=9$) (iii) Silicon ($Z=14$). (Page No. 152)**  
-  *Answer:* (i) Carbon ($2, 4$) $\rightarrow$ **$4$**; (ii) Fluorine ($2, 7$) $\rightarrow$ **$7$**; (iii) Silicon ($2, 8, 4$) $\rightarrow$ **$4$**.
+  *Answer:* Protons = 11; Neutrons = 23 - 11 = **12** (Sodium).
+* **Identify the number of electrons in the outermost shell of the following: (i) Carbon (Z=6) (ii) Fluorine (Z=9) (iii) Silicon (Z=14). (Page No. 152)**  
+  *Answer:* (i) Carbon (2, 4) → **4**; (ii) Fluorine (2, 7) → **7**; (iii) Silicon (2, 8, 4) → **4**.
 * **Write the electronic configuration of the elements having atomic numbers 12, 16, and 18. (Page No. 152)**  
-  *Answer:* $Z=12$ ($\text{Mg}$): **$2, 8, 2$** | $Z=16$ ($\text{S}$): **$2, 8, 6$** | $Z=18$ ($\text{Ar}$): **$2, 8, 8$**.
+  *Answer:* Z=12 (Mg): **2, 8, 2** | Z=16 (S): **2, 8, 6** | Z=18 (Ar): **2, 8, 8**.
 * **Solve this riddle: I am an atom with a mass number of 23 and 11 protons. I am a soft metal and react vigorously with water. Who am I, and how many neutrons do I have? (Page No. 152)**  
-  *Answer:* **Sodium ($\text{Na}$)**; Neutrons = $23 - 11 =$ **$12$**.
+  *Answer:* **Sodium (Na)**; Neutrons = 23 - 11 = **12**.
 * **Two different atoms have 11 protons each, but one has 12 neutrons and the other has 13 neutrons. How do their atomic numbers and mass numbers compare? Are they the same element or different elements? (Page No. 156)**  
-  *Answer:* Both have atomic number $11$, but mass numbers are $23$ and $24$ respectively. They are **isotopes of the same element** (Sodium), not different elements.
+  *Answer:* Both have atomic number 11, but mass numbers are 23 and 24 respectively. They are **isotopes of the same element** (Sodium), not different elements.
 * **If a bromine atom is available in the form of two isotopes, Br-79 (49.7%) and Br-81 (50.3%), calculate the average atomic mass of bromine. (Page No. 156)**  
   *Answer:*  
-  $$\text{Average Atomic Mass} = \left(\frac{79 \times 49.7}{100}\right) + \left(\frac{81 \times 50.3}{100}\right)$$  
-  $$= \frac{3926.3 + 4074.3}{100} = \frac{8000.6}{100} = \mathbf{80.006\text{ u}}$$
+  $Average Atomic Mass = \left(79 × 49.7/100\right) + \left(81 × 50.3/100\right)  
+  = 3926.3 + 4074.3/100 = 8000.6/100 = \mathbf{80.006 u}
 
 ### Ready to Go Beyond
-* **Roughly how many atoms thick is an ordinary sheet of paper, if the paper is about 0.1 mm thick and a typical atom’s diameter is of the order of $10^{-10}\text{ m}$?**  
+* **Roughly how many atoms thick is an ordinary sheet of paper, if the paper is about 0.1 mm thick and a typical atom’s diameter is of the order of 10^{-10} m?**  
   *Calculation:*  
-  $$\text{Paper thickness} = 0.1\text{ mm} = 1 \times 10^{-4}\text{ m}$$  
-  $$\text{Atomic diameter} = 1 \times 10^{-10}\text{ m}$$  
-  $$\text{Number of atoms} = \frac{1 \times 10^{-4}}{1 \times 10^{-10}} = \mathbf{1 \times 10^6\text{ atoms thick (1 million atoms)}}$$
+  Paper thickness = 0.1 mm = 1 × 10^{-4} m  
+  Atomic diameter = 1 × 10^{-10} m  
+  Number of atoms = \frac{1 × 10^{-4}}{1 × 10^{-10}} = \mathbf{1 × 10^6 atoms thick (1 million atoms)}$
 
 ### The Quest Continues
 * **Is it possible to completely understand everything that happens inside an atom?**  

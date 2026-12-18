@@ -32,7 +32,7 @@ The ratio of hydrogen and oxygen by mass in a molecule of water is:
 **Reason:** One atom of Hydrogen has mass of 1 amu, while one atom of Oxygen has mass of 16 amu. One molecule of water contains 2 atoms of Hydrogen and 1 atom of Oxygen, so their mass ratio:
 
 \[
-1 \times 2 : 16 \times 1 = 1 : 8
+1 × 2 : 16 × 1 = 1 : 8
 \]
 
 ## Question 1(iii)
@@ -469,7 +469,7 @@ Give balanced chemical equations for the reaction of water with:
 
 (a) 2Na + 2H₂O ⟶ 2NaOH + H₂(g)
 
-(b) 3Fe + 4H₂O \(\xrightarrow{\text{steam}}\) Fe₃O₄ + 4H₂(g)
+(b) 3Fe + 4H₂O \(\xrightarrow{steam}\) Fe₃O₄ + 4H₂(g)
 
 (c) CO₂ + H₂O ⟶ H₂CO₃
 
@@ -941,11 +941,11 @@ Suggest one method along with the reactions for the removal of:
 (ii) The permanent hardness of water is removed when it is treated with a small quantity of sodium carbonate. It reacts with soluble chlorides and sulphates of calcium and magnesium to form respective insoluble carbonates. These are filtered out and water becomes soft.
 
 \[
-\mathrm{Na_2CO_3 + CaSO_4 \rightarrow CaCO_3 \downarrow + Na_2SO_4}
+\mathrm{Na_2CO_3 + CaSO_4 → CaCO_3 \downarrow + Na_2SO_4}
 \]
 
 \[
-\mathrm{Na_2CO_3 + MgCl_2 \rightarrow MgCO_3 \downarrow + 2NaCl}
+\mathrm{Na_2CO_3 + MgCl_2 → MgCO_3 \downarrow + 2NaCl}
 \]
 
 ## Question 2

@@ -108,7 +108,7 @@
 | **Pituitary Gland** | Base of the brain below hypothalamus | **1. Growth Hormone (GH)**<br>**2. TSH** (Thyroid-Stimulating)<br>**3. ACTH** (Adrenocorticotropic)<br>**4. FSH & LH** (Gonadotropins)<br>**5. ADH / Vasopressin**<br>**6. Oxytocin** | Regulates overall growth, controls other endocrine glands, maintains water balance. | • **Dwarfism** (in children)<br>• **Diabetes Insipidus** (low ADH) | • **Gigantism** (in children)<br>• **Acromegaly** (in adults) |
 | **Thyroid Gland** | Neck region, in front of trachea below larynx | **1. Thyroxine** (contains Iodine)<br>**2. Calcitonin** | Controls Basal Metabolic Rate (BMR), tissue growth, cell respiration, and calcium levels. | • **Simple Goitre** (Iodine deficiency)<br>• **Cretinism** (in children)<br>• **Myxoedema** (in adults) | • **Hyperthyroidism / Exophthalmic Goitre** (Grave's disease) |
 | **Adrenal Gland** | Cap-like structures atop each kidney | **Cortex**: Cortisol, Cortisone, Aldosterone<br>**Medulla**: Adrenaline (Epinephrine) | Regulates carbohydrate, fat, salt-water balance; prepares body for emergency ("Fight or Flight"). | • **Addison's Disease** (low cortisone/aldosterone) | • **Cushing's Syndrome** (high cortisol) |
-| **Pancreas** *(Islets of Langerhans)* | In the bend/loop of the duodenum in abdomen | **1. Insulin** (from $\beta$-cells)<br>**2. Glucagon** (from $\alpha$-cells) | **Insulin**: Lowers blood sugar (converts glucose $\rightarrow$ glycogen).<br>**Glucagon**: Raises blood sugar (glycogen $\rightarrow$ glucose). | • **Diabetes Mellitus** (High blood sugar / Hyperglycemia) | • **Hypoglycemia** (Abnormally low blood sugar) |
+| **Pancreas** *(Islets of Langerhans)* | In the bend/loop of the duodenum in abdomen | **1. Insulin** (from \beta-cells)<br>**2. Glucagon** (from \alpha-cells) | **Insulin**: Lowers blood sugar (converts glucose → glycogen).<br>**Glucagon**: Raises blood sugar (glycogen → glucose). | • **Diabetes Mellitus** (High blood sugar / Hyperglycemia) | • **Hypoglycemia** (Abnormally low blood sugar) |
 | **Testes** *(Male Gonads)* | Scrotal sacs outside abdominal cavity | **Testosterone** (Androgens) | Stimulates male reproductive system development and male secondary sexual characteristics. | • Underdeveloped male sexual traits, infertility. | • Premature sexual development (precocious puberty). |
 | **Ovaries** *(Female Gonads)* | Lower abdomen/pelvic region in females | **1. Estrogen**<br>**2. Progesterone** | Controls female secondary sexual traits, menstrual cycle, and pregnancy maintenance. | • Irregular menstrual cycle, underdeveloped female traits. | • Menstrual disorders, precocious puberty. |
 
@@ -169,11 +169,11 @@
   - **Exocrine Part**: Secretes digestive **pancreatic juice** containing digestive enzymes (trypsin, amylase, lipase) transported via the pancreatic duct to the duodenum.
   - **Endocrine Part**: Comprises clusters of special cells called **Islets of Langerhans** that pour hormones directly into capillaries.
 * **Hormones of Islets of Langerhans**:
-  1. **Insulin** (secreted by $\beta$-cells / beta cells):
+  1. **Insulin** (secreted by \beta-cells / beta cells):
      - Lowers elevated blood glucose levels.
      - Promotes uptake of glucose by cells for energy.
      - Stimulates conversion of excess glucose into stored glycogen in liver and muscle cells (glycogenesis).
-  2. **Glucagon** (secreted by $\alpha$-cells / alpha cells):
+  2. **Glucagon** (secreted by \alpha-cells / alpha cells):
      - Increases blood glucose levels when blood sugar drops.
      - Stimulates breakdown of liver glycogen into glucose (glycogenolysis).
 * **Disorder - Diabetes Mellitus**:
@@ -293,7 +293,7 @@ Match the items in Column A (Hormone) with the corresponding entry in Column B (
 
 | Column A (Hormone) | Column B (Primary Source / Function) | Column C (Associated Disorder) |
 | :--- | :--- | :--- |
-| **1. Insulin** | (a) Secreted by $\beta$-cells; lowers blood sugar | (i) Diabetes Mellitus |
+| **1. Insulin** | (a) Secreted by \beta-cells; lowers blood sugar | (i) Diabetes Mellitus |
 | **2. Thyroxine** | (b) Requires Iodine; controls metabolism | (ii) Goitre / Cretinism |
 | **3. Growth Hormone** | (c) Secreted by anterior pituitary; promotes bone growth | (iii) Dwarfism / Gigantism |
 | **4. Adrenaline** | (d) Secreted by adrenal medulla; emergency response | (iv) Addison's Disease (Cortisone ref) |
@@ -400,10 +400,10 @@ A hormone is a chemical messenger secreted in minute quantities by an endocrine 
 - **Endocrine glands** are ductless glands that release their secretions (hormones) directly into the blood stream, which carries them to distant target organs (e.g., pituitary, thyroid).
 
 **Q4. State the source and function of each hormone:**  
-- **Glucagon**: Source: Pancreas ($\alpha$-cells). Function: Converts stored liver glycogen into glucose, raising blood sugar levels.  
+- **Glucagon**: Source: Pancreas (\alpha-cells). Function: Converts stored liver glycogen into glucose, raising blood sugar levels.  
 - **Thyroxine**: Source: Thyroid gland. Function: Regulates metabolic rate and energy production in cells.  
 - **Adrenaline**: Source: Adrenal medulla. Function: Prepares the body to face stress and emergency conditions.  
-- **Insulin**: Source: Pancreas ($\beta$-cells). Function: Lowers blood sugar level by converting excess glucose into glycogen.  
+- **Insulin**: Source: Pancreas (\beta-cells). Function: Lowers blood sugar level by converting excess glucose into glycogen.  
 - **Cortisone**: Source: Adrenal cortex. Function: Regulates carbohydrate, fat, and protein metabolism.
 
 **Q5. Find the odd one out and give reason: Pituitary, adrenal, thyroid, salivary gland.**  

@@ -31,7 +31,7 @@
 **Answer:** The **cell**.
 
 **Q5. Write the correct sequence of levels of organisation in multicellular organisms.**  
-**Answer:** $\text{Cell} \to \text{Tissue} \to \text{Organ} \to \text{Organ System} \to \text{Organism}$.
+**Answer:** Cell \to Tissue \to Organ \to Organ System \to Organism.
 
 **Q6. Which cell structure controls what enters and leaves the cell?**  
 **Answer:** The **cell membrane**.
@@ -70,7 +70,7 @@
 **Answer:** **Yeast**.
 
 **Q18. Which gas released by yeast makes dough fluffy?**  
-**Answer:** **Carbon dioxide ($CO_2$)**.
+**Answer:** **Carbon dioxide (CO_2)**.
 
 **Q19. Which bacterium converts milk into curd?**  
 **Answer:** ***Lactobacillus***.
@@ -108,7 +108,7 @@
 * **Unique difference:** Plant cells have a true membrane-bound nucleus and chloroplasts (in green cells), whereas bacterial cells lack these and have a **nucleoid**.
 
 **Q3. How does yeast make bread dough rise and become fluffy?**  
-**Answer:** Yeast ferments the sugar present in dough, releasing **carbon dioxide ($CO_2$)** gas and a small amount of alcohol. The trapped $CO_2$ bubbles expand and make the dough rise and turn fluffy.
+**Answer:** Yeast ferments the sugar present in dough, releasing **carbon dioxide (CO_2)** gas and a small amount of alcohol. The trapped CO_2 bubbles expand and make the dough rise and turn fluffy.
 
 **Q4. Why does curd form faster in summer than in winter?**  
 **Answer:** The bacterium ***Lactobacillus*** is more active at warmer temperatures. In summer, it converts lactose into lactic acid faster, which coagulates milk proteins into curd more quickly.
@@ -144,7 +144,7 @@
 
 **Q1. Explain the three major useful roles of microorganisms in our daily life and agriculture.**  
 **Answer:**
-1. **Food making:** Yeast ferments sugar to make bread fluffy ($CO_2$); *Lactobacillus* converts lactose to lactic acid to form curd.
+1. **Food making:** Yeast ferments sugar to make bread fluffy (CO_2); *Lactobacillus* converts lactose to lactic acid to form curd.
 2. **Agriculture:** *Rhizobium* lives in legume root nodules and fixes atmospheric nitrogen into usable soil compounds.
 3. **Environmental cleaning:** Decomposer bacteria and fungi break down dead organic matter and recycle nutrients back into the soil.
 
@@ -176,7 +176,7 @@
 
 **Q2. Explain how microorganisms are used in food production, farming, and food preservation.**  
 **Answer:**
-* **Bread-making:** Yeast ferments sugars in dough, releasing $CO_2$ and a little alcohol. The $CO_2$ makes the dough rise and become spongy.
+* **Bread-making:** Yeast ferments sugars in dough, releasing CO_2 and a little alcohol. The CO_2 makes the dough rise and become spongy.
 * **Curd-making:** *Lactobacillus* converts lactose (milk sugar) into lactic acid, which coagulates milk proteins into curd. Warmth speeds up this process.
 * **Nitrogen fixation:** *Rhizobium* in root nodules of legumes converts atmospheric nitrogen into usable compounds, reducing the need for chemical nitrogen fertilisers.
 * **Preservation (reverse control):** High concentrations of salt or sugar in pickles and murabbas draw water out of microbes by **osmosis**, preventing their growth and keeping food safe longer.
@@ -198,17 +198,17 @@
 **Answer:** Nerve cells transmit signals across the body; their long, branched shape allows them to connect and carry messages efficiently.
 
 **Q5. Why would adding yeast to cold dough in winter slow down bread-making?**  
-**Answer:** Like other microorganisms, yeast works more slowly at low temperatures, producing less $CO_2$ per unit time, so the dough rises slower.
+**Answer:** Like other microorganisms, yeast works more slowly at low temperatures, producing less CO_2 per unit time, so the dough rises slower.
 
 ---
 
 ## SECTION F — KEY PROCESSES & SUMMARY EQUATIONS
 
-* **Levels of Organisation:** $\text{Cell} \to \text{Tissue} \to \text{Organ} \to \text{Organ System} \to \text{Organism}$
-* **Bread Fermentation (Yeast):** $\text{Sugar} \xrightarrow{\text{Yeast}} \text{Carbon dioxide } (CO_2) + \text{Alcohol (small amount)}$
-* **Curd Formation (*Lactobacillus*):** $\text{Lactose (milk sugar)} \xrightarrow{\text{Lactobacillus}} \text{Lactic acid} \to \text{Coagulates milk proteins}$
-* **Nitrogen Fixation:** $\text{Atmospheric Nitrogen} \xrightarrow{\text{Rhizobium (legume nodules)}} \text{Usable nitrogen compounds}$
-* **Osmotic Preservation:** $\text{High salt/sugar} \to \text{Draws water out of microbes (osmosis)} \to \text{Inhibits growth}$
+* **Levels of Organisation:** Cell \to Tissue \to Organ \to Organ System \to Organism
+* **Bread Fermentation (Yeast):** Sugar \xrightarrow{Yeast} Carbon dioxide  (CO_2) + Alcohol (small amount)
+* **Curd Formation (*Lactobacillus*):** Lactose (milk sugar) \xrightarrow{Lactobacillus} Lactic acid \to Coagulates milk proteins
+* **Nitrogen Fixation:** Atmospheric Nitrogen \xrightarrow{Rhizobium (legume nodules)} Usable nitrogen compounds
+* **Osmotic Preservation:** High salt/sugar \to Draws water out of microbes (osmosis) \to Inhibits growth
 
 ---
 
@@ -229,7 +229,7 @@
 
 | Microorganism | Group | Role / Application |
 | :--- | :--- | :--- |
-| Yeast | Fungus | Ferments sugar in dough; releases $CO_2$ for bread-making |
+| Yeast | Fungus | Ferments sugar in dough; releases CO_2 for bread-making |
 | *Lactobacillus* | Bacterium | Converts lactose to lactic acid for curd-making |
 | *Rhizobium* | Bacterium | Fixes atmospheric nitrogen in legume root nodules |
 | Decomposers | Bacteria & Fungi | Break down dead matter and recycle soil nutrients |
@@ -257,7 +257,7 @@
 **Answer:** (a) Yeast
 
 **Q7. Which gas makes dough fluffy during fermentation?**  
-**Answer:** (b) Carbon dioxide ($CO_2$)
+**Answer:** (b) Carbon dioxide (CO_2)
 
 **Q8. Which bacterium turns milk into curd?**  
 **Answer:** (c) *Lactobacillus*
@@ -307,7 +307,7 @@ Ananya keeps warm milk mixed with a spoonful of curd on the counter in summer, a
 * **Q2. Why does the curd set quickly in summer?**  
   **Answer:** Warmth increases *Lactobacillus* activity, speeding up lactose conversion to lactic acid.
 * **Q3. What makes the bread dough puff up and become fluffy?**  
-  **Answer:** Carbon dioxide ($CO_2$) released by yeast fermenting sugar.
+  **Answer:** Carbon dioxide (CO_2) released by yeast fermenting sugar.
 * **Q4. Why should Ananya avoid storing open bread on a warm, humid shelf?**  
   **Answer:** Warmth, moisture, and air favour rapid mould growth.
 
@@ -315,5 +315,5 @@ Ananya keeps warm milk mixed with a spoonful of curd on the counter in summer, a
 
 ### Class 8 Science Exam Success Strategy
 * Memorise the **Animal vs Plant vs Bacterial Cell** comparison table—especially **Nucleus vs Nucleoid**, **Cell Wall**, and **Chloroplast**.
-* Know the three headline useful microbes: **Yeast** (bread, $CO_2$), ***Lactobacillus*** (curd, lactic acid), and ***Rhizobium*** (legume root nodules, nitrogen fixation).
+* Know the three headline useful microbes: **Yeast** (bread, CO_2), ***Lactobacillus*** (curd, lactic acid), and ***Rhizobium*** (legume root nodules, nitrogen fixation).
 * Always link pickle/murabba preservation to **osmosis** drawing water out of microbial cells.

@@ -624,8 +624,8 @@
             {
               "id": "light-and-spherical-mirrors",
               "title": "Light and Spherical Mirrors",
-              "description": "Class 8 Physics study guide on light and spherical mirrors.",
-              "quizFile": null,
+              "description": "ICSE Class 8 Physics: Light, Spherical Mirrors & Lenses — 60 MCQs covering Reflection, Ray Diagram Rules, Concave & Convex Mirrors, and Lenses.",
+              "quizFile": "content/Class8_mirror_and_lenses.md",
               "notesFile": "notes/Light_and_Spherical_Mirrors_Class_8_Notes.pdf",
               "practiceFile": null
             },
@@ -1015,7 +1015,7 @@
               "id": "ncert-9-sci-matter-in-our-surroundings",
               "title": "Matter in Our Surroundings",
               "description": "NCERT Class 9 Science solutions on Matter in Our Surroundings.",
-              "quizFile": null,
+              "quizFile": "library/Class 9 Content/Curiosity Class 9/Curiosity Class 9 MCQs/Chapter_1_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 9 Content/Curiosity Class 9/Curiosity Class 9 Solution/Chapter_ncert_solutions_class_9_science_matter_in_our_surroundings_Solutions.pdf",
               "practiceFile": null

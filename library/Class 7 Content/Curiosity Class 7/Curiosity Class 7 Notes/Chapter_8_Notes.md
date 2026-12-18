@@ -11,7 +11,7 @@
 ### Study Objectives & Exam Guidelines
 * Understand early time-measuring devices vs. modern digital clocks.
 * Apply the formulas for **Speed**, **Average Speed**, and **Distance/Time** accurately with units.
-* Convert speeds fluently between **km/h** and **m/s** ($\times \frac{5}{18}$ and $\times \frac{18}{5}$).
+* Convert speeds fluently between **km/h** and **m/s** (× 5/18 and × 18/5).
 * Distinguish between **uniform** and **non-uniform motion**, and understand **reference points**.
 
 ---
@@ -19,10 +19,10 @@
 ### Core Concept Summary
 * **Early Timekeeping Devices:** Sundials, water clocks, hourglasses, and candle clocks (less accurate because they are affected by temperature, wind, humidity, or opening size). Modern digital clocks use stable electronic oscillators.
 * **Key Formulas:**
-  $$\text{Speed} = \frac{\text{Distance}}{\text{Time}}, \quad \text{Time} = \frac{\text{Distance}}{\text{Speed}}, \quad \text{Average Speed} = \frac{\text{Total Distance}}{\text{Total Time}}$$
+  $Speed = Distance/Time, \quad Time = Distance/Speed, \quad Average Speed = Total Distance/Total Time
 * **Unit Conversion:**
-  * $\text{km/h} \to \text{m/s}$: multiply by $\frac{5}{18}$
-  * $\text{m/s} \to \text{km/h}$: multiply by $\frac{18}{5}$
+  * km/h \to m/s: multiply by 5/18
+  * m/s \to km/h: multiply by 18/5
 * **Uniform vs. Non-uniform Motion:**
   * **Uniform Motion:** Equal distances covered in equal intervals of time (constant speed).
   * **Non-uniform Motion:** Unequal distances covered in equal intervals of time (changing speed)—most common in daily life (traffic, sports, crowds).
@@ -36,10 +36,10 @@
 **Answer:** Sundials, water clocks, hourglasses, or candle clocks (any two).
 
 **Q2. Write the formula for average speed.**
-**Answer:** $\text{Average Speed} = \frac{\text{Total Distance Travelled}}{\text{Total Time Taken}}$.
+**Answer:** Average Speed = Total Distance Travelled/Total Time Taken.
 
 **Q3. By what fraction do you multiply km/h to convert it to m/s?**
-**Answer:** $\frac{5}{18}$.
+**Answer:** 5/18.
 
 **Q4. Define uniform motion.**
 **Answer:** Motion in which an object covers equal distances in equal intervals of time (constant speed).
@@ -66,26 +66,26 @@
 
 **Q1. A cyclist covers 300 m in 25 s. Find the speed in m/s and km/h.**
 **Solution:**
-* $\text{Speed} = \frac{300}{25} = \mathbf{12\text{ m/s}}$
-* $\text{In km/h} = 12 \times \frac{18}{5} = \mathbf{43.2\text{ km/h}}$
+* Speed = 300/25 = \mathbf{12 m/s}
+* In km/h = 12 × 18/5 = \mathbf{43.2 km/h}
 
 **Q2. Convert 90 km/h into m/s.**
 **Solution:**
-* $90 \times \frac{5}{18} = \mathbf{25\text{ m/s}}$
+* 90 × 5/18 = \mathbf{25 m/s}
 
 **Q3. A runner's average speed over a 10 km race is 12 km/h. How long did the race take?**
 **Solution:**
-* $\text{Time} = \frac{\text{Distance}}{\text{Speed}} = \frac{10}{12} = \frac{5}{6}\text{ hour} = \mathbf{50\text{ minutes}}$
+* Time = Distance/Speed = 10/12 = 5/6 hour = \mathbf{50 minutes}
 
 **Q4. A train covers the first 100 km in 1 hour and the next 100 km in 1.5 hours. Is this uniform motion? Find its average speed.**
 **Solution:**
 * It takes different times to cover equal distances → **Non-uniform motion**.
-* Total distance $= 100 + 100 = 200\text{ km}$; Total time $= 1 + 1.5 = 2.5\text{ hours}$.
-* $\text{Average Speed} = \frac{200}{2.5} = \mathbf{80\text{ km/h}}$
+* Total distance = 100 + 100 = 200 km; Total time = 1 + 1.5 = 2.5 hours.
+* Average Speed = 200/2.5 = \mathbf{80 km/h}
 
-**Q5. Light travels at $300,000\text{ km/s}$. How long does it take to travel $1,500,000\text{ km}$?**
+**Q5. Light travels at 300,000 km/s. How long does it take to travel 1,500,000 km?**
 **Solution:**
-* $\text{Time} = \frac{1,500,000}{300,000} = \mathbf{5\text{ seconds}}$
+* Time = 1,500,000/300,000 = \mathbf{5 seconds}
 
 ---
 
@@ -96,8 +96,8 @@
 
 **Q2. Car A moves at a constant 60 km/h. Car B alternates between 80 km/h and 40 km/h every hour. After 2 hours, compare their distances and motion types.**
 **Answer:**
-* **Car A:** $60 \times 2 = 120\text{ km}$ (**uniform motion**).
-* **Car B:** $80 + 40 = 120\text{ km}$ (**non-uniform motion**).
+* **Car A:** 60 × 2 = 120 km (**uniform motion**).
+* **Car B:** 80 + 40 = 120 km (**non-uniform motion**).
 Both cover the **same total distance (120 km)**, but only Car A is in uniform motion.
 
 **Q3. A walker moves 4 km in hour 1, 4 km in hour 2, and 4 km in hour 3. Classify the motion.**
@@ -128,5 +128,5 @@ Both cover the **same total distance (120 km)**, but only Car A is in uniform mo
 ---
 
 ### Quick Revision & Exam Success Strategy
-* **Conversions:** $\text{km/h} \times \frac{5}{18} = \text{m/s}$ | $\text{m/s} \times \frac{18}{5} = \text{km/h}$.
+* **Conversions:** km/h × 5/18 = m/s | m/s × 18/5 = km/h$.
 * **Always write units** (`m/s`, `km/h`, `s`, `min`, `h`, `km`) in numerical answers!

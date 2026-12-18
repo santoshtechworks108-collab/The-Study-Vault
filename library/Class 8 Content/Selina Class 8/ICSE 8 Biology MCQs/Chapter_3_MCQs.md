@@ -12,7 +12,7 @@
 
 **Q1.** What is the primary function of the scrotum in the male reproductive system? *(Concept: Testes & Scrotum)*
 - **A)** To produce male sex hormones and testosterone directly
-- **B)** To act as a thermoregulatory sac maintaining testes $2^\circ\text{C}$ to $3^\circ\text{C}$ below body temperature
+- **B)** To act as a thermoregulatory sac maintaining testes 2^°C to 3^°C below body temperature
 - **C)** To secrete seminal fluid rich in fructose for sperm nourishment
 - **D)** To serve as a common duct for both urine and semen evacuation
 
@@ -76,7 +76,7 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **1** | **B** | The scrotum acts as a thermoregulator, keeping the testes $2^\circ\text{C}$ to $3^\circ\text{C}$ below core body temperature for optimal sperm production. |
+| **1** | **B** | The scrotum acts as a thermoregulator, keeping the testes 2^°C to 3^°C below core body temperature for optimal sperm production. |
 | **2** | **C** | The single prostate gland secretes an alkaline fluid that neutralizes the natural acidity of the vagina to protect and activate sperm. |
 | **3** | **D** | Fertilization—the fusion of sperm and ovum nuclei—takes place in the upper portion of the Fallopian tube (oviduct). |
 | **4** | **B** | The middle piece of a sperm is densely packed with spiral mitochondria to supply the ATP energy required for tail lashing. |
@@ -172,10 +172,10 @@
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
 **Q21.** Which organ system pathway correctly traces the journey of a sperm cell from its site of formation to its exit from the male body? *(Concept: Male Reproductive Duct System)*
-- **A)** Epididymis $\rightarrow$ Testis $\rightarrow$ Vas Deferens $\rightarrow$ Urethra $\rightarrow$ Penis
-- **B)** Testis (Seminiferous tubules) $\rightarrow$ Epididymis $\rightarrow$ Vas Deferens $\rightarrow$ Urethra $\rightarrow$ Penis
-- **C)** Vas Deferens $\rightarrow$ Epididymis $\rightarrow$ Testis $\rightarrow$ Prostate Gland $\rightarrow$ Urethra
-- **D)** Testis $\rightarrow$ Urethra $\rightarrow$ Epididymis $\rightarrow$ Vas Deferens $\rightarrow$ Scrotum
+- **A)** Epididymis → Testis → Vas Deferens → Urethra → Penis
+- **B)** Testis (Seminiferous tubules) → Epididymis → Vas Deferens → Urethra → Penis
+- **C)** Vas Deferens → Epididymis → Testis → Prostate Gland → Urethra
+- **D)** Testis → Urethra → Epididymis → Vas Deferens → Scrotum
 
 **Q22.** In a diagram of a human sperm cell, which specific structural component contains spiral-arranged organelles that generate ATP for flagellar movement? *(Concept: Structure of Sperm)*
 - **A)** Acrosome in the head
@@ -196,10 +196,10 @@
 - **D)** To nourish the blastocyst during implantation
 
 **Q25.** During human embryonic development, what is the chronological sequence of structural milestones from fertilisation until implantation? *(Concept: Early Embryogenesis Sequence)*
-- **A)** Zygote $\rightarrow$ Blastocyst $\rightarrow$ Morula $\rightarrow$ Implantation
-- **B)** Morula $\rightarrow$ Zygote $\rightarrow$ Blastocyst $\rightarrow$ Implantation
-- **C)** Zygote $\rightarrow$ Morula $\rightarrow$ Blastocyst $\rightarrow$ Implantation
-- **D)** Blastocyst $\rightarrow$ Zygote $\rightarrow$ Morula $\rightarrow$ Implantation
+- **A)** Zygote → Blastocyst → Morula → Implantation
+- **B)** Morula → Zygote → Blastocyst → Implantation
+- **C)** Zygote → Morula → Blastocyst → Implantation
+- **D)** Blastocyst → Zygote → Morula → Implantation
 
 **Q26.** Why do maternal blood and foetal blood remain separated by a delicate membrane within the placenta rather than mixing directly? *(Concept: Placental Barrier & Function)*
 - **A)** To prevent the mother's immune system from reacting against foetal antigens and to accommodate different blood pressures.
@@ -261,7 +261,7 @@
 **Q32.** A researcher analyzes a human tissue sample from a newly formed diploid cell in the Fallopian tube that has just completed fusion of parental gamete nuclei. How many total chromosomes does this single cell contain? *(Concept: Fertilization & Zygote Chromosome Count)*
 - **A)** 23 single chromosomes
 - **B)** 23 pairs of chromatids
-- **C)** 46 chromosomes (diploid, $2n$)
+- **C)** 46 chromosomes (diploid, 2n)
 - **D)** 92 chromosomes
 
 **Q33.** During a standard 28-day human menstrual cycle, if day 1 marks the beginning of menstrual flow, on approximately which day does the LH (Luteinising Hormone) surge peak to trigger ovulation? *(Concept: Hormonal Control & Menstrual Cycle Milestones)*
@@ -284,7 +284,7 @@
 
 **Q36.** During embryonic cleavage, how many cell divisions approximately separate a newly formed single-celled zygote from reaching the solid morula stage consisting of 16 to 32 cells? *(Concept: Cleavage and Early Embryogenesis)*
 - **A)** 1 to 2 mitotic divisions
-- **B)** 4 to 5 mitotic divisions ($2^4 = 16$ to $2^5 = 32$)
+- **B)** 4 to 5 mitotic divisions (2^4 = 16 to 2^5 = 32)
 - **C)** 16 to 32 distinct mitotic divisions
 - **D)** 100 mitotic divisions
 
@@ -319,11 +319,11 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | **31** | **B** | Clinical standards require at least 40–60% normal sperm morphology and forward motility for viable male fertility. |
-| **32** | **C** | The fusion of haploid sperm ($23$) and haploid ovum ($23$) restores the complete diploid number of 46 chromosomes in the zygote. |
+| **32** | **C** | The fusion of haploid sperm (23) and haploid ovum (23) restores the complete diploid number of 46 chromosomes in the zygote. |
 | **33** | **C** | The pituitary LH surge occurs on Day 14 of a standard 28-day cycle, directly triggering the rupture of the Graafian follicle. |
 | **34** | **D** | The placenta and its embryonic trophoblast tissues secrete hCG to sustain the corpus luteum and maintain high progesterone during early pregnancy. |
 | **35** | **B** | Human gestation lasts precisely 280 days, equivalent to 40 weeks or approximately 9 calendar months from fertilization to birth. |
-| **36** | **B** | Mitotic cleavage doubles cell number ($1 \rightarrow 2 \rightarrow 4 \rightarrow 8 \rightarrow 16 \rightarrow 32$), requiring 4 to 5 divisions to form the morula. |
+| **36** | **B** | Mitotic cleavage doubles cell number (1 → 2 → 4 → 8 → 16 → 32), requiring 4 to 5 divisions to form the morula. |
 | **37** | **B** | The epididymis receives immature sperms for maturation and storage, while the muscular vas deferens transports them toward the urethra during ejaculation. |
 | **38** | **B** | Fertilization strictly requires sperm-ovum union inside the Fallopian tube; tubal blockage prevents gamete meeting and causes sterility. |
 | **39** | **A** | The placenta is formed by the intimate interlocking of maternal endometrial blood vessels and embryonic chorionic villi. |
@@ -355,10 +355,10 @@
 *(Concept: Accessory Glands & Semen)*
 
 **Q44.** Which of the following structural events during early human embryogenesis is listed in the **WRONG** chronological order? *(Concept: Embryonic Development Sequence)*
-- **A)** Zygote $\rightarrow$ Morula $\rightarrow$ Blastocyst $\rightarrow$ Implantation
-- **B)** Ovulation $\rightarrow$ Fertilisation $\rightarrow$ Cleavage $\rightarrow$ Morula
-- **C)** Implantation $\rightarrow$ Embryo (Weeks 1–8) $\rightarrow$ Foetus (Week 9 onward) $\rightarrow$ Parturition
-- **D)** Blastocyst $\rightarrow$ Zygote $\rightarrow$ Cleavage $\rightarrow$ Morula
+- **A)** Zygote → Morula → Blastocyst → Implantation
+- **B)** Ovulation → Fertilisation → Cleavage → Morula
+- **C)** Implantation → Embryo (Weeks 1–8) → Foetus (Week 9 onward) → Parturition
+- **D)** Blastocyst → Zygote → Cleavage → Morula
 *(Concept: Early Embryogenesis Sequence)*
 
 **Q45.** Which of the following statements concerning the placenta is **INCORRECT**? *(Concept: Placental Structure & Barrier)*
@@ -442,7 +442,7 @@
 - **C)** Millions of ova are produced and released simultaneously during a single ovulation event.
 - **D)** The ovum possesses an acrosome cap at its anterior pole to digest maternal cell layers.
 
-**Q54.** **Assertion (A):** The temperature of the testes in human males is maintained $2^\circ\text{C}$ to $3^\circ\text{C}$ lower than the normal core body temperature.  
+**Q54.** **Assertion (A):** The temperature of the testes in human males is maintained 2^°C to 3^°C lower than the normal core body temperature.  
 **Reason (R):** A cooler scrotal environment is strictly required for viable spermatogenesis and normal sperm survival. *(Concept: Scrotal Thermoregulation)*
 - **A)** Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation for Assertion (A).
 - **B)** Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation for Assertion (A).
@@ -463,10 +463,10 @@
 - **D)** Assertion (A) is false, but Reason (R) is true.
 
 **Q57.** Which of the following chronological sequences accurately traces early human embryonic development from fertilization to implantation? *(Concept: Embryonic Development Sequence)*
-- **A)** Zygote $\rightarrow$ Morula $\rightarrow$ Blastocyst $\rightarrow$ Cleavage $\rightarrow$ Implantation
-- **B)** Zygote $\rightarrow$ Cleavage $\rightarrow$ Morula $\rightarrow$ Blastocyst $\rightarrow$ Implantation
-- **C)** Morula $\rightarrow$ Zygote $\rightarrow$ Blastocyst $\rightarrow$ Cleavage $\rightarrow$ Implantation
-- **D)** Blastocyst $\rightarrow$ Zygote $\rightarrow$ Morula $\rightarrow$ Cleavage $\rightarrow$ Implantation
+- **A)** Zygote → Morula → Blastocyst → Cleavage → Implantation
+- **B)** Zygote → Cleavage → Morula → Blastocyst → Implantation
+- **C)** Morula → Zygote → Blastocyst → Cleavage → Implantation
+- **D)** Blastocyst → Zygote → Morula → Cleavage → Implantation
 
 **Q58.** What is the primary function of the amniotic fluid surrounding the developing foetus in the amniotic sac? *(Concept: Amniotic Fluid Functions)*
 - **A)** To secrete progesterone and maintain the thickness of the uterine endometrium
@@ -496,7 +496,7 @@
 | **51** | **B** | The prostate gland secretes an alkaline fluid that neutralizes vaginal acidity to protect and enhance sperm motility. |
 | **52** | **C** | A vasectomy blocks the vas deferens; sperms cannot enter semen, but accessory gland secretions remain unaffected. |
 | **53** | **B** | The ovum is large, non-motile, and packed with cytoplasmic nutrient reserves to support early cleavage divisions. |
-| **54** | **A** | Scrotal thermoregulation keeps testes $2^\circ\text{C}$ to $3^\circ\text{C}$ below core body temperature, which is essential for viable spermatogenesis. |
+| **54** | **A** | Scrotal thermoregulation keeps testes 2^°C to 3^°C below core body temperature, which is essential for viable spermatogenesis. |
 | **55** | **B** | A rapid surge in pituitary LH on Day 14 triggers the rupture of the Graafian follicle and ovulation. |
 | **56** | **D** | Maternal and foetal blood **never mix directly**; they are separated by a placental barrier across which substances diffuse. |
 | **57** | **B** | The zygote undergoes cleavage to form a solid morula, which becomes a hollow blastocyst before implanting in the uterus. |

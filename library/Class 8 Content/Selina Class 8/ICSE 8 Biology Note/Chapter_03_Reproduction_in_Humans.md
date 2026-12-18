@@ -241,7 +241,7 @@ The female reproductive system comprises a pair of **ovaries**, a pair of **Fall
   - *Structure*: Composed of both embryonic tissue (**chorionic villi**) and maternal uterine tissue (**endometrial blood capillaries**). Maternal blood and foetal blood **do not mix directly**; substances diffuse across a thin placental membrane.
   - *Functions*:
     1. **Nutrition**: Supplies glucose, amino acids, vitamins, and minerals from mother to foetus.
-    2. **Respiration**: Delivers oxygen ($\text{O}_2$) from maternal blood to the foetus and removes carbon dioxide ($\text{CO}_2$).
+    2. **Respiration**: Delivers oxygen (O_2) from maternal blood to the foetus and removes carbon dioxide (CO_2).
     3. **Excretion**: Transfers nitrogenous waste products (urea, uric acid) from foetus into mother's bloodstream for removal.
     4. **Endocrine Function**: Secretes vital pregnancy hormones including **hCG** (human Chorionic Gonadotropin), **Progesterone**, and **Oestrogen** to maintain pregnancy.
 - **Amnion & Amniotic Fluid**: The foetus is enclosed within a membranous fluid-filled sac called the **amnion**.
@@ -298,7 +298,7 @@ Day 1 ─────── Day 5 ────────────── Day
 
 #### Q2. Why is the placenta referred to as an intimate transport and endocrine connection between mother and foetus?
 **Reason**: 
-- **Transport Connection**: The placenta consists of embryonic chorionic villi interlocking with maternal uterine blood sinuses, allowing efficient diffusion of nutrients ($\text{glucose, amino acids}$), gases ($\text{O}_2, \text{CO}_2$), and metabolic wastes ($\text{urea}$) without direct mixing of maternal and foetal blood.
+- **Transport Connection**: The placenta consists of embryonic chorionic villi interlocking with maternal uterine blood sinuses, allowing efficient diffusion of nutrients (glucose, amino acids), gases (O_2, CO_2), and metabolic wastes (urea) without direct mixing of maternal and foetal blood.
 - **Endocrine Connection**: The placenta acts as a temporary endocrine gland, secreting crucial hormones like **hCG (human Chorionic Gonadotropin)**, **progesterone**, and **oestrogen** to maintain the uterine lining and sustain pregnancy.
 
 #### Q3. Why does menstruation stop (amenorrhea occur) during pregnancy?
@@ -328,7 +328,7 @@ Day 1 ─────── Day 5 ────────────── Day
    - **5**: Prostate Gland
    - **6**: Urethra
 2. **State the sequence through which sperms pass from their site of formation to their exit from the body.**
-   - *Sequence*: Seminiferous tubules (Testis) $\rightarrow$ Epididymis $\rightarrow$ Vas Deferens $\rightarrow$ Ejaculatory duct $\rightarrow$ Urethra (inside Penis) $\rightarrow$ Exterior.
+   - *Sequence*: Seminiferous tubules (Testis) → Epididymis → Vas Deferens → Ejaculatory duct → Urethra (inside Penis) → Exterior.
 3. **What is the function of structure 5?**
    - *Prostate Gland*: Secretes an alkaline fluid that neutralizes vaginal acidity and activates sperm motility.
 
@@ -388,7 +388,7 @@ Day 1 ─────── Day 5 ────────────── Day
    - **F**: Tail (Flagellum)
 2. **State the function of Acrosome (B) and Mitochondria (E).**
    - **Acrosome (B)**: Contains lytic digestive enzymes that dissolve the egg envelope, allowing the sperm nucleus to enter the ovum.
-   - **Mitochondria (E)**: Provide cellular energy ($\text{ATP}$) to power the flagellar movements of the tail for motility.
+   - **Mitochondria (E)**: Provide cellular energy (ATP) to power the flagellar movements of the tail for motility.
 
 ---
 
@@ -398,7 +398,7 @@ Day 1 ─────── Day 5 ────────────── Day
 *Terms*: Implantation, Ovulation, Parturition, Zygote, Fertilisation, Blastocyst, Morula, Foetus.
 
 **Correct Sequence**:
-$$\text{Ovulation} \longrightarrow \text{Fertilisation} \longrightarrow \text{Zygote} \longrightarrow \text{Morula} \longrightarrow \text{Blastocyst} \longrightarrow \text{Implantation} \longrightarrow \text{Foetus} \longrightarrow \text{Parturition}$$
+$Ovulation \longrightarrow Fertilisation \longrightarrow Zygote \longrightarrow Morula \longrightarrow Blastocyst \longrightarrow Implantation \longrightarrow Foetus \longrightarrow Parturition$
 
 ---
 

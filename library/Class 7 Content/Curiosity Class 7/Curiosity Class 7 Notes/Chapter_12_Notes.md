@@ -10,7 +10,7 @@
 
 ### Study Objectives & Exam Guidelines
 * Distinguish between Earth's **rotation** (day & night, 24 h) and **revolution** (year, ~365 days).
-* Explain why **seasons** happen (Earth's **$23.5^\circ$ axial tilt** + revolution, NOT distance from the Sun) and what **equinoxes** are.
+* Explain why **seasons** happen (Earth's **23.5^° axial tilt** + revolution, NOT distance from the Sun) and what **equinoxes** are.
 * Understand the **Pole Star**, why stars rise **~4 minutes earlier** each night, and why **east** has earlier local Sun-time than west.
 * Compare **solar eclipses** (new Moon) and **lunar eclipses** (full Moon), including apparent sizes and the "blood moon."
 
@@ -20,15 +20,15 @@
 * **Rotation:** Earth spins on its axis **west to east** once every **~24 hours**, causing **day and night**, making the Sun/stars appear to move east to west, and giving places to the **east** earlier sunrise, noon, and sunset.
 * **Revolution:** Earth orbits the Sun once every **~365 days (1 year)**. Different constellations appear in different seasons as Earth's night side faces different parts of space.
 * **Pole Star & Star Shift:** The **Pole Star** lies nearly directly above Earth's rotational axis, so it appears almost fixed. Stars rise about **4 minutes earlier** each night due to combined rotation and revolution (adding up to 24 hours over a year).
-* **Seasons:** Caused by **Earth's axial tilt (~$23.5^\circ$)** combined with revolution—**not** changing distance from the Sun.
+* **Seasons:** Caused by **Earth's axial tilt (~23.5^°)** combined with revolution—**not** changing distance from the Sun.
   * Hemisphere tilted **towards** the Sun → longer days, direct sunlight, **summer**.
   * Hemisphere tilted **away** → shorter days, slanting sunlight, **winter**.
   * Both hemispheres always have **opposite seasons**.
 * **Equinoxes:** Around **21 March** and **22/23 September**, neither hemisphere tilts towards the Sun; day and night are roughly equal (**~12 hours each**) everywhere on Earth.
 * **Polar Extremes:** Around solstices, high latitudes near the poles can experience continuous daylight (**"midnight Sun"**) or continuous darkness for weeks.
-* **Solar Eclipse:** Occurs on a **new Moon** day when the **Moon comes between the Sun and Earth** ($\text{Sun} - \text{Moon} - \text{Earth}$). Moon's small shadow (umbra) covers only a narrow strip of Earth. **Never look directly without proper eye protection.**
+* **Solar Eclipse:** Occurs on a **new Moon** day when the **Moon comes between the Sun and Earth** (Sun - Moon - Earth). Moon's small shadow (umbra) covers only a narrow strip of Earth. **Never look directly without proper eye protection.**
   * *Why does the Moon exactly cover the Sun?* The Sun is ~**400× wider** than the Moon, but also ~**400× farther away**, giving them nearly equal apparent sizes.
-* **Lunar Eclipse:** Occurs on a **full Moon** night when the **Earth comes between the Sun and Moon** ($\text{Sun} - \text{Earth} - \text{Moon}$). Visible over a wide area and **safe to view with the naked eye**. Often looks reddish (**"blood moon"**) as sunlight refracts through Earth's atmosphere.
+* **Lunar Eclipse:** Occurs on a **full Moon** night when the **Earth comes between the Sun and Moon** (Sun - Earth - Moon). Visible over a wide area and **safe to view with the naked eye**. Often looks reddish (**"blood moon"**) as sunlight refracts through Earth's atmosphere.
 * **Synchronous Rotation:** We always see the same side of the Moon because the Moon takes nearly the same time to rotate once as it takes to orbit Earth. Eclipses do not happen every month because the Moon's orbit is **slightly tilted** relative to Earth's orbit.
 
 ---
@@ -48,7 +48,7 @@
 **Answer:** About 4 minutes earlier.
 
 **Q5. What is the tilt of Earth's axis relative to its orbital plane?**
-**Answer:** About $23.5^\circ$.
+**Answer:** About 23.5^°.
 
 **Q6. Around which two dates do equinoxes occur?**
 **Answer:** 21 March and 22/23 September.
@@ -118,7 +118,7 @@
 
 | Basis | Solar Eclipse | Lunar Eclipse |
 | :--- | :--- | :--- |
-| **Alignment** | $\text{Sun} - \text{Moon} - \text{Earth}$ | $\text{Sun} - \text{Earth} - \text{Moon}$ |
+| **Alignment** | Sun - Moon - Earth | Sun - Earth - Moon |
 | **Moon phase** | New Moon day | Full Moon night |
 | **Visibility** | Narrow strip of Earth (brief) | Wide night side of Earth |
 | **Eye safety** | **Unsafe** without eye protection | **Safe** with naked eye |
@@ -129,8 +129,8 @@
 
 #### 1. Multiple-Choice Questions (1 Mark Each)
 **Q1. Seasons on Earth are caused by:**
-(a) Earth's changing distance from the Sun (b) Earth's axial tilt ($23.5^\circ$) and revolution (c) The Moon's orbit (d) Solar eclipses
-**Answer:** (b) Earth's axial tilt ($23.5^\circ$) and revolution
+(a) Earth's changing distance from the Sun (b) Earth's axial tilt (23.5^°) and revolution (c) The Moon's orbit (d) Solar eclipses
+**Answer:** (b) Earth's axial tilt (23.5^°) and revolution
 
 **Q2. A lunar eclipse occurs when:**
 (a) Moon comes between Sun and Earth (b) Earth comes between Sun and Moon (c) Sun comes between Earth and Moon (d) On a new Moon day
@@ -149,4 +149,4 @@
 
 ### Quick Revision & Exam Success Strategy
 * **Eclipses:** **S-M-E** = Solar (New Moon, unsafe) | **S-E-M** = Lunar (Full Moon, safe, "blood moon").
-* **Key Numbers:** Rotation = **24 h** | Revolution = **365 days** | Tilt = **$23.5^\circ$** | Star shift = **4 min earlier/night** | Apparent size ratio = **~400×**.
+* **Key Numbers:** Rotation = **24 h** | Revolution = **365 days** | Tilt = **23.5^°** | Star shift = **4 min earlier/night** | Apparent size ratio = **~400×**.

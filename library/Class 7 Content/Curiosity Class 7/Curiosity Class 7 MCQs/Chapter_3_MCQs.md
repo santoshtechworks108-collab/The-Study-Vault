@@ -83,7 +83,7 @@
 | 6 | **B** | Graphite is a form of carbon and serves as a non-metal conductor of electricity. |
 | 7 | **C** | Rubber and plastic are insulators that block current flow and prevent electrical shocks. |
 | 8 | **B** | In standard circuit diagrams, an electric bulb is symbolised by a circle containing an X. |
-| 9 | **C** | Cells connected in series have their voltages added up ($1.5\text{ V} \times 3 = 4.5\text{ V}$). |
+| 9 | **C** | Cells connected in series have their voltages added up (1.5 V × 3 = 4.5 V). |
 | 10 | **B** | Because all components in a series circuit share a single path, a break anywhere stops current everywhere. |
 
 ---
@@ -161,7 +161,7 @@
 | 15 | **A** | Incandescent lamps rely on a heated filament, while LEDs operate without a filament. |
 | 16 | **D** | A plastic ruler is made of synthetic polymer, which blocks electric current completely. |
 | 17 | **C** | Rubber and plastic insulation prevent current leakage, shocks, and accidental short circuits. |
-| 18 | **D** | Four 1.5 V cells in series add up their voltages ($1.5 \times 4 = 6.0\text{ V}$). |
+| 18 | **D** | Four 1.5 V cells in series add up their voltages (1.5 × 4 = 6.0 V). |
 | 19 | **B** | In a parallel circuit, independent branches allow current to flow even if one branch breaks. |
 | 20 | **C** | A switch opens or closes the path to control current without generating any energy itself. |
 
@@ -251,7 +251,7 @@
 | 27 | **B** | Graphite is a non-metal exception that successfully conducts electricity. |
 | 28 | **A** | Parallel lines in a cell symbol represent its positive and negative terminals. |
 | 29 | **B** | Plastic and rubber coatings prevent current leakage, shocks, and accidental short circuits. |
-| 30 | **D** | Four 1.5 V cells in series add up their voltages ($4 \times 1.5\text{ V} = 6.0\text{ V}$). |
+| 30 | **D** | Four 1.5 V cells in series add up their voltages (4 × 1.5 V = 6.0 V). |
 
 ---
 
@@ -322,7 +322,7 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Total voltage in series is the sum of individual cell voltages ($4 \times 1.5\text{ V} = 6.0\text{ V}$). |
+| 31 | **D** | Total voltage in series is the sum of individual cell voltages (4 × 1.5 V = 6.0 V). |
 | 32 | **B** | In a series circuit, all components share a single continuous path; a break anywhere stops current everywhere. |
 | 33 | **C** | Bypassing the switch makes the bulb glow, proving the switch was failing to close the circuit path. |
 | 34 | **B** | In a parallel circuit, independent branches ensure a break in one does not interrupt current in others. |
@@ -330,7 +330,7 @@
 | 36 | **C** | All listed items—including graphite, a notable non-metal exception—are electrical conductors. |
 | 37 | **C** | An LED requires correct polarity to glow, working only when oriented properly. |
 | 38 | **B** | A switch does not generate energy; it only controls the continuity of the circuit path. |
-| 39 | **C** | Total voltage is calculated by multiplying cell count by individual voltage ($5 \times 1.5\text{ V} = 7.5\text{ V}$). |
+| 39 | **C** | Total voltage is calculated by multiplying cell count by individual voltage (5 × 1.5 V = 7.5 V). |
 | 40 | **B** | Rubber and plastic insulation prevent current leakage, shocks, and accidental short circuits. |
 
 ---
@@ -494,7 +494,7 @@ Reason (R): Rubber is an electrical insulator that blocks current flow and prote
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | An electric cell is a portable source of electrical energy with distinct positive and negative terminals. |
-| 52 | **D** | Connecting four 1.5 V cells in series adds their voltages together ($4 \times 1.5\text{ V} = 6.0\text{ V}$). |
+| 52 | **D** | Connecting four 1.5 V cells in series adds their voltages together (4 × 1.5 V = 6.0 V). |
 | 53 | **C** | The longer lead of an LED represents its positive terminal, while the shorter lead represents the negative terminal. |
 | 54 | **C** | In a series circuit, all components share a single path; if one breaks, the entire circuit opens and all components stop working. |
 | 55 | **B** | Graphite is a non-metal (a form of carbon) that serves as a notable exception by conducting electricity. |

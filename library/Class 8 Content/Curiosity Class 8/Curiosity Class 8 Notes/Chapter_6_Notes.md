@@ -10,7 +10,7 @@
 ---
 
 ### STUDY OBJECTIVES & EXAM INSTRUCTIONS
-* Covers complete theory, 1 to 5 mark Q&A, solved numericals ($P = F/A$ and $P = h\rho g$), assertion–reason questions, MCQs, HOTS, and Case-Based Questions.
+* Covers complete theory, 1 to 5 mark Q&A, solved numericals (P = F/A and P = h\rho g), assertion–reason questions, MCQs, HOTS, and Case-Based Questions.
 * Includes comparative tables for Sea Breeze vs Land Breeze, Solid Pressure vs Liquid Pressure, and Thunderstorm Safety vs Cyclone Safety.
 * Highlights atmospheric pressure, rubber sucker & banner-hole explanations, lightning/thunder formation, cyclone eye/eyewall, and Coriolis spin direction.
 
@@ -22,13 +22,13 @@
 **Answer:** Pressure is the force acting per unit area of a surface.
 
 **Q2. What is the SI unit of pressure?**  
-**Answer:** **Pascal (Pa)**, where $1\text{ Pa} = 1\text{ N/m}^2$.
+**Answer:** **Pascal (Pa)**, where 1 Pa = 1 N/m^2.
 
 **Q3. Write the formula for pressure.**  
-**Answer:** $P = \frac{F}{A}$, where $F$ is force and $A$ is area.
+**Answer:** P = F/A, where F is force and A is area.
 
 **Q4. Define one pascal.**  
-**Answer:** One pascal is the pressure produced when a force of $1\text{ N}$ acts on an area of $1\text{ m}^2$.
+**Answer:** One pascal is the pressure produced when a force of 1 N acts on an area of 1 m^2.
 
 **Q5. How does pressure change if area decreases while force stays constant?**  
 **Answer:** Pressure **increases** (same force over a smaller area produces greater pressure).
@@ -37,7 +37,7 @@
 **Answer:** Its sharp edge has a **smaller area**, producing greater pressure for the same applied force.
 
 **Q7. Write the formula for liquid pressure at rest.**  
-**Answer:** $P = h\rho g$, where $h$ is depth/height, $\rho$ is density, and $g$ is acceleration due to gravity.
+**Answer:** P = h\rho g, where h is depth/height, \rho is density, and g is acceleration due to gravity.
 
 **Q8. In which directions does liquid pressure act?**  
 **Answer:** In **all directions**—downwards on the base, sideways on the walls, and throughout the liquid.
@@ -102,9 +102,9 @@
 
 **Q2. List three factors on which liquid pressure depends.**  
 **Answer:**
-1. Height or depth ($h$) of the liquid column above the point.
-2. Density ($\rho$) of the liquid.
-3. Acceleration due to gravity ($g$).
+1. Height or depth (h) of the liquid column above the point.
+2. Density (\rho) of the liquid.
+3. Acceleration due to gravity (g).
 
 **Q3. Why does a rubber sucker stick to a smooth surface better than a rough surface?**  
 **Answer:** Pressing the sucker pushes out much of the air inside, so higher outside **atmospheric pressure** pushes it against the surface. A smooth surface forms a better seal, while a rough surface lets air leak back in easily.
@@ -175,7 +175,7 @@
 ## SECTION E — REASONING-BASED QUESTIONS (HOTS)
 
 **Q1. A hole near the bottom of a water-filled container shoots water farther than a hole near the top. Why?**  
-**Answer:** Liquid pressure increases with depth ($P = h\rho g$). The lower hole has a greater water column height above it, so water exits under higher pressure.
+**Answer:** Liquid pressure increases with depth (P = h\rho g). The lower hole has a greater water column height above it, so water exits under higher pressure.
 
 **Q2. Why do both lightning and thunder occur at the same time yet we hear thunder after seeing lightning?**  
 **Answer:** Light travels much faster than sound, so the flash reaches our eyes almost instantly while the sound of thunder takes longer to reach our ears.
@@ -190,20 +190,20 @@
 
 ## SECTION F — SOLVED NUMERICALS & FORMULAE
 
-* **Solid Pressure Formula:** $P = \frac{F}{A}$ (SI unit: **Pa** = $\text{N/m}^2$)
-* **Liquid Pressure Formula:** $P = h\rho g$
+* **Solid Pressure Formula:** P = F/A (SI unit: **Pa** = N/m^2)
+* **Liquid Pressure Formula:** P = h\rho g
 
-**Q1. A block exerts a force of 500 N on the ground through a base area of $0.5\text{ m}^2$. Find the pressure.**  
+**Q1. A block exerts a force of 500 N on the ground through a base area of 0.5 m^2. Find the pressure.**  
 **Solution:**
-$$P = \frac{F}{A} = \frac{500}{0.5} = \mathbf{1000\text{ Pa}}$$
+$P = F/A = 500/0.5 = \mathbf{1000 Pa}
 
-**Q2. A nail with a tip area of $0.001\text{ m}^2$ is struck with a force of 50 N. Find the pressure at its tip.**  
+**Q2. A nail with a tip area of 0.001 m^2 is struck with a force of 50 N. Find the pressure at its tip.**  
 **Solution:**
-$$P = \frac{F}{A} = \frac{50}{0.001} = \mathbf{50000\text{ Pa}}$$
+P = F/A = 50/0.001 = \mathbf{50000 Pa}
 
 **Q3. Two identical vessels hold water to heights of 20 cm and 40 cm. Compare the pressure at their bases.**  
-**Solution:** Since $P = h\rho g$ is directly proportional to $h$ for the same liquid:
-$$\frac{P_2}{P_1} = \frac{40}{20} = 2$$
+**Solution:** Since P = h\rho g is directly proportional to h for the same liquid:
+P_2/P_1 = 40/20 = 2
 The 40 cm vessel has **twice the pressure** at its base compared with the 20 cm vessel.
 
 ---
@@ -223,8 +223,8 @@ The 40 cm vessel has **twice the pressure** at its base compared with the 20 cm 
 
 | Type | Formula | Key Relationship |
 | :--- | :--- | :--- |
-| Solid surface pressure | $P = \frac{F}{A}$ | Increases with ↑ Force or ↓ Area |
-| Liquid pressure | $P = h\rho g$ | Increases with ↑ Depth ($h$) or ↑ Density ($\rho$) |
+| Solid surface pressure | P = F/A | Increases with ↑ Force or ↓ Area |
+| Liquid pressure | P = h\rho g | Increases with ↑ Depth (h) or ↑ Density (\rho) |
 | Atmospheric pressure | Weight of air column | Decreases with ↑ Altitude |
 
 ---
@@ -234,7 +234,7 @@ The 40 cm vessel has **twice the pressure** at its base compared with the 20 cm 
 **Q1. What is the SI unit of pressure?**  
 **Answer:** (b) Pascal (Pa)
 
-**Q2. A force of 500 N acting on an area of $0.5\text{ m}^2$ produces a pressure of:**  
+**Q2. A force of 500 N acting on an area of 0.5 m^2 produces a pressure of:**  
 **Answer:** (c) 1000 Pa
 
 **Q3. Liquid pressure at rest depends on:**  
@@ -266,7 +266,7 @@ The 40 cm vessel has **twice the pressure** at its base compared with the 20 cm 
 ## SECTION I — FILL IN THE BLANKS
 
 1. Pressure is force acting per unit **area**.
-2. The SI unit of pressure is the **pascal (Pa)** ($1\text{ N/m}^2$).
+2. The SI unit of pressure is the **pascal (Pa)** (1 N/m^2).
 3. Liquid pressure increases with **depth (height)** of the liquid column.
 4. Atmospheric pressure is caused by the **weight** of the air surrounding Earth.
 5. Wind moves from **higher** pressure towards **lower** pressure.
@@ -280,8 +280,8 @@ The 40 cm vessel has **twice the pressure** at its base compared with the 20 cm 
 
 ## SECTION J — TRUE OR FALSE (WITH REASONS)
 
-1. Same force over a smaller area produces greater pressure. — **True** ($P = F/A$).
-2. Liquid pressure depends on the width and shape of the container. — **False** (Depends on depth, density, and $g$.)
+1. Same force over a smaller area produces greater pressure. — **True** (P = F/A).
+2. Liquid pressure depends on the width and shape of the container. — **False** (Depends on depth, density, and g.)
 3. Atmospheric pressure increases with altitude. — **False** (It decreases with increasing altitude.)
 4. A sea breeze blows from land to sea during the day. — **False** (It blows from sea to land during the day.)
 5. The eye of a cyclone is a region of very high pressure. — **False** (It is a region of very *low* pressure.)
@@ -314,7 +314,7 @@ A weather bulletin reports a low-pressure system intensifying over warm ocean wa
 ---
 
 ### Class 8 Science Exam Success Strategy
-* Master both formulas: **$P = F/A$** (solid pressure) and **$P = h\rho g$** (liquid pressure).
+* Master both formulas: **P = F/A** (solid pressure) and **P = h\rho g$** (liquid pressure).
 * Keep coastal breezes clear: **Day = Sea → Land (Sea Breeze)**; **Night = Land → Sea (Land Breeze)**.
 * Remember the **eye of a cyclone** is **calm + VERY LOW pressure** (surrounded by the **eyewall** with strongest winds).
 * Know why **holes in banners** and **slightly open windows** help equalise pressure differences during storms.

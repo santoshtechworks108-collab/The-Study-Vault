@@ -164,7 +164,7 @@
 **Answer:** 
 1. The name consists of two words: the generic name (*Naja*) and the specific epithet (*naja*).
 2. The first letter of the genus name must be capitalized (*Naja*), while the species name begins with a lowercase letter (*naja*).
-3. When printed, the entire binomial name must be in *italics* (or underlined separately if handwritten, e.g., $\underline{\text{Naja}}\text{ }\underline{\text{naja}}$) to indicate its Latinized origin.
+3. When printed, the entire binomial name must be in *italics* (or underlined separately if handwritten, e.g., \underline{Naja} \underline{naja}) to indicate its Latinized origin.
 
 **Q5. Discuss how understanding phylogenetic classification (evolutionary history) has modified older classification systems.**  
 **Answer:** Older classification systems (like Aristotle's or early artificial systems) grouped organisms based on easily observable superficial traits (e.g., flying vs. walking animals, or plants classified solely by height). Modern phylogenetic classification utilizes evolutionary descent, fossil records, biochemical pathways, anatomical homologies, and DNA/RNA sequencing. This has led to major revisions—for instance, fungi were removed from plants and placed in their own kingdom due to biochemical and nutritional divergences, and prokaryotes were divided into distinct domains based on molecular phylogeny.

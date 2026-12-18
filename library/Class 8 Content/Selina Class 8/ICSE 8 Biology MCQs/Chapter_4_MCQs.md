@@ -22,13 +22,13 @@
 - **C) Saprophytic fungi**
 - **D) Humus content**
 
-**Q3.** Organisms that synthesize complex organic food from simple inorganic raw materials ($CO_2$ and $H_2O$) using solar energy are classified as: *(Concept: Autotrophs vs Heterotrophs)*
+**Q3.** Organisms that synthesize complex organic food from simple inorganic raw materials (CO_2 and H_2O) using solar energy are classified as: *(Concept: Autotrophs vs Heterotrophs)*
 - **A)** Primary consumers
 - **B)** Saprophytes
 - **C)** Autotrophs (Producers)
 - **D)** Heterotrophic scavengers
 
-**Q4.** In a terrestrial food chain comprising grass $\rightarrow$ grasshopper $\to$ frog $\to$ snake $\to$ peacock, which organism occupies the third trophic level ($T_3$)? *(Concept: Trophic Levels)*
+**Q4.** In a terrestrial food chain comprising grass → grasshopper \to frog \to snake \to peacock, which organism occupies the third trophic level (T_3)? *(Concept: Trophic Levels)*
 - **A)** Grass
 - **B)** Grasshopper
 - **C)** Frog
@@ -64,11 +64,11 @@
 - **C)** Cyanobacteria and algae
 - **D)** Zooplankton and protozoa
 
-**Q10.** If $5,000 \text{ Joules}$ of solar energy is trapped by producers ($T_1$) in a food chain, how much energy (in Joules) is transferred to secondary consumers ($T_3$)? *(Concept: Energy Flow Calculations)*
-- **A)** $5,000 \text{ J}$
-- **B)** $500 \text{ J}$
-- **C)** $50 \text{ J}$
-- **D)** $5 \text{ J}$
+**Q10.** If 5,000  Joules of solar energy is trapped by producers (T_1) in a food chain, how much energy (in Joules) is transferred to secondary consumers (T_3)? *(Concept: Energy Flow Calculations)*
+- **A)** 5,000  J
+- **B)** 500  J
+- **C)** 50  J
+- **D)** 5  J
 
 ---
 
@@ -78,13 +78,13 @@
 | 1 | **B** | "Oikos" translates directly from Greek to mean "house" or "dwelling place." |
 | 2 | **B** | Sunlight (light) regulates photoperiodism, plant germination, and animal behavioral cycles. |
 | 3 | **C** | Autotrophs (producers) convert inorganic substances into organic food via photosynthesis. |
-| 4 | **C** | Frogs feed on grasshoppers ($T_2$), placing them at the secondary consumer ($T_3$) level. |
+| 4 | **C** | Frogs feed on grasshoppers (T_2), placing them at the secondary consumer (T_3) level. |
 | 5 | **D** | 90% of energy is lost as metabolic heat and respiration, leaving only 10% for the next trophic level. |
 | 6 | **C** | The pyramid of energy is always upright because energy is progressively lost at every metabolic transfer. |
 | 7 | **C** | Symbiosis or mutualism describes a mutually beneficial interaction (+/+) between two species. |
 | 8 | **B** | Organisms must live, feed, and complete life cycles within a habitat to be part of its ecosystem. |
 | 9 | **B** | Fungi and bacteria secrete extracellular enzymes to decompose organic wastes into inorganic soil nutrients. |
-| 10 | **C** | Applying Lindeman's 10% Law twice ($T_1 \to T_2 \to T_3$): $5000 \times 0.10 \times 0.10 = 50 \text{ J}$. |
+| 10 | **C** | Applying Lindeman's 10% Law twice (T_1 \to T_2 \to T_3): 5000 × 0.10 × 0.10 = 50  J. |
 
 ---
 
@@ -133,16 +133,16 @@
 - **D)** Commensalism
 
 **Q18.** In the biological process of biomagnification (bioaccumulation), where do non-biodegradable toxic substances (like DDT or heavy metals) reach their highest concentration? *(Concept: Biomagnification)*
-- **A)** Producers ($T_1$)
-- **B)** Primary Consumers ($T_2$)
-- **C)** Top Carnivores ($T_4$)
+- **A)** Producers (T_1)
+- **B)** Primary Consumers (T_2)
+- **C)** Top Carnivores (T_4)
 - **D)** Decomposers and Soil Sediments
 
-**Q19.** If $8,000 \text{ Joules}$ of energy is trapped by producers ($T_1$) in a freshwater food chain, how much energy (in Joules) is available to the secondary consumers ($T_3$)? *(Concept: Energy Flow Calculations)*
-- **A)** $8,000 \text{ J}$
-- **B)** $800 \text{ J}$
-- **C)** $80 \text{ J}$
-- **D)** $8 \text{ J}$
+**Q19.** If 8,000  Joules of energy is trapped by producers (T_1) in a freshwater food chain, how much energy (in Joules) is available to the secondary consumers (T_3)? *(Concept: Energy Flow Calculations)*
+- **A)** 8,000  J
+- **B)** 800  J
+- **C)** 80  J
+- **D)** 8  J
 
 **Q20.** Which organisms secrete extracellular digestive enzymes to break down dead organic carcasses into simple mineral nutrients, functioning as mineral recyclers? *(Concept: Decomposers & Reducers)*
 - **A)** Autotrophic algae
@@ -164,7 +164,7 @@
 | 16 | **B** | Competition for **light** in dense tropical rain forest canopies drives plants like epiphytes to grow on taller trees. |
 | 17 | **C** | Lichens represent **mutualistic symbiosis** where both algal and fungal partners benefit mutually (+/+). |
 | 18 | **C** | Non-biodegradable toxins undergo biomagnification, accumulating at increasingly higher concentrations in **top carnivores** at the apex. |
-| 19 | **C** | Following Lindeman's 10% law: $T_1 = 8,000\text{J} \rightarrow T_2 = 800\text{J} \rightarrow T_3 = \mathbf{80\text{ J}}$. |
+| 19 | **C** | Following Lindeman's 10% law: T_1 = 8,000J → T_2 = 800J → T_3 = \mathbf{80 J}. |
 | 20 | **B** | **Saprophytic bacteria and fungi** act as decomposers, releasing extracellular enzymes to recycle minerals back into the ecosystem. |
 
 ---
@@ -195,11 +195,11 @@
 - **C)** Algae and Fungus
 - **D)** Bee and Flower
 
-**Q25.** If $25,000 \text{ Joules}$ of solar energy is trapped by producers ($T_1$) in a forest food chain, how much energy (in Joules) is available to the secondary consumers ($T_3$)? *(Concept: Energy Flow Calculations)*
-- **A)** $25,000 \text{ J}$
-- **B)** $2,500 \text{ J}$
-- **C)** $250 \text{ J}$
-- **D)** $25 \text{ J}$
+**Q25.** If 25,000  Joules of solar energy is trapped by producers (T_1) in a forest food chain, how much energy (in Joules) is available to the secondary consumers (T_3)? *(Concept: Energy Flow Calculations)*
+- **A)** 25,000  J
+- **B)** 2,500  J
+- **C)** 250  J
+- **D)** 25  J
 
 **Q26.** Which of the following animals acts as a scavenger that feeds on dead animal carcasses, thereby assisting decomposers in breaking down organic waste? *(Concept: Scavengers vs Decomposers)*
 - **A)** Frog
@@ -225,11 +225,11 @@
 - **C)** Release of toxic defense chemicals against herbivores
 - **D)** Conversion of atmospheric nitrogen gas into nitrates
 
-**Q30.** If $4 \text{ Joules}$ of energy reaches a tertiary consumer ($T_4$) in a food chain, how much energy was originally fixed by the producers ($T_1$) at the base? *(Concept: Reverse Energy Calculations)*
-- **A)** $40 \text{ J}$
-- **B)** $400 \text{ J}$
-- **C)** $4,000 \text{ J}$
-- **D)** $40,000 \text{ J}$
+**Q30.** If 4  Joules of energy reaches a tertiary consumer (T_4) in a food chain, how much energy was originally fixed by the producers (T_1) at the base? *(Concept: Reverse Energy Calculations)*
+- **A)** 40  J
+- **B)** 400  J
+- **C)** 4,000  J
+- **D)** 40,000  J
 
 ---
 
@@ -241,28 +241,28 @@
 | 22 | **C** | A single tree ecosystem exhibits an inverted pyramid of numbers because one large tree supports countless herbivorous birds and thousands of parasites. |
 | 23 | **B** | The pond biomass pyramid is inverted because small, fast-reproducing phytoplankton maintain a low standing crop biomass while supporting a larger biomass of zooplankton and fish. |
 | 24 | **B** | Ticks living on the exterior body of dogs represent an ectoparasitic (+/-) relationship where the parasite feeds on blood and harms the host. |
-| 25 | **C** | Following Lindeman's 10% Law, $T_1 = 25,000 \text{ J}$, $T_2 = 2,500 \text{ J}$, and $T_3 = 25,000 \times 0.10 \times 0.10 = 250 \text{ J}$. |
+| 25 | **C** | Following Lindeman's 10% Law, T_1 = 25,000  J, T_2 = 2,500  J, and T_3 = 25,000 × 0.10 × 0.10 = 250  J. |
 | 26 | **B** | Vultures act as scavengers feeding on dead animal carcasses, initiating the breakdown of organic waste before saprophytic decomposers take over. |
 | 27 | **C** | Energy pyramids are always upright because 90% of energy is lost as metabolic heat at every successive trophic transition. |
 | 28 | **B** | Tropical rain forests feature high temperatures, heavy rainfall, and dense evergreen broad-leaved trees like mahogany and ebony. |
 | 29 | **B** | In lichens, the fungus provides water, essential mineral nutrients, and mechanical anchorage, while the alga supplies synthesized food. |
-| 30 | **D** | Using reverse 10% calculations: $T_4 = 4 \text{ J} \implies T_3 = 40 \text{ J} \implies T_2 = 400 \text{ J} \implies T_1 = 4,000 \text{ J}$ (Wait: $4 \times 10 \times 10 \times 10 = 40,000 \text{ J}$). |
+| 30 | **D** | Using reverse 10% calculations: T_4 = 4  J \implies T_3 = 40  J \implies T_2 = 400  J \implies T_1 = 4,000  J (Wait: 4 × 10 × 10 × 10 = 40,000  J). |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** In a grassland food chain, if primary producers ($T_1$) successfully trap $60,000 \text{ Joules}$ of solar energy via photosynthesis, how much energy (in Joules) reaches the tertiary consumers ($T_4$) according to Lindeman’s 10% Law? *(Concept: Energy Flow Calculations)*
-- **A)** $6,000 \text{ Joules}$
-- **B)** $600 \text{ Joules}$
-- **C)** $60 \text{ Joules}$
-- **D)** $6 \text{ Joules}$
+**Q31.** In a grassland food chain, if primary producers (T_1) successfully trap 60,000  Joules of solar energy via photosynthesis, how much energy (in Joules) reaches the tertiary consumers (T_4) according to Lindeman’s 10% Law? *(Concept: Energy Flow Calculations)*
+- **A)** 6,000  Joules
+- **B)** 600  Joules
+- **C)** 60  Joules
+- **D)** 6  Joules
 
-**Q32.** A marine food chain operates as: Phytoplankton $\to$ Zooplankton $\to$ Small Fish $\to$ Large Carnivorous Fish. If the large carnivorous fish ($T_4$) contain $1.5 \text{ Joules}$ of energy, how much solar energy was originally fixed by the phytoplankton ($T_1$) at the base? *(Concept: Reverse Energy Calculations)*
-- **A)** $150 \text{ Joules}$
-- **B)** $1,500 \text{ Joules}$
-- **C)** $15,000 \text{ Joules}$
-- **D)** $150,000 \text{ Joules}$
+**Q32.** A marine food chain operates as: Phytoplankton \to Zooplankton \to Small Fish \to Large Carnivorous Fish. If the large carnivorous fish (T_4) contain 1.5  Joules of energy, how much solar energy was originally fixed by the phytoplankton (T_1) at the base? *(Concept: Reverse Energy Calculations)*
+- **A)** 150  Joules
+- **B)** 1,500  Joules
+- **C)** 15,000  Joules
+- **D)** 150,000  Joules
 
 **Q33.** Which ecological pyramid is characterized by a single large producer supporting hundreds of herbivorous birds and thousands of microscopic ectoparasites, resulting in an inverted graphical shape? *(Concept: Pyramid of Numbers - Inverted)*
 - **A)** Pyramid of Energy in a forest
@@ -282,17 +282,17 @@
 - **C)** Zooplankton consume more solar energy than green plants.
 - **D)** Water temperature increases the metabolic rate of top carnivores infinitely.
 
-**Q36.** A forest food chain comprises: Oak Tree $\to$ Caterpillar $\to$ Blue Tit $\to$ Sparrowhawk. If the caterpillar population ($T_2$) has accumulated $8,400 \text{ Joules}$ of energy, calculate the energy available to the Sparrowhawk ($T_4$). *(Concept: Multistep 10% Law Calculations)*
-- **A)** $840 \text{ Joules}$
-- **B)** $84 \text{ Joules}$
-- **C)** $8.4 \text{ Joules}$
-- **D)** $0.84 \text{ Joules}$
+**Q36.** A forest food chain comprises: Oak Tree \to Caterpillar \to Blue Tit \to Sparrowhawk. If the caterpillar population (T_2) has accumulated 8,400  Joules of energy, calculate the energy available to the Sparrowhawk (T_4). *(Concept: Multistep 10% Law Calculations)*
+- **A)** 840  Joules
+- **B)** 84  Joules
+- **C)** 8.4  Joules
+- **D)** 0.84  Joules
 
-**Q37.** In an agricultural experiment, an insecticide containing a non-biodegradable chemical is sprayed onto a crop field. As the chemical moves through the food chain (Crop $\to$ Insect $\to$ Frog $\to$ Snake $\to$ Hawk), where will the highest tissue concentration of the toxin be recorded? *(Concept: Biomagnification Analysis)*
-- **A)** In the crop plants ($T_1$)
-- **B)** In the insect herbivores ($T_2$)
-- **C)** In the frogs ($T_3$)
-- **D)** In the hawk apex predators ($T_5$)
+**Q37.** In an agricultural experiment, an insecticide containing a non-biodegradable chemical is sprayed onto a crop field. As the chemical moves through the food chain (Crop \to Insect \to Frog \to Snake \to Hawk), where will the highest tissue concentration of the toxin be recorded? *(Concept: Biomagnification Analysis)*
+- **A)** In the crop plants (T_1)
+- **B)** In the insect herbivores (T_2)
+- **C)** In the frogs (T_3)
+- **D)** In the hawk apex predators (T_5)
 
 **Q38.** A herd of wild cattle visits a freshwater lake daily to drink water and cool their bodies. From an ecological perspective, why are these cattle excluded from the lake's biotic community? *(Concept: Ecosystem Boundary & Habitat Criteria)*
 - **A)** Because cattle are abiotic components of the biosphere.
@@ -300,11 +300,11 @@
 - **C)** Because cattle consume excessive dissolved oxygen from the water.
 - **D)** Because cattle secrete organic toxins that inhibit phytoplankton growth.
 
-**Q39.** If $50,000 \text{ Joules}$ of incident solar energy strikes the canopy of a tropical rain forest, approximately how much energy is fixed by green plants through photosynthesis, assuming average conversion efficiency of Photosynthetically Active Radiation (PAR)? *(Concept: Solar Energy Fixation Rate)*
-- **A)** $5,000 \text{ to } 10,000 \text{ Joules}$
-- **B)** $500 \text{ to } 1,000 \text{ Joules}$
-- **C)** $50 \text{ to } 100 \text{ Joules}$
-- **D)** Exactly $25,000 \text{ Joules}$
+**Q39.** If 50,000  Joules of incident solar energy strikes the canopy of a tropical rain forest, approximately how much energy is fixed by green plants through photosynthesis, assuming average conversion efficiency of Photosynthetically Active Radiation (PAR)? *(Concept: Solar Energy Fixation Rate)*
+- **A)** 5,000  to  10,000  Joules
+- **B)** 500  to  1,000  Joules
+- **C)** 50  to  100  Joules
+- **D)** Exactly 25,000  Joules
 
 **Q40.** Which pair of organisms represents an obligate mutualistic relationship where neither species can survive independently without nutritional or structural cooperation (+/+)? *(Concept: Symbiosis vs Parasitism Analysis)*
 - **A)** Tapeworm and Human intestine
@@ -318,15 +318,15 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **31** | **C** | $T_1 = 60,000 \text{ J} \implies T_2 = 6,000 \text{ J} \implies T_3 = 600 \text{ J} \implies T_4 = 60 \text{ Joules}$ (applying $10\%$ at each step). |
-| **32** | **D** | Reverse calculation: $1.5 \text{ J} \times 10 \times 10 \times 10 = 150,000 \text{ Joules}$ original solar energy fixed by $T_1$. |
-| **33** | **C** | A single tree ($T_1$) supports many birds ($T_2$), which support thousands of parasites ($T_3$), creating an inverted pyramid of numbers. |
+| **31** | **C** | T_1 = 60,000  J \implies T_2 = 6,000  J \implies T_3 = 600  J \implies T_4 = 60  Joules (applying 10\% at each step). |
+| **32** | **D** | Reverse calculation: 1.5  J × 10 × 10 × 10 = 150,000  Joules original solar energy fixed by T_1. |
+| **33** | **C** | A single tree (T_1) supports many birds (T_2), which support thousands of parasites (T_3), creating an inverted pyramid of numbers. |
 | **34** | **B** | Energy is continuously lost as metabolic heat at every trophic transfer, ensuring the energy pyramid is always upright. |
 | **35** | **B** | Phytoplankton have low standing biomass due to rapid grazing, but high turnover/reproduction rates sustain larger consumer biomass. |
-| **36** | **C** | $T_2 = 8,400 \text{ J} \implies T_3 \text{ (Blue Tit)} = 840 \text{ J} \implies T_4 \text{ (Sparrowhawk)} = 84 \text{ Joules}$. *(Wait: calculation check: $8,400 \times 0.1 = 840$ ($T_3$), $840 \times 0.1 = 84$ ($T_4$). Correct Answer is **B** ($84 \text{ Joules}$).)* |
+| **36** | **C** | T_2 = 8,400  J \implies T_3  (Blue Tit) = 840  J \implies T_4  (Sparrowhawk) = 84  Joules. *(Wait: calculation check: 8,400 × 0.1 = 840 (T_3), 840 × 0.1 = 84 (T_4). Correct Answer is **B** (84  Joules).)* |
 | **37** | **D** | Biomagnification causes non-biodegradable toxins to multiply in concentration at each successive trophic level, peaking at the apex. |
 | **38** | **B** | Organisms must live, feed, and complete their life cycles within an ecosystem to be classified as its biotic constituents. |
-| **39** | **B** | Green plants trap approximately $1\%$ to $2\%$ of incident PAR; $1\%$ to $2\%$ of $50,000 \text{ J}$ is $500 \text{ to } 1,000 \text{ Joules}$. |
+| **39** | **B** | Green plants trap approximately 1\% to 2\% of incident PAR; 1\% to 2\% of 50,000  J is 500  to  1,000  Joules. |
 | **40** | **B** | Lichens represent a classic mutualistic symbiosis between an alga and a fungus where both partners derive mutual nutritional benefits. |
 
 ---
@@ -342,15 +342,15 @@
 
 **Q42.** Identify the statement that is **INCORRECT** regarding abiotic physical and chemical factors in an ecosystem: *(Concept: Abiotic Components Exceptions)*
 - **A)** Sunlight intensity and duration directly dictate plant photoperiodism and flowering cycles.
-- **B)** Atmospheric nitrogen gas ($N_2$) can be directly absorbed and utilized by green plant leaves for cellular protein synthesis.
+- **B)** Atmospheric nitrogen gas (N_2) can be directly absorbed and utilized by green plant leaves for cellular protein synthesis.
 - **C)** Soil acts as a physical reservoir for mineral ions like nitrates, phosphates, and potassium.
 - **D)** Temperature fluctuations directly dictate the metabolic enzyme efficiency and geographical distribution of fauna.
 - **Concept:** *Abiotic Components - Nitrogen Assimilation Trap*
 
 **Q43.** Which comparison between Autotrophs and Heterotrophs contains an **INCORRECT** distinction? *(Concept: Autotroph vs Heterotroph Comparison)*
 - **A)** Autotrophs possess chlorophyll pigments to trap solar energy, whereas heterotrophs completely lack chlorophyll.
-- **B)** Autotrophs occupy the first trophic level ($T_1$), while heterotrophs occupy higher trophic levels ($T_2, T_3, T_4$).
-- **C)** Autotrophs synthesize complex organic nutrients from inorganic molecules ($CO_2$ and $H_2O$), whereas heterotrophs rely directly or indirectly on autotrophs for nutrition.
+- **B)** Autotrophs occupy the first trophic level (T_1), while heterotrophs occupy higher trophic levels (T_2, T_3, T_4).
+- **C)** Autotrophs synthesize complex organic nutrients from inorganic molecules (CO_2 and H_2O), whereas heterotrophs rely directly or indirectly on autotrophs for nutrition.
 - **D)** Heterotrophs are exclusively incapable of cellular respiration, whereas autotrophs rely entirely on external organic consumption for cellular energy.
 - **Concept:** *Autotroph vs Heterotroph Cellular Respiration Trap*
 
@@ -365,7 +365,7 @@
 - **A)** Energy flow in an ecosystem is strictly unidirectional, moving from the Sun through producers and consumers.
 - **B)** Green plants successfully trap approximately 50% to 60% of total incident solar radiation via photosynthesis.
 - **C)** Approximately 90% of energy at any trophic level is lost as metabolic heat and waste during biological transfer.
-- **D)** If $5,000 \text{ Joules}$ of energy is fixed by producers ($T_1$), the secondary consumers ($T_3$) receive $50 \text{ Joules}$.
+- **D)** If 5,000  Joules of energy is fixed by producers (T_1), the secondary consumers (T_3) receive 50  Joules.
 - **Concept:** *Solar Energy Conversion Rate Trap*
 
 **Q46.** Examine the following statements regarding biotic relationships (Symbiosis, Parasitism, Predation). Which one is **INCORRECT**? *(Concept: Biotic Interactions Comparison)*
@@ -399,7 +399,7 @@
 **Q50.** Which pairing of organism and its functional ecological categorization is **INCORRECT**? *(Concept: Functional Categorization Exceptions)*
 - **A)** Rhizobium bacteria in legume root nodules: Mutualistic Symbiont (+/+)
 - **B)** Tapeworm inside human intestines: Endoparasite (+/-)
-- **C)** Vulture feeding on dead animal carcasses: Primary Producer ($T_1$)
+- **C)** Vulture feeding on dead animal carcasses: Primary Producer (T_1)
 - **D)** Penicillium fungus decomposing dead organic matter: Saprophytic Decomposer
 - **Concept:** *Scavenger vs Producer Categorization*
 
@@ -410,15 +410,15 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 41 | **B** | The biosphere is the *largest* global ecosystem, not a micro-ecosystem; micro-ecosystems are single drops of water or decaying logs. |
-| 42 | **B** | Plants cannot absorb atmospheric nitrogen gas ($N_2$) directly; it must be fixed into nitrates by soil bacteria first. |
+| 42 | **B** | Plants cannot absorb atmospheric nitrogen gas (N_2) directly; it must be fixed into nitrates by soil bacteria first. |
 | 43 | **D** | Both autotrophs and heterotrophs must undergo cellular respiration to release energy from organic food; heterotrophs consume organic food, while autotrophs synthesize it. |
-| 44 | **C** | The pyramid of numbers in a single tree ecosystem is characteristically **inverted** (1 tree $\rightarrow$ hundreds of birds $\rightarrow$ thousands of parasites). |
+| 44 | **C** | The pyramid of numbers in a single tree ecosystem is characteristically **inverted** (1 tree → hundreds of birds → thousands of parasites). |
 | 45 | **B** | Green plants trap only **1% to 2%** of Photosynthetically Active Radiation (PAR), not 50% to 60%. |
 | 46 | **C** | While many symbiotic interactions are obligate, some symbiotic associations are facultative where partners can survive independently. |
 | 47 | **D** | Food chains are fragile and vulnerable; food webs provide higher stability because alternative food options buffer against species decline. |
 | 48 | **C** | Terrestrial animals visiting a pond temporarily to drink water do not belong to the pond ecosystem because they do not complete their life cycles there. |
 | 49 | **A** | Non-biodegradable toxins **increase** in tissue concentration (magnify) at successively higher trophic levels, rather than decreasing. |
-| 50 | **C** | Vultures are scavengers that feed on dead carcasses, acting alongside decomposers, and never occupy the primary producer ($T_1$) trophic level. |
+| 50 | **C** | Vultures are scavengers that feed on dead carcasses, acting alongside decomposers, and never occupy the primary producer (T_1) trophic level. |
 
 ---
 
@@ -430,11 +430,11 @@
 - **C)** Temperature and relative humidity
 - **D)** Edaphic soil texture and wind velocity
 
-**Q52.** In a forest food chain, if primary producers ($T_1$) fix $80,000 \text{ Joules}$ of solar energy, what is the exact amount of energy (in Joules) reaching the tertiary consumers ($T_4$) according to Lindeman’s 10% Law? *(Concept: Energy Flow Calculations)*
-- **A)** $800 \text{ J}$
-- **B)** $8,000 \text{ J}$
-- **C)** $80 \text{ J}$
-- **D)** $8 \text{ J}$
+**Q52.** In a forest food chain, if primary producers (T_1) fix 80,000  Joules of solar energy, what is the exact amount of energy (in Joules) reaching the tertiary consumers (T_4) according to Lindeman’s 10% Law? *(Concept: Energy Flow Calculations)*
+- **A)** 800  J
+- **B)** 8,000  J
+- **C)** 80  J
+- **D)** 8  J
 
 **Q53.** Why is the ecological pyramid of energy **never** inverted in any natural ecosystem across the biosphere? *(Concept: Pyramid of Energy Dynamics)*
 - **A)** Because top carnivores have a higher biomass than producers
@@ -462,11 +462,11 @@
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q57.** In a marine food chain: Phytoplankton $\to$ Zooplankton $\to$ Small Fish $\to$ Large Carnivorous Fish, if the large carnivorous fish ($T_4$) contain $3.5 \text{ Joules}$ of energy, how much energy was originally fixed by the phytoplankton ($T_1$)? *(Concept: Reverse Energy Calculations)*
-- **A)** $35 \text{ J}$
-- **B)** $350 \text{ J}$
-- **C)** $3,500 \text{ J}$
-- **D)** $35,000 \text{ J}$
+**Q57.** In a marine food chain: Phytoplankton \to Zooplankton \to Small Fish \to Large Carnivorous Fish, if the large carnivorous fish (T_4) contain 3.5  Joules of energy, how much energy was originally fixed by the phytoplankton (T_1)? *(Concept: Reverse Energy Calculations)*
+- **A)** 35  J
+- **B)** 350  J
+- **C)** 3,500  J
+- **D)** 35,000  J
 
 **Q58.** **Assertion (A):** Biomagnification results in the highest tissue concentration of non-biodegradable toxins (like DDT) in top carnivores.  
 **Reason (R)**: Toxic substances are broken down rapidly by decomposers at the base of the food chain, preventing accumulation at higher trophic levels. *(Concept: Biomagnification Analysis)*
@@ -495,12 +495,12 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | Humus, nitrates, and phosphates represent chemical abiotic nutrients, whereas light, temperature, and wind are physical factors. |
-| 52 | **C** | $80,000 \times 0.10$ ($T_2$) $\to 8,000 \times 0.10$ ($T_3$) $\to 800 \times 0.10$ ($T_4$) = **$80 \text{ Joules}$**. |
+| 52 | **C** | 80,000 × 0.10 (T_2) \to 8,000 × 0.10 (T_3) \to 800 × 0.10 (T_4) = **80  Joules**. |
 | 53 | **B** | Energy pyramids are always upright because 90% of energy is lost as metabolic heat at every single trophic transfer. |
 | 54 | **A** | A single tree supports numerous herbivorous birds, which host thousands of parasites, creating an inverted number pyramid. |
 | 55 | **B** | Lichens represent mutualistic symbiosis (+/+) where both algal and fungal partners share essential nutritional benefits. |
 | 56 | **D** | Cattle are terrestrial; temporary drinking does not make them aquatic constituents, making Assertion false and Reason true. |
-| 57 | **D** | Reverse calculation: $3.5 \text{ J} \times 10 \times 10 \times 10 = 35,000 \text{ Joules}$ at the producer level ($T_1$). |
+| 57 | **D** | Reverse calculation: 3.5  J × 10 × 10 × 10 = 35,000  Joules at the producer level (T_1). |
 | 58 | **C** | Toxins are *non-biodegradable* and persist, accumulating at higher levels; Reason is false as they are not broken down. |
 | 59 | **B** | Food webs feature interconnected, multiple food paths that offer ecological stability against species loss. |
 | 60 | **A** | Saprophytic bacteria and fungi recycle minerals back into the soil through extracellular enzymatic breakdown. |

@@ -23,10 +23,10 @@
 - **D)** About 400 days
 
 **Q3.** What is the approximate tilt of Earth's rotational axis relative to its orbital plane? *(Concept: Axial Tilt)*
-- **A)** $0^\circ$
-- **B)** $12.5^\circ$
-- **C)** $23.5^\circ$
-- **D)** $90^\circ$
+- **A)** 0^°
+- **B)** 12.5^°
+- **C)** 23.5^°
+- **D)** 90^°
 
 **Q4.** Which star appears almost completely fixed in the night sky because it lies nearly directly above Earth's rotational axis? *(Concept: The Pole Star)*
 - **A)** Sirius
@@ -75,7 +75,7 @@
 | :--- | :---: | :--- |
 | 1 | **B** | Earth rotates from west to east, which creates the cycle of day and night. |
 | 2 | **C** | Earth completes one revolution around the Sun in about 365 days (one year). |
-| 3 | **C** | Earth's axis is tilted at approximately $23.5^\circ$ relative to its orbital plane. |
+| 3 | **C** | Earth's axis is tilted at approximately 23.5^° relative to its orbital plane. |
 | 4 | **B** | The Pole Star lies nearly directly above Earth's rotational axis, making it appear fixed. |
 | 5 | **B** | Due to combined rotation and revolution, stars rise about 4 minutes earlier each night. |
 | 6 | **B** | Equinoxes occur around 21 March and 22/23 September, resulting in roughly 12 hours of day and night. |
@@ -101,10 +101,10 @@
 - **D)** 400 days
 
 **Q13.** What is the exact angle of Earth's axial tilt relative to its orbital plane as specified in the curriculum notes? *(Concept: Axial Tilt)*
-- **A)** $15.5^\circ$
-- **B)** $23.5^\circ$
-- **C)** $45.0^\circ$
-- **D)** $90.0^\circ$
+- **A)** 15.5^°
+- **B)** 23.5^°
+- **C)** 45.0^°
+- **D)** 90.0^°
 
 **Q14.** By approximately how much time do stars appear to rise earlier each successive night? *(Concept: Star Rise Shift)*
 - **A)** 1 minute
@@ -155,13 +155,13 @@
 | :--- | :---: | :--- |
 | 11 | **B** | Earth spinning on its axis from west to east causes day and night. |
 | 12 | **C** | Earth completes one full revolution around the Sun in about 365 days (one year). |
-| 13 | **B** | Earth's rotational axis is tilted at approximately $23.5^\circ$ relative to its orbital plane. |
+| 13 | **B** | Earth's rotational axis is tilted at approximately 23.5^° relative to its orbital plane. |
 | 14 | **B** | Due to Earth's combined rotation and revolution, stars appear to rise about 4 minutes earlier each successive night. |
 | 15 | **B** | Equinoxes occur around 21 March and 22/23 September, resulting in roughly equal day and night lengths. |
 | 16 | **B** | A solar eclipse exclusively occurs on a new Moon day. |
 | 17 | **A** | A lunar eclipse exclusively occurs on a full Moon night. |
-| 18 | **C** | A solar eclipse occurs when the Moon comes directly between the Sun and Earth ($\text{Sun} - \text{Moon} - \text{Earth}$). |
-| 19 | **B** | A lunar eclipse occurs when Earth comes directly between the Sun and the Moon ($\text{Sun} - \text{Earth} - \text{Moon}$). |
+| 18 | **C** | A solar eclipse occurs when the Moon comes directly between the Sun and Earth (Sun - Moon - Earth). |
+| 19 | **B** | A lunar eclipse occurs when Earth comes directly between the Sun and the Moon (Sun - Earth - Moon). |
 | 20 | **D** | The Sun is about 400 times wider than the Moon and also about 400 times farther away, giving them nearly equal apparent sizes. |
 
 ---
@@ -243,7 +243,7 @@
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **Q21** | **B** | High latitudes experience continuous daylight ("midnight Sun") during summer due to Earth's $23.5^\circ$ axial tilt. |
+| **Q21** | **B** | High latitudes experience continuous daylight ("midnight Sun") during summer due to Earth's 23.5^° axial tilt. |
 | **Q22** | **B** | Regions near the equator stay equidistant from sunlit and dark halves, avoiding extreme seasonal day-length swings. |
 | **Q23** | **C** | Rotation causes day and night, while axial tilt is strictly required to create seasonal variations. |
 | **Q24** | **B** | Refracted sunlight passing through Earth's atmosphere scatters blue light and bends reddish wavelengths toward the Moon. |
@@ -252,7 +252,7 @@
 | **Q27** | **A** | From the Moon, an eclipse of the Moon corresponds to Earth passing directly in front of the Sun (a solar eclipse). |
 | **Q28** | **B** | Earth's yearly revolution combined with its daily rotation causes stars to shift their rising time by ~4 minutes daily. |
 | **Q29** | **B** | Lunar eclipses involve looking at a shadowed, dim Moon, while solar eclipses require looking directly at the intense Sun. |
-| **Q30** | **A** | The Moon's slightly tilted orbit prevents perfect straight-line alignments ($\text{Sun}-\text{Moon}-\text{Earth}$) every single month. |
+| **Q30** | **A** | The Moon's slightly tilted orbit prevents perfect straight-line alignments (Sun-Moon-Earth) every single month. |
 
 ---
 
@@ -270,7 +270,7 @@
 - **C)** 24 hours
 - **D)** 36 hours
 
-**Q33.** Planet X has a completely circular orbit, spins from west to east, and has an orbital period of exactly 400 Earth days. However, Planet X has an axial tilt of $0^\circ$ (no tilt). What can be predicted about the seasonal variations on Planet X? *(Concept: Analytical Impact of Zero Tilt)*
+**Q33.** Planet X has a completely circular orbit, spins from west to east, and has an orbital period of exactly 400 Earth days. However, Planet X has an axial tilt of 0^° (no tilt). What can be predicted about the seasonal variations on Planet X? *(Concept: Analytical Impact of Zero Tilt)*
 - **A)** Planet X will experience extreme seasonal temperature changes due to its long orbit.
 - **B)** Planet X will experience regular seasonal variations identical to Earth because it orbits a star.
 - **C)** Planet X will experience no seasons whatsoever because seasons require an axial tilt.
@@ -302,7 +302,7 @@
 
 **Q38.** Why do high-latitude regions near Earth's poles experience extreme phenomena such as continuous daylight ("midnight Sun") for weeks, while equatorial regions do not? *(Concept: Latitudinal Tilt Effect Analysis)*
 - **A)** Because the poles are closer to the Sun during summer months.
-- **B)** Because Earth's $23.5^\circ$ axial tilt causes high-latitude regions to remain continuously tilted toward or away from the Sun during specific parts of the revolution.
+- **B)** Because Earth's 23.5^° axial tilt causes high-latitude regions to remain continuously tilted toward or away from the Sun during specific parts of the revolution.
 - **C)** Because equatorial regions rotate much slower than polar regions.
 - **D)** Because the Moon casts a permanent shadow over the equator.
 
@@ -323,14 +323,14 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Stars rise about 4 minutes earlier each night; in 7 days, that totals 28 minutes earlier ($8:00\text{ PM} - 28\text{ mins} = 7:32\text{ PM}$). |
+| 31 | **B** | Stars rise about 4 minutes earlier each night; in 7 days, that totals 28 minutes earlier (8:00 PM - 28 mins = 7:32 PM). |
 | 32 | **C** | Multiplying 4 minutes per day by 360 days equals 1,440 minutes, which is exactly 24 hours (one full day). |
-| 33 | **C** | Without an axial tilt ($0^\circ$), a planet has no seasonal temperature variations regardless of its revolution. |
-| 34 | **C** | A lunar eclipse requires the Earth to be positioned directly between the Sun and the Moon ($\text{Sun} - \text{Earth} - \text{Moon}$). |
+| 33 | **C** | Without an axial tilt (0^°), a planet has no seasonal temperature variations regardless of its revolution. |
+| 34 | **C** | A lunar eclipse requires the Earth to be positioned directly between the Sun and the Moon (Sun - Earth - Moon). |
 | 35 | **B** | Because Earth rotates west to east, eastern locations enter local noon before western locations, meaning it is earlier in the day to the west. |
 | 36 | **B** | The Sun is ~400× wider than the Moon and also ~400× farther away, giving them nearly equal apparent sizes in the sky. |
 | 37 | **B** | A full Moon occurs when the Earth lies directly between the Sun and the Moon, exposing the Moon's entire lit half to Earth. |
-| 38 | **B** | Earth's $23.5^\circ$ axial tilt strongly exaggerates day length variations at high latitudes near the poles during solstices. |
+| 38 | **B** | Earth's 23.5^° axial tilt strongly exaggerates day length variations at high latitudes near the poles during solstices. |
 | 39 | **A** | Eclipses do not happen every month because the Moon's orbital plane is slightly tilted relative to Earth's orbital plane. |
 | 40 | **C** | Earth's atmosphere refracts sunlight, scattering blue light and allowing predominantly reddish light to reach the shadowed Moon. |
 
@@ -346,7 +346,7 @@
 - **Answer:** C
 
 **Q42. Identify the statement that is INCORRECT regarding Earth's seasonal variations and axial tilt:** *(Concept: Seasons Exceptions)*
-- **A)** Seasons are primarily caused by Earth's $23.5^\circ$ axial tilt combined with its annual revolution around the Sun.
+- **A)** Seasons are primarily caused by Earth's 23.5^° axial tilt combined with its annual revolution around the Sun.
 - **B)** When the Northern Hemisphere tilts toward the Sun, it experiences summer with longer days and direct sunlight.
 - **C)** Changes in Earth's distance from the Sun as it orbits in an ellipse are the primary cause of seasonal temperature changes.
 - **D)** Both hemispheres always experience opposite seasons at any given time of the year.
@@ -354,7 +354,7 @@
 
 **Q43. Which of the following comparisons between a Solar Eclipse and a Lunar Eclipse contains an error? *(Concept: Eclipse Comparison Traps)*
 - **A)** A solar eclipse occurs on a new Moon day, whereas a lunar eclipse occurs on a full Moon night.
-- **B)** The geometric alignment for a solar eclipse is $\text{Sun} - \text{Earth} - \text{Moon}$, while for a lunar eclipse it is $\text{Sun} - \text{Moon} - \text{Earth}$.
+- **B)** The geometric alignment for a solar eclipse is Sun - Earth - Moon, while for a lunar eclipse it is Sun - Moon - Earth.
 - **C)** A solar eclipse is visible only along a narrow strip of Earth, whereas a lunar eclipse is visible across the entire wide night side of Earth.
 - **D)** Looking directly at a solar eclipse requires specialized eye protection, but a lunar eclipse is completely safe to view with the naked eye.
 - **Answer:** B
@@ -415,7 +415,7 @@
 | :--- | :---: | :--- |
 | **41** | **C** | Cities to the **east** experience local Sun-time and sunrise earlier because Earth rotates from west to east. |
 | **42** | **C** | Seasons are caused by Earth's **axial tilt and revolution**, *not* by changes in Earth's distance from the Sun. |
-| **43** | **B** | The correct alignment for a solar eclipse is $\text{Sun} - \text{Moon} - \text{Earth}$, not $\text{Sun} - \text{Earth} - \text{Moon}$. |
+| **43** | **B** | The correct alignment for a solar eclipse is Sun - Moon - Earth, not Sun - Earth - Moon. |
 | **44** | **B** | Stars appear to rise about 4 minutes **earlier** each successive night, not later. |
 | **45** | **D** | The Moon is about 400 times *smaller* (narrower) than the Sun, but also 400 times closer, creating matching apparent sizes. |
 | **46** | **B** | Equatorial regions maintain roughly equal day and night year-round; **polar** regions experience extreme midnight Sun phenomena. |
@@ -454,10 +454,10 @@ Reason (R): During a lunar eclipse, the observer is looking at the dim, shadowed
 - **D)** Both A and R are false.
 
 **Q55.** What is the precise value of Earth's axial tilt relative to its orbital plane as specified in the curriculum notes? *(Concept: Axial Tilt)*
-- **A)** $0^\circ$
-- **B)** $12.5^\circ$
-- **C)** $23.5^\circ$
-- **D)** $90^\circ$
+- **A)** 0^°
+- **B)** 12.5^°
+- **C)** 23.5^°
+- **D)** 90^°
 
 **Q56.** Why does the Moon frequently appear with a reddish glow, known as a "blood moon," during a total lunar eclipse? *(Concept: Blood Moon Optics)*
 - **A)** The Moon's own volcanic surface glows when hidden from sunlight.
@@ -478,7 +478,7 @@ Reason (R): The Moon's orbit is slightly tilted relative to Earth's orbital plan
 - **C)** Eastern cities are physically closer to the Sun during revolution.
 - **D)** The axial tilt is greater in the Eastern hemisphere.
 
-**Q59.** Consider an imaginary planet that spins on its axis and orbits its star in 500 days, but has **no axial tilt** ($0^\circ$). What can be correctly predicted about this planet? *(Concept: Impact of Zero Tilt)*
+**Q59.** Consider an imaginary planet that spins on its axis and orbits its star in 500 days, but has **no axial tilt** (0^°). What can be correctly predicted about this planet? *(Concept: Impact of Zero Tilt)*
 - **A)** It will have extreme seasonal variations.
 - **B)** It will have no day and night cycle.
 - **C)** It will have no seasons, but it will have day and night.
@@ -494,11 +494,11 @@ Reason (R): The Sun is about 400 times wider than the Moon, but it is also about
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | During a solar eclipse, the Moon aligns directly between the Sun and Earth ($\text{Sun} - \text{Moon} - \text{Earth}$). |
+| 51 | **B** | During a solar eclipse, the Moon aligns directly between the Sun and Earth (Sun - Moon - Earth). |
 | 52 | **B** | Synchronous rotation occurs because the Moon's rotation period nearly matches its orbital period around Earth. |
 | 53 | **B** | Due to Earth's combined rotation and revolution, stars rise about 4 minutes earlier each successive night. |
 | 54 | **A** | A lunar eclipse involves looking at the shadowed Moon, making it safe, whereas a solar eclipse requires eye protection. |
-| 55 | **C** | Earth's rotational axis is tilted at approximately $23.5^\circ$ relative to its orbital plane. |
+| 55 | **C** | Earth's rotational axis is tilted at approximately 23.5^° relative to its orbital plane. |
 | 56 | **B** | Sunlight passing through Earth's atmosphere undergoes refraction and scattering, directing mainly red light onto the Moon. |
 | 57 | **A** | Because the Moon's orbit is tilted, celestial alignment only happens occasionally rather than every single month. |
 | 58 | **B** | Because Earth rotates from west to east, eastern longitudes enter sunlight and reach local noon earlier. |

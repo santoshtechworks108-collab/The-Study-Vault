@@ -55,7 +55,7 @@
 **Answer:** "The water turned cloudy" or "The puri puffed up."
 
 **Q13. Give one example of a measurement.**  
-**Answer:** "The temperature rose to $45^\circ\text{C}$" or "The plant grew $5\text{ cm}$."
+**Answer:** "The temperature rose to 45^°C" or "The plant grew 5 cm."
 
 **Q14. What gas causes a puri to puff up when dropped into hot oil?**  
 **Answer:** **Water vapour (steam)** formed from moisture inside the dough.
@@ -116,7 +116,7 @@
 | :--- | :--- |
 | Describes a quality, appearance, or change. | Expresses information in numerical form. |
 | Does not necessarily involve numbers. | Involves numbers and usually standard units. |
-| Example: The water became cloudy. | Example: The temperature reached $45^\circ\text{C}$. |
+| Example: The water became cloudy. | Example: The temperature reached 45^°C. |
 
 **Q5. Why does a puri puff up when fried in hot oil?**  
 **Answer:** When rolled dough enters hot oil, moisture inside turns into steam almost instantly. Since gas expands rapidly to fill space, the steam pushes the two layers of dough apart, causing the puri to puff up like a balloon.
@@ -263,7 +263,7 @@ Testing whether thicker paper reduces flight distance.
 **Answer:** (c) Controlled variable
 
 **Q4. Which of the following is a measurement?**  
-**Answer:** (c) The temperature rose to $45^\circ\text{C}$
+**Answer:** (c) The temperature rose to 45^°C
 
 **Q5. What pushes the two dough layers apart when a puri is fried?**  
 **Answer:** (b) Expanding steam

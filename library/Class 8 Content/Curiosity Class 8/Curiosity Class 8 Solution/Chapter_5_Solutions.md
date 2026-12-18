@@ -49,10 +49,10 @@
 **Answer:** **Yes.** Non-uniform motion means speed or direction is changing, which requires an unbalanced force.
 
 **Q9. An object's weight on the Moon becomes one-sixth of its weight on Earth. Why? Does mass change?**  
-**Answer:** The Moon’s gravitational pull is about $\frac{1}{6}$ of Earth’s, reducing weight. **Mass does not change**—it is the amount of matter and stays constant everywhere.
+**Answer:** The Moon’s gravitational pull is about 1/6 of Earth’s, reducing weight. **Mass does not change**—it is the amount of matter and stays constant everywhere.
 
-**Q10. Three identical-sized objects dip to different depths in water. Order their weights $w_1, w_2, w_3$:**  
-**Answer:** **$w_3 > w_1 > w_2$** (deepest is heaviest; highest floating is lightest).
+**Q10. Three identical-sized objects dip to different depths in water. Order their weights w_1, w_2, w_3:**  
+**Answer:** **w_3 > w_1 > w_2** (deepest is heaviest; highest floating is lightest).
 
 ---
 

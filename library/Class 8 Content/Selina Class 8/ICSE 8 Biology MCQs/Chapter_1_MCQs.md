@@ -163,7 +163,7 @@
 | 14 | **B** | Phloem is positioned towards the outer side of vascular bundles and conducts synthesized organic food in a multidirectional flow. |
 | 15 | **B** | Exosmosis in a hypertonic solution causes water loss, resulting in a flaccid cell where the protoplast shrinks away from the cell wall. |
 | 16 | **B** | Root pressure is the hydrostatic pressure built up in root cortical cells that pushes water into the xylem stream. |
-| 17 | **C** | Magnesium ($Mg$) is the vital central structural atom of the chlorophyll porphyrin ring and acts as a key photosynthetic enzyme activator. |
+| 17 | **C** | Magnesium (Mg) is the vital central structural atom of the chlorophyll porphyrin ring and acts as a key photosynthetic enzyme activator. |
 | 18 | **C** | Stomatal transpiration through leaf epidermal pores accounts for 80% to 90% of total plant water loss. |
 | 19 | **A** | Dry cobalt chloride paper is hygroscopic and changes distinctly from blue (anhydrous) to pink (hydrated). |
 | 20 | **B** | A potometer measures water intake by a cut shoot, which closely approximates but is not identical to actual transpired water loss. |
@@ -226,7 +226,7 @@
 - **C)** Turns from red to colorless
 - **D)** Turns from pink to dark blue
 
-**Q30.** Which of the following best describes the real-world agricultural consequence of severe Potassium ($K$) deficiency in crop plants? *(Concept: Potassium Deficiency Effects)*
+**Q30.** Which of the following best describes the real-world agricultural consequence of severe Potassium (K) deficiency in crop plants? *(Concept: Potassium Deficiency Effects)*
 - **A)** Complete failure of nitrogen fixation in root nodules
 - **B)** Scorched brown leaf margins, weak stems prone to lodging, and impaired stomatal regulation
 - **C)** Rapid elongation of internodes and abnormal stem thickening
@@ -302,10 +302,10 @@
 - **D)** Water movement ceases entirely because the cell membrane becomes impermeable.
 
 **Q39.** Which precise sequence represents the correct path of water absorption and ascent from the soil to the leaf xylem in a herbaceous dicot plant? *(Concept: Pathway of Ascent of Sap)*
-- **A)** Root hair cell $\rightarrow$ Xylem vessels $\rightarrow$ Cortex $\rightarrow$ Epidermis $\rightarrow$ Leaf mesophyll
-- **B)** Soil water $\rightarrow$ Root hair cell (Endosmosis) $\rightarrow$ Cortex (Cell-to-cell osmosis) $\rightarrow$ Endodermis $\rightarrow$ Root Xylem $\rightarrow$ Stem Xylem $\rightarrow$ Leaf Xylem
-- **C)** Phloem sieve tubes $\rightarrow$ Companion cells $\rightarrow$ Root hairs $\rightarrow$ Stomata
-- **D)** Cortex $\rightarrow$ Root hair cell $\rightarrow$ Root pressure $\rightarrow$ Cuticle $\rightarrow$ Lenticels
+- **A)** Root hair cell → Xylem vessels → Cortex → Epidermis → Leaf mesophyll
+- **B)** Soil water → Root hair cell (Endosmosis) → Cortex (Cell-to-cell osmosis) → Endodermis → Root Xylem → Stem Xylem → Leaf Xylem
+- **C)** Phloem sieve tubes → Companion cells → Root hairs → Stomata
+- **D)** Cortex → Root hair cell → Root pressure → Cuticle → Lenticels
 
 **Q40.** What is the primary technical limitation of Ganong's potometer that prevents it from measuring the *exact* absolute transpiration rate of a living plant shoot? *(Concept: Potometer Limitations Analysis)*
 - **A)** It measures the rate of water absorption by the cut shoot, not actual transpiration, as a small fraction of water is retained for photosynthesis and cell turgidity.
@@ -425,10 +425,10 @@
 - **D)** Exosmosis of solvent from the cavity into the Petri dish
 
 **Q53.** Which essential macronutrient acts as the central metallic coordinating atom in the chemical structure of chlorophyll and functions as an essential activator for photosynthetic enzymes? *(Concept: Macronutrient - Magnesium Role)*
-- **A)** Nitrogen ($N$)
-- **B)** Phosphorus ($P$)
-- **C)** Potassium ($K$)
-- **D)** Magnesium ($Mg$)
+- **A)** Nitrogen (N)
+- **B)** Phosphorus (P)
+- **C)** Potassium (K)
+- **D)** Magnesium (Mg)
 
 **Q54.** When a plant cell is immersed in a hypertonic solution, the net outward flow of water causes the plasma membrane to pull away from the rigid cell wall. What precise biological state does the cell enter? *(Concept: Exosmosis & Flaccidity)*
 - **A)** Turgidity
@@ -484,7 +484,7 @@
 | :--- | :---: | :--- |
 | **51** | **B** | Xylem vessels form continuous non-living open channels for the unidirectional upward transport of water and dissolved minerals. |
 | **52** | **C** | The rise in sugar solution level is driven by the inward movement of water (endosmosis) across the semi-permeable potato cell membranes. |
-| **53** | **D** | Magnesium ($Mg$) forms the central metallic ring structure of chlorophyll and activates photosynthetic enzymes. |
+| **53** | **D** | Magnesium (Mg) forms the central metallic ring structure of chlorophyll and activates photosynthetic enzymes. |
 | **54** | **C** | Exosmosis in a hypertonic solution causes water loss, cell shrinkage, and flaccidity (plasmolysis). |
 | **55** | **B** | Cutting stems underwater prevents air bubbles from entering xylem tracheae and breaking the continuous water column. |
 | **56** | **C** | An oil layer acts as a physical barrier preventing direct surface evaporation, ensuring water loss is strictly due to root absorption. |

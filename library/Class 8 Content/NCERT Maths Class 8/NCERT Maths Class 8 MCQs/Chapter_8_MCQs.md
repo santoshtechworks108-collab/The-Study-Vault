@@ -249,80 +249,80 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** An item with a Marked Price of ₹800 is sold after a discount of $15\%$. Using the appropriate formula, what is the resulting Selling Price ($SP$)? *(Concept: Marked Price and Discount Calculation)*
+**Q31.** An item with a Marked Price of ₹800 is sold after a discount of 15\%. Using the appropriate formula, what is the resulting Selling Price (SP)? *(Concept: Marked Price and Discount Calculation)*
 - **A)** ₹650
 - **B)** ₹680
 - **C)** ₹720
 - **D)** ₹750
 
-**Q32.** A shopkeeper lists an article at ₹1200 before taxes. If a GST of $18\%$ is included on the item, what is the final price paid by the customer? *(Concept: GST and Tax Calculation)*
+**Q32.** A shopkeeper lists an article at ₹1200 before taxes. If a GST of 18\% is included on the item, what is the final price paid by the customer? *(Concept: GST and Tax Calculation)*
 - **A)** ₹1380
 - **B)** ₹1416
 - **C)** ₹1440
 - **D)** ₹1500
 
-**Q33.** Principal ₹5000 is invested at a Simple Interest rate of $8\%$ per annum for $3$ years. What is the total Simple Interest ($SI$) earned? *(Concept: Simple Interest Calculation)*
+**Q33.** Principal ₹5000 is invested at a Simple Interest rate of 8\% per annum for 3 years. What is the total Simple Interest (SI) earned? *(Concept: Simple Interest Calculation)*
 - **A)** ₹1000
 - **B)** ₹1150
 - **C)** ₹1200
 - **D)** ₹1250
 
-**Q34.** An article experiences successive percentage increases of $10\%$ and $20\%$. Which combined multiplicative factor represents the total overall change? *(Concept: Successive Changes Rule Application)*
-- **A)** $1.20$
-- **B)** $1.25$
-- **C)** $1.32$
-- **D)** $1.30$
+**Q34.** An article experiences successive percentage increases of 10\% and 20\%. Which combined multiplicative factor represents the total overall change? *(Concept: Successive Changes Rule Application)*
+- **A)** 1.20
+- **B)** 1.25
+- **C)** 1.32
+- **D)** 1.30
 
-**Q35.** A quantity is first increased by $30\%$ and then subsequently decreased by $30\%$. What is the net percentage change in the quantity? *(Concept: Equal Increase and Decrease Application)*
-- **A)** $0\%$ net change
-- **B)** $9\%$ net decrease
-- **C)** $9\%$ net increase
-- **D)** $6\%$ net decrease
+**Q35.** A quantity is first increased by 30\% and then subsequently decreased by 30\%. What is the net percentage change in the quantity? *(Concept: Equal Increase and Decrease Application)*
+- **A)** 0\% net change
+- **B)** 9\% net decrease
+- **C)** 9\% net increase
+- **D)** 6\% net decrease
 
-**Q36.** The final price of an article after a $20\%$ increase is ₹360. Using the reverse percentage formula, what was the original value of the article? *(Concept: Reverse Percentage Application)*
+**Q36.** The final price of an article after a 20\% increase is ₹360. Using the reverse percentage formula, what was the original value of the article? *(Concept: Reverse Percentage Application)*
 - **A)** ₹288
 - **B)** ₹300
 - **C)** ₹310
 - **D)** ₹320
 
 **Q37.** In a retail promotion offering a "Buy 4 get 1 free" deal, what fraction of the original price does the customer effectively pay? *(Concept: Buy m Get n Free Application)*
-- **A)** $\frac{1}{5}$
-- **B)** $\frac{4}{5}$
-- **C)** $\frac{1}{4}$
-- **D)** $\frac{3}{4}$
+- **A)** 1/5
+- **B)** 4/5
+- **C)** 1/4
+- **D)** 3/4
 
-**Q38.** Using the commutative identity for percentages, which of the following expressions yields the exact same numerical result as evaluating $35\%$ of $80$? *(Concept: Commutative Identity Application)*
-- **A)** $80\%$ of $35$
-- **B)** $35\%$ of $35$
-- **C)** $80\%$ of $80$
-- **D)** $65\%$ of $80$
+**Q38.** Using the commutative identity for percentages, which of the following expressions yields the exact same numerical result as evaluating 35\% of 80? *(Concept: Commutative Identity Application)*
+- **A)** 80\% of 35
+- **B)** 35\% of 35
+- **C)** 80\% of 80
+- **D)** 65\% of 80
 
-**Q39.** Principal ₹10,000 is invested for $2$ years at $10\%$ per annum compounded annually. Given that the Amount after 2 years is ₹12,100, what is the Compound Interest ($CI$) earned? *(Concept: Compound Interest Calculation)*
+**Q39.** Principal ₹10,000 is invested for 2 years at 10\% per annum compounded annually. Given that the Amount after 2 years is ₹12,100, what is the Compound Interest (CI) earned? *(Concept: Compound Interest Calculation)*
 - **A)** ₹1000
 - **B)** ₹1210
 - **C)** ₹2100
 - **D)** ₹2210
 
-**Q40.** An article with a Cost Price ($CP$) of ₹400 is sold at a Profit of ₹100. Using the formula for Profit %, what is the profit percentage? *(Concept: Profit Percentage Calculation)*
-- **A)** $20\%$
-- **B)** $25\%$
-- **C)** $30\%$
-- **D)** $40\%$
+**Q40.** An article with a Cost Price (CP) of ₹400 is sold at a Profit of ₹100. Using the formula for Profit %, what is the profit percentage? *(Concept: Profit Percentage Calculation)*
+- **A)** 20\%
+- **B)** 25\%
+- **C)** 30\%
+- **D)** 40\%
 
 ---
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Calculated as $SP = MP \times (1 - \text{discount}\%/100) = 800 \times (1 - 0.15) = 800 \times 0.85 = ₹680$. |
-| 32 | **B** | Calculated as $\text{Final price} = \text{Price} \times (1 + \text{GST}\%/100) = 1200 \times (1 + 0.18) = 1200 \times 1.18 = ₹1416$. |
-| 33 | **C** | Calculated using $SI = P \times r \times t \div 100 = (5000 \times 8 \times 3) \div 100 = ₹1200$. |
-| 34 | **C** | Successive factors multiply: $(1 + 0.10) \times (1 + 0.20) = 1.1 \times 1.2 = 1.32$ (representing a $32\%$ total increase). |
-| 35 | **B** | An equal increase and decrease of $a\%$ always results in a net decrease of $a^2 / 100\%$, which is $30^2 / 100 = 900 / 100 = 9\%$ decrease. |
-| 36 | **B** | Using the reverse percentage formula, $\text{Original value} = \text{Final value} \div (1 + r/100) = 360 \div 1.20 = ₹300$. |
-| 37 | **B** | For a "Buy $m$ get $n$ free" offer, the effective price fraction is $m / (m + n) = 4 / (4 + 1) = \frac{4}{5}$. |
-| 38 | **A** | By the commutative identity, $x\%$ of $y = y\%$ of $x$, so $35\%$ of $80$ equals $80\%$ of $35$. |
-| 39 | **B** | Compound Interest is calculated as $CI = \text{Amount} - P = ₹12,100 - ₹10,000 = ₹2100$. |
-| 40 | **B** | Profit % is calculated on the Cost Price: $(\text{Profit} \div CP) \times 100 = (100 \div 400) \times 100 = 25\%$. |
+| 31 | **B** | Calculated as SP = MP × (1 - discount\%/100) = 800 × (1 - 0.15) = 800 × 0.85 = ₹680. |
+| 32 | **B** | Calculated as Final price = Price × (1 + GST\%/100) = 1200 × (1 + 0.18) = 1200 × 1.18 = ₹1416. |
+| 33 | **C** | Calculated using SI = P × r × t ÷ 100 = (5000 × 8 × 3) ÷ 100 = ₹1200. |
+| 34 | **C** | Successive factors multiply: (1 + 0.10) × (1 + 0.20) = 1.1 × 1.2 = 1.32 (representing a 32\% total increase). |
+| 35 | **B** | An equal increase and decrease of a\% always results in a net decrease of a^2 / 100\%, which is 30^2 / 100 = 900 / 100 = 9\% decrease. |
+| 36 | **B** | Using the reverse percentage formula, Original value = Final value ÷ (1 + r/100) = 360 ÷ 1.20 = ₹300. |
+| 37 | **B** | For a "Buy m get n free" offer, the effective price fraction is m / (m + n) = 4 / (4 + 1) = 4/5. |
+| 38 | **A** | By the commutative identity, x\% of y = y\% of x, so 35\% of 80 equals 80\% of 35. |
+| 39 | **B** | Compound Interest is calculated as CI = Amount - P = ₹12,100 - ₹10,000 = ₹2100. |
+| 40 | **B** | Profit % is calculated on the Cost Price: (Profit ÷ CP) × 100 = (100 ÷ 400) × 100 = 25\%. |
 
 ---
 
@@ -336,56 +336,56 @@
 - **Answer:** **B**
 - *Quick Concept Revision:* Loss % is always calculated on the Cost Price, never the Selling Price.
 
-**Q42. When a quantity undergoes successive percentage increases of $a\%$ and $b\%$, which of the following expressions represents the **INCORRECT** method to find the net combined change? *(Concept: Successive Changes Trap)*
-- **A)** Net Multiplier = $(1 + \frac{a}{100})(1 + \frac{b}{100})$
-- **B)** Net Change $\% = (a + b)\%$
-- **C)** Net Change $\% = \left[\left(1 + \frac{a}{100}\right)\left(1 + \frac{b}{100}\right) - 1\right] \times 100$
+**Q42. When a quantity undergoes successive percentage increases of a\% and b\%, which of the following expressions represents the **INCORRECT** method to find the net combined change? *(Concept: Successive Changes Trap)*
+- **A)** Net Multiplier = (1 + a/100)(1 + b/100)
+- **B)** Net Change \% = (a + b)\%
+- **C)** Net Change \% = \left[\left(1 + a/100\right)\left(1 + b/100\right) - 1\right] × 100
 - **D)** Applying the second percentage change to the updated value resulting from the first change.
 - **Answer:** **B**
-- *Quick Concept Revision:* Successive percentage changes must be multiplied as factors, not simply added together as $(a + b)\%$.
+- *Quick Concept Revision:* Successive percentage changes must be multiplied as factors, not simply added together as (a + b)\%.
 
 **Q43. Which of the following assertions about the "Equal Increase and Decrease" rule is **INCORRECT**? *(Concept: Equal Increase and Decrease Exception)*
-- **A)** Increasing a quantity by $a\%$ and then decreasing it by $a\%$ results in a net decrease.
-- **B)** The net percentage change is always a decrease equal to $\frac{a^2}{100}\%$.
-- **C)** Increasing a quantity by $10\%$ and then decreasing it by $10\%$ brings the quantity exactly back to its original value.
+- **A)** Increasing a quantity by a\% and then decreasing it by a\% results in a net decrease.
+- **B)** The net percentage change is always a decrease equal to a^2/100\%.
+- **C)** Increasing a quantity by 10\% and then decreasing it by 10\% brings the quantity exactly back to its original value.
 - **D)** The net percentage change is non-zero because the decrease is applied to a larger updated base value.
 - **Answer:** **C**
-- *Quick Concept Revision:* An equal increase and decrease does not bring the value back; it always results in a net decrease of $\frac{a^2}{100}\%$.
+- *Quick Concept Revision:* An equal increase and decrease does not bring the value back; it always results in a net decrease of a^2/100\%.
 
-**Q44. Which of the following formulas for reverse percentage calculations is **INCORRECT** when trying to find the original value after an $r\%$ change? *(Concept: Reverse Percentage Trap)*
-- **A)** $\text{Original Value} = \frac{\text{Final Value}}{1 + \frac{r}{100}}$ (for an increase)
-- **B)** $\text{Original Value} = \text{Final Value} - \left(\text{Final Value} \times \frac{r}{100}\right)$
-- **C)** $\text{Original Value} = \frac{\text{Final Value}}{1 - \frac{r}{100}}$ (for a decrease)
-- **D)** $\text{Original Value} = \text{Final Value} \div \left(1 \pm \frac{r}{100}\right)$
+**Q44. Which of the following formulas for reverse percentage calculations is **INCORRECT** when trying to find the original value after an r\% change? *(Concept: Reverse Percentage Trap)*
+- **A)** Original Value = Final Value/1 + \frac{r{100}} (for an increase)
+- **B)** Original Value = Final Value - \left(Final Value × r/100\right)
+- **C)** Original Value = Final Value/1 - \frac{r{100}} (for a decrease)
+- **D)** Original Value = Final Value ÷ \left(1 ± r/100\right)
 - **Answer:** **B**
-- *Quick Concept Revision:* To find an original value, you must divide by the factor $(1 \pm \frac{r}{100})$; subtracting percentage of the final value is mathematically incorrect.
+- *Quick Concept Revision:* To find an original value, you must divide by the factor (1 ± r/100); subtracting percentage of the final value is mathematically incorrect.
 
-**Q45. In a "Buy $m$ get $n$ free" retail promotion, which of the following statements is **INCORRECT** regarding the effective price fraction paid by the customer? *(Concept: Buy m Get n Free Exception)*
-- **A)** The total number of items received by the customer is $m + n$.
-- **B)** The customer pays for $m$ items out of the total $m + n$ items.
-- **C)** The effective price fraction paid is given by $\frac{n}{m + n}$.
-- **D)** The effective price fraction paid is given by $\frac{m}{m + n}$.
+**Q45. In a "Buy m get n free" retail promotion, which of the following statements is **INCORRECT** regarding the effective price fraction paid by the customer? *(Concept: Buy m Get n Free Exception)*
+- **A)** The total number of items received by the customer is m + n.
+- **B)** The customer pays for m items out of the total m + n items.
+- **C)** The effective price fraction paid is given by n/m + n.
+- **D)** The effective price fraction paid is given by m/m + n.
 - **Answer:** **C**
-- *Quick Concept Revision:* The customer pays for $m$ items out of $m + n$ total items, making the effective price fraction $\frac{m}{m + n}$, not $\frac{n}{m + n}$.
+- *Quick Concept Revision:* The customer pays for m items out of m + n total items, making the effective price fraction m/m + n, not n/m + n.
 
 **Q46. Which of the following statements comparing Simple Interest (SI) and Compound Interest (CI) is **INCORRECT**? *(Concept: SI vs CI Comparison)*
 - **A)** Simple Interest is calculated uniformly on the original principal for every time period.
 - **B)** Compound Interest adds accumulated interest to the principal at the end of each compounding period to form a new base.
-- **C)** For a time period of exactly $1$ year (at the same annual rate), Simple Interest and Compound Interest are always unequal.
-- **D)** Compound Interest grows at a faster rate than Simple Interest for time periods greater than $1$ year.
+- **C)** For a time period of exactly 1 year (at the same annual rate), Simple Interest and Compound Interest are always unequal.
+- **D)** Compound Interest grows at a faster rate than Simple Interest for time periods greater than 1 year.
 - **Answer:** **C**
-- *Quick Concept Revision:* For a time period of $1$ year compounded annually, Simple Interest and Compound Interest are exactly equal.
+- *Quick Concept Revision:* For a time period of 1 year compounded annually, Simple Interest and Compound Interest are exactly equal.
 
 **Q47. Which expression correctly applies the commutative identity for percentages and is **INCORRECT** if mismatched? *(Concept: Commutative Identity Check)*
-- **A)** $25\%$ of $80$ is equal to $80\%$ of $25$.
-- **B)** $x\%$ of $y$ is equal to $y\%$ of $x$.
-- **C)** $15\%$ of $60$ is equal to $60\%$ of $15$.
-- **D)** $x\%$ of $y$ is equal to $(x + y)\%$ of $100$.
+- **A)** 25\% of 80 is equal to 80\% of 25.
+- **B)** x\% of y is equal to y\% of x.
+- **C)** 15\% of 60 is equal to 60\% of 15.
+- **D)** x\% of y is equal to (x + y)\% of 100.
 - **Answer:** **D**
-- *Quick Concept Revision:* The commutative identity states that $x\%$ of $y = y\%$ of $x = \frac{xy}{100}$, whereas $(x+y)\%$ of $100$ equals $x+y$, which is generally different.
+- *Quick Concept Revision:* The commutative identity states that x\% of y = y\% of x = xy/100, whereas (x+y)\% of 100 equals x+y, which is generally different.
 
 **Q48. Which of the following practices when calculating GST or tax additions is **INCORRECT**? *(Concept: GST and Tax Application Trap)*
-- **A)** Final price including GST is calculated by multiplying the listed price by $(1 + \frac{\text{GST}\%}{100})$.
+- **A)** Final price including GST is calculated by multiplying the listed price by (1 + GST\%/100).
 - **B)** GST is computed as a percentage of the listed price before tax.
 - **C)** GST is subtracted from the final marked price to find the base price of the article.
 - **D)** Tax adds a percentage increase to the base cost of the item.
@@ -396,17 +396,17 @@
 - **A)** Successive percentage growths must be converted to multipliers and multiplied together.
 - **B)** Adding individual percentage rates together gives an accurate total growth over multiple periods.
 - **C)** Each period's growth applies to the amount accumulated at the end of the previous period.
-- **D)** The compound amount formula $A = P(1 + \frac{r}{100})^t$ models constant rate multi-period growth.
+- **D)** The compound amount formula A = P(1 + r/100)^t models constant rate multi-period growth.
 - **Answer:** **B**
 - *Quick Concept Revision:* Adding percentage rates together ignores compounding effects and is an incorrect method for multi-period growth.
 
 **Q50. Which of the following statements regarding the definition and properties of percentages is **INCORRECT**? *(Concept: Percentage Definition Exception)*
-- **A)** A percentage is a fraction or ratio in which the denominator is always fixed at $100$.
-- **B)** To convert any fraction into a percentage, it must be multiplied by $100$ and appended with a $\%$ sign.
-- **C)** $x\%$ can be written algebraically as $\frac{x}{100}$.
-- **D)** A percentage value can never exceed $100\%$ under any mathematical circumstance.
+- **A)** A percentage is a fraction or ratio in which the denominator is always fixed at 100.
+- **B)** To convert any fraction into a percentage, it must be multiplied by 100 and appended with a \% sign.
+- **C)** x\% can be written algebraically as x/100.
+- **D)** A percentage value can never exceed 100\% under any mathematical circumstance.
 - **Answer:** **D**
-- *Quick Concept Revision:* Percentages can certainly exceed $100\%$ (e.g., $150\% = 1.5$), representing values greater than the whole base.
+- *Quick Concept Revision:* Percentages can certainly exceed 100\% (e.g., 150\% = 1.5), representing values greater than the whole base.
 
 ---
 
@@ -414,97 +414,97 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 41 | **B** | Loss % is always calculated on the Cost Price, never the Selling Price. |
-| 42 | **B** | Successive percentage changes must be multiplied as factors, not simply added together as $(a + b)\%$. |
-| 43 | **C** | An equal increase and decrease does not bring the value back; it always results in a net decrease of $\frac{a^2}{100}\%$. |
-| 44 | **B** | To find an original value, you must divide by the factor $(1 \pm \frac{r}{100})$; subtracting percentage of the final value is mathematically incorrect. |
-| 45 | **C** | The customer pays for $m$ items out of $m + n$ total items, making the effective price fraction $\frac{m}{m + n}$, not $\frac{n}{m + n}$. |
-| 46 | **C** | For a time period of $1$ year compounded annually, Simple Interest and Compound Interest are exactly equal. |
-| 47 | **D** | The commutative identity states that $x\%$ of $y = y\%$ of $x = \frac{xy}{100}$, whereas $(x+y)\%$ of $100$ equals $x+y$, which is generally different. |
+| 42 | **B** | Successive percentage changes must be multiplied as factors, not simply added together as (a + b)\%. |
+| 43 | **C** | An equal increase and decrease does not bring the value back; it always results in a net decrease of a^2/100\%. |
+| 44 | **B** | To find an original value, you must divide by the factor (1 ± r/100); subtracting percentage of the final value is mathematically incorrect. |
+| 45 | **C** | The customer pays for m items out of m + n total items, making the effective price fraction m/m + n, not n/m + n. |
+| 46 | **C** | For a time period of 1 year compounded annually, Simple Interest and Compound Interest are exactly equal. |
+| 47 | **D** | The commutative identity states that x\% of y = y\% of x = xy/100, whereas (x+y)\% of 100 equals x+y, which is generally different. |
 | 48 | **C** | GST is added to (not subtracted from) the base price to find the final price paid by the customer. |
 | 49 | **B** | Adding percentage rates together ignores compounding effects and is an incorrect method for multi-period growth. |
-| 50 | **D** | Percentages can certainly exceed $100\%$ (e.g., $150\% = 1.5$), representing values greater than the whole base. |
+| 50 | **D** | Percentages can certainly exceed 100\% (e.g., 150\% = 1.5), representing values greater than the whole base. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Assertion (A): If an item's price is increased by $20\%$ and then subsequently decreased by $20\%$, the net change is zero percent. 
-Reason (R): Successive equal percentage increases and decreases always result in a net decrease of $\frac{a^2}{100}\%$. *(Concept: Assertion-Reason on Equal Increase/Decrease)*
+**Q51.** Assertion (A): If an item's price is increased by 20\% and then subsequently decreased by 20\%, the net change is zero percent. 
+Reason (R): Successive equal percentage increases and decreases always result in a net decrease of a^2/100\%. *(Concept: Assertion-Reason on Equal Increase/Decrease)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is false, but (R) is true.
 - **D)** Both (A) and (R) are false.
 
-**Q52.** Assertion (A): Profit and Loss percentages are always calculated with respect to the Cost Price ($CP$). 
-Reason (R): The Selling Price ($SP$) includes the profit margin or loss adjustment, making it an unstable baseline for initial percentage computations. *(Concept: Assertion-Reason on Profit and Loss Base)*
+**Q52.** Assertion (A): Profit and Loss percentages are always calculated with respect to the Cost Price (CP). 
+Reason (R): The Selling Price (SP) includes the profit margin or loss adjustment, making it an unstable baseline for initial percentage computations. *(Concept: Assertion-Reason on Profit and Loss Base)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** Both (A) and (R) are false.
 
-**Q53.** Which of the following expressions correctly represents the reverse percentage calculation to find an original value when a final value $V$ is obtained after an $r\%$ increase? *(Concept: Reverse Percentage Master Formula)*
-- **A)** $V \times \left(1 + \frac{r}{100}\right)$
-- **B)** $V \div \left(1 + \frac{r}{100}\right)$
-- **C)** $V - \left(\frac{r}{100} \times V\right)$
-- **D)** $V \times \left(1 - \frac{r}{100}\right)$
+**Q53.** Which of the following expressions correctly represents the reverse percentage calculation to find an original value when a final value V is obtained after an r\% increase? *(Concept: Reverse Percentage Master Formula)*
+- **A)** V × \left(1 + r/100\right)
+- **B)** V ÷ \left(1 + r/100\right)
+- **C)** V - \left(r/100 × V\right)
+- **D)** V × \left(1 - r/100\right)
 
 **Q54.** In a "Buy 3 get 2 free" retail promotion, what is the exact effective price fraction paid by the customer relative to the original listed price? *(Concept: Master Buy m Get n Free)*
-- **A)** $\frac{2}{5}$
-- **B)** $\frac{3}{2}$
-- **C)** $\frac{3}{5}$
-- **D)** $\frac{2}{3}$
+- **A)** 2/5
+- **B)** 3/2
+- **C)** 3/5
+- **D)** 2/3
 
-**Q55.** Assertion (A): When a quantity undergoes successive percentage changes of $10\%$ and $20\%$, the net overall percentage change is obtained by simply adding $10\% + 20\% = 30\%$. 
+**Q55.** Assertion (A): When a quantity undergoes successive percentage changes of 10\% and 20\%, the net overall percentage change is obtained by simply adding 10\% + 20\% = 30\%. 
 Reason (R): Successive percentage changes must be computed by multiplying their respective multiplicative factors because each change acts on the updated value. *(Concept: Assertion-Reason on Successive Changes Rule)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q56.** Which mathematical property validates that evaluating $45\%$ of $80$ yields the exact same numerical result as evaluating $80\%$ of $45$? *(Concept: Master Commutative Identity)*
+**Q56.** Which mathematical property validates that evaluating 45\% of 80 yields the exact same numerical result as evaluating 80\% of 45? *(Concept: Master Commutative Identity)*
 - **A)** Associative Property
 - **B)** Distributive Property
 - **C)** Commutative Identity for Percentages
 - **D)** Multiplicative Inverse Property
 
-**Q57.** What is the final price of an article listed at ₹1500 after a Goods and Services Tax (GST) of $12\%$ is applied? *(Concept: Master GST and Tax Calculation)*
+**Q57.** What is the final price of an article listed at ₹1500 after a Goods and Services Tax (GST) of 12\% is applied? *(Concept: Master GST and Tax Calculation)*
 - **A)** ₹1620
 - **B)** ₹1680
 - **C)** ₹1320
 - **D)** ₹1720
 
-**Q58.** Assertion (A): Compound Interest ($CI$) yields a higher total return than Simple Interest ($SI$) over the same time period greater than 1 year at a positive interest rate. 
+**Q58.** Assertion (A): Compound Interest (CI) yields a higher total return than Simple Interest (SI) over the same time period greater than 1 year at a positive interest rate. 
 Reason (R): In Compound Interest, interest is added to the principal at the end of each compounding period, earning interest on interest, whereas Simple Interest is calculated solely on the original principal. *(Concept: Assertion-Reason on SI vs CI)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** Both (A) and (R) are false.
 
-**Q59.** If a quantity is first increased by $50\%$ and then decreased by $50\%$, what is the net percentage change in the quantity? *(Concept: Master Equal Increase/Decrease Net Change)*
-- **A)** $0\%$ net change
-- **B)** $25\%$ net decrease
-- **C)** $50\%$ net decrease
-- **D)** $10\%$ net decrease
+**Q59.** If a quantity is first increased by 50\% and then decreased by 50\%, what is the net percentage change in the quantity? *(Concept: Master Equal Increase/Decrease Net Change)*
+- **A)** 0\% net change
+- **B)** 25\% net decrease
+- **C)** 50\% net decrease
+- **D)** 10\% net decrease
 
-**Q60.** Which of the following formulas correctly expresses the relationship between Compound Interest ($CI$), Amount ($A$), and Principal ($P$)? *(Concept: Master Compound Interest Definitions)*
-- **A)** $CI = A + P$
-- **B)** $CI = P - A$
-- **C)** $CI = A - P$
-- **D)** $CI = \frac{A \times P}{100}$
+**Q60.** Which of the following formulas correctly expresses the relationship between Compound Interest (CI), Amount (A), and Principal (P)? *(Concept: Master Compound Interest Definitions)*
+- **A)** CI = A + P
+- **B)** CI = P - A
+- **C)** CI = A - P
+- **D)** CI = A × P/100
 
 ---
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **C** | Assertion is false because equal increase and decrease results in a net decrease ($\frac{a^2}{100}\%$), making Reason true. |
-| 52 | **A** | Profit and Loss are strictly calculated on Cost Price because $CP$ represents the original investment baseline. |
-| 53 | **B** | Reverse percentage after an increase requires dividing the final value by the growth factor $(1 + r/100)$. |
-| 54 | **C** | The effective price fraction is given by $\frac{m}{m+n}$, which evaluates to $\frac{3}{3+2} = \frac{3}{5}$. |
+| 51 | **C** | Assertion is false because equal increase and decrease results in a net decrease (a^2/100\%), making Reason true. |
+| 52 | **A** | Profit and Loss are strictly calculated on Cost Price because CP represents the original investment baseline. |
+| 53 | **B** | Reverse percentage after an increase requires dividing the final value by the growth factor (1 + r/100). |
+| 54 | **C** | The effective price fraction is given by m/m+n, which evaluates to 3/3+2 = 3/5. |
 | 55 | **D** | Assertion is false because successive percentages never add up directly; Reason is true as factors must be multiplied. |
-| 56 | **C** | The commutative identity states that $x\%$ of $y$ equals $y\%$ of $x$. |
-| 57 | **A** | Final price $= 1500 \times (1 + \frac{12}{100}) = 1500 \times 1.12 = ₹1620$. |
-| 58 | **A** | $CI$ outpaces $SI$ over multi-year periods because interest earns interest on accumulated amounts. |
-| 59 | **B** | Using $\frac{a^2}{100}$, a $50\%$ equal change yields a net decrease of $\frac{50^2}{100} = \frac{2500}{100} = 25\%$. |
-| 60 | **C** | Compound Interest is calculated by subtracting the initial Principal from the total accumulated Amount ($CI = A - P$). |
+| 56 | **C** | The commutative identity states that x\% of y equals y\% of x. |
+| 57 | **A** | Final price = 1500 × (1 + 12/100) = 1500 × 1.12 = ₹1620. |
+| 58 | **A** | CI outpaces SI over multi-year periods because interest earns interest on accumulated amounts. |
+| 59 | **B** | Using a^2/100, a 50\% equal change yields a net decrease of 50^2/100 = 2500/100 = 25\%. |
+| 60 | **C** | Compound Interest is calculated by subtracting the initial Principal from the total accumulated Amount (CI = A - P). |
 
 ---

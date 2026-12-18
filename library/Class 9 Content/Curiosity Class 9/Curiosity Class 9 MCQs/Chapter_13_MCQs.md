@@ -114,7 +114,7 @@
 - **C)** Hydrosphere
 - **D)** Geosphere
 
-**Q15.** What specific transformation do nitrogen-fixing bacteria perform on atmospheric nitrogen ($\text{N}_2$)? *(Concept: Nitrogen Cycle)*
+**Q15.** What specific transformation do nitrogen-fixing bacteria perform on atmospheric nitrogen (N_2)? *(Concept: Nitrogen Cycle)*
 - **A)** Convert it into carbon dioxide
 - **B)** Convert it into usable forms like nitrates for plants
 - **C)** Convert it directly into fossil fuels
@@ -164,7 +164,7 @@
 | 17 | **B** | Earth functions as an interconnected system of five dynamic spheres that continuously influence one another. |
 | 18 | **B** | The hydrosphere encompasses all liquid water (oceans, rivers), while the cryosphere encompasses all frozen water. |
 | 19 | **C** | Warm air is less dense and creates low pressure, whereas cooler, denser air creates higher pressure. |
-| 20 | **C** | The carbon cycle cycles carbon through reservoirs to regulate atmospheric $\text{CO}_2$ levels and climate. |
+| 20 | **C** | The carbon cycle cycles carbon through reservoirs to regulate atmospheric CO_2 levels and climate. |
 
 ---
 
@@ -200,11 +200,11 @@
 - **C)** Hydrosphere contains living organisms; Cryosphere contains melted ice.
 - **D)** Hydrosphere acts as frozen storage; Cryosphere contains rivers and lakes.
 
-**Q26.** When large-scale deforestation occurs in a region, what is the direct predicted effect on atmospheric carbon dioxide ($\text{CO}_2$)? *(Concept: Deforestation & Carbon)*
-- **A)** Atmospheric $\text{CO}_2$ levels rise because fewer trees absorb it through photosynthesis.
-- **B)** Atmospheric $\text{CO}_2$ levels decrease immediately due to increased soil exposure.
-- **C)** Atmospheric $\text{CO}_2$ remains completely constant.
-- **D)** Atmospheric $\text{CO}_2$ turns entirely into nitrogen gas.
+**Q26.** When large-scale deforestation occurs in a region, what is the direct predicted effect on atmospheric carbon dioxide (CO_2)? *(Concept: Deforestation & Carbon)*
+- **A)** Atmospheric CO_2 levels rise because fewer trees absorb it through photosynthesis.
+- **B)** Atmospheric CO_2 levels decrease immediately due to increased soil exposure.
+- **C)** Atmospheric CO_2 remains completely constant.
+- **D)** Atmospheric CO_2 turns entirely into nitrogen gas.
 
 **Q27.** Which of the following best demonstrates an interaction spanning the geosphere, atmosphere, and biosphere simultaneously? *(Concept: Sphere Interactions)*
 - **A)** A volcanic eruption releasing ash and gases that block sunlight and disrupt plant growth.
@@ -240,10 +240,10 @@
 | 23 | **B** | Warm air is less dense and creates lower pressure, while cooler air creates higher pressure. |
 | 24 | **B** | Nitrogen-fixing bacteria convert atmospheric nitrogen into usable forms like nitrates for plants. |
 | 25 | **B** | The hydrosphere contains all liquid water, whereas the cryosphere acts as long-term storage of frozen fresh water. |
-| 26 | **A** | With fewer trees from deforestation, less $\text{CO}_2$ is absorbed via photosynthesis, causing atmospheric levels to rise. |
+| 26 | **A** | With fewer trees from deforestation, less CO_2 is absorbed via photosynthesis, causing atmospheric levels to rise. |
 | 27 | **A** | Volcanic eruptions release matter from the geosphere, alter the atmosphere, and disrupt the biosphere (plants/marine life). |
 | 28 | **B** | Solar energy is the primary source driving weather patterns, winds, ocean currents, and surface temperatures. |
-| 29 | **B** | The carbon cycle moves carbon between the atmosphere, living organisms, oceans, and rocks to help regulate climate and $\text{CO}_2$ levels. |
+| 29 | **B** | The carbon cycle moves carbon between the atmosphere, living organisms, oceans, and rocks to help regulate climate and CO_2 levels. |
 | 30 | **B** | Burning fossil fuels and industrial emissions are explicitly cited as human activities that disrupt the carbon cycle. |
 
 ---
@@ -257,18 +257,18 @@
 - **D)** Density remains unchanged, pressure increases
 
 **Q32.** Consider a mountainous region where glaciers (cryosphere) melt at an accelerated rate due to rising global temperatures. Which sequential chain of sphere interactions is most accurate? *(Concept: Multi-Sphere Interaction Sequences)*
-- **A)** Cryosphere $\rightarrow$ Hydrosphere $\rightarrow$ Geosphere $\rightarrow$ Atmosphere
-- **B)** Cryosphere $\rightarrow$ Biosphere only
-- **C)** Cryosphere $\rightarrow$ Geosphere $\rightarrow$ Atmosphere only
+- **A)** Cryosphere → Hydrosphere → Geosphere → Atmosphere
+- **B)** Cryosphere → Biosphere only
+- **C)** Cryosphere → Geosphere → Atmosphere only
 - **D)** Cryosphere melting directly affects the Biosphere without involving the Hydrosphere
 
 **Q33.** If an agricultural region completely eliminates its natural nitrogen-fixing bacteria population through chemical contamination, what is the immediate bottleneck in the nitrogen cycle? *(Concept: Nitrogen Cycle Step-by-Step Analysis)*
-- **A)** Conversion of nitrates back into atmospheric nitrogen gas ($\text{N}_2$) stops entirely
+- **A)** Conversion of nitrates back into atmospheric nitrogen gas (N_2) stops entirely
 - **B)** Plants lose the ability to absorb atmospheric nitrogen gas directly through their leaves
 - **C)** Atmospheric nitrogen cannot be converted into usable chemical forms (like nitrates) for plants
 - **D)** Water evaporation rates from soil will drastically drop
 
-**Q34.** A coastal town experiences a severe drop in atmospheric pressure ($\text{P}$) offshore while the inland area maintains a higher pressure ($\text{P}_0$). Based on Chapter 13 wind mechanics, what is the precise direction of air movement? *(Concept: Wind Mechanics Direction)*
+**Q34.** A coastal town experiences a severe drop in atmospheric pressure (P) offshore while the inland area maintains a higher pressure (P_0). Based on Chapter 13 wind mechanics, what is the precise direction of air movement? *(Concept: Wind Mechanics Direction)*
 - **A)** From the coastal town offshore toward the inland area
 - **B)** Vertically downward into the ocean
 - **C)** From the inland area toward the coastal town offshore
@@ -276,7 +276,7 @@
 
 **Q35.** When analyzing the global carbon cycle, scientists measure the net primary productivity of forests. If a vast forest is cleared and replaced with a concrete parking lot, what analytical shift occurs in the local carbon budget? *(Concept: Carbon Budget Analytical Reasoning)*
 - **A)** Carbon absorption via photosynthesis increases; carbon release stops
-- **B)** Carbon absorption via photosynthesis decreases to zero; atmospheric $\text{CO}_2$ concentration locally tends to rise
+- **B)** Carbon absorption via photosynthesis decreases to zero; atmospheric CO_2 concentration locally tends to rise
 - **C)** The parking lot acts as a primary sink for atmospheric carbon dioxide
 - **D)** Carbon cycles entirely through the cryosphere instead
 
@@ -293,13 +293,13 @@
 - **D)** Volcanic eruptions exclusively alter the composition of the cryosphere
 
 **Q38.** A student draws a diagram of the water cycle. Which sequence accurately represents the path of a water molecule moving from the ocean back to the land? *(Concept: Water Cycle Step-by-Step)*
-- **A)** Precipitation $\rightarrow$ Evaporation $\rightarrow$ Condensation $\rightarrow$ Collection
-- **B)** Evaporation from ocean $\rightarrow$ Condensation into clouds $\rightarrow$ Precipitation over land $\rightarrow$ Collection in rivers/groundwater
-- **C)** Transpiration from rocks $\rightarrow$ Freezing in cryosphere $\rightarrow$ Sublimation
-- **D)** Condensation $\rightarrow$ Precipitation $\rightarrow$ Evaporation $\rightarrow$ Transpiration
+- **A)** Precipitation → Evaporation → Condensation → Collection
+- **B)** Evaporation from ocean → Condensation into clouds → Precipitation over land → Collection in rivers/groundwater
+- **C)** Transpiration from rocks → Freezing in cryosphere → Sublimation
+- **D)** Condensation → Precipitation → Evaporation → Transpiration
 
-**Q39.** Why is atmospheric nitrogen gas ($\text{N}_2$) unusable directly by most plants, requiring nitrogen-fixing bacteria as intermediaries? *(Concept: Nitrogen Chemical Availability)*
-- **A)** $\text{N}_2$ molecules possess a strong triple covalent bond that most organisms lack the biochemical machinery to break directly
+**Q39.** Why is atmospheric nitrogen gas (N_2) unusable directly by most plants, requiring nitrogen-fixing bacteria as intermediaries? *(Concept: Nitrogen Chemical Availability)*
+- **A)** N_2 molecules possess a strong triple covalent bond that most organisms lack the biochemical machinery to break directly
 - **B)** Atmospheric nitrogen exists only in liquid form, which roots cannot absorb
 - **C)** Plants can only absorb carbon dioxide, making nitrogen entirely toxic
 - **D)** Nitrogen gas is too heavy to settle into soil where plant roots reside
@@ -319,7 +319,7 @@
 | 32 | **A** | Melting ice (cryosphere) enters liquid water systems (hydrosphere), alters landforms/soil (geosphere), and modifies weather (atmosphere). |
 | 33 | **C** | Nitrogen-fixing bacteria are essential for converting inert atmospheric nitrogen into usable chemical forms like nitrates for plants. |
 | 34 | **C** | Air naturally flows from regions of higher pressure to regions of lower pressure. |
-| 35 | **B** | Removing trees eliminates photosynthetic $\text{CO}_2$ absorption, causing local atmospheric carbon dioxide levels to increase. |
+| 35 | **B** | Removing trees eliminates photosynthetic CO_2 absorption, causing local atmospheric carbon dioxide levels to increase. |
 | 36 | **A** | Solar radiation acts as an external energy driver, whereas the biosphere consists of living organic matter cycled through systems. |
 | 37 | **B** | An event in the geosphere (volcano) interacts with the hydrosphere (lake) and biosphere (plants), proving system interconnectedness. |
 | 38 | **B** | The correct sequence involves oceanic evaporation, cloud condensation, land precipitation, and terrestrial collection. |
@@ -356,7 +356,7 @@
 
 **Q45. Regarding biogeochemical cycles and human disruptions, which statement is INCORRECT?** *(Concept: Human Disruptions Trap)*
 - **A)** Burning fossil fuels and industrial emissions disrupt the natural carbon cycle.
-- **B)** Deforestation increases the amount of $\text{CO}_2$ absorbed by trees through photosynthesis.
+- **B)** Deforestation increases the amount of CO_2 absorbed by trees through photosynthesis.
 - **C)** Nitrogen-fixing bacteria convert atmospheric nitrogen gas into usable forms like nitrates for plants.
 - **D)** Human activities interfere with natural balances, causing ecological shifts.
 
@@ -367,7 +367,7 @@
 - **D)** Ash and heat can affect water temperature or chemistry in the hydrosphere.
 
 **Q47. Which statement is INCORRECT regarding the properties and chemical conversions of nitrogen in the environment?** *(Concept: Nitrogen Cycle Trap)*
-- **A)** Nitrogen gas ($\text{N}_2$) in the atmosphere can be used directly by most living organisms without intermediaries.
+- **A)** Nitrogen gas (N_2) in the atmosphere can be used directly by most living organisms without intermediaries.
 - **B)** Nitrogen-fixing bacteria convert atmospheric nitrogen into nitrates that plants can absorb.
 - **C)** Nitrogen is required to build organic molecules that support life.
 - **D)** Excessive fertiliser use can interfere with natural nitrogen balances.
@@ -400,9 +400,9 @@
 | **Q42** | **D** | Solar radiation drives surface weather and climate; internal Earth heat/geothermal energy drives deep-seated processes like plate tectonics. |
 | **Q43** | **D** | Wind is air moving from **high-pressure to low-pressure** regions, not low to high. |
 | **Q44** | **C** | The cryosphere contains frozen water, whereas the hydrosphere contains liquid water; they are not both exclusively solid. |
-| **Q45** | **B** | Deforestation *reduces* the number of trees, thereby decreasing $\text{CO}_2$ absorption and increasing atmospheric carbon dioxide. |
+| **Q45** | **B** | Deforestation *reduces* the number of trees, thereby decreasing CO_2 absorption and increasing atmospheric carbon dioxide. |
 | **Q46** | **C** | A volcanic eruption is a classic multi-sphere interaction that directly affects the atmosphere, hydrosphere, and biosphere. |
-| **Q47** | **A** | Atmospheric nitrogen ($\text{N}_2$) **cannot** be used directly by most living organisms and requires nitrogen-fixing bacteria as intermediaries. |
+| **Q47** | **A** | Atmospheric nitrogen (N_2) **cannot** be used directly by most living organisms and requires nitrogen-fixing bacteria as intermediaries. |
 | **Q48** | **C** | Earth functions as an **interconnected** system where spheres continuously interact, not as isolated independent parts. |
 | **Q49** | **D** | Water collection gathers water in rivers, lakes, oceans, **and groundwater**, not just isolated atmospheric pockets. |
 | **Q50** | **C** | Solar energy is a form of radiant energy/radiation, fundamentally distinct from physical matter like rocks and soil in the geosphere. |
@@ -425,13 +425,13 @@ Reason (R): Solar radiation causes differential heating of the Earth's surface, 
 - **D)** Biosphere — All living organisms on Earth
 
 **Q53.** In the context of atmospheric pressure dynamics, when a column of air is heated by solar radiation, what immediate physical sequence occurs? *(Concept: Thermal Air Dynamics)*
-- **A)** Air becomes denser $\rightarrow$ creates high pressure $\rightarrow$ sinks downward.
-- **B)** Air becomes less dense $\rightarrow$ creates low pressure $\rightarrow$ rises upward.
-- **C)** Air becomes colder $\rightarrow$ creates high pressure $\rightarrow$ flows outward.
-- **D)** Air contracts $\rightarrow$ increases local density $\rightarrow$ draws in surrounding air.
+- **A)** Air becomes denser → creates high pressure → sinks downward.
+- **B)** Air becomes less dense → creates low pressure → rises upward.
+- **C)** Air becomes colder → creates high pressure → flows outward.
+- **D)** Air contracts → increases local density → draws in surrounding air.
 
 **Q54.** Assertion (A): Nitrogen-fixing bacteria are vital intermediaries in the global nitrogen cycle.
-Reason (R): Most living organisms cannot directly utilise atmospheric nitrogen gas ($\text{N}_2$) and require it converted into usable forms like nitrates. *(Concept: Assertion-Reason Nitrogen Cycle)*
+Reason (R): Most living organisms cannot directly utilise atmospheric nitrogen gas (N_2) and require it converted into usable forms like nitrates. *(Concept: Assertion-Reason Nitrogen Cycle)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -469,7 +469,7 @@ Reason (R): Earth operates as an interconnected system where events in one spher
 - **D)** The solar radiation cycle
 
 **Q60.** Assertion (A): Large-scale deforestation leads to an increase in atmospheric carbon dioxide and a disruption in local water cycles.
-Reason (R)**: Trees absorb $\text{CO}_2$ via photosynthesis and release water vapour through transpiration. *(Concept: Assertion-Reason Deforestation Impacts)*
+Reason (R)**: Trees absorb CO_2 via photosynthesis and release water vapour through transpiration. *(Concept: Assertion-Reason Deforestation Impacts)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -483,12 +483,12 @@ Reason (R)**: Trees absorb $\text{CO}_2$ via photosynthesis and release water va
 | 51 | **A** | Solar radiation heats surfaces unevenly, generating pressure differences that drive winds. |
 | 52 | **B** | Cryosphere consists of frozen water (ice caps/glaciers), whereas liquid water belongs to the hydrosphere. |
 | 53 | **B** | Warm air expands, becomes less dense, creates low pressure, and rises. |
-| 54 | **A** | Atmospheric $\text{N}_2$ is unusable by most life, making nitrogen-fixing bacteria essential for converting it into nitrates. |
+| 54 | **A** | Atmospheric N_2 is unusable by most life, making nitrogen-fixing bacteria essential for converting it into nitrates. |
 | 55 | **B** | Burning fossil fuels releases massive amounts of carbon, disrupting the natural carbon cycle balance. |
 | 56 | **B** | The hydrosphere covers liquid water in active cycles, while the cryosphere is long-term frozen fresh water storage. |
 | 57 | **A** | Earth is an interconnected system where geosphere events (volcanoes) release ash/gases affecting atmosphere and biosphere. |
 | 58 | **C** | Differential heating creates pressure imbalances, causing air to flow from high to low pressure as wind. |
-| 59 | **B** | The carbon cycle regulates $\text{CO}_2$ levels and supplies essential organic building blocks. |
-| 60 | **A** | Trees remove $\text{CO}_2$ and add moisture via transpiration; removing them increases $\text{CO}_2$ and dries out local climates. |
+| 59 | **B** | The carbon cycle regulates CO_2 levels and supplies essential organic building blocks. |
+| 60 | **A** | Trees remove CO_2 and add moisture via transpiration; removing them increases CO_2 and dries out local climates. |
 
 ---

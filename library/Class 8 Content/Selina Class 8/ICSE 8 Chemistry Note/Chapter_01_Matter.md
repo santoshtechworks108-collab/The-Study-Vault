@@ -21,7 +21,7 @@ Solid Liquid Gas                 Particles  Space  Forces               Statemen
                                             |           +--> Cohesion (Same)
                                             |           +--> Adhesion (Different)
                                             v
-                                     Kinetic Energy ($KE \propto T$)
+                                     Kinetic Energy (KE \propto T)
                                             |
                                             v
                                   STATE INTERCONVERSIONS
@@ -45,7 +45,7 @@ Solid Liquid Gas                 Particles  Space  Forces               Statemen
 | **Intermolecular Attraction** | The force of attraction acting between the constituent molecules of matter, holding them together. |
 | **Cohesion (Cohesive Force)** | The force of attraction between particles/molecules of the **same** substance (e.g., water molecule to water molecule). |
 | **Adhesion (Adhesive Force)** | The force of attraction between molecules of **different** substances (e.g., water molecule to glass surface). |
-| **Kinetic Energy ($KE$)** | The energy possessed by particles of matter by virtue of their state of motion. $KE \propto \text{Absolute Temperature (K)}$. |
+| **Kinetic Energy (KE)** | The energy possessed by particles of matter by virtue of their state of motion. KE \propto Absolute Temperature (K). |
 | **Brownian Motion** | The continuous, zig-zag, random motion of suspended particles in a liquid or gas due to collisions with surrounding molecules. |
 | **Diffusion** | The spontaneous intermixing of particles of two or more substances due to their random motion, forming a uniform mixture. |
 | **Melting (Fusion)** | The process in which a solid changes into a liquid state on absorbing heat energy at a constant temperature. |
@@ -81,7 +81,7 @@ Solid Liquid Gas                 Particles  Space  Forces               Statemen
    - **Cohesive Force**: Attraction between identical molecules.
    - **Adhesive Force**: Attraction between unidentical molecules.
 5. **Continuous Motion & Kinetic Energy**: Particles of matter are in continuous, ceaseless, random motion. Consequently, they possess **kinetic energy**.
-6. **Temperature Dependence**: The kinetic energy of particles is directly proportional to absolute temperature ($KE \propto T$). Heating increases particle velocity and kinetic energy; cooling decreases it.
+6. **Temperature Dependence**: The kinetic energy of particles is directly proportional to absolute temperature (KE \propto T). Heating increases particle velocity and kinetic energy; cooling decreases it.
 
 ---
 
@@ -142,32 +142,32 @@ Matter exists in three primary physical states: **Solid**, **Liquid**, and **Gas
 
 #### Detailed Kinetic Explanation of Interconversions:
 
-1. **Melting (Solid $\rightarrow$ Liquid)**:
+1. **Melting (Solid → Liquid)**:
    - When a solid is heated, thermal energy transfers to its molecules, increasing their **kinetic energy**.
    - Molecules vibrate more vigorously about their fixed positions.
    - At the **melting point**, molecules gain sufficient energy to overcome the strong intermolecular attraction.
    - The rigid structure collapses, intermolecular space increases, and the solid transforms into a liquid.
 
-2. **Freezing (Liquid $\rightarrow$ Solid)**:
+2. **Freezing (Liquid → Solid)**:
    - Cooling a liquid reduces the kinetic energy of its molecules.
    - Particle velocity decreases, allowing intermolecular forces to draw the molecules closer.
    - At the **freezing point**, intermolecular spaces shrink to a minimum, and particles become locked into fixed positions, forming a rigid solid.
 
-3. **Vaporisation / Boiling (Liquid $\rightarrow$ Gas)**:
+3. **Vaporisation / Boiling (Liquid → Gas)**:
    - Heating a liquid imparts higher kinetic energy to all molecules throughout the bulk of the liquid.
    - At the **boiling point**, molecules gain enough energy to completely overcome intermolecular forces.
    - Intermolecular spaces expand dramatically, and the liquid rapidly converts into gas.
 
-4. **Condensation (Gas $\rightarrow$ Liquid)**:
+4. **Condensation (Gas → Liquid)**:
    - When a gas is cooled, thermal energy is withdrawn, causing particles to lose kinetic energy and move slower.
    - Intermolecular attractive forces draw the particles together, reducing intermolecular space until the gas transforms into a liquid.
 
-5. **Sublimation (Solid $\rightarrow$ Gas)**:
+5. **Sublimation (Solid → Gas)**:
    - In certain solids (sublimable substances), intermolecular forces are comparatively weak.
    - Upon heating, particles gain enough kinetic energy to directly break free into the gaseous state without passing through the liquid phase.
-   - **Examples**: Camphor, Ammonium Chloride ($NH_4Cl$), Naphthalene, Solid $CO_2$ (Dry Ice), Iodine.
+   - **Examples**: Camphor, Ammonium Chloride (NH_4Cl), Naphthalene, Solid CO_2 (Dry Ice), Iodine.
 
-6. **Deposition (Gas $\rightarrow$ Solid)**:
+6. **Deposition (Gas → Solid)**:
    - Rapid cooling of sublimated vapour causes the molecules to instantly lose kinetic energy and bond into a solid structure without forming a liquid phase.
 
 ---
@@ -189,7 +189,7 @@ Matter exists in three primary physical states: **Solid**, **Liquid**, and **Gas
 - **Formulated by**: Antoine Lavoisier (1789).
 - **Statement**: Matter can neither be created nor destroyed in a chemical reaction. The total mass of substances before a chemical reaction (reactants) is always equal to the total mass of substances after the reaction (products).
 
-$$\text{Total Mass of Reactants} = \text{Total Mass of Products}$$
+$Total Mass of Reactants = Total Mass of Products
 
 - **Kinetic / Atomic Explanation**: Chemical reactions involve only the breaking and making of bonds—i.e., the **rearrangement of atoms**. No new atoms are created, and no existing atoms are destroyed.
 
@@ -197,22 +197,22 @@ $$\text{Total Mass of Reactants} = \text{Total Mass of Products}$$
 
 1. **Barium Chloride and Sodium Sulphate Reaction (Landolt's Experiment)**:
    - **Chemical Equation**:
-     $$\text{BaCl}_2\,(aq) + \text{Na}_2\text{SO}_4\,(aq) \longrightarrow \text{BaSO}_4\,\downarrow\,(s) + 2\text{NaCl}\,(aq)$$
-     $$\text{Barium Chloride} + \text{Sodium Sulphate} \longrightarrow \text{Barium Sulphate (White ppt)} + \text{Sodium Chloride}$$
-   - **Procedure**: Solutions of $\text{BaCl}_2$ and $\text{Na}_2\text{SO}_4$ are placed in separate limbs of a conical flask or Landolt's tube and weighed together. The flask is tilted to mix the solutions. A white precipitate of $\text{BaSO}_4$ forms.
+     BaCl_2\,(aq) + Na_2SO_4\,(aq) \longrightarrow BaSO_4\,\downarrow\,(s) + 2NaCl\,(aq)
+     Barium Chloride + Sodium Sulphate \longrightarrow Barium Sulphate (White ppt) + Sodium Chloride
+   - **Procedure**: Solutions of BaCl_2 and Na_2SO_4 are placed in separate limbs of a conical flask or Landolt's tube and weighed together. The flask is tilted to mix the solutions. A white precipitate of BaSO_4 forms.
    - **Observation**: The mass of the flask and contents after reaction is identical to the mass before the reaction.
    - **Conclusion**: Mass is conserved during a chemical reaction.
 
 2. **Burning of Magnesium Ribbon**:
    - **Chemical Equation**:
-     $$2\text{Mg}\,(s) + \text{O}_2\,(g) \xrightarrow{\Delta} 2\text{MgO}\,(s)$$
-     $$\text{Magnesium} + \text{Oxygen} \longrightarrow \text{Magnesium Oxide}$$
-   - **Observation**: The mass of the ash ($\text{MgO}$) is greater than the initial mass of the magnesium ribbon.
+     2Mg\,(s) + O_2\,(g) \xrightarrow{\Delta} 2MgO\,(s)
+     Magnesium + Oxygen \longrightarrow Magnesium Oxide
+   - **Observation**: The mass of the ash (MgO) is greater than the initial mass of the magnesium ribbon.
    - **Explanation**: Oxygen gas from the air reacted with magnesium. When the mass of the consumed oxygen is included with magnesium, the total mass of reactants equals the total mass of products, confirming conservation of mass.
 
 3. **Dissolution of Salt in Water**:
-   - **Observation**: Adding salt ($\text{NaCl}$) to water increases the total mass by the mass of the salt added, but the volume of water does not increase significantly.
-   - **Explanation**: Salt particles dissociate and occupy the existing **intermolecular spaces** between water molecules. Total mass is conserved ($\text{Mass of Solution} = \text{Mass of Water} + \text{Mass of Salt}$).
+   - **Observation**: Adding salt (NaCl) to water increases the total mass by the mass of the salt added, but the volume of water does not increase significantly.
+   - **Explanation**: Salt particles dissociate and occupy the existing **intermolecular spaces** between water molecules. Total mass is conserved (Mass of Solution = Mass of Water + Mass of Salt).
 
 ---
 
@@ -230,7 +230,7 @@ $$\text{Total Mass of Reactants} = \text{Total Mass of Products}$$
 > **Answer**: In liquids, intermolecular forces of attraction are weaker and intermolecular spaces are larger compared to solids. The particles possess enough kinetic energy to move and slide past one another. Thus, liquids flow and take the shape of their container while maintaining a definite volume.
 
 #### Q4. When magnesium is burnt in air, there is an increase in mass of the solid residue.
-> **Answer**: Magnesium reacts with atmospheric oxygen to form magnesium oxide ($2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$). The mass of the residue ($\text{MgO}$) includes the mass of oxygen combined from the air. When the mass of oxygen is added to the initial mass of magnesium, the total mass before and after the reaction remains equal.
+> **Answer**: Magnesium reacts with atmospheric oxygen to form magnesium oxide (2Mg + O_2 → 2MgO). The mass of the residue (MgO) includes the mass of oxygen combined from the air. When the mass of oxygen is added to the initial mass of magnesium, the total mass before and after the reaction remains equal.
 
 #### Q5. When sodium chloride is added to water and stirred, there is no noticeable increase in the water level.
 > **Answer**: Liquid water contains tiny empty intermolecular spaces between its molecules. When sodium chloride dissolves, its individual ions break apart and fit into these pre-existing intermolecular spaces without displacing the water molecules upward.
@@ -340,14 +340,14 @@ Temperature (°C)
 
 #### Q4. Experimental Reasoning / Practice Case Study
 
-**Scenario**: A student mixes $10.0\,\text{g}$ of Barium Chloride in $50.0\,\text{g}$ of water (Solution A) and $7.1\,\text{g}$ of Sodium Sulphate in $50.0\,\text{g}$ of water (Solution B) in a closed conical flask. The total initial mass recorded is $117.1\,\text{g}$ (including the flask weighing $50.0\,\text{g}$).
+**Scenario**: A student mixes 10.0\,g of Barium Chloride in 50.0\,g of water (Solution A) and 7.1\,g of Sodium Sulphate in 50.0\,g of water (Solution B) in a closed conical flask. The total initial mass recorded is 117.1\,g (including the flask weighing 50.0\,g).
 
 1. **What reaction occurs upon mixing Solution A and Solution B? Write the balanced chemical equation.**
    - **Answer**: Double displacement reaction occurs forming insoluble Barium Sulphate precipitate and Sodium Chloride solution.
-     $$\text{BaCl}_2\,(aq) + \text{Na}_2\text{SO}_4\,(aq) \rightarrow \text{BaSO}_4\,\downarrow\,(s) + 2\text{NaCl}\,(aq)$$
+     BaCl_2\,(aq) + Na_2SO_4\,(aq) → BaSO_4\,\downarrow\,(s) + 2NaCl\,(aq)
 
 2. **Predict the final total mass recorded on the balance after reaction.**
-   - **Answer**: $117.1\,\text{g}$.
+   - **Answer**: 117.1\,g$.
 
 3. **Which chemical law is demonstrated by this observation?**
    - **Answer**: Law of Conservation of Mass (formulated by Antoine Lavoisier).

@@ -32,7 +32,7 @@ Which of the following compounds is formed along with hydrogen gas when magnesiu
 **Reason:** When magnesium reacts with steam (water vapour), it forms magnesium oxide (MgO) along with hydrogen gas (H₂).
 
 \[
-\mathrm{Mg(s) + H_2O(g) \rightarrow MgO(s) + H_2(g)}
+\mathrm{Mg(s) + H_2O(g) → MgO(s) + H_2(g)}
 \]
 
 Mg(OH)₂ is formed when magnesium reacts with cold water, not steam. MgH₂ is not formed in this reaction. MgCl₂ is formed when magnesium reacts with hydrochloric acid, not steam.
@@ -81,7 +81,7 @@ The metal which reacts with cold water to produce hydrogen is:
 **Reason:** Calcium (Ca) reacts readily with cold water to form calcium hydroxide (Ca(OH)₂) and hydrogen gas (H₂).
 
 \[
-\mathrm{Ca(s) + 2H_2O(l) \rightarrow Ca(OH)_2(aq) + H_2(g)}
+\mathrm{Ca(s) + 2H_2O(l) → Ca(OH)_2(aq) + H_2(g)}
 \]
 
 Magnesium reacts very slowly with cold water, but reacts readily with hot water/steam. Aluminium does not react with cold water due to a protective oxide layer. Iron reacts only with steam, not with cold water.
@@ -524,7 +524,7 @@ Nitric acid is a strong oxidising agent (even when it is dilute). It oxidises hy
 The chemical equation given below represents a redox reaction.
 
 \[
-\mathrm{PbO\ (Lead\ monoxide) + H_2 \rightarrow Pb\ (Lead) + H_2O}
+\mathrm{PbO\ (Lead\ monoxide) + H_2 → Pb\ (Lead) + H_2O}
 \]
 
 (a) Name the reactant which gets:
@@ -564,25 +564,25 @@ The chemical equation given below represents a redox reaction.
 **Production of water gas:**
 
 \[
-\mathrm{C + H_2O \xrightarrow{1000^\circ C} CO + H_2 - Heat}
+\mathrm{C + H_2O \xrightarrow{1000^° C} CO + H_2 - Heat}
 \]
 
 **Reduction of steam by water gas:**
 
 \[
-\mathrm{CO + H_2 + H_2O \xrightarrow[\ Fe_2O_3/Cr_2O_3\ ]{450^\circ C} CO_2 + 2H_2 + Heat}
+\mathrm{CO + H_2 + H_2O \xrightarrow[\ Fe_2O_3/Cr_2O_3\ ]{450^° C} CO_2 + 2H_2 + Heat}
 \]
 
 (c) Hydrogen is separated from carbon dioxide by passing the mixture through water under pressure, where carbon dioxide gets dissolved leaving behind hydrogen. Carbon dioxide can also be separated by passing it through caustic potash (KOH) solution.
 
 \[
-\mathrm{2KOH + CO_2 \rightarrow K_2CO_3 + H_2O}
+\mathrm{2KOH + CO_2 → K_2CO_3 + H_2O}
 \]
 
 Carbon monoxide is separated by passing through ammoniacal cuprous chloride in which carbon monoxide dissolves leaving behind hydrogen.
 
 \[
-\mathrm{CuCl + CO + 2H_2O \rightarrow CuCl.CO.2H_2O}
+\mathrm{CuCl + CO + 2H_2O → CuCl.CO.2H_2O}
 \]
 
 ## Question 2
@@ -596,7 +596,7 @@ When hydrogen is passed over hot metallic oxides of copper, lead, iron, etc. it 
 When hydrogen gas is passed over heated copper oxide, copper oxide gets reduced to metallic copper by the removal of oxygen from it. The equation for the reaction is given below:
 
 \[
-\mathrm{CuO + H_2 \rightarrow Cu + H_2O}
+\mathrm{CuO + H_2 → Cu + H_2O}
 \]
 
 ## Question 3
@@ -655,7 +655,7 @@ Give three differences between Cation and anion.
 (b)
 
 \[
-\mathrm{Zn + 2HCl \rightarrow ZnCl_2 + H_2(g)}
+\mathrm{Zn + 2HCl → ZnCl_2 + H_2(g)}
 \]
 
 (c) The diagram below shows the laboratory preparation of hydrogen gas:

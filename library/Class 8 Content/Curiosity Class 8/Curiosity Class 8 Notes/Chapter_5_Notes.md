@@ -10,7 +10,7 @@
 ---
 
 ### STUDY OBJECTIVES & EXAM INSTRUCTIONS
-* Covers complete theory, 1 to 5 mark Q&A, solved numericals ($W = m \times g$), assertion–reason questions, MCQs, HOTS, and Case-Based Questions.
+* Covers complete theory, 1 to 5 mark Q&A, solved numericals (W = m × g), assertion–reason questions, MCQs, HOTS, and Case-Based Questions.
 * Includes comparative tables for Contact vs Non-Contact Forces, Mass vs Weight, and Static vs Sliding Friction.
 * Highlights friction & net force, spring balance vs beam balance, Archimedes' principle, and floating vs sinking.
 
@@ -73,7 +73,7 @@
 **Answer:** **Newton (N)**.
 
 **Q19. Write the formula relating weight, mass, and acceleration due to gravity.**  
-**Answer:** $W = m \times g$.
+**Answer:** W = m × g.
 
 **Q20. Which instrument measures weight or force?**  
 **Answer:** **Spring balance**.
@@ -85,13 +85,13 @@
 **Answer:** The upward force exerted by a fluid (liquid or gas) on an object immersed in it.
 
 **Q23. State the condition for an object to float.**  
-**Answer:** $\text{Buoyant force} = \text{Weight of the object}$.
+**Answer:** Buoyant force = Weight of the object.
 
 **Q24. State the condition for an object to sink.**  
 **Answer:** The object's **weight is greater than** the maximum buoyant force acting on it.
 
 **Q25. How does the Moon's gravitational pull compare with Earth's?**  
-**Answer:** It is approximately **one-sixth ($\frac{1}{6}$)** of Earth's gravitational pull.
+**Answer:** It is approximately **one-sixth (1/6)** of Earth's gravitational pull.
 
 ---
 
@@ -180,7 +180,7 @@
 **Answer:**
 * **Buoyant Force (Upthrust):** When an object is placed in a liquid or gas, the fluid exerts an upward force on it, making it appear lighter when immersed.
 * **Archimedes' Principle:** An object partially or completely immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced by it.
-* **Floating:** Occurs when the upward buoyant force balances the object's weight ($\text{Buoyant force} = \text{Weight}$).
+* **Floating:** Occurs when the upward buoyant force balances the object's weight (Buoyant force = Weight).
 * **Sinking:** Occurs when the object's weight is greater than the maximum buoyant force acting on it.
 
 ---
@@ -203,17 +203,17 @@
 
 ## SECTION F — SOLVED NUMERICALS & FORMULAE
 
-* **Weight Formula:** $W = m \times g$
-* **Weight on the Moon:** $W_{\text{Moon}} = \frac{W_{\text{Earth}}}{6}$
+* **Weight Formula:** W = m × g
+* **Weight on the Moon:** W_{Moon} = \frac{W_{Earth}}{6}
 
 **Q1. A person weighs 600 N on Earth. Estimate their approximate weight on the Moon.**  
 **Solution:**
-$$W_{\text{Moon}} = \frac{600}{6} = \mathbf{100\text{ N}}$$
+$W_{Moon} = 600/6 = \mathbf{100 N}
 
 **Q2. A block requires 20 N to start sliding and 12 N to keep sliding at constant speed. Identify the limiting static friction and sliding friction.**  
 **Solution:**
-* Limiting static friction $\approx \mathbf{20\text{ N}}$
-* Sliding (kinetic) friction $\approx \mathbf{12\text{ N}}$
+* Limiting static friction \approx \mathbf{20 N}
+* Sliding (kinetic) friction \approx \mathbf{12 N}
 
 ---
 
@@ -276,7 +276,7 @@ $$W_{\text{Moon}} = \frac{600}{6} = \mathbf{100\text{ N}}$$
 3. **Muscular** and **frictional** forces are contact forces.
 4. **Magnetic**, **electrostatic**, and **gravitational** forces are non-contact forces.
 5. **Mass** remains constant everywhere and is measured in **kilograms (kg)**.
-6. $W = m \times g$, where $g$ is **acceleration due to gravity**.
+6. W = m × g, where g is **acceleration due to gravity**.
 7. A **spring balance** measures weight, whereas a **beam balance** measures mass.
 8. Upward force exerted by a fluid is called **buoyant force** or **upthrust**.
 9. According to **Archimedes' Principle**, buoyant force equals the weight of displaced fluid.
@@ -313,7 +313,7 @@ An astronaut has a mass of 60 kg and weighs 600 N on Earth.
 * **Q1. What is the astronaut's mass on the Moon?**  
   **Answer:** **60 kg** (mass remains constant everywhere).
 * **Q2. What is the astronaut's approximate weight on the Moon?**  
-  **Answer:** $600 \div 6 = \mathbf{100\text{ N}}$.
+  **Answer:** 600 ÷ 6 = \mathbf{100 N}$.
 * **Q3. Which instrument measures weight and which measures mass?**  
   **Answer:** **Spring balance** measures weight; **beam balance** measures mass.
 

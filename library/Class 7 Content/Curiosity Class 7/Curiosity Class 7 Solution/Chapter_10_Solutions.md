@@ -11,10 +11,10 @@
 ## In-Text Questions
 
 **Q1. How does sunlight contribute to the production of starch in plants?**  
-**Answer:** Chlorophyll captures sunlight to drive photosynthesis, producing glucose from $CO_2$ and water; glucose is stored as **starch**.
+**Answer:** Chlorophyll captures sunlight to drive photosynthesis, producing glucose from CO_2 and water; glucose is stored as **starch**.
 
 **Q2. Which gas from the air is essential for food preparation in plants?**  
-**Answer:** **Carbon dioxide ($CO_2$)**.
+**Answer:** **Carbon dioxide (CO_2)**.
 
 ---
 
@@ -39,20 +39,20 @@
 (ii) Sunlight plant stays green/healthy; dark plant turns pale/yellow.  
 (iii) Only the sunlight plant’s leaves turn blue-black with iodine.
 
-**Q7. Vani’s experiment (sunlight/dark × with/without $CO_2$):**  
-Starch forms and oxygen is released **only** in the plant kept in **sunlight with $CO_2$**.
+**Q7. Vani’s experiment (sunlight/dark × with/without CO_2):**  
+Starch forms and oxygen is released **only** in the plant kept in **sunlight with CO_2**.
 
 **Q8. Ananya’s 4 test-tubes (A: snail, B: water plant, C: snail+plant, D: water only):**  
-* Tube A: **Increased $CO_2$** (snail respiration)
-* Tube B: **Decreased $CO_2$** (plant photosynthesis)
-* Tube C: **Balanced** (plant uses snail’s $CO_2$)
+* Tube A: **Increased CO_2** (snail respiration)
+* Tube B: **Decreased CO_2** (plant photosynthesis)
+* Tube C: **Balanced** (plant uses snail’s CO_2)
 * Tube D: **No change** (control)
 
 **Q9. Experiment to test if water transport is faster in warm vs. cold conditions:**  
 Place identical cut twigs in coloured water—one in a warm spot, one in a cool spot. The warm twig shows faster upward colour movement due to higher transpiration.
 
 **Q10. How do photosynthesis and respiration maintain balance in nature?**  
-**Answer:** Photosynthesis consumes $CO_2$ and releases $O_2$; respiration consumes $O_2$ and releases $CO_2$, keeping atmospheric levels balanced.
+**Answer:** Photosynthesis consumes CO_2 and releases O_2; respiration consumes O_2 and releases CO_2, keeping atmospheric levels balanced.
 
 ---
 
@@ -69,11 +69,11 @@ Place identical cut twigs in coloured water—one in a warm spot, one in a cool 
 ### Activity 10.2 & 10.3: Starch test (iodine)
 Blue-black colour confirms starch; **only green (chlorophyll-containing) parts** test positive.
 
-### Activity 10.4: Role of $CO_2$ (caustic soda)
+### Activity 10.4: Role of CO_2 (caustic soda)
 
-| Leaf part | $CO_2$ available? | Starch present? |
+| Leaf part | CO_2 available? | Starch present? |
 | :--- | :--- | :--- |
-| Inside bottle (caustic soda absorbs $CO_2$) | No | No |
+| Inside bottle (caustic soda absorbs CO_2) | No | No |
 | Outside bottle | Yes | Yes |
 
 ### Activity 10.5: Oxygen release
@@ -86,4 +86,4 @@ Tiny pores (**stomata**) visible on lower leaf peel under a microscope.
 Coloured water travels upward through **xylem** tissue in stem and leaves.
 
 ### Activity 10.9: Respiration in seeds
-Germinating seeds turn **lime water milky**, confirming $CO_2$ release during respiration.
+Germinating seeds turn **lime water milky**, confirming CO_2 release during respiration.

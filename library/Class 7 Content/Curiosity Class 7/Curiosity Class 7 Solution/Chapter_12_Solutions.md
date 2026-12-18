@@ -23,7 +23,7 @@
 **Answer:** Because of Earth’s **revolution** around the Sun. As Earth moves along its orbit, its night side faces a different direction in space each month, revealing different constellations across the year.
 
 **Q5. How is the Earth’s revolution connected to the seasons we experience?**  
-**Answer:** Earth’s axis is tilted at about **$23.5^\circ$** to its orbital plane. As Earth revolves, sometimes the Northern Hemisphere leans towards the Sun (direct sunlight, longer days → summer) while the Southern Hemisphere leans away (slanting sunlight, shorter days → winter); six months later, it reverses. Seasons are caused by this tilt, not by distance from the Sun.
+**Answer:** Earth’s axis is tilted at about **23.5^°** to its orbital plane. As Earth revolves, sometimes the Northern Hemisphere leans towards the Sun (direct sunlight, longer days → summer) while the Southern Hemisphere leans away (slanting sunlight, shorter days → winter); six months later, it reverses. Seasons are caused by this tilt, not by distance from the Sun.
 
 **Q6. Why are the days longer in summer and shorter in winter?**  
 **Answer:** In summer, a hemisphere is tilted towards the Sun so a larger portion stays in the sunlit half during each rotation (longer days, shorter nights). In winter, it tilts away so a smaller portion stays sunlit (shorter days, longer nights).

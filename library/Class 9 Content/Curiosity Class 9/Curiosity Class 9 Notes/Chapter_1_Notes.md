@@ -61,7 +61,7 @@
 **Answer:** They make complex or inaccessible systems (such as atoms or planetary orbits) easier to visualise and reason about.
 
 **Q15. What is the general cycle of scientific investigation?**  
-**Answer:** Observation $\rightarrow$ Hypothesis $\rightarrow$ Testing $\rightarrow$ Theory / Model.
+**Answer:** Observation → Hypothesis → Testing → Theory / Model.
 
 ---
 
@@ -104,4 +104,4 @@
 * **Controlled Variables:** Amount of water, type of soil, temperature, pot size, and initial plant size kept identical across all test groups to ensure a fair test.
 
 **Q2. Explain why a scientific law does not by itself explain why a phenomenon happens, using Newton’s laws of motion as an example.**  
-**Answer:** Newton’s Second Law ($F = ma$) mathematically describes and predicts how an object's motion changes when a force is applied. However, it does not explain *why* mass resists acceleration at a fundamental subatomic or gravitational level. Laws provide exact descriptions of observed regularities, whereas comprehensive explanations and causal mechanisms are provided by broader scientific theories.
+**Answer:** Newton’s Second Law (F = ma) mathematically describes and predicts how an object's motion changes when a force is applied. However, it does not explain *why* mass resists acceleration at a fundamental subatomic or gravitational level. Laws provide exact descriptions of observed regularities, whereas comprehensive explanations and causal mechanisms are provided by broader scientific theories.

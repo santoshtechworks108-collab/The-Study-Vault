@@ -145,10 +145,10 @@
 - **D)** Rhizobium leguminosarum
 
 **Q20.** During bread making, baker's yeast ferments glucose anaerobically to produce ethyl alcohol and which expanding gas that causes the dough to rise? *(Concept: Yeast Fermentation in Baking)*
-- **A)** Oxygen ($O_2$)
-- **B)** Nitrogen ($N_2$)
-- **C)** Carbon Dioxide ($CO_2$)
-- **D)** Methane ($CH_4$)
+- **A)** Oxygen (O_2)
+- **B)** Nitrogen (N_2)
+- **C)** Carbon Dioxide (CO_2)
+- **D)** Methane (CH_4)
 
 ---
 
@@ -164,7 +164,7 @@
 | 17 | **D** | Catla occupies the surface zone of a composite fish culture pond, feeding on surface plankton. |
 | 18 | **C** | Worker bees are sterile females that perform all colony labor including foraging, nursing, and defense. |
 | 19 | **B** | *Lactobacillus* bacteria ferment milk sugar (lactose) into lactic acid, coagulating casein into curd. |
-| 20 | **C** | Anaerobic fermentation by yeast releases trapped carbon dioxide ($CO_2$) gas, which causes dough to rise and become spongy. |
+| 20 | **C** | Anaerobic fermentation by yeast releases trapped carbon dioxide (CO_2) gas, which causes dough to rise and become spongy. |
 
 ---
 
@@ -189,10 +189,10 @@
 - **D)** Adult Moth
 
 **Q24.** During the commercial production of bread, baker's yeast (*Saccharomyces cerevisiae*) ferments glucose anaerobically to produce ethyl alcohol and which expanding gas that causes the dough to rise? *(Concept: Microorganisms in Food Production)*
-- **A)** Oxygen ($O_2$)
-- **B)** Nitrogen ($N_2$)
-- **C)** Carbon dioxide ($CO_2$)
-- **D)** Methane ($CH_4$)
+- **A)** Oxygen (O_2)
+- **B)** Nitrogen (N_2)
+- **C)** Carbon dioxide (CO_2)
+- **D)** Methane (CH_4)
 
 **Q25.** Which specific cattle breed is an **exotic** foreign dairy cow known for exceptionally high milk yield and black-and-white patched skin? *(Concept: Cattle Breeds)*
 - **A)** Gir
@@ -238,7 +238,7 @@
 | 21 | **B** | A **cultivator** is a tractor-driven multi-tine implement that accelerates tilling and seed-bed preparation compared to manual ploughing. |
 | 22 | **C** | **Rohu** is a column feeder occupying the middle depth layer of a composite fish culture pond, avoiding competition with Catla and Mrigal. |
 | 23 | **B** | The **caterpillar (larva)** stage secretes liquid fibroin protein coated with sericin from its salivary glands to spin its protective cocoon. |
-| 24 | **C** | Yeast ferments glucose anaerobically into ethyl alcohol and **carbon dioxide ($CO_2$)**, which gets trapped in dough, causing it to rise. |
+| 24 | **C** | Yeast ferments glucose anaerobically into ethyl alcohol and **carbon dioxide (CO_2)**, which gets trapped in dough, causing it to rise. |
 | 25 | **D** | **Holstein-Friesian** is an exotic dairy breed renowned for exceptionally high commercial milk production. |
 | 26 | **B** | **Worker bees** are sterile females that perform all colony duties, including nectar collection, nursing, and hive defense. |
 | 27 | **B** | Boiling cocoons kills the pupa and dissolves the cementing **sericin** protein, enabling the unravelling of unbroken continuous silk filaments. |
@@ -299,10 +299,10 @@
 - **D)** Boiling softens the chitinous exoskeleton of the adult moth so it can escape without damaging its wings.
 
 **Q39.** In the industrial baking of bread, baker's yeast (*Saccharomyces cerevisiae*) is mixed with kneaded wheat dough. During the subsequent warm-proofing stage, what is the exact biochemical equation responsible for the physical rising of the dough? *(Concept: Yeast Fermentation & Baking Chemistry)*
-- **A)** $\text{Glucose} \xrightarrow{\text{Yeast}} \text{Ethyl Alcohol} + \text{Carbon Dioxide } (CO_2) \uparrow$
-- **B)** $\text{Starch} + \text{Water} \xrightarrow{\text{Yeast}} \text{Lactic Acid} + \text{Oxygen Gas } (O_2) \uparrow$
-- **C)** $\text{Lactose} \xrightarrow{\text{Bacteria}} \text{Acetic Acid} + \text{Hydrogen Gas } (H_2) \uparrow$
-- **D)** $\text{Cellulose} \xrightarrow{\text{Fungus}} \text{Methyl Alcohol} + \text{Nitrogen Gas } (N_2) \uparrow$
+- **A)** Glucose \xrightarrow{Yeast} Ethyl Alcohol + Carbon Dioxide  (CO_2) \uparrow
+- **B)** Starch + Water \xrightarrow{Yeast} Lactic Acid + Oxygen Gas  (O_2) \uparrow
+- **C)** Lactose \xrightarrow{Bacteria} Acetic Acid + Hydrogen Gas  (H_2) \uparrow
+- **D)** Cellulose \xrightarrow{Fungus} Methyl Alcohol + Nitrogen Gas  (N_2) \uparrow
 
 **Q40.** An apiarist managing an artificial apiary notices that thousands of sterile female honeybees in a colony are actively collecting nectar, constructing beeswax combs, and defending the hive, while a single fertile female lays up to 2,000 eggs per day. What biological term defines these sterile female collectors? *(Concept: Honeybee Colony Caste System)*
 - **A)** Drone Caste
@@ -381,10 +381,10 @@
 - **Concept Tag:** *Sericulture & Silk Extraction*
 
 **Q48.** In the industrial production of bread, baker's yeast (*Saccharomyces cerevisiae*) is mixed with kneaded wheat dough. Which of the following chemical equations or biochemical processes occurring during bread making is **INCORRECT**? *(Concept: Yeast Fermentation Trap)*
-- **A)** Yeast ferments glucose anaerobically to produce ethyl alcohol and carbon dioxide gas ($CO_2$).
-- **B)** The expanding carbon dioxide gas ($CO_2$) gets trapped inside the elastic dough, causing it to rise and become spongy.
+- **A)** Yeast ferments glucose anaerobically to produce ethyl alcohol and carbon dioxide gas (CO_2).
+- **B)** The expanding carbon dioxide gas (CO_2) gets trapped inside the elastic dough, causing it to rise and become spongy.
 - **C)** Yeast requires abundant oxygen gas during the bread-rising stage to perform aerobic photosynthesis and produce starch.
-- **D)** Baking the dough in an oven ($>180^\circ\text{C}$) causes the trapped gas to expand further and kills the yeast.
+- **D)** Baking the dough in an oven (>180^°C) causes the trapped gas to expand further and kills the yeast.
 - **Concept Tag:** *Fermentation Chemistry in Baking*
 
 **Q49.** In a **composite fish culture** system set up in a freshwater pond, different fish species are stocked together based on their specific feeding zones. Which of the following species-zone pairings is **INCORRECT**? *(Concept: Composite Fish Culture Trap)*
@@ -475,10 +475,10 @@ Reason (R): Boiling dissolves the sticky sericin protein and kills the pupa insi
 - **D)** Assertion (A) is false, but Reason (R) is true.
 
 **Q59.** During industrial bread making, baker's yeast (*Saccharomyces cerevisiae*) ferments glucose anaerobically to produce ethyl alcohol and which expanding gas that causes the dough to rise? *(Concept: Microorganisms in Food Production)*
-- **A)** Oxygen ($O_2$)
-- **B)** Carbon dioxide ($CO_2$)
-- **C)** Nitrogen ($N_2$)
-- **D)** Hydrogen ($H_2$)
+- **A)** Oxygen (O_2)
+- **B)** Carbon dioxide (CO_2)
+- **C)** Nitrogen (N_2)
+- **D)** Hydrogen (H_2)
 
 **Q60.** Assertion (A): Layers in poultry farming require a diet rich in calcium and phosphorus.  
 Reason (R): Calcium and phosphorus are essential structural minerals required for the formation of strong eggshells. *(Concept: Poultry Layers Nutritional Demographics)*
@@ -500,7 +500,7 @@ Reason (R): Calcium and phosphorus are essential structural minerals required fo
 | 56 | **A** | Both statements are true and correctly linked; chemical fertilizers lack humus and harm soil microbes. |
 | 57 | **B** | Rohu is a column feeder that consumes microscopic algae and suspended organic matter. |
 | 58 | **A** | Both statements are true and correctly linked; boiling kills the pupa and dissolves sericin for reeling. |
-| 59 | **B** | Yeast fermentation of glucose yields ethyl alcohol and carbon dioxide ($CO_2$), which makes dough rise. |
+| 59 | **B** | Yeast fermentation of glucose yields ethyl alcohol and carbon dioxide (CO_2), which makes dough rise. |
 | 60 | **A** | Both statements are true and correctly linked; layers require calcium for strong eggshell production. |
 
 ---

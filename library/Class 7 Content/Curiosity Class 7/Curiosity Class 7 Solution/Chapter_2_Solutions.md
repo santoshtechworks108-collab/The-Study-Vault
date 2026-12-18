@@ -29,8 +29,8 @@ Milk contains a sugar called **lactose**. When a small amount of starter curd (i
 
 **Q4. Explain the commercial uses of yeast in bread making and alcohol production.**  
 **Solution:**  
-* **Bread Making:** Yeast (*Saccharomyces cerevisiae*) is added to dough. Yeast reproduces rapidly and respires anaerobically, producing **carbon dioxide ($CO_2$)** gas. $CO_2$ bubbles get trapped in the dough, causing it to swell ("rise"), making the baked bread soft, porous, and fluffy.
-* **Commercial Alcohol Production (Fermentation):** Yeast is grown on natural sugars present in grains (barley, wheat, rice) and fruit juices. Under anaerobic conditions, yeast converts sugars into **alcohol (ethanol)** and $CO_2$. This process is called **fermentation** (discovered by Louis Pasteur in 1857).
+* **Bread Making:** Yeast (*Saccharomyces cerevisiae*) is added to dough. Yeast reproduces rapidly and respires anaerobically, producing **carbon dioxide (CO_2)** gas. CO_2 bubbles get trapped in the dough, causing it to swell ("rise"), making the baked bread soft, porous, and fluffy.
+* **Commercial Alcohol Production (Fermentation):** Yeast is grown on natural sugars present in grains (barley, wheat, rice) and fruit juices. Under anaerobic conditions, yeast converts sugars into **alcohol (ethanol)** and CO_2. This process is called **fermentation** (discovered by Louis Pasteur in 1857).
 
 **Q5. What are antibiotics? Precautions to take while taking antibiotics.**  
 **Solution:**  
@@ -43,8 +43,8 @@ Milk contains a sugar called **lactose**. When a small amount of starter curd (i
 
 **Q6. Describe the Nitrogen Cycle with key steps.**  
 **Solution:**  
-Atmospheric air contains ~78% nitrogen gas ($N_2$), but plants cannot absorb atmospheric $N_2$ directly.
-1. **Nitrogen Fixation:** *Rhizobium* bacteria (in root nodules of leguminous plants like peas, beans) and blue-green algae fix atmospheric $N_2$ into usable nitrogenous compounds (nitrates) in soil. Lightning also fixes $N_2$.
+Atmospheric air contains ~78% nitrogen gas (N_2), but plants cannot absorb atmospheric N_2 directly.
+1. **Nitrogen Fixation:** *Rhizobium* bacteria (in root nodules of leguminous plants like peas, beans) and blue-green algae fix atmospheric N_2 into usable nitrogenous compounds (nitrates) in soil. Lightning also fixes N_2.
 2. **Nitrogen Assimilation:** Plants absorb soil nitrates through roots to synthesize plant proteins. Animals get nitrogen by eating plants.
 3. **Ammonification & Nitrification:** When plants/animals die, decomposers (bacteria/fungi) convert nitrogenous waste into ammonia and nitrates.
-4. **Denitrification:** Specialized denitrifying bacteria (*Pseudomonas*) convert soil nitrates back into atmospheric $N_2$ gas, keeping nitrogen concentration constant (~78%).
+4. **Denitrification:** Specialized denitrifying bacteria (*Pseudomonas*) convert soil nitrates back into atmospheric N_2 gas, keeping nitrogen concentration constant (~78%).

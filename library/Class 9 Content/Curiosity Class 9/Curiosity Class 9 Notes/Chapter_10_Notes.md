@@ -34,7 +34,7 @@
 **Answer:** **No**, sound requires a material medium (solid, liquid, or gas) for its propagation because it relies on particle vibrations.
 
 **Q6. What is the SI unit of frequency?**  
-**Answer:** Hertz ($\text{Hz}$), which is equivalent to per second ($\text{s}^{-1}$).
+**Answer:** Hertz (Hz), which is equivalent to per second (s^{-1}).
 
 **Q7. What factor determines the pitch of a sound?**  
 **Answer:** The **frequency** of the sound wave.
@@ -42,11 +42,11 @@
 **Q8. What factor determines the loudness or volume of a sound?**  
 **Answer:** The **amplitude** of the sound wave.
 
-**Q9. What is the relationship between frequency ($\nu$) and time period ($T$)?**  
-**Answer:** $\nu = \frac{1}{T}$ (Frequency is the reciprocal of the time period).
+**Q9. What is the relationship between frequency (\nu) and time period (T)?**  
+**Answer:** \nu = 1/T (Frequency is the reciprocal of the time period).
 
-**Q10. State the wave equation relating speed ($v$), wavelength ($\lambda$), and frequency ($\nu$).**  
-**Answer:** $v = \lambda \times \nu$ (Speed = Wavelength $\times$ Frequency).
+**Q10. State the wave equation relating speed (v), wavelength (\lambda), and frequency (\nu).**  
+**Answer:** v = \lambda × \nu (Speed = Wavelength × Frequency).
 
 **Q11. In which medium does sound travel the fastest: solids, liquids, or gases?**  
 **Answer:** **Solids**, because particles are tightly packed, allowing rapid transfer of vibrational energy.
@@ -67,13 +67,13 @@
 **Answer:** **SO**und **N**avigation **A**nd **R**anging.
 
 **Q17. What is the frequency range of audible sound for humans?**  
-**Answer:** $20\text{ Hz}$ to $20,000\text{ Hz}$ ($20\text{ kHz}$).
+**Answer:** 20 Hz to 20,000 Hz (20 kHz).
 
 **Q18. What are infrasonic sounds?**  
-**Answer:** Sound waves with frequencies below $20\text{ Hz}$.
+**Answer:** Sound waves with frequencies below 20 Hz.
 
 **Q19. What are ultrasonic sounds (ultrasound)?**  
-**Answer:** Sound waves with frequencies above $20,000\text{ Hz}$.
+**Answer:** Sound waves with frequencies above 20,000 Hz.
 
 **Q20. Name an animal that uses echolocation to navigate and locate prey.**  
 **Answer:** **Bat** (or dolphins).
@@ -94,15 +94,15 @@
 | :--- | :--- | :--- |
 | **Depends on** | Frequency of the wave. | Amplitude of the wave. |
 | **Definition** | Determines the shrillness or flatness of a sound. | Determines how intense or loud a sound is perceived. |
-| **Unit** | Hertz ($\text{Hz}$). | Decibel ($\text{dB}$). |
+| **Unit** | Hertz (Hz). | Decibel (dB). |
 
 **Q4. Explain why sound travels faster in solids than in gases.**  
 **Answer:** The speed of sound depends on the elasticity and density of the medium. In solids, particles are bound by strong interatomic forces and packed closely together. Consequently, a displacement of one particle is immediately passed to its neighbor without significant delay, whereas in gases, particles are far apart and move randomly, slowing down energy transfer.
 
 **Q5. State the conditions necessary for hearing a distinct echo.**  
 **Answer:** 
-1. The minimum distance between the source of sound and the reflecting obstacle must be about **$17\text{ m}$**.
-2. The persistence of human hearing must be taken into account (the sensation of sound persists in our brain for $0.1\text{ s}$).
+1. The minimum distance between the source of sound and the reflecting obstacle must be about **17 m**.
+2. The persistence of human hearing must be taken into account (the sensation of sound persists in our brain for 0.1 s).
 3. The reflecting surface must be hard and large enough compared to the wavelength of the sound.
 
 **Q6. How does a megaphone work?**  
@@ -111,23 +111,23 @@
 **Q7. Why do ceilings of concert halls and conference rooms curved?**  
 **Answer:** Ceilings of large halls are often curved so that sound, after reflection from the ceiling, spreads evenly across all parts of the hall, ensuring that every member of the audience receives clear and uniform sound without dead spots.
 
-**Q8. A sound wave has a frequency of $2\text{ kHz}$ and a wavelength of $35\text{ cm}$. How long will it take to travel $1.5\text{ km}$?**  
+**Q8. A sound wave has a frequency of 2 kHz and a wavelength of 35 cm. How long will it take to travel 1.5 km?**  
 **Answer:** 
-* Given: Frequency ($\nu$) = $2\text{ kHz} = 2000\text{ Hz}$
-* Wavelength ($\lambda$) = $35\text{ cm} = 0.35\text{ m}$
-* Speed ($v$) = $\lambda \times \nu = 0.35 \times 2000 = 700\text{ m/s}$
-* Distance ($s$) = $1.5\text{ km} = 1500\text{ m}$
-* Time ($t$) = $\frac{\text{Distance}}{\text{Speed}} = \frac{1500}{700} \approx 2.14\text{ s}$.
+* Given: Frequency (\nu) = 2 kHz = 2000 Hz
+* Wavelength (\lambda) = 35 cm = 0.35 m
+* Speed (v) = \lambda × \nu = 0.35 × 2000 = 700 m/s
+* Distance (s) = 1.5 km = 1500 m
+* Time (t) = Distance/Speed = 1500/700 \approx 2.14 s.
 
 **Q9. Explain the working principle of SONAR.**  
-**Answer:** SONAR uses ultrasonic waves. A transmitter on a ship emits ultrasound waves that travel through water, strike an underwater object (like the seabed or a submarine), and reflect back as an echo. A detector receives these waves. By measuring the time ($t$) taken for the echo to return and knowing the speed ($v$) of sound in water, the distance ($d$) is calculated using the formula: $2d = v \times t$.
+**Answer:** SONAR uses ultrasonic waves. A transmitter on a ship emits ultrasound waves that travel through water, strike an underwater object (like the seabed or a submarine), and reflect back as an echo. A detector receives these waves. By measuring the time (t) taken for the echo to return and knowing the speed (v) of sound in water, the distance (d) is calculated using the formula: 2d = v × t.
 
 **Q10. Differentiate between Echo and Reverberation.**
 
 | Feature | Echo | Reverberation |
 | :--- | :--- | :--- |
 | **Definition** | A single distinct repetition of sound due to reflection. | Multiple overlapping reflections creating prolonged persistence of sound. |
-| **Time Gap** | Time gap between original and reflected sound is $\ge 0.1\text{ s}$. | Time gap is less than $0.1\text{ s}$. |
+| **Time Gap** | Time gap between original and reflected sound is ≥ 0.1 s. | Time gap is less than 0.1 s. |
 | **Occurrence** | Common in large empty spaces with distant walls. | Common in enclosed, furnished or unfurnished small-to-medium rooms. |
 
 ---
@@ -146,19 +146,19 @@
 
 **Q2. Explain graphically and conceptually how wavelength, frequency, amplitude, and time period describe a sound wave.**  
 **Answer:**
-* **Wavelength ($\lambda$):** The distance between two consecutive compressions (C) or two consecutive rarefactions (R). Measured in metres ($\text{m}$).
-* **Frequency ($\nu$):** The number of complete wave cycles (one C and one R) produced per second. Measured in Hertz ($\text{Hz}$).
-* **Amplitude ($A$):** The maximum displacement of the particles of the medium from their mean position. It determines energy and loudness.
-* **Time Period ($T$):** The time taken for one complete oscillation to pass a fixed point ($T = \frac{1}{\nu}$).
+* **Wavelength (\lambda):** The distance between two consecutive compressions (C) or two consecutive rarefactions (R). Measured in metres (m).
+* **Frequency (\nu):** The number of complete wave cycles (one C and one R) produced per second. Measured in Hertz (Hz).
+* **Amplitude (A):** The maximum displacement of the particles of the medium from their mean position. It determines energy and loudness.
+* **Time Period (T):** The time taken for one complete oscillation to pass a fixed point (T = 1/\nu).
 
-**Q3. A sonar device on a submarine echoes a pulse and receives it back after $4\text{ seconds}$. If the speed of sound in seawater is $1500\text{ m/s}$, how far away is the object?**  
+**Q3. A sonar device on a submarine echoes a pulse and receives it back after 4 seconds. If the speed of sound in seawater is 1500 m/s, how far away is the object?**  
 **Answer:**
-* **Formula:** $2d = v \times t$, where $d$ is the distance of the object from the submarine, $v$ is the speed of sound, and $t$ is the total time taken for the sound to travel to the object and back.
-* **Given:** $v = 1500\text{ m/s}$, $t = 4\text{ s}$.
+* **Formula:** 2d = v × t, where d is the distance of the object from the submarine, v is the speed of sound, and t is the total time taken for the sound to travel to the object and back.
+* **Given:** v = 1500 m/s, t = 4 s.
 * **Calculation:** 
-  $$2d = 1500 \times 4 = 6000\text{ m}$$
-  $$d = \frac{6000}{2} = 3000\text{ m} = 3\text{ km}$$
-* **Answer:** The object is $3000\text{ metres}$ ($3\text{ km}$) away.
+  $2d = 1500 × 4 = 6000 m
+  d = 6000/2 = 3000 m = 3 km
+* **Answer:** The object is 3000 metres (3 km$) away.
 
 **Q4. Explain the structure and working of the human ear in brief.**  
 **Answer:**

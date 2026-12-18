@@ -12,32 +12,32 @@
 * Write and explain the **word equation for photosynthesis** and identify all required raw materials.
 * Understand the role of **stomata**, **xylem**, and **transpiration** in plant nutrition and transport.
 * Contrast **photosynthesis** and **respiration** in plants (timing, inputs, outputs, and location).
-* Explain the **iodine test for starch** and the **lime water test** for $\text{CO}_2$ released during respiration.
+* Explain the **iodine test for starch** and the **lime water test** for CO_2 released during respiration.
 
 ---
 
 ### Core Concept Summary
-* **Photosynthesis:** Green plants make food (glucose) using **sunlight, $\text{CO}_2$, and water** in chlorophyll-containing parts (mainly leaves).
-  $$\text{Carbon dioxide} + \text{Water} \xrightarrow{\text{Sunlight + Chlorophyll}} \text{Glucose} + \text{Oxygen}$$
+* **Photosynthesis:** Green plants make food (glucose) using **sunlight, CO_2, and water** in chlorophyll-containing parts (mainly leaves).
+  $Carbon dioxide + Water \xrightarrow{Sunlight + Chlorophyll} Glucose + Oxygen
 * **Storage & Test:** Glucose is stored as **starch**, confirmed by the **iodine test** (blue-black colour). Storage organs include tubers like **potatoes** (underground stems).
-* **Stomata:** Tiny pores mainly on the **lower leaf surface** allowing gas exchange ($\text{CO}_2$ in; $\text{O}_2$ and water vapour out).
+* **Stomata:** Tiny pores mainly on the **lower leaf surface** allowing gas exchange (CO_2 in; O_2 and water vapour out).
 * **Xylem & Transpiration:** **Xylem** transports water and minerals upward from roots to the rest of the plant. **Transpiration** (water vapour loss through stomata) creates an upward pull helping draw water and minerals up.
 * **Respiration in Plants:** Occurs in **all living cells, day and night** (unlike photosynthesis, which needs light):
-  $$\text{Glucose} + \text{Oxygen} \longrightarrow \text{Carbon dioxide} + \text{Water} + \text{Energy}$$
-* **Atmospheric Balance:** Photosynthesis and respiration work together to balance $\text{O}_2$ and $\text{CO}_2$ levels on Earth.
+  Glucose + Oxygen \longrightarrow Carbon dioxide + Water + Energy
+* **Atmospheric Balance:** Photosynthesis and respiration work together to balance O_2 and CO_2 levels on Earth.
 
 ---
 
 ### Section A — Very Short Answer Questions (1 Mark Each)
 
 **Q1. Write the word equation for photosynthesis.**
-**Answer:** Carbon dioxide + Water $\xrightarrow{\text{Sunlight + Chlorophyll}}$ Glucose + Oxygen.
+**Answer:** Carbon dioxide + Water \xrightarrow{Sunlight + Chlorophyll} Glucose + Oxygen.
 
 **Q2. In what form is glucose stored in plants?**
 **Answer:** Starch.
 
 **Q3. What are stomata?**
-**Answer:** Tiny pores (mainly on the lower leaf surface) that allow exchange of gases ($\text{CO}_2$, $\text{O}_2$, and water vapour).
+**Answer:** Tiny pores (mainly on the lower leaf surface) that allow exchange of gases (CO_2, O_2, and water vapour).
 
 **Q4. Which tissue transports water and minerals from roots to the rest of the plant?**
 **Answer:** Xylem.
@@ -72,7 +72,7 @@
 **Answer:** Heat and wind increase the rate of **transpiration** (water loss through stomata). The plant loses water faster than its **xylem** can transport replacement water from the roots, causing a water deficit and faster wilting.
 
 **Q2. What does the caustic soda experiment (Activity 10.4) prove about photosynthesis?**
-**Answer:** Even with chlorophyll and sunlight present, removing carbon dioxide (absorbed by caustic soda) prevents starch formation. This proves **$\text{CO}_2$ is an essential raw material** for photosynthesis.
+**Answer:** Even with chlorophyll and sunlight present, removing carbon dioxide (absorbed by caustic soda) prevents starch formation. This proves **CO_2 is an essential raw material** for photosynthesis.
 
 **Q3. Why is potato a good storage organ for starch?**
 **Answer:** Glucose made in the leaves is converted to starch and transported via vascular tissue to underground storage organs like the **potato tuber**, where it accumulates as a food reserve.
@@ -82,7 +82,7 @@
 ### Section D — Reasoning & Error-Spotting
 
 **Q1. Spot the error: "Stomata are found only on the stem and help absorb water." Correct it.**
-**Answer:** **Incorrect.** Stomata are mainly on the **leaves** (lower surface), and their main role is **gas exchange** ($\text{CO}_2$ in, $\text{O}_2$ and water vapour out)—not absorbing water.
+**Answer:** **Incorrect.** Stomata are mainly on the **leaves** (lower surface), and their main role is **gas exchange** (CO_2 in, O_2 and water vapour out)—not absorbing water.
 
 ---
 
@@ -92,8 +92,8 @@
 | :--- | :--- | :--- |
 | **Where** | Green (chlorophyll) parts only | All living cells |
 | **When** | Only in presence of sunlight | Continuously (day and night) |
-| **Uses** | $\text{CO}_2$ + Water | Glucose + $\text{O}_2$ |
-| **Releases** | Glucose + $\text{O}_2$ | $\text{CO}_2$ + Water + Energy |
+| **Uses** | CO_2 + Water | Glucose + O_2 |
+| **Releases** | Glucose + O_2 | CO_2 + Water + Energy |
 
 ---
 
@@ -110,7 +110,7 @@
 
 #### 2. Assertion–Reason Question
 **Assertion (A):** Lime water turns milky when germinating seeds respire inside a closed flask.
-**Reason (R):** Respiration in seeds releases carbon dioxide, and lime water reacts with $\text{CO}_2$ to form a milky precipitate.
+**Reason (R):** Respiration in seeds releases carbon dioxide, and lime water reacts with CO_2 to form a milky precipitate.
 **Answer:** **Both A and R are true, and R correctly explains A.**
 
 #### 3. True or False
@@ -120,6 +120,6 @@
 ---
 
 ### Quick Revision & Exam Success Strategy
-* **Photosynthesis:** $\text{CO}_2 + \text{H}_2\text{O} \xrightarrow{\text{Light + Chlorophyll}} \text{Glucose} + \text{O}_2$ (stores as **starch**).
-* **Respiration:** $\text{Glucose} + \text{O}_2 \to \text{CO}_2 + \text{H}_2\text{O} + \text{Energy}$ (**day & night**).
+* **Photosynthesis:** CO_2 + H_2O \xrightarrow{Light + Chlorophyll} Glucose + O_2 (stores as **starch**).
+* **Respiration:** Glucose + O_2 \to CO_2 + H_2O + Energy$ (**day & night**).
 * **Transport:** **Xylem** = water/minerals up | **Stomata** = gas exchange & transpiration.

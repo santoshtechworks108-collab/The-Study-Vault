@@ -111,7 +111,7 @@
 
 | Prokaryotic Cells | Eukaryotic Cells |
 | :--- | :--- |
-| Size is generally small ($1-10\,\mu\text{m}$). | Size is generally large ($5-100\,\mu\text{m}$). |
+| Size is generally small (1-10\,\mum). | Size is generally large (5-100\,\mum). |
 | Nuclear region is poorly defined (nucleoid) without a nuclear membrane. | Nuclear region is well-defined and surrounded by a nuclear membrane. |
 | Membrane-bound organelles are absent. | Membrane-bound organelles (mitochondria, chloroplasts, etc.) are present. |
 
@@ -132,7 +132,7 @@
 | :--- | :--- |
 | Results in two daughter cells. | Results in four daughter cells. |
 | Daughter cells are genetically identical to the parent cell. | Daughter cells are genetically different from the parent cell. |
-| Maintains the same chromosome number ($2n \to 2n$). | Reduces the chromosome number to half ($2n \to n$). |
+| Maintains the same chromosome number (2n \to 2n). | Reduces the chromosome number to half (2n \to n). |
 
 **Q8. Why do plant cells have green-coloured plastids called chloroplasts? What is their function?**  
 **Answer:** Chloroplasts contain the green pigment chlorophyll. Their function is to trap solar energy and perform photosynthesis, converting carbon dioxide and water into glucose.
@@ -161,9 +161,9 @@
 * **Function:** They perform cellular respiration, oxidizing food to release energy stored as ATP (Adenosine Triphosphate), earning them the name "powerhouse of the cell."
 * **Semi-autonomy:** They are called semi-autonomous because they possess their own DNA and ribosomes, enabling them to synthesize some of their own proteins independently of nuclear control.
 
-**Q3. Explain the mechanism of how substances like $\text{CO}_2$ and $\text{water}$ move in and out of the cell.**  
+**Q3. Explain the mechanism of how substances like CO_2 and water move in and out of the cell.**  
 **Answer:**  
-* **$\text{CO}_2$ Movement:** Carbon dioxide is a cellular waste product that accumulates in high concentrations inside the cell. Outside the cell (in blood or surrounding medium), its concentration is low. Due to this difference, $\text{CO}_2$ moves out of the cell into the external medium by **diffusion** (movement from high to low concentration).
+* **CO_2 Movement:** Carbon dioxide is a cellular waste product that accumulates in high concentrations inside the cell. Outside the cell (in blood or surrounding medium), its concentration is low. Due to this difference, CO_2 moves out of the cell into the external medium by **diffusion** (movement from high to low concentration).
 * **Water Movement:** Water moves across the plasma membrane by **osmosis**, which is a special case of diffusion. Water molecules pass through the selectively permeable plasma membrane from a region of high water concentration (e.g., hypotonic solution) to a region of low water concentration (inside the cell) until equilibrium is reached.
 
 **Q4. Write short notes on:**  
@@ -171,7 +171,7 @@
 *(b) Vacuoles*  
 **Answer:**  
 * **(a) Lysosomes:** They are membrane-bound sacs filled with powerful digestive enzymes manufactured by RER. They act as the waste disposal system of the cell, digesting foreign materials (bacteria/food) and clearing damaged cell components. If the cell is damaged, lysosomes burst and digest their own cell, earning the name **"suicide bags"**.
-* **(b) Vacuoles:** Storage sacs for solid or liquid contents. In animal cells, they are small and temporary. In plant cells, they are large, central, and permanent, occupying up to $90\%$ of cell volume. They provide turgidity and rigidity to plant cells and store vital amino acids, sugars, and organic acids.
+* **(b) Vacuoles:** Storage sacs for solid or liquid contents. In animal cells, they are small and temporary. In plant cells, they are large, central, and permanent, occupying up to 90\% of cell volume. They provide turgidity and rigidity to plant cells and store vital amino acids, sugars, and organic acids.
 
 **Q5. Comprehensive Comparison Table: Plant Cell vs. Animal Cell**
 

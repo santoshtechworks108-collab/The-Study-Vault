@@ -45,7 +45,7 @@ A solution of silver nitrate is added to a solution of sodium chloride. The colo
 **Reason:** When a solution of silver nitrate is added to a solution of sodium chloride, a white insoluble substance (precipitate), silver chloride, is formed.
 
 \[
-AgNO_3(aq) + NaCl(aq) \rightarrow AgCl\downarrow \text{ (white ppt.)} + NaNO_3(aq)
+AgNO_3(aq) + NaCl(aq) → AgCl\downarrow  (white ppt.) + NaNO_3(aq)
 \]
 
 ## Question 1(iv)
@@ -175,27 +175,27 @@ Complete and balance the following chemical equations:
 **Answer:**
 
 (a) \[
-N_2 + O_2 \xrightarrow{3000^\circ C} 2NO
+N_2 + O_2 \xrightarrow{3000^° C} 2NO
 \]
 
 (b) \[
-H_2S + Cl_2 \rightarrow 2HCl\uparrow + S
+H_2S + Cl_2 → 2HCl\uparrow + S
 \]
 
 (c) \[
-2Na + 2H_2O \rightarrow 2NaOH + H_2\uparrow
+2Na + 2H_2O → 2NaOH + H_2\uparrow
 \]
 
 (d) \[
-NaCl + AgNO_3 \rightarrow NaNO_3 + AgCl\downarrow
+NaCl + AgNO_3 → NaNO_3 + AgCl\downarrow
 \]
 
 (e) \[
-Zn + H_2SO_4(dil.) \rightarrow ZnSO_4 + H_2\uparrow
+Zn + H_2SO_4(dil.) → ZnSO_4 + H_2\uparrow
 \]
 
 (f) \[
-FeSO_4(aq) + 2NaOH(aq) \rightarrow Fe(OH)_2\downarrow + Na_2SO_4(aq)
+FeSO_4(aq) + 2NaOH(aq) → Fe(OH)_2\downarrow + Na_2SO_4(aq)
 \]
 
 (g) \[
@@ -203,7 +203,7 @@ FeSO_4(aq) + 2NaOH(aq) \rightarrow Fe(OH)_2\downarrow + Na_2SO_4(aq)
 \]
 
 (h) \[
-BaCl_2(aq) + H_2SO_4(aq) \rightarrow BaSO_4\downarrow + 2HCl
+BaCl_2(aq) + H_2SO_4(aq) → BaSO_4\downarrow + 2HCl
 \]
 
 # Exercise I — Long Answer Type Questions
@@ -227,7 +227,7 @@ In many chemical reactions, one of the products is a gas.
 When zinc reacts with dilute sulphuric acid, hydrogen gas is evolved with an effervescence.
 
 \[
-Zn + H_2SO_4(dil.) \rightarrow ZnSO_4 + H_2(g)
+Zn + H_2SO_4(dil.) → ZnSO_4 + H_2(g)
 \]
 
 **(b) Change of colour**
@@ -237,7 +237,7 @@ Certain chemical reactions are characterised by a change in the colour of the re
 When a few pieces of iron are dropped into a blue coloured copper sulphate solution, the blue colour of the solution fades and turns into light green.
 
 \[
-Fe + CuSO_4(aq) \rightarrow FeSO_4 + Cu
+Fe + CuSO_4(aq) → FeSO_4 + Cu
 \]
 
 **(c) Change in state**
@@ -247,7 +247,7 @@ In many chemical reactions a change of state is observed.
 Ammonia and hydrogen chloride gases react to produce a white solid of ammonium chloride.
 
 \[
-NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)
+NH_3(g) + HCl(g) → NH_4Cl(s)
 \]
 
 ## Question 2
@@ -285,37 +285,37 @@ What do you observe when:
 **(a)** When dilute sulphuric acid is added to granulated zinc, hydrogen gas is evolved with an effervescence.
 
 \[
-Zn + H_2SO_4(dil.) \rightarrow ZnSO_4 + H_2(g)
+Zn + H_2SO_4(dil.) → ZnSO_4 + H_2(g)
 \]
 
 **(b)** When a few pieces of iron are dropped into a blue coloured copper sulphate solution, the blue colour of the solution fades and turns into light green.
 
 \[
-Fe + CuSO_4(aq) \rightarrow FeSO_4 + Cu
+Fe + CuSO_4(aq) → FeSO_4 + Cu
 \]
 
 **(c)** When a solution of silver nitrate is added to a solution of sodium chloride, a white insoluble precipitate of silver chloride is formed.
 
 \[
-AgNO_3(aq) + NaCl(aq) \rightarrow NaNO_3(aq) + AgCl\downarrow
+AgNO_3(aq) + NaCl(aq) → NaNO_3(aq) + AgCl\downarrow
 \]
 
 **(d)** When ferrous sulphate solution is added to sodium hydroxide solution, a dirty green precipitate of ferrous hydroxide is formed.
 
 \[
-FeSO_4(aq) + 2NaOH(aq) \rightarrow Fe(OH)_2\downarrow + Na_2SO_4(aq)
+FeSO_4(aq) + 2NaOH(aq) → Fe(OH)_2\downarrow + Na_2SO_4(aq)
 \]
 
 **(e)** When solid lead nitrate is heated strongly, it decomposes to produce light yellow solid lead monoxide, reddish brown nitrogen dioxide gas and colourless oxygen gas.
 
 \[
-2Pb(NO_3)_2 \rightarrow 2PbO + 4NO_2\uparrow + O_2\uparrow
+2Pb(NO_3)_2 → 2PbO + 4NO_2\uparrow + O_2\uparrow
 \]
 
 **(f)** When dilute sulphuric acid is added to barium chloride solution, a white precipitate of barium sulphate is formed.
 
 \[
-BaCl_2 + H_2SO_4 \rightarrow BaSO_4\downarrow + 2HCl
+BaCl_2 + H_2SO_4 → BaSO_4\downarrow + 2HCl
 \]
 
 ## Question 4
@@ -335,25 +335,25 @@ State the conditions required for the following reactions to occur:
 **(a)** Water decomposes into hydrogen and oxygen (gases) when electric current is passed through it.
 
 \[
-2H_2O \xrightarrow{\text{electric current}} 2H_2 + O_2
+2H_2O \xrightarrow{electric current} 2H_2 + O_2
 \]
 
 **(b)** Iron powder and sulphur powder react to form a new substance, iron sulphide only when they are heated together.
 
 \[
-Fe + S \xrightarrow{\text{heat}} FeS
+Fe + S \xrightarrow{heat} FeS
 \]
 
 **(c)** Zinc reacts with dilute hydrochloric acid at ordinary temperature to produce zinc chloride and hydrogen gas.
 
 \[
-Zn + 2HCl \rightarrow ZnCl_2 + H_2
+Zn + 2HCl → ZnCl_2 + H_2
 \]
 
 **(d)** Usually, potassium chlorate decomposes to evolve oxygen gas on being heated at 700°C. However, when manganese dioxide is mixed with potassium chlorate as a catalyst (in the ratio 1 : 4), the decomposition takes place at a much lower temperature, i.e. at about 300°C.
 
 \[
-2KClO_3 \xrightarrow[\text{MnO}_2]{300^\circ C} 2KCl + 3O_2
+2KClO_3 \xrightarrow[MnO_2]{300^° C} 2KCl + 3O_2
 \]
 
 # Exercise II — Multiple Choice Questions
@@ -387,7 +387,7 @@ Which of the following reactions is a neutralization reaction?
 **Reason:** A neutralisation reaction occurs when an acid reacts with a base to form water and salt. In this case, sodium hydroxide (NaOH) is a base, and dilute sulphuric acid (H₂SO₄) is an acid. When they react, they form water (H₂O) and sodium sulphate (Na₂SO₄), which is a salt.
 
 \[
-2NaOH(aq) + H_2SO_4(aq) \rightarrow Na_2SO_4(aq) + 2H_2O(l)
+2NaOH(aq) + H_2SO_4(aq) → Na_2SO_4(aq) + 2H_2O(l)
 \]
 
 Zinc with dilute HCl is a displacement reaction. Barium chloride with dilute (H₂SO₄) is a double displacement reaction forming a precipitate. Carbon burning in air is a combination reaction.
@@ -406,7 +406,7 @@ Which of the following oxides produces salt upon reacting with sodium hydroxide?
 **Reason:** Zinc oxide (ZnO) is an amphoteric oxide, meaning it can react both as an acid and as a base. When it reacts with sodium hydroxide (NaOH), a salt (zincate) is formed along with water, which makes it an acid-base reaction.
 
 \[
-ZnO(s) + 2NaOH(aq) \rightarrow Na_2ZnO_2(aq) + H_2O(l)
+ZnO(s) + 2NaOH(aq) → Na_2ZnO_2(aq) + H_2O(l)
 \]
 
 Sodium oxide is a basic oxide. It does not react with sodium hydroxide. Calcium oxide is also a basic oxide. It does not react with bases. Nitric oxide is a neutral oxide. It does not react with sodium hydroxide.
@@ -425,7 +425,7 @@ The acidic gas produced when lead nitrate is heated is:
 **Reason:** When lead nitrate (Pb(NO₃)₂) is heated, it undergoes decomposition to form lead(II) oxide (PbO), nitrogen dioxide (NO₂), and oxygen (O₂). Nitrogen dioxide (NO₂) is a reddish brown acidic gas produced during this reaction.
 
 \[
-2Pb(NO_3)_2(s) \rightarrow 2PbO(s) + 4NO_2(g) + O_2(g)
+2Pb(NO_3)_2(s) → 2PbO(s) + 4NO_2(g) + O_2(g)
 \]
 
 ## Question 1(v)
@@ -442,7 +442,7 @@ The gas produced when iron metal reacts with dilute hydrochloric acid is:
 **Reason:** When iron (Fe) reacts with dilute hydrochloric acid (HCl), the reaction produces hydrogen gas (H₂) and ferrous chloride (FeCl₂).
 
 \[
-Fe(s) + 2HCl(aq) \rightarrow FeCl_2(aq) + H_2(g)
+Fe(s) + 2HCl(aq) → FeCl_2(aq) + H_2(g)
 \]
 
 ## Question 1(vi)
@@ -459,22 +459,22 @@ When copper metal is added to a solution of silver nitrate, the colour of the so
 **Reason:** When copper (Cu) is added to a solution of silver nitrate (AgNO₃), a displacement reaction occurs. Copper displaces silver from silver nitrate because copper is more reactive than silver.
 
 \[
-Cu(s) + 2AgNO_3(aq) \rightarrow Cu(NO_3)_2(aq) + 2Ag(s)
+Cu(s) + 2AgNO_3(aq) → Cu(NO_3)_2(aq) + 2Ag(s)
 \]
 
 ## Question 1(vii)
 
 Which of the following equations represents an endothermic reaction?
 
-1. C + O₂ \(\xrightarrow{\text{heat}}\) CO₂
+1. C + O₂ \(\xrightarrow{heat}\) CO₂
 2. CaO + H₂O → Ca(OH)₂
 3. NaOH + HCl → NaCl + H₂O
-4. CaCO₃ \(\xrightarrow{\text{heat}}\) CaO + CO₂
+4. CaCO₃ \(\xrightarrow{heat}\) CaO + CO₂
 
 **Answer:**
 
 \[
-CaCO_3 \xrightarrow[\text{heat}]{1000^\circ C} CaO + CO_2
+CaCO_3 \xrightarrow[heat]{1000^° C} CaO + CO_2
 \]
 
 **Reason:** An endothermic reaction is a type of reaction that absorbs heat from the surroundings. This means energy is required to break bonds in the reactants, and the products have more energy than the reactants. The decomposition of calcium carbonate (CaCO₃) into calcium oxide (CaO) and carbon dioxide (CO₂) requires heat to proceed.
@@ -556,7 +556,7 @@ Therefore, Both A and R are true but R is not the correct explanation of A is th
 R is false since copper is chemically more reactive than silver, it displaces silver in the aqueous solution of silver nitrate to form copper nitrate.
 
 \[
-Cu(s) + 2AgNO_3(aq) \rightarrow Cu(NO_3)_2(aq) + 2Ag(s)
+Cu(s) + 2AgNO_3(aq) → Cu(NO_3)_2(aq) + 2Ag(s)
 \]
 
 Therefore, A is true but R is false is the correct option.
@@ -773,49 +773,49 @@ CaCO_3(s) \xrightarrow{\Delta} CaO(s) + CO_2(g)
 **(b) Displacement reaction**
 
 \[
-Zn(s) + H_2SO_4 \rightarrow ZnSO_4(aq) + H_2(g)
+Zn(s) + H_2SO_4 → ZnSO_4(aq) + H_2(g)
 \]
 
 **(c) Precipitation reaction**
 
 \[
-AgNO_3(aq) + NaCl(aq) \rightarrow AgCl(s) + NaNO_3(aq)
+AgNO_3(aq) + NaCl(aq) → AgCl(s) + NaNO_3(aq)
 \]
 
 **(d) Combination reaction**
 
 \[
-NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)
+NH_3(g) + HCl(g) → NH_4Cl(s)
 \]
 
 **(e) Precipitation reaction**
 
 \[
-CuSO_4(aq) + H_2S(g) \rightarrow CuS(s) + H_2SO_4
+CuSO_4(aq) + H_2S(g) → CuS(s) + H_2SO_4
 \]
 
 **(f) Displacement reaction**
 
 \[
-Zn(s) + CuSO_4(aq) \rightarrow ZnSO_4(aq) + Cu(s)
+Zn(s) + CuSO_4(aq) → ZnSO_4(aq) + Cu(s)
 \]
 
 **(g) Combination reaction**
 
 \[
-2Ca(s) + O_2(g) \rightarrow 2CaO(s)
+2Ca(s) + O_2(g) → 2CaO(s)
 \]
 
 **(h) Neutralisation reaction**
 
 \[
-NaOH + HCl \rightarrow NaCl + H_2O
+NaOH + HCl → NaCl + H_2O
 \]
 
 **(i) Neutralisation reaction**
 
 \[
-2KOH + H_2SO_4 \rightarrow K_2SO_4 + 2H_2O
+2KOH + H_2SO_4 → K_2SO_4 + 2H_2O
 \]
 
 ## Question 9
@@ -824,22 +824,22 @@ Write the missing reactants and products and then balance the equations:
 
 (a) NaOH + ............... ⟶ NaCl + ................
 
-(b) KClO₃ \(\xrightarrow{\text{heat}}\) ................. + ...................
+(b) KClO₃ \(\xrightarrow{heat}\) ................. + ...................
 
 (c) ............. + HCl ⟶ NaCl + H₂O + .................
 
 **Answer:**
 
 (a) \[
-NaOH + HCl \rightarrow NaCl + H_2O
+NaOH + HCl → NaCl + H_2O
 \]
 
 (b) \[
-2KClO_3 \xrightarrow{\text{heat}} 2KCl + 3O_2
+2KClO_3 \xrightarrow{heat} 2KCl + 3O_2
 \]
 
 (c) \[
-Na_2SO_3 + 2HCl \rightarrow 2NaCl + H_2O + SO_2
+Na_2SO_3 + 2HCl → 2NaCl + H_2O + SO_2
 \]
 
 # Exercise II — Short Answer Type Questions
@@ -915,7 +915,7 @@ What do you observe when:
 **(a)** When iron nail is kept in a blue coloured copper sulphate solution for sometime, a reddish brown coating is seen on the iron nail and the colour of the solution changes gradually from blue to light green. The reason for this observation is that iron being more reactive than copper, displaces copper from the solution and copper is deposited on the iron nail.
 
 \[
-Fe + CuSO_4(aq) \rightarrow FeSO_4 + Cu
+Fe + CuSO_4(aq) → FeSO_4 + Cu
 \]
 
 **(b)** When a few drops of phenolphthalein is added to sodium hydroxide solution, it turns pink indicating that sodium hydroxide solution is basic in nature.
@@ -931,13 +931,13 @@ Fe + CuSO_4(aq) \rightarrow FeSO_4 + Cu
 **(e)** When magnesium ribbon is burnt in oxygen gas, it burns with a dazzling white light and produces a white powder of magnesium oxide.
 
 \[
-2Mg + O_2 \rightarrow 2MgO
+2Mg + O_2 → 2MgO
 \]
 
 **(f)** When ammonia is brought in contact with hydrogen chloride gas, dense white fumes of ammonium chloride are produced.
 
 \[
-NH_3 + HCl \rightarrow NH_4Cl
+NH_3 + HCl → NH_4Cl
 \]
 
 ## Question 5(a)
@@ -1021,7 +1021,7 @@ A reaction in which a more active element displaces a less active element from a
 Zinc is more reactive than copper so it displaces copper from copper sulphate solution to form zinc sulphate.
 
 \[
-Zn(s) + CuSO_4(aq) \rightarrow ZnSO_4(aq) + Cu(s)
+Zn(s) + CuSO_4(aq) → ZnSO_4(aq) + Cu(s)
 \]
 
 ### (d) Double Displacement Reaction
@@ -1029,7 +1029,7 @@ Zn(s) + CuSO_4(aq) \rightarrow ZnSO_4(aq) + Cu(s)
 A chemical reaction in which two compounds in their aqueous state exchange their ions or radicals to form new compounds is called a double decomposition reaction.
 
 \[
-AB + CD \rightarrow CB + AD
+AB + CD → CB + AD
 \]
 
 Here AB and CD are reactants. They exchange their ions to form CB and AD which are the products.
@@ -1039,7 +1039,7 @@ Here AB and CD are reactants. They exchange their ions to form CB and AD which a
 When a solution of silver nitrate is added to a solution of sodium chloride a precipitate of silver chloride is formed.
 
 \[
-AgNO_3(aq) + NaCl(aq) \rightarrow NaNO_3(aq) + AgCl\downarrow
+AgNO_3(aq) + NaCl(aq) → NaNO_3(aq) + AgCl\downarrow
 \]
 
 ## Question 2
@@ -1081,13 +1081,13 @@ A chemical reaction in which heat is given out is called an exothermic reaction.
 1. When carbon burns in oxygen, carbon dioxide is formed and a lot of heat is produced.
 
    \[
-   C + O_2 \rightarrow CO_2 + \text{Heat}
+   C + O_2 → CO_2 + Heat
    \]
 
 2. When water is added to quicklime, slaked lime is formed and along with it a large amount of heat energy is produced.
 
    \[
-   CaO + H_2O \rightarrow Ca(OH)_2 + \text{Heat}
+   CaO + H_2O → Ca(OH)_2 + Heat
    \]
 
 ### Endothermic Reaction
@@ -1099,13 +1099,13 @@ A chemical reaction in which heat is absorbed is called an endothermic reaction.
 1. When nitrogen and oxygen gas are heated together to a temperature of about 3000°C, nitric oxide gas is formed.
 
    \[
-   N_2 + O_2 \xrightarrow[\text{heat}]{3000^\circ C} 2NO
+   N_2 + O_2 \xrightarrow[heat]{3000^° C} 2NO
    \]
 
 2. When calcium carbonate is heated at 1000°C, it decomposes to give calcium oxide and carbon dioxide.
 
    \[
-   CaCO_3 \xrightarrow[\text{heat}]{1000^\circ C} CaO + CO_2
+   CaCO_3 \xrightarrow[heat]{1000^° C} CaO + CO_2
    \]
 
 ## Question 4
@@ -1129,13 +1129,13 @@ Also give balanced equations for the reactions.
 **(a)** When magnesium reacts with oxygen it produces magnesium oxide.
 
 \[
-2Mg + O_2 \rightarrow 2MgO
+2Mg + O_2 → 2MgO
 \]
 
 **(b)** When silver nitrate reacts with hydrochloric acid silver chloride is formed.
 
 \[
-AgNO_3(aq) + HCl \rightarrow AgCl\downarrow + HNO_3
+AgNO_3(aq) + HCl → AgCl\downarrow + HNO_3
 \]
 
 **(c)** When lead nitrate is heated strongly, a reddish brown gas nitrogen dioxide is produced.
@@ -1147,7 +1147,7 @@ AgNO_3(aq) + HCl \rightarrow AgCl\downarrow + HNO_3
 **(d)** Zinc reacts with dilute HCl to produce zinc chloride.
 
 \[
-Zn + 2HCl(dil.) \rightarrow ZnCl_2 + H_2(g)
+Zn + 2HCl(dil.) → ZnCl_2 + H_2(g)
 \]
 
 **(e)** When nitrogen gas reacts with hydrogen gas in presence of finely divided iron as catalyst, subjected to pressure of 200–900 atm and temperature of about 450°C, ammonia gas is produced.
@@ -1183,7 +1183,7 @@ N_2 + 3H_2 \rightleftharpoons 2NH_3
 **(iii)** Zinc being more reactive than copper, displaces copper from copper sulphate solution. The blue copper sulphate solution turns colourless due to the formation of zinc sulphate and reddish brown copper is deposited on zinc.
 
 \[
-Zn + CuSO_4(aq) \rightarrow ZnSO_4(aq) + Cu
+Zn + CuSO_4(aq) → ZnSO_4(aq) + Cu
 \]
 
 ## Question 6
@@ -1235,7 +1235,7 @@ Given below is a diagram showing a type of reaction between two compounds. Answe
 **(b)** A balanced chemical equation to form Ammonium chloride is:
 
 \[
-NH_3(g) + HCl(g) \rightarrow NH_4Cl(s)
+NH_3(g) + HCl(g) → NH_4Cl(s)
 \]
 
 **(c)** The given reaction is a Combination reaction, as two reactants combine to form a new product with new chemical properties.
@@ -1271,7 +1271,7 @@ A teacher showed a chemistry experiment in the class to her students. She poured
 **(c)** A balanced chemical equation for the reaction between sodium hydroxide and dilute sulphuric acid is:
 
 \[
-2NaOH + H_2SO_4 \rightarrow Na_2SO_4 + 2H_2O
+2NaOH + H_2SO_4 → Na_2SO_4 + 2H_2O
 \]
 
 **(d)** On touching the beaker after the reaction, the students will feel the beaker warm because neutralisation is an exothermic reaction that releases heat.

@@ -206,10 +206,10 @@
 - **D)** The cell wall will prevent any net exchange of water or solutes.
 
 **Q27.** A cellular biologist labels newly synthesized proteins with a radioactive tracer to track their journey from synthesis to final secretion outside the cell. What is the correct sequence of organelles the tracer will pass through? *(Concept: Secretory Pathway & Organelle Interaction)*
-- **A)** Mitochondria $\to$ Lysosomes $\to$ Plasma Membrane $\to$ Nucleus
-- **B)** Rough Endoplasmic Reticulum $\to$ Golgi Apparatus $\to$ Secretory Vesicles $\to$ Plasma Membrane
-- **C)** Smooth Endoplasmic Reticulum $\to$ Vacuole $\to$ Cell Wall $\to$ Cytoplasm
-- **D)** Chloroplast $\to$ Chromoplast $\to$ Leucoplast $\to$ Cytoplasm
+- **A)** Mitochondria \to Lysosomes \to Plasma Membrane \to Nucleus
+- **B)** Rough Endoplasmic Reticulum \to Golgi Apparatus \to Secretory Vesicles \to Plasma Membrane
+- **C)** Smooth Endoplasmic Reticulum \to Vacuole \to Cell Wall \to Cytoplasm
+- **D)** Chloroplast \to Chromoplast \to Leucoplast \to Cytoplasm
 
 **Q28.** A plant root cell stores reserve food materials like starch, oils, and protein granules in specialized non-pigmented plastids. What are these specific storage plastids called? *(Concept: Plastid Classification)*
 - **A)** Chloroplasts
@@ -262,7 +262,7 @@
 - **C)** True membrane-bound nucleus and mitochondria
 - **D)** Protein synthesis machinery and enzymes
 
-**Q33.** A plant physiologist immerses a strip of Tradescantia leaf epidermis into a $10\%$ concentrated sodium chloride solution. Under a compound microscope, the protoplasm is observed shrinking away from the rigid cell wall. What is the precise term for this phenomenon, and what drives it? *(Concept: Mechanism of Plasmolysis)*
+**Q33.** A plant physiologist immerses a strip of Tradescantia leaf epidermis into a 10\% concentrated sodium chloride solution. Under a compound microscope, the protoplasm is observed shrinking away from the rigid cell wall. What is the precise term for this phenomenon, and what drives it? *(Concept: Mechanism of Plasmolysis)*
 - **A)** Endosmosis; driven by lower solute concentration outside the cell.
 - **B)** Plasmolysis; driven by exosmosis as water moves out into the hypertonic salt solution.
 - **C)** Cytolysis; driven by mechanical pressure exerted by the cell wall.
@@ -287,10 +287,10 @@
 - **D)** Osmosis; used for water balance across tissues.
 
 **Q37.** A cell biologist tracks radioactively labelled amino acids introduced into an active pancreatic acinar cell (which secretes digestive enzymes). What is the correct chronological sequence of cell structures the label will traverse? *(Concept: Secretory Pathway Step-by-Step Logic)*
-- **A)** Nucleus $\to$ Lysosome $\to$ Vacuole $\to$ Cell wall
-- **B)** Plasma Membrane $\to$ Mitochondria $\to$ Cytoplasm $\to$ Nucleoid
-- **C)** Rough Endoplasmic Reticulum $\to$ Golgi Apparatus $\to$ Secretory Vesicles $\to$ Plasma Membrane
-- **D)** Smooth Endoplasmic Reticulum $\to$ Chloroplast $\to$ Leucoplast $\to$ Nucleus
+- **A)** Nucleus \to Lysosome \to Vacuole \to Cell wall
+- **B)** Plasma Membrane \to Mitochondria \to Cytoplasm \to Nucleoid
+- **C)** Rough Endoplasmic Reticulum \to Golgi Apparatus \to Secretory Vesicles \to Plasma Membrane
+- **D)** Smooth Endoplasmic Reticulum \to Chloroplast \to Leucoplast \to Nucleus
 
 **Q38.** Why is diffusion classified as a passive transport mechanism, whereas certain other cellular movements require energy expenditure? *(Concept: Passive Diffusion Principles)*
 - **A)** Because diffusion requires ATP hydrolysis by mitochondria to move molecules.
@@ -321,7 +321,7 @@
 | 34 | **C** | The Golgi apparatus is principally responsible for storing, modifying, packaging, and dispatching ER products. |
 | 35 | **C** | Mitochondria with folded cristae provide increased surface area for cellular respiration and ATP energy production in active tissues. |
 | 36 | **B** | Mitosis produces two genetically identical daughter cells maintaining the chromosome number for growth and tissue repair. |
-| 37 | **C** | Synthesized proteins move sequentially from RER (synthesis) $\to$ Golgi apparatus (packaging) $\to$ Vesicles $\to$ Plasma membrane (secretion). |
+| 37 | **C** | Synthesized proteins move sequentially from RER (synthesis) \to Golgi apparatus (packaging) \to Vesicles \to Plasma membrane (secretion). |
 | 38 | **B** | Diffusion is passive because molecules naturally move down their concentration gradient without utilizing cellular ATP. |
 | 39 | **C** | Leucoplasts are non-pigmented plastids specialized for storing starch, oils, and protein granules in plant cells. |
 | 40 | **A** | Mitochondria and chloroplasts contain their own DNA and ribosomes, allowing them to synthesize some proteins independently. |
@@ -339,7 +339,7 @@
 **Q42.** A student lists four facts about prokaryotic and eukaryotic cells. Identify the **INCORRECT** statement among them. *(Concept: Prokaryotic vs. Eukaryotic Traps)*
 - **A)** Prokaryotic cells lack a true membrane-bound nucleus, possessing a nucleoid instead.
 - **B)** Eukaryotic cells feature membrane-bound organelles such as mitochondria and chloroplasts.
-- **C)** Prokaryotic cells are generally much larger in size ($50-100\,\mu\text{m}$) compared to eukaryotic cells ($1-10\,\mu\text{m}$).
+- **C)** Prokaryotic cells are generally much larger in size (50-100\,\mum) compared to eukaryotic cells (1-10\,\mum).
 - **D)** Both prokaryotic and eukaryotic cells contain ribosomes for protein synthesis.
 
 **Q43.** Which of the following comparisons between diffusion and osmosis contains an **INCORRECT** claim? *(Concept: Diffusion vs. Osmosis Exceptions)*
@@ -349,7 +349,7 @@
 - **D)** Osmosis is an active transport mechanism requiring direct ATP expenditure by the cell, unlike passive diffusion.
 
 **Q44. Examine the following statements about plant and animal vacuoles. Which one is INCORRECT?** *(Concept: Vacuole Characteristics)*
-- **A)** Plant cells typically contain large, permanent central vacuoles that occupy up to $90\%$ of the cell volume.
+- **A)** Plant cells typically contain large, permanent central vacuoles that occupy up to 90\% of the cell volume.
 - **B)** Animal cells possess large, permanent central vacuoles that provide rigid turgidity and store massive starch reserves.
 - **C)** Plant cell vacuoles provide turgidity and rigidity to the cell structure.
 - **D)** Animal cell vacuoles, when present, are generally small and temporary.
@@ -375,8 +375,8 @@
 **Q48.** Which of the following statements concerning cell division (Mitosis vs. Meiosis) contains an **INCORRECT** assertion? *(Concept: Mitosis vs. Meiosis Exceptions)*
 - **A)** Mitosis results in two daughter cells that are genetically identical to the parent cell.
 - **B)** Meiosis results in four daughter cells, each containing the same diploid number of chromosomes as the parent cell.
-- **C)** Mitosis maintains the chromosome number ($2n \to 2n$) and is utilized for growth and repair.
-- **D)** Meiosis reduces the chromosome number to half ($2n \to n$) and produces reproductive cells (gametes).
+- **C)** Mitosis maintains the chromosome number (2n \to 2n) and is utilized for growth and repair.
+- **D)** Meiosis reduces the chromosome number to half (2n \to n) and produces reproductive cells (gametes).
 
 **Q49.** Examine the statements below regarding lysosomes and their cellular functions. Which statement is **INCORRECT**? *(Concept: Lysosomal Function Traps)*
 - **A)** Lysosomes contain powerful digestive enzymes manufactured by the Rough Endoplasmic Reticulum.
@@ -397,13 +397,13 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | **41** | **B** | The plasma membrane is *selectively* permeable, meaning it restricts the passage of many solutes and macromolecules rather than being freely permeable to all. |
-| **42** | **C** | Prokaryotic cells are actually much smaller ($1-10\,\mu\text{m}$), whereas eukaryotic cells are larger ($50-100\,\mu\text{m}$). |
+| **42** | **C** | Prokaryotic cells are actually much smaller (1-10\,\mum), whereas eukaryotic cells are larger (50-100\,\mum). |
 | **43** | **D** | Osmosis is a specialized form of *passive* transport (diffusion of water), meaning it does not require direct ATP expenditure by the cell. |
 | **44** | **B** | Large permanent central vacuoles and massive starch storage are characteristics of *plant* cells, not animal cells. |
 | **45** | **D** | Both mitochondria and chloroplasts are "semi-autonomous" because they possess their own DNA and ribosomes to synthesize some of their own proteins. |
 | **46** | **C** | RER is specialized for protein synthesis via ribosomes, not carbohydrate synthesis; lipid and fat synthesis is the hallmark of SER. |
 | **47** | **C** | Plant cells do *not* burst in pure water because their rigid cell wall exerts counter-pressure to prevent excessive swelling. |
-| **48** | **B** | Meiosis reduces the chromosome number by half ($2n \to n$), producing haploid cells, not maintaining the diploid number. |
+| **48** | **B** | Meiosis reduces the chromosome number by half (2n \to n), producing haploid cells, not maintaining the diploid number. |
 | **49** | **D** | ATP energy production is the function of mitochondria, whereas lysosomes serve digestive and waste disposal functions. |
 | **50** | **B** | Chloroplasts and plastids are found in *plant* cells for photosynthesis, not in animal cells. |
 
@@ -446,7 +446,7 @@ Reason (R): Plant cells possess a rigid outer cell wall composed of cellulose th
 **Q56.** What is the primary biological consequence of meiotic cell division in multicellular organisms? *(Concept: Meiosis Function)*
 - **A)** Production of two identical daughter cells for somatic growth and repair
 - **B)** Production of four genetically distinct gametes with half the chromosome number
-- **C)** Maintenance of an identical diploid ($2n$) chromosome count across generations
+- **C)** Maintenance of an identical diploid (2n) chromosome count across generations
 - **D)** Direct replication of prokaryotic binary fission in complex eukaryotes
 
 **Q57.** Assertion (A): Lysosomes are commonly known as the "suicide bags" of the cell.
@@ -486,7 +486,7 @@ Reason (R): It permits the entry and exit of all molecules freely regardless of 
 | **53** | **A** | Mitochondria are semi-autonomous because they possess independent DNA and ribosomes for protein synthesis. |
 | **54** | **C** | Both prokaryotes and eukaryotes share a surrounding plasma membrane that encloses their cytoplasmic contents. |
 | **55** | **A** | The rigid cellulose cell wall protects plant cells from bursting by exerting wall pressure against turgor pressure. |
-| **56** | **B** | Meiosis halves chromosome numbers ($2n \to n$) and produces four genetically distinct gametes for sexual reproduction. |
+| **56** | **B** | Meiosis halves chromosome numbers (2n \to n) and produces four genetically distinct gametes for sexual reproduction. |
 | **57** | **A** | Lysosomal digestive enzymes can autolyze (digest) the cell itself when damaged, earning them the name "suicide bags." |
 | **58** | **B** | Osmosis specifically moves water across a semi-permeable membrane in a liquid medium, unlike general diffusion. |
 | **59** | **C** | The assertion is true, but the reason is false because the plasma membrane restricts many molecules selectively. |

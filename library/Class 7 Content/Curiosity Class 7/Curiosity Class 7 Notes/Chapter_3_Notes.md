@@ -80,7 +80,7 @@
 
 **Q5. If one cell provides 1.5 V, what is the total voltage when three such cells are connected in series?**
 **Answer:** Voltages add up in series:
-$$\text{Total Voltage} = 1.5\text{ V} + 1.5\text{ V} + 1.5\text{ V} = 4.5\text{ V}$$
+$Total Voltage = 1.5 V + 1.5 V + 1.5 V = 4.5 V
 
 ---
 
@@ -164,6 +164,6 @@ Because an LED only glows in the correct polarity (and will not be damaged by th
 ---
 
 ### Quick Revision & Exam Success Strategy
-* **Voltage Rule:** Cells in series → add voltages ($1.5\text{ V} \times n$).
+* **Voltage Rule:** Cells in series → add voltages (1.5 V × n$).
 * **LED Rule:** Long lead = Positive (+); Short lead = Negative (−).
 * **Exception to Remember:** **Graphite** is a non-metal, yet it is a good **conductor**.

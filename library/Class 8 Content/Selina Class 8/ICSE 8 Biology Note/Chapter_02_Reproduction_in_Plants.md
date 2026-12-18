@@ -281,11 +281,11 @@ Pollination relies on environmental vectors:
 Upon entering the ovule (usually via the micropyle), the tip of the pollen tube ruptures, releasing **two male gametes** into the female **embryo sac**:
 
 1. **First Fertilization (Syngamy)**:
-   - One male gamete ($n$) fuses with the female egg cell ($n$).
-   - **Result**: Diploid **Zygote** ($2n$), which matures into the **Embryo**.
+   - One male gamete (n) fuses with the female egg cell (n).
+   - **Result**: Diploid **Zygote** (2n), which matures into the **Embryo**.
 2. **Second Fertilization (Triple Fusion)**:
-   - The second male gamete ($n$) fuses with the central diploid **secondary nucleus** ($2n$) [formed by 2 polar nuclei].
-   - **Result**: Triploid **Primary Endosperm Nucleus** ($3n$), which develops into the food-rich **Endosperm**.
+   - The second male gamete (n) fuses with the central diploid **secondary nucleus** (2n) [formed by 2 polar nuclei].
+   - **Result**: Triploid **Primary Endosperm Nucleus** (3n), which develops into the food-rich **Endosperm**.
 
 Because two distinct nuclear fusions occur within the same embryo sac, the process is termed **Double Fertilization**.
 
@@ -344,7 +344,7 @@ Germination is the resumption of active embryo growth from a dormant seed into a
 2. **Oxygen / Air**:
    - Required for aerobic cellular respiration to generate ATP energy needed for cell division and growth.
 3. **Suitable Temperature / Warmth**:
-   - Optimal temperature range ($25^\circ\text{C} - 35^\circ\text{C}$) is essential for maximum activity of digestive enzymes inside the seed.
+   - Optimal temperature range (25^°C - 35^°C) is essential for maximum activity of digestive enzymes inside the seed.
 
 ---
 

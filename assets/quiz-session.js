@@ -74,106 +74,102 @@
     let quizFinished = false;
 
     function parseQuiz(markdown) {
-        const questionsByNumber = new Map();
+        const questionsList = [];
         const answerKey = new Map();
         const answerExplanations = new Map();
         let currentQuestion = null;
         let inAnswerKey = false;
         const lines = markdown.split(/\r?\n/);
-        const answerKeyHeading = /^#{0,6}\s*(?:Session\s+\d+\s*[-–—:]\s*)?Answer Key(?:\s+with Explanations|\s*&\s*Quick Explanations)?(?:\s*[-–—:]\s*.+)?\s*$/i;
 
         function hasFollowingOptions(startIndex) {
-            for (let index = startIndex + 1; index < lines.length; index += 1) {
-                if (/^\s*(?:[-*]\s*)?(?:\*\*)?[A-D][.)]\)?\s*/.test(lines[index])) return true;
-                if (/^\s*\*?\*?(?:Q)?\d+\.\*?\*?/.test(lines[index]) ||
-                    answerKeyHeading.test(lines[index].trim())) return false;
+            for (let index = startIndex + 1; index < Math.min(startIndex + 15, lines.length); index += 1) {
+                const l = lines[index].trim();
+                if (/^\s*(?:[-*]\s*)?(?:\*\*)?[A-D][.)]\)?\s*/i.test(l)) return true;
+                if (/^\s*(?:\*\*)?(?:Q)?\d+\.(?:\*\*)?/i.test(l) || /Answer Key/i.test(l) || /^#{1,6}\s/.test(l)) return false;
             }
             return false;
         }
 
         lines.forEach(function (line, lineIndex) {
             const trimmed = line.trim();
-            if (answerKeyHeading.test(trimmed)) {
+            if (/Answer Key/i.test(trimmed)) {
                 inAnswerKey = true;
                 currentQuestion = null;
                 return;
             }
-            if (/^#{1,6}\s*Session\s+\d+/i.test(trimmed)) {
+            if (/^#{1,6}\s*Session\s+(\d+)/i.test(trimmed)) {
                 inAnswerKey = false;
                 currentQuestion = null;
             }
 
             if (inAnswerKey) {
-                const keyEntry = line.match(/^\s*(\d+)\.\s+\*\*([A-D])\*\*/);
+                const keyEntry = line.match(/^\s*(?:\*\*|\*)?(?:Q)?(\d+)\.?(?:\*\*|\*)?\s+[:\-–—]?\s*(?:\*\*|\*)?([A-D])[)\.]*(?:\*\*|\*)?/i);
                 if (keyEntry) {
-                    answerKey.set(Number(keyEntry[1]), keyEntry[2]);
-                    return;
+                    answerKey.set(Number(keyEntry[1]), keyEntry[2].toUpperCase());
                 }
-                const matches = [];
-                const tableEntries = /\|\s*(\d+)\s*\|\s*\*\*?([A-D])\*\*?\s*(?=\||$)/g;
+                const tableEntries = /\|\s*(?:\*\*|\*)?(?:Q)?(\d+)\.?(?:\*\*|\*)?\s*\|\s*(?:\*\*|\*)?([A-D])[)\.]*(?:\*\*|\*)?\s*(?=\||$)/gi;
                 let tableEntry;
                 while ((tableEntry = tableEntries.exec(line)) !== null) {
-                    answerKey.set(Number(tableEntry[1]), tableEntry[2]);
-                    matches.push(tableEntry);
+                    answerKey.set(Number(tableEntry[1]), tableEntry[2].toUpperCase());
                 }
-                const plainEntries = /(?:^|\s)(\d+)\s+([A-D])(?=\s|$)/g;
-                let plainEntry;
-                while ((plainEntry = plainEntries.exec(line)) !== null) {
-                    answerKey.set(Number(plainEntry[1]), plainEntry[2]);
-                    matches.push(plainEntry);
-                }
-                if (matches.length === 1) {
-                    const explanation = line.slice(matches[0].index + matches[0][0].length).trim();
-                    if (explanation) answerExplanations.set(Number(matches[0][1]), explanation);
-                }
+                return;
+            }
+
+            const optionMatch = line.match(/^\s*(?:[-*]\s*)?(?:\*\*)?([A-D])[.)]\)?(?:\*\*)?\s*(.*?)\s*$/);
+            if (optionMatch && currentQuestion) {
+                currentQuestion.options.push({
+                    letter: optionMatch[1].toUpperCase(),
+                    text: optionMatch[2].replace(/\\\s*$/, '').trim()
+                });
+                return;
+            }
+
+            const inlineAnswer = line.match(/^\s*\*\*Answer:\s*([A-D])(?:[.)])/i);
+            if (inlineAnswer && currentQuestion) {
+                answerKey.set(currentQuestion.number, inlineAnswer[1].toUpperCase());
+                return;
+            }
+
+            const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);
+            if (explanationMatch && currentQuestion) {
+                currentQuestion.explanation = explanationMatch[1].trim();
                 return;
             }
 
             const standardQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
-            const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\*\*\s*(.+?)\s*$/);
-            const fullyBoldQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\s+(.+?)\*\*\s*$/);
-            const plainQuestion = line.match(/^\s*#{0,6}\s*(?:Q)?(\d+)\.\s+(.+?)\s*$/);
-            if (plainQuestion && !standardQuestion && !boldNumberQuestion && !fullyBoldQuestion && !hasFollowingOptions(lineIndex)) return;
-            const questionMatch = standardQuestion || boldNumberQuestion || fullyBoldQuestion || plainQuestion;
+            const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\*\*\s*(.+?)\s*$/i);
+            const fullyBoldQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\s+(.+?)\*\*\s*$/i);
+            const qPrefixQuestion = line.match(/^\s*#{0,6}\s*Q(\d+)\.\s+(.+?)\s*$/i);
+
+            let plainQuestion = null;
+            if (!currentQuestion || currentQuestion.options.length > 0) {
+                if (hasFollowingOptions(lineIndex)) {
+                    plainQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+(.+?)\s*$/i);
+                }
+            }
+
+            const questionMatch = standardQuestion || boldNumberQuestion || fullyBoldQuestion || qPrefixQuestion || plainQuestion;
             if (questionMatch) {
-                const number = Number(questionMatch[1]);
-                if (questionsByNumber.has(number)) throw new Error("Question numbers must be unique (duplicate " + number + ").");
-                const text = standardQuestion ? standardQuestion[2] : questionMatch[2];
+                const rawNum = Number(questionMatch[1]);
+                const text = (standardQuestion ? standardQuestion[2] : questionMatch[2]).trim().replace(/\\\s*$/, '').replace(/^\*\*/, '').replace(/\*\*$/, '');
                 currentQuestion = {
-                    number: number,
-                    text: text.trim().replace(/\\\s*$/, ""),
+                    number: rawNum,
+                    text: text,
                     options: [],
                     explanation: ""
                 };
-                questionsByNumber.set(number, currentQuestion);
+                questionsList.push(currentQuestion);
                 return;
             }
-            if (!currentQuestion) return;
 
-            const optionMatch = line.match(/^\s*(?:[-*]\s*)?(?:\*\*)?([A-D])[.)]\)?(?:\*\*)?\s*(.*?)\s*$/);
-            if (optionMatch) {
-                currentQuestion.options.push({
-                    letter: optionMatch[1],
-                    text: optionMatch[2].replace(/\\\s*$/, "").trim()
-                });
-                return;
-            }
-            const inlineAnswer = line.match(/^\s*\*\*Answer:\s*([A-D])(?:[.)])/i);
-            if (inlineAnswer) {
-                answerKey.set(currentQuestion.number, inlineAnswer[1].toUpperCase());
-                return;
-            }
-            const explanationMatch = line.match(/^\s*(?:\*\*)?(?:Explanation|Key takeaway):(?:\*\*)?\s*(.+)$/i);
-            if (explanationMatch) currentQuestion.explanation = explanationMatch[1].trim();
-            else if (!currentQuestion.options.length && !/^#{1,6}\s/.test(line.trim())) {
-                const trimmedLine = line.trim().replace(/\\\s*$/, "");
-                if (trimmedLine || currentQuestion.text) {
-                    currentQuestion.text = currentQuestion.text ? currentQuestion.text + "\n" + trimmedLine : trimmedLine;
+            if (currentQuestion && currentQuestion.options.length === 0) {
+                if (trimmed && !/^#{1,6}\s/.test(trimmed)) {
+                    currentQuestion.text += '\n' + trimmed;
                 }
             }
         });
 
-        const parsed = Array.from(questionsByNumber.values()).sort(function (a, b) { return a.number - b.number; });
+        const parsed = questionsList.sort(function (a, b) { return a.number - b.number; });
         if (!parsed.length) throw new Error("No numbered multiple-choice questions were found.");
         parsed.forEach(function (question) {
             question.correctLetter = answerKey.get(question.number);
@@ -450,7 +446,28 @@
         elements.questionText.focus();
     }
 
+    function cleanMathText(text) {
+        if (!text) return "";
+        let s = text;
+        s = s.replace(/\\angle\b/g, "∠");
+        s = s.replace(/\\rightarrow\b/g, "→");
+        s = s.replace(/\\times\b/g, "×");
+        s = s.replace(/\\div\b/g, "÷");
+        s = s.replace(/\\circ\b/g, "°");
+        s = s.replace(/\\theta\b/g, "θ");
+        s = s.replace(/\\pi\b/g, "π");
+        s = s.replace(/\\pm\b/g, "±");
+        s = s.replace(/\\ge\b/g, "≥");
+        s = s.replace(/\\le\b/g, "≤");
+        s = s.replace(/\\neq\b/g, "≠");
+        s = s.replace(/\\text\{([^}]+)\}/g, "$1");
+        s = s.replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, "$1/$2");
+        s = s.replace(/\$([^$]+)\$/g, function (match, inner) { return inner.trim(); });
+        return s;
+    }
+
     function parseInlineMarkdown(text) {
+        text = cleanMathText(text);
         const regex = /(\*\*|__|`|\*|_)(.*?)\1/g;
         const tokens = [];
         let lastIndex = 0;

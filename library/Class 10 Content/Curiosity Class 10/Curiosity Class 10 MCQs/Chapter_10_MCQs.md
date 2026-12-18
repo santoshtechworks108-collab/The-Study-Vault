@@ -13,7 +13,7 @@
 **Q1.** Which of the following best describes the key concept of **2. Accommodation & Defects of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Accommodation & Defects of ...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Near Point (Least Distance of Distinct Vision): $25\text{ cm}$ for a normal adult eye.
+- **C)** Near Point (Least Distance of Distinct Vision): 25 cm for a normal adult eye.
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q2.** Which of the following best describes the key concept of **2. Accommodation & Defects of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Accommodation & Defects of ...)*
@@ -37,7 +37,7 @@
 **Q5.** Which of the following best describes the key concept of **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Lens type: Concave lens of power $-0.83\text{ D}$.
+- **C)** Lens type: Concave lens of power -0.83 D.
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q6.** Which of the following best describes the key concept of **General Concepts** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: General Concepts)*
@@ -68,21 +68,21 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm}$?
+- **D)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm?
 
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | 2. Accommodation & Defects of ...: Near Point (Least Distance of Distinct Vision): $25\text{ cm}$ for a normal adult eye.. |
+| 1 | **C** | 2. Accommodation & Defects of ...: Near Point (Least Distance of Distinct Vision): 25 cm for a normal adult eye.. |
 | 2 | **D** | 2. Accommodation & Defects of ...: | Presbyopia | Age-related defect; difficult to see nearby objects clearly.<br>Causes: Weakening of . |
 | 3 | **A** | 4. Dispersion & Scattering of ...: Rainbow Formation: Natural dispersion caused by water droplets acting as tiny prisms — involves refr. |
 | 4 | **B** | Very Short Answer Questions (1...: Q2. Why does the sky appear dark to astronauts in space?. |
-| 5 | **C** | Short Answer Questions (2–3 Ma...: Lens type: Concave lens of power $-0.83\text{ D}$.. |
+| 5 | **C** | Short Answer Questions (2–3 Ma...: Lens type: Concave lens of power -0.83 D.. |
 | 6 | **D** | General Concepts: # Class 10 Science Chapter 10: The Human Eye and the Colourful World – Comprehensive Revision Notes . |
 | 7 | **A** | 1. Structure of the Human Eye: Optic Nerve: Transmits electrical nerve impulses from retina to brain.. |
 | 8 | **B** | 2. Accommodation & Defects of ...: |---|---|---|---|. |
 | 9 | **C** | 3. Atmospheric Refraction Phen...: Planets Do Not Twinkle: Planets are much closer to Earth and act as extended light sources (collecti. |
-| 10 | **D** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm. |
+| 10 | **D** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm. |
 
 ---
 
@@ -90,7 +90,7 @@
 
 **Q11.** Which of the following best describes the key concept of **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** Lens type: Concave lens of power $-0.83\text{ D}$.
+- **B)** Lens type: Concave lens of power -0.83\text{ D.
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
@@ -121,14 +121,14 @@
 **Q16.** Which of the following best describes the key concept of **Very Short Answer Questions (1...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Very Short Answer Questions (1...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm}$?
+- **C)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm?
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q17.** Which of the following statements or mathematical relationships regarding **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions is correct? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It applies only when values are zero or undefined
 - **B)** It is an empirical approximation valid only under atmospheric vacuum
 - **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that By lens formula: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{-1.2} - \frac{1}{-\infty} = -\frac{1}{1.2}$.
+- **D)** It states that By lens formula: 1/f = 1/v - 1/u = 1/-1.2 - 1/-\infty = -1/1.2.
 
 **Q18.** Which of the following best describes the key concept of **Long Answer & Application Ques...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Long Answer & Application Ques...)*
 - **A)** Sunlight enters a water droplet and undergoes first refraction & dispersion at the front surface into VIBGYOR colors.
@@ -145,22 +145,22 @@
 **Q20.** Which of the following best describes the key concept of **2. Accommodation & Defects of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Accommodation & Defects of ...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Far Point: Infinity ($\infty$).
+- **C)** Far Point: Infinity (\infty).
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Short Answer Questions (2–3 Ma...: Lens type: Concave lens of power $-0.83\text{ D}$.. |
+| 11 | **B** | Short Answer Questions (2–3 Ma...: Lens type: Concave lens of power -0.83 D.. |
 | 12 | **C** | General Concepts: # Class 10 Science Chapter 10: The Human Eye and the Colourful World – Comprehensive Revision Notes . |
 | 13 | **D** | 1. Structure of the Human Eye: Optic Nerve: Transmits electrical nerve impulses from retina to brain.. |
 | 14 | **A** | 2. Accommodation & Defects of ...: |---|---|---|---|. |
 | 15 | **B** | 3. Atmospheric Refraction Phen...: Planets Do Not Twinkle: Planets are much closer to Earth and act as extended light sources (collecti. |
-| 16 | **C** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm. |
-| 17 | **D** | Short Answer Questions (2–3 Ma...: It states that By lens formula: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{-1.2} - \frac{1}. |
+| 16 | **C** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm. |
+| 17 | **D** | Short Answer Questions (2–3 Ma...: It states that By lens formula: \frac{1{f} = 1/v - 1/u = 1/-1.2 - \frac{1}. |
 | 18 | **A** | Long Answer & Application Ques...: Sunlight enters a water droplet and undergoes first refraction & dispersion at the front surface int. |
 | 19 | **B** | 1. Structure of the Human Eye: Eye Lens: Convex crystalline lens made of fibrous jelly; fine-tunes focal length to focus light onto. |
-| 20 | **C** | 2. Accommodation & Defects of ...: Far Point: Infinity ($\infty$).. |
+| 20 | **C** | 2. Accommodation & Defects of ...: Far Point: Infinity (\infty).. |
 
 ---
 
@@ -174,14 +174,14 @@
 
 **Q22.** Which of the following best describes the key concept of **Very Short Answer Questions (1...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Very Short Answer Questions (1...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm}$?
+- **B)** Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm?
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q23.** Which of the following statements or mathematical relationships regarding **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions is correct? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It applies only when values are zero or undefined
 - **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that By lens formula: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{-1.2} - \frac{1}{-\infty} = -\frac{1}{1.2}$.
+- **C)** It states that By lens formula: 1/f = 1/v - 1/u = 1/-1.2 - 1/-\infty = -1/1.2.
 - **D)** It represents an inverse proportionality relationship where terms cancel out
 
 **Q24.** Which of the following best describes the key concept of **Long Answer & Application Ques...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Long Answer & Application Ques...)*
@@ -198,7 +198,7 @@
 
 **Q26.** Which of the following best describes the key concept of **2. Accommodation & Defects of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Accommodation & Defects of ...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** Far Point: Infinity ($\infty$).
+- **B)** Far Point: Infinity (\infty).
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
@@ -230,11 +230,11 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 21 | **A** | 3. Atmospheric Refraction Phen...: Planets Do Not Twinkle: Planets are much closer to Earth and act as extended light sources (collecti. |
-| 22 | **B** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is $-50\text{ cm. |
-| 23 | **C** | Short Answer Questions (2–3 Ma...: It states that By lens formula: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{-1.2} - \frac{1}. |
+| 22 | **B** | Very Short Answer Questions (1...: Q1. What is the power of a lens used to correct a myopia defect if its focal length is -50 cm. |
+| 23 | **C** | Short Answer Questions (2–3 Ma...: It states that By lens formula: \frac{1{f} = 1/v - 1/u = 1/-1.2 - \frac{1}. |
 | 24 | **D** | Long Answer & Application Ques...: Sunlight enters a water droplet and undergoes first refraction & dispersion at the front surface int. |
 | 25 | **A** | 1. Structure of the Human Eye: Eye Lens: Convex crystalline lens made of fibrous jelly; fine-tunes focal length to focus light onto. |
-| 26 | **B** | 2. Accommodation & Defects of ...: Far Point: Infinity ($\infty$).. |
+| 26 | **B** | 2. Accommodation & Defects of ...: Far Point: Infinity (\infty).. |
 | 27 | **C** | 2. Accommodation & Defects of ...: | Cataract | Eye lens becomes cloudy/opaque leading to partial or total vision loss. | Light blocked. |
 | 28 | **D** | 4. Dispersion & Scattering of ...: Tyndall Effect: Scattering of light beam by colloidal particles in a medium, making the path of ligh. |
 | 29 | **A** | Very Short Answer Questions (1...: Solution: Space has no atmosphere; without atmospheric gas molecules, no scattering of light occurs,. |
@@ -251,7 +251,7 @@
 - **D)** Eye Lens: Convex crystalline lens made of fibrous jelly; fine-tunes focal length to focus light onto retina.
 
 **Q32.** Which of the following best describes the key concept of **2. Accommodation & Defects of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Accommodation & Defects of ...)*
-- **A)** Far Point: Infinity ($\infty$).
+- **A)** Far Point: Infinity (\infty).
 - **B)** It is an unverified assumption superseded by recent experimental findings
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
@@ -308,7 +308,7 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 31 | **D** | 1. Structure of the Human Eye: Eye Lens: Convex crystalline lens made of fibrous jelly; fine-tunes focal length to focus light onto. |
-| 32 | **A** | 2. Accommodation & Defects of ...: Far Point: Infinity ($\infty$).. |
+| 32 | **A** | 2. Accommodation & Defects of ...: Far Point: Infinity (\infty).. |
 | 33 | **B** | 2. Accommodation & Defects of ...: | Cataract | Eye lens becomes cloudy/opaque leading to partial or total vision loss. | Light blocked. |
 | 34 | **C** | 4. Dispersion & Scattering of ...: Tyndall Effect: Scattering of light beam by colloidal particles in a medium, making the path of ligh. |
 | 35 | **D** | Very Short Answer Questions (1...: Solution: Space has no atmosphere; without atmospheric gas molecules, no scattering of light occurs,. |
@@ -361,13 +361,13 @@
 **Q47.** In the context of **Very Short Answer Questions (1...**, which of the following assertions is **INCORRECT**? *(Concept: Very Short Answer Questions (1...)*
 - **A)** The core principle is completely violated in standard equilibrium conditions
 - **B)** It represents a fundamental concept discussed in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions
-- **C)** Key observation: $f = -50\text{ cm} = -0.5\text{ m}$.
+- **C)** Key observation: f = -50 cm = -0.5 m.
 - **D)** It aligns directly with standard curriculum guidelines and definitions
 
 **Q48.** In the context of **Short Answer Questions (2–3 Ma...**, which of the following assertions is **INCORRECT**? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It represents a fundamental concept discussed in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions
 - **B)** The core principle is completely violated in standard equilibrium conditions
-- **C)** Key observation: $f = -1.2\text{ m}$.
+- **C)** Key observation: f = -1.2 m.
 - **D)** It aligns directly with standard curriculum guidelines and definitions
 
 **Q49.** In the context of **Long Answer & Application Ques...**, which of the following assertions is **INCORRECT**? *(Concept: Long Answer & Application Ques...)*
@@ -416,10 +416,10 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** $f = -50\text{ cm} = -0.5\text{ m}$.
+- **D)** f = -50 cm = -0.5 m.
 
 **Q54.** Which of the following best describes the key concept of **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Short Answer Questions (2–3 Ma...)*
-- **A)** $f = -1.2\text{ m}$.
+- **A)** f = -1.2 m.
 - **B)** It is an unverified assumption superseded by recent experimental findings
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
@@ -450,14 +450,14 @@
 
 **Q59.** Which of the following best describes the key concept of **4. Dispersion & Scattering of ...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: 4. Dispersion & Scattering of ...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** Blue Colour of the Sky: Atmospheric $N_2$ and $O_2$ molecules have sizes smaller than the wavelength of visible light. They scatte
+- **B)** Blue Colour of the Sky: Atmospheric N_2 and O_2 molecules have sizes smaller than the wavelength of visible light. They scatte
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q60.** Which of the following best describes the key concept of **Short Answer Questions (2–3 Ma...** in Chapter 10 — The Human Eye and the Colourful World – Comprehensive Revision Notes & Extra Questions? *(Concept: Short Answer Questions (2–3 Ma...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Q3. A person with a myopic eye cannot see objects beyond $1.2\text{ m}$ distinctly. What should be the type and power of the focal
+- **C)** Q3. A person with a myopic eye cannot see objects beyond 1.2 m distinctly. What should be the type and power of the focal
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 ### Session 6 — Answer Key & Quick Explanations
@@ -465,13 +465,13 @@
 | :--- | :---: | :--- |
 | 51 | **B** | 2. Accommodation & Defects of ...: | Myopia (Near-sightedness) | Can see nearby objects clearly, but distant objects appear blurry.<br>. |
 | 52 | **C** | 3. Atmospheric Refraction Phen...: Advanced Sunrise & Delayed Sunset: Sunlight is refracted by Earth's atmosphere when the Sun is sligh. |
-| 53 | **D** | Very Short Answer Questions (1...: $f = -50\text{ cm} = -0.5\text{ m}$.. |
-| 54 | **A** | Short Answer Questions (2–3 Ma...: $f = -1.2\text{ m}$.. |
+| 53 | **D** | Very Short Answer Questions (1...: f = -50 cm = -0.5 m.. |
+| 54 | **A** | Short Answer Questions (2–3 Ma...: f = -1.2 m.. |
 | 55 | **B** | Long Answer & Application Ques...: The dispersed rays hit the back inner surface of the droplet and undergo total internal reflection.. |
 | 56 | **C** | 1. Structure of the Human Eye: Ciliary Muscles: Hold eye lens; relax to flatten lens (long focal length for distant vision) and con. |
 | 57 | **D** | 2. Accommodation & Defects of ...: #### Vision Defects & Corrections. |
 | 58 | **A** | 3. Atmospheric Refraction Phen...: Atmospheric refraction is the bending of light as it passes through layers of air with varying optic. |
-| 59 | **B** | 4. Dispersion & Scattering of ...: Blue Colour of the Sky: Atmospheric $N_2$ and $O_2$ molecules have sizes smaller than the wavelength. |
-| 60 | **C** | Short Answer Questions (2–3 Ma...: Q3. A person with a myopic eye cannot see objects beyond $1.2\text{ m}$ distinctly. What should be t. |
+| 59 | **B** | 4. Dispersion & Scattering of ...: Blue Colour of the Sky: Atmospheric N_2 and O_2 molecules have sizes smaller than the wavelength. |
+| 60 | **C** | Short Answer Questions (2–3 Ma...: Q3. A person with a myopic eye cannot see objects beyond 1.2 m$ distinctly. What should be t. |
 
 ---

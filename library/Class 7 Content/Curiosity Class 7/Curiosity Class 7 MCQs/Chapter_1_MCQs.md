@@ -267,7 +267,7 @@
 - **C)** Cells will lack the required oxygen to release usable energy from food.
 - **D)** The animal will instantly switch to photosynthesis for survival.
 
-**Q34.** Consider the following sequence of events: Earth rotates on its axis $\rightarrow$ Half of Earth faces the Sun $\rightarrow$ The opposite half is blocked from direct sunlight. What precise spatial phenomenon does this step-by-step mechanism explain? *(Concept: Shadows and Day/Night)*
+**Q34.** Consider the following sequence of events: Earth rotates on its axis → Half of Earth faces the Sun → The opposite half is blocked from direct sunlight. What precise spatial phenomenon does this step-by-step mechanism explain? *(Concept: Shadows and Day/Night)*
 - **A)** The seasonal climate changes over a year
 - **B)** The creation of a solar eclipse
 - **C)** The regular transition between day and night on Earth

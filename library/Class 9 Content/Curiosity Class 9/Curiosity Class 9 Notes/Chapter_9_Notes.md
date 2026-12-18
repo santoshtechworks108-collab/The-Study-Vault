@@ -31,17 +31,17 @@ Atomic Foundations of Matter sets out the laws of chemical combination and Dalto
 * Atoms cannot be created or destroyed in a chemical reaction.
 
 ### 3. Chemical Bonding & Compounds
-* **Ionic Bonding:** Formed by the complete transfer of electrons from a metal to a non-metal, creating oppositely charged ions held together by strong electrostatic forces of attraction (e.g., $\text{NaCl}$).
-* **Covalent Bonding:** Formed by the mutual sharing of valence electrons between non-metal atoms to achieve stable electronic configurations (e.g., $\text{H}_2\text{O}$, $\text{CO}_2$).
+* **Ionic Bonding:** Formed by the complete transfer of electrons from a metal to a non-metal, creating oppositely charged ions held together by strong electrostatic forces of attraction (e.g., NaCl).
+* **Covalent Bonding:** Formed by the mutual sharing of valence electrons between non-metal atoms to achieve stable electronic configurations (e.g., H_2O, CO_2).
 
 ### 4. Chemical Formulae & Masses
 * **Criss-Cross Method:** A technique to write chemical formulae by writing the symbols of the constituent elements/ions and crossing over their respective valencies as subscripts.
-* **Molecular Mass:** The sum of the atomic masses of all atoms in a molecule of a substance (measured in atomic mass units, $\text{u}$).
+* **Molecular Mass:** The sum of the atomic masses of all atoms in a molecule of a substance (measured in atomic mass units, u).
 * **Formula Unit Mass:** The sum of the atomic masses of all atoms in a formula unit of an ionic compound.
 
 ### 5. Atomic Structure & Subatomic Particles
-* **Atomic Number ($Z$):** Total number of protons present in the nucleus of an atom. It uniquely identifies an element.
-* **Mass Number ($A$):** The total sum of protons and neutrons in the atomic nucleus.
+* **Atomic Number (Z):** Total number of protons present in the nucleus of an atom. It uniquely identifies an element.
+* **Mass Number (A):** The total sum of protons and neutrons in the atomic nucleus.
 * **Isotopes:** Atoms of the same element having the same atomic number but different mass numbers due to a differing number of neutrons.
 
 ---
@@ -51,15 +51,15 @@ Atomic Foundations of Matter sets out the laws of chemical combination and Dalto
 | Feature | Ionic Compounds | Covalent Compounds |
 | :--- | :--- | :--- |
 | **Bond Formation** | Transfer of electrons from metal to non-metal | Sharing of electrons between non-metals |
-| **Particles Present** | Oppositely charged ions ($\text{Na}^+, \text{Cl}^-$) | Neutral molecules ($\text{H}_2\text{O}, \text{CO}_2$) |
+| **Particles Present** | Oppositely charged ions (Na^+, Cl^-) | Neutral molecules (H_2O, CO_2) |
 | **Physical State at Room Temp.** | Solid crystalline structures | Gases, liquids, or soft solids |
 | **Representative Mass Term** | Formula Unit Mass | Molecular Mass |
 
 | Term | Definition | Key Distinction |
 | :--- | :--- | :--- |
-| **Atomic Number ($Z$)** | Number of protons in the nucleus | Defines the specific chemical element |
-| **Mass Number ($A$)** | Sum of protons and neutrons | Represents total nuclear mass of a specific nuclide |
-| **Isotopes** | Same $Z$, different number of neutrons | Identical chemical properties, different physical masses |
+| **Atomic Number (Z)** | Number of protons in the nucleus | Defines the specific chemical element |
+| **Mass Number (A)** | Sum of protons and neutrons | Represents total nuclear mass of a specific nuclide |
+| **Isotopes** | Same Z, different number of neutrons | Identical chemical properties, different physical masses |
 
 ---
 
@@ -103,26 +103,26 @@ Atomic Foundations of Matter sets out the laws of chemical combination and Dalto
 
 **Q1. Use the criss-cross method to write the chemical formula for aluminium oxide, given Al has valency 3 and oxygen has valency 2.**  
 **Answer:** 
-1. Write symbols and valencies: $\text{Al}^3$ and $\text{O}^2$
-2. Cross-cross the valencies as subscripts: $\text{Al}_2\text{O}_3$
-3. Final formula: Aluminium oxide is $\text{Al}_2\text{O}_3$.
+1. Write symbols and valencies: Al^3 and O^2
+2. Cross-cross the valencies as subscripts: Al_2O_3
+3. Final formula: Aluminium oxide is Al_2O_3.
 
 **Q2. Explain why formula unit mass, not molecular mass, is used for ionic compounds like sodium chloride.**  
-**Answer:** Ionic compounds like $\text{NaCl}$ do not exist as discrete, isolated molecules. Instead, they form a continuous three-dimensional lattice of oppositely charged ions. Therefore, we calculate the **formula unit mass**, which sums the atomic masses of the ions in the simplest whole-number ratio.
+**Answer:** Ionic compounds like NaCl do not exist as discrete, isolated molecules. Instead, they form a continuous three-dimensional lattice of oppositely charged ions. Therefore, we calculate the **formula unit mass**, which sums the atomic masses of the ions in the simplest whole-number ratio.
 
 **Q3. A 10 g sample of water is decomposed into hydrogen and oxygen. Using the law of conservation of mass, what should be true about the combined mass of hydrogen and oxygen produced?**  
-**Answer:** According to the law of conservation of mass, mass is conserved during chemical changes. Therefore, the combined mass of the hydrogen and oxygen produced must equal exactly the initial mass of water decomposed ($10\text{ g}$ total, combining in a fixed 1:8 mass ratio).
+**Answer:** According to the law of conservation of mass, mass is conserved during chemical changes. Therefore, the combined mass of the hydrogen and oxygen produced must equal exactly the initial mass of water decomposed (10 g total, combining in a fixed 1:8 mass ratio).
 
 ---
 
 ## SECTION C — HIGHER-ORDER THINKING / APPLICATION QUESTIONS (HOTS)
 
 **Q1. A student claims that since 2 g of hydrogen combines with 16 g of oxygen to form water in one experiment, and 4 g of hydrogen combines with 32 g of oxygen to form water in another, the law of constant proportions is violated because the amounts are different. Explain why the student is mistaken.**  
-**Answer:** The student is mistaken because the law of constant proportions refers to the **ratio** by mass of the combining elements, not their absolute quantities. In both experiments, the mass ratio of hydrogen to oxygen is $2:16$ and $4:32$, both of which simplify to $1:8$. Thus, the law is completely upheld; only the total quantity of water produced differs.
+**Answer:** The student is mistaken because the law of constant proportions refers to the **ratio** by mass of the combining elements, not their absolute quantities. In both experiments, the mass ratio of hydrogen to oxygen is 2:16 and 4:32, both of which simplify to 1:8. Thus, the law is completely upheld; only the total quantity of water produced differs.
 
-**Q2. Calcium has valency 2, and carbonate ($\text{CO}_3$) has valency 2. Determine the chemical formula for calcium carbonate, and calculate its formula unit mass given atomic masses: $\text{Ca} = 40$, $\text{C} = 12$, $\text{O} = 16$.**  
+**Q2. Calcium has valency 2, and carbonate (CO_3) has valency 2. Determine the chemical formula for calcium carbonate, and calculate its formula unit mass given atomic masses: Ca = 40, C = 12, O = 16.**  
 **Answer:** 
-1. **Formula Determination:** With valencies 2 and 2, the ratio simplifies to $1:1$ via the criss-cross method, yielding the chemical formula **$\text{CaCO}_3$**.
+1. **Formula Determination:** With valencies 2 and 2, the ratio simplifies to 1:1 via the criss-cross method, yielding the chemical formula **CaCO_3**.
 2. **Formula Unit Mass Calculation:**
-   $$\text{Mass} = (\text{Mass of Ca}) + (\text{Mass of C}) + (3 \times \text{Mass of O})$$
-   $$\text{Mass} = 40 + 12 + (3 \times 16) = 40 + 12 + 48 = 100\text{ u}$$
+   $Mass = (Mass of Ca) + (Mass of C) + (3 × Mass of O)
+   Mass = 40 + 12 + (3 × 16) = 40 + 12 + 48 = 100 u$

@@ -154,10 +154,10 @@ Phloem transports organic food synthesised in the leaves (photosynthates, mainly
 
 | Feature | Active Transport | Diffusion |
 | :--- | :--- | :--- |
-| **Concentration Gradient**| Against concentration gradient (low $\rightarrow$ high). | Down concentration gradient (high $\rightarrow$ low). |
+| **Concentration Gradient**| Against concentration gradient (low → high). | Down concentration gradient (high → low). |
 | **Energy Requirement** | Requires cellular energy in the form of ATP. | Passive process; requires no metabolic energy. |
 | **Membrane Requirement**| Requires living selective membrane proteins. | Does not require living membrane or carrier proteins. |
-| **Substances Transported**| Mineral ions (N, P, K) absorbed by root cells. | Gases ($O_2, CO_2$), water, and small uncharged solutes. |
+| **Substances Transported**| Mineral ions (N, P, K) absorbed by root cells. | Gases (O_2, CO_2), water, and small uncharged solutes. |
 
 #### 5. Transpiration vs Evaporation
 
@@ -234,18 +234,18 @@ Transpiration is the loss of water in the form of water vapour from the aerial p
 #### 2. Factors Affecting Transpiration Rate
 
 * **Sunlight (Light Intensity)**:
-  * In bright sunlight, stomata open fully to facilitate $CO_2$ absorption for photosynthesis $\rightarrow$ **Transpiration rate increases**.
-  * At night, stomata close $\rightarrow$ Transpiration almost ceases.
+  * In bright sunlight, stomata open fully to facilitate CO_2 absorption for photosynthesis → **Transpiration rate increases**.
+  * At night, stomata close → Transpiration almost ceases.
 * **Temperature**:
-  * Higher temperature increases the rate of water evaporation from mesophyll cells into intercellular spaces $\rightarrow$ **Transpiration rate increases**.
+  * Higher temperature increases the rate of water evaporation from mesophyll cells into intercellular spaces → **Transpiration rate increases**.
 * **Humidity**:
-  * High atmospheric humidity means surrounding air is already saturated with water vapour $\rightarrow$ **Transpiration rate decreases**.
-  * Dry air increases the concentration gradient $\rightarrow$ Transpiration rate increases.
+  * High atmospheric humidity means surrounding air is already saturated with water vapour → **Transpiration rate decreases**.
+  * Dry air increases the concentration gradient → Transpiration rate increases.
 * **Wind Velocity**:
-  * Fast winds sweep away accumulated water vapour around the leaf surface, maintaining a steep concentration gradient $\rightarrow$ **Transpiration rate increases**.
+  * Fast winds sweep away accumulated water vapour around the leaf surface, maintaining a steep concentration gradient → **Transpiration rate increases**.
   * Very strong gales can cause stomatal closure to prevent excess desiccation.
 * **Atmospheric Pressure**:
-  * Lower atmospheric pressure (at high altitudes) accelerates evaporation $\rightarrow$ **Transpiration rate increases**.
+  * Lower atmospheric pressure (at high altitudes) accelerates evaporation → **Transpiration rate increases**.
 
 #### 3. Significance of Transpiration
 

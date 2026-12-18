@@ -90,7 +90,7 @@ If the atomic number of an atom is 17 and mass number is 35, then number of neut
 **Reason:** If the atomic number of an atom is 17 and mass number is 35, then number of neutrons will be 18.
 
 \[
-\text{Neutrons} = \text{Mass Number} - \text{Atomic Number}
+Neutrons = Mass Number - Atomic Number
 \]
 
 ## Question 1(vii)
@@ -219,13 +219,13 @@ Therefore, A is false but R is true is the correct option.
 Assertion (A) is correct because:
 
 \[
-\text{Mass number} = \text{number of protons} + \text{number of neutrons in the nucleus}
+Mass number = number of protons + number of neutrons in the nucleus
 \]
 
 Reason (R) is also correct because:
 
 \[
-\text{Atomic number} = \text{number of protons in the nucleus}
+Atomic number = number of protons in the nucleus
 \]
 
 However, knowing what atomic number is does not explain what mass number is. Mass number depends on both protons and neutrons, while the Reason only talks about protons.

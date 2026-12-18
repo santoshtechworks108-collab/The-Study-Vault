@@ -1,388 +1,405 @@
-# Class 8 Science – MCQ Practice Test
-## Chapter 10: Light – Mirrors and Lenses
-
-**Instructions:** Choose the correct option for each question.
-
-### Questions
-
-**1. Which phenomenon makes it possible for us to see objects that do not produce their own light?**
-
-A) Refraction  
-B) Reflection  
-C) Dispersion  
-D) Absorption  
-
-**2. The bouncing back of light from a surface is called:**
-
-A) Reflection  
-B) Refraction  
-C) Transmission  
-D) Dispersion  
-
-**3. Which of the following surfaces produces the most regular reflection?**
-
-A) Rough wall  
-B) Sheet of paper  
-C) Plane mirror  
-D) Unpolished wood  
-
-**4. The perpendicular line drawn at the point where a ray strikes a mirror is called the:**
-
-A) Incident ray  
-B) Reflected ray  
-C) Normal  
-D) Principal axis  
-
-**5. The angle of incidence is measured between the:**
-
-A) Incident ray and mirror surface  
-B) Incident ray and normal  
-C) Reflected ray and mirror surface  
-D) Normal and mirror surface  
-
-**6. According to the laws of reflection, the angle of incidence is:**
-
-A) Greater than the angle of reflection  
-B) Smaller than the angle of reflection  
-C) Equal to the angle of reflection  
-D) Always zero  
-
-**7. If a ray of light strikes a plane mirror normally, the angle of reflection is:**
-
-A) 90°  
-B) 45°  
-C) 180°  
-D) 0°  
-
-**8. The image formed by a plane mirror is generally:**
-
-A) Real and inverted  
-B) Virtual and erect  
-C) Real and enlarged  
-D) Virtual and inverted  
-
-**9. The image formed by a plane mirror is:**
-
-A) Smaller than the object  
-B) Larger than the object  
-C) Equal in size to the object  
-D) Always inverted  
-
-**10. The phenomenon in which the left and right sides appear interchanged in a plane mirror is called:**
-
-A) Refraction  
-B) Lateral inversion  
-C) Dispersion  
-D) Scattering  
-
-**11. Which mirror is commonly used as a rear-view mirror in vehicles?**
-
-A) Plane mirror  
-B) Concave mirror  
-C) Convex mirror  
-D) None of these  
-
-**12. A convex mirror is preferred as a rear-view mirror because it:**
-
-A) Forms enlarged images  
-B) Provides a wider field of view  
-C) Forms real images  
-D) Reverses the direction of light completely  
-
-**13. Which mirror can produce a magnified, erect image when the object is placed sufficiently close to it?**
-
-A) Convex mirror  
-B) Plane mirror  
-C) Concave mirror  
-D) None of these  
-
-**14. A concave mirror has its reflecting surface:**
-
-A) Curved inward  
-B) Curved outward  
-C) Completely flat  
-D) Transparent  
-
-**15. A convex mirror has its reflecting surface:**
-
-A) Curved inward  
-B) Curved outward  
-C) Flat  
-D) Rough  
-
-**16. Which mirror is used by dentists to obtain an enlarged image of teeth?**
-
-A) Convex mirror  
-B) Plane mirror  
-C) Concave mirror  
-D) None of these  
-
-**17. Which mirror is commonly used in security mirrors at shops and parking areas?**
-
-A) Concave mirror  
-B) Convex mirror  
-C) Plane mirror  
-D) None of these  
-
-**18. When parallel rays of light fall on a concave mirror, they:**
-
-A) Spread out after reflection  
-B) Meet at a point after reflection  
-C) Remain parallel in all cases  
-D) Disappear  
-
-**19. The point where parallel rays meet after reflection from a concave mirror is called the:**
-
-A) Pole  
-B) Centre of curvature  
-C) Principal focus  
-D) Optical centre  
-
-**20. A convex mirror causes parallel rays of light to:**
-
-A) Converge  
-B) Diverge  
-C) Pass through the mirror  
-D) Become invisible  
-
-**21. The principal focus of a convex mirror is:**
-
-A) Real  
-B) Virtual  
-C) Always at the pole  
-D) Outside the mirror  
-
-**22. Which of the following mirrors always forms a virtual, erect and diminished image of a real object?**
-
-A) Concave mirror  
-B) Convex mirror  
-C) Plane mirror  
-D) All mirrors  
-
-**23. A lens is a transparent optical object that usually has:**
-
-A) At least one curved surface  
-B) Only rough surfaces  
-C) No surface  
-D) A completely opaque body  
-
-**24. A convex lens is generally:**
-
-A) Thinner at the centre and thicker at the edges  
-B) Thicker at the centre and thinner at the edges  
-C) Equally thick everywhere  
-D) Opaque at the centre  
-
-**25. A concave lens is generally:**
-
-A) Thicker at the centre  
-B) Thinner at the centre and thicker at the edges  
-C) Flat on both sides only  
-D) Thicker everywhere  
-
-**26. A convex lens is also known as a:**
-
-A) Diverging lens  
-B) Converging lens  
-C) Reflecting lens  
-D) Plane lens  
-
-**27. A concave lens is also known as a:**
-
-A) Converging lens  
-B) Magnifying lens  
-C) Diverging lens  
-D) Reflecting lens  
-
-**28. When parallel rays of light pass through a convex lens, they generally:**
-
-A) Diverge  
-B) Converge  
-C) Reflect backwards  
-D) Stop moving  
-
-**29. When parallel rays of light pass through a concave lens, they:**
-
-A) Converge at a real point  
-B) Diverge  
-C) Remain completely unchanged  
-D) Reflect from the lens  
-
-**30. Which lens is commonly used as a magnifying glass?**
-
-A) Concave lens  
-B) Convex lens  
-C) Plane glass  
-D) Cylindrical mirror  
-
-**31. A convex lens can form a real and inverted image when the object is placed:**
-
-A) Within its focal length  
-B) Beyond its focal length  
-C) At the optical centre only  
-D) Behind the lens  
-
-**32. When an object is placed between a convex lens and its principal focus, the image formed is:**
-
-A) Real and inverted  
-B) Virtual, erect and magnified  
-C) Real and diminished  
-D) Always equal in size  
-
-**33. A concave lens generally forms an image that is:**
-
-A) Real and inverted  
-B) Virtual, erect and diminished  
-C) Real and enlarged  
-D) Virtual and inverted  
-
-**34. The point at the centre of a lens through which a ray of light passes without significant deviation is called the:**
-
-A) Principal focus  
-B) Centre of curvature  
-C) Optical centre  
-D) Pole  
-
-**35. The straight line passing through the optical centre and the centres of curvature of a lens is called the:**
-
-A) Principal axis  
-B) Normal  
-C) Incident line  
-D) Focal plane  
-
-**36. A ray passing through the optical centre of a thin convex lens generally:**
-
-A) Bends sharply  
-B) Passes without significant deviation  
-C) Reflects backwards  
-D) Stops at the centre  
-
-**37. Which of the following can act as a simple convex lens?**
-
-A) A flat sheet of metal  
-B) A suitably shaped transparent water drop  
-C) A rough stone  
-D) A wooden block  
-
-**38. A spoon's inner curved surface behaves approximately like a:**
-
-A) Convex mirror  
-B) Concave mirror  
-C) Plane mirror  
-D) Convex lens  
-
-**39. The outer curved surface of a polished spoon behaves approximately like a:**
-
-A) Concave mirror  
-B) Convex mirror  
-C) Plane mirror  
-D) Concave lens  
-
-**40. Which of the following is used to concentrate sunlight at a point?**
-
-A) Concave mirror  
-B) Convex mirror  
-C) Plane mirror  
-D) Concave lens  
-
-**41. Why should we never look directly at the Sun through a convex lens?**
-
-A) It changes the colour of the Sun  
-B) It can concentrate sunlight and damage the eyes  
-C) It makes the Sun appear smaller  
-D) It blocks all light  
-
-**42. A student places an object in front of a plane mirror. If the object is moved 2 cm towards the mirror, the image moves:**
-
-A) 2 cm towards the mirror  
-B) 2 cm away from the mirror  
-C) 4 cm towards the mirror  
-D) It does not move  
-
-**43. An object is placed 10 cm in front of a plane mirror. The distance between the object and its image is:**
-
-A) 5 cm  
-B) 10 cm  
-C) 20 cm  
-D) 40 cm  
-
-**44. A ray of light makes an angle of 30° with the mirror surface. Its angle of incidence is:**
-
-A) 30°  
-B) 60°  
-C) 90°  
-D) 120°  
-
-**45. If the angle of incidence is 55°, the angle between the incident ray and reflected ray is:**
-
-A) 55°  
-B) 90°  
-C) 110°  
-D) 180°  
-
-**46. Which statement about regular reflection is correct?**
-
-A) It occurs only on rough surfaces  
-B) Reflected rays remain parallel when parallel rays strike a smooth surface  
-C) It produces no image  
-D) It violates the laws of reflection  
-
-**47. Why can we see an image in a mirror but not clearly in a rough wall?**
-
-A) A mirror absorbs all light  
-B) A rough wall produces regular reflection  
-C) A mirror produces regular reflection, while a rough wall produces diffuse reflection  
-D) A rough wall does not reflect any light  
-
-**48. A student observes that the image formed by a mirror is always smaller than the object and erect. Which mirror is most likely being used?**
-
-A) Concave mirror  
-B) Convex mirror  
-C) Plane mirror  
-D) None of these  
-
-**49. Which pair is correctly matched?**
-
-A) Convex mirror – Converges parallel rays  
-B) Concave mirror – Diverges parallel rays  
-C) Convex lens – Converges parallel rays  
-D) Concave lens – Converges parallel rays  
-
-**50. Which statement correctly compares a concave and a convex lens?**
-
-A) Both always converge light  
-B) Both always diverge light  
-C) A convex lens converges light, while a concave lens diverges light  
-D) A convex lens reflects light, while a concave lens absorbs it  
+# ICSE Class 8 Physics: Light, Spherical Mirrors & Lenses — 60 MCQs
+
+## Session 1: Reflection & Spherical Mirror Basics
+
+**1. Which law of reflection holds true for spherical mirrors as well as plane mirrors?**
+- **A)** Angle of incidence is always double the angle of reflection.
+- **B)** Angle of incidence equals angle of reflection (∠ i = ∠ r).
+- **C)** The reflected ray always passes through the pole.
+- **D)** The normal is always parallel to the principal axis.
+
+**2. The geometric centre of the reflecting surface of a spherical mirror is called the:**
+- **A)** Centre of curvature (C)
+- **B)** Principal focus (F)
+- **C)** Pole (P)
+- **D)** Optical centre (O)
+
+**3. The straight line passing through the pole (P) and the centre of curvature (C) of a spherical mirror is the:**
+- **A)** Focal plane
+- **B)** Aperture
+- **C)** Principal axis
+- **D)** Normal ray
+
+**4. The relationship between the radius of curvature (R) and focal length (f) of a spherical mirror is:**
+- **A)** R = f
+- **B)** R = 2f
+- **C)** f = 2R
+- **D)** R = 3f
+
+**5. If the radius of curvature of a concave mirror is 24 cm, what is its focal length?**
+- **A)** 6 cm
+- **B)** 12 cm
+- **C)** 24 cm
+- **D)** 48 cm
+
+**6. A spherical mirror whose reflecting surface curves inwards (towards the centre of the sphere) is a:**
+- **A)** Convex mirror
+- **B)** Plane mirror
+- **C)** Concave mirror
+- **D)** Diverging mirror
+
+**7. A convex mirror is also known as a diverging mirror because:**
+- **A)** It absorbs light rays incident on it.
+- **B)** Parallel rays incident on it appear to spread out from a point behind the mirror after reflection.
+- **C)** It bends all rays towards the pole.
+- **D)** It forms only real images.
+
+**8. Where does the principal focus (F) of a convex mirror lie?**
+- **A)** In front of the mirror
+- **B)** Behind the mirror
+- **C)** At the pole (P)
+- **D)** At infinity
+
+**9. A ray of light incident parallel to the principal axis of a concave mirror, after reflection:**
+- **A)** Passes through the centre of curvature (C).
+- **B)** Passes through the principal focus (F).
+- **C)** Reflects back along the same path.
+- **D)** Passes through the pole (P) undeviated.
+
+**10. The diameter of the reflecting surface of a spherical mirror is called its:**
+- **A)** Focal length
+- **B)** Radius of curvature
+- **C)** Aperture
+- **D)** Principal axis
 
 ---
 
-### Answer Key
+## Session 2: Ray Diagram Rules & Concave Mirror Cases (1–6)
 
-| Q. | Answer | Q. | Answer |
-|---:|:---:|---:|:---:|
-| 1 | B | 26 | B |
-| 2 | A | 27 | C |
-| 3 | C | 28 | B |
-| 4 | C | 29 | B |
-| 5 | B | 30 | B |
-| 6 | C | 31 | B |
-| 7 | D | 32 | B |
-| 8 | B | 33 | B |
-| 9 | C | 34 | C |
-| 10 | B | 35 | A |
-| 11 | C | 36 | B |
-| 12 | B | 37 | B |
-| 13 | C | 38 | B |
-| 14 | A | 39 | B |
-| 15 | B | 40 | A |
-| 16 | C | 41 | B |
-| 17 | B | 42 | B |
-| 18 | B | 43 | C |
-| 19 | C | 44 | B |
-| 20 | B | 45 | C |
-| 21 | B | 46 | B |
-| 22 | B | 47 | C |
-| 23 | A | 48 | B |
-| 24 | B | 49 | C |
-| 25 | B | 50 | C |
+**11. Which ray diagram rule applies to a ray passing through the centre of curvature (C) of a concave mirror?**
+- **A)** It reflects parallel to the principal axis.
+- **B)** It reflects through the focus (F).
+- **C)** It retraces its path back along the exact same line.
+- **D)** It travels behind the mirror.
+
+**12. A ray incident obliquely at the pole (P) of a spherical mirror:**
+- **A)** Reflects along the principal axis.
+- **B)** Reflects making an equal angle with the principal axis (∠ i = ∠ r).
+- **C)** Retraces its path.
+- **D)** Passes through the focus (F).
+
+**13. A parallel beam of light from a distant star falls on a concave mirror. Where is the image formed?**
+- **A)** At the centre of curvature (C)
+- **B)** Between P and F
+- **C)** At the principal focus (F)
+- **D)** Behind the mirror
+
+**14. When an object is placed beyond the centre of curvature (C) of a concave mirror, the image is formed:**
+- **A)** Between F and C
+- **B)** At C
+- **C)** Beyond C
+- **D)** Behind the mirror
+
+**15. What is the nature and size of the image formed by a concave mirror when the object is placed at C?**
+- **A)** Real, inverted, and magnified
+- **B)** Real, inverted, and same size as the object
+- **C)** Virtual, erect, and diminished
+- **D)** Real, inverted, and diminished
+
+**16. An object is placed at C of a concave mirror with focal length 15 cm. Where is the image formed?**
+- **A)** 15 cm in front of the mirror
+- **B)** 30 cm in front of the mirror
+- **C)** 30 cm behind the mirror
+- **D)** At infinity
+
+**17. When an object is placed between F and C of a concave mirror, the image is:**
+- **A)** Real, inverted, and magnified (formed beyond C)
+- **B)** Real, inverted, and diminished (formed between F and C)
+- **C)** Virtual, erect, and magnified (formed behind the mirror)
+- **D)** Real, inverted, and same size (formed at C)
+
+**18. Where is the image formed when an object is placed right at the principal focus (F) of a concave mirror?**
+- **A)** At the pole (P)
+- **B)** At the centre of curvature (C)
+- **C)** At infinity
+- **D)** Between F and C
+
+**19. An object is placed between the pole (P) and the principal focus (F) of a concave mirror. The image is:**
+- **A)** Real, inverted, and diminished
+- **B)** Virtual, erect, and magnified (behind the mirror)
+- **C)** Real, inverted, and magnified
+- **D)** Virtual, erect, and diminished
+
+**20. As an object moves from beyond C towards the principal focus (F) of a concave mirror, the image:**
+- **A)** Moves closer to the mirror and gets smaller.
+- **B)** Moves farther away from the mirror and gets larger.
+- **C)** Stays at the same position.
+- **D)** Becomes virtual immediately.
+
+---
+
+## Session 3: Convex Mirror Cases & Uses of Spherical Mirrors
+
+**21. For an object placed at any finite distance in front of a convex mirror, where is the image always formed?**
+- **A)** Beyond C
+- **B)** At C
+- **C)** Behind the mirror, between P and F
+- **D)** In front of the mirror, between P and F
+
+**22. Every image formed by a convex mirror for a real object is:**
+- **A)** Real, inverted, and diminished
+- **B)** Virtual, erect, and diminished
+- **C)** Virtual, erect, and magnified
+- **D)** Real, inverted, and magnified
+
+**23. When an object is at infinity in front of a convex mirror, the image is formed:**
+- **A)** At the pole (P)
+- **B)** At the principal focus (F) behind the mirror, point-sized
+- **C)** At C behind the mirror
+- **D)** In front of the mirror at F
+
+**24. Why are convex mirrors preferred over plane mirrors as rear-view mirrors in vehicles?**
+- **A)** They form magnified real images.
+- **B)** They invert the image for better depth perception.
+- **C)** They always form erect images and provide a much wider field of view.
+- **D)** They make distant objects look closer than they are.
+
+**25. Which mirror is used by a dentist to see an enlarged, erect image of a tooth?**
+- **A)** Plane mirror
+- **B)** Convex mirror
+- **C)** Concave mirror (with tooth between P and F)
+- **D)** Cylindrical mirror
+
+**26. Which optical device places a bulb at the principal focus (F) of a concave mirror to produce a powerful parallel beam?**
+- **A)** Vehicle rear-view mirror
+- **B)** Vehicle headlight / torch reflector
+- **C)** Security mirror in a shop
+- **D)** Kaleidoscope
+
+**27. Concave mirrors are used in solar cookers and solar furnaces because they:**
+- **A)** Diverge sunlight over a wide area.
+- **B)** Form virtual images of the sun.
+- **C)** Converge parallel sun rays to a single point (focus), generating intense heat.
+- **D)** Reflect only infrared rays.
+
+**28. A mirror forms a virtual, erect image of the same size as the object regardless of distance. It must be a:**
+- **A)** Concave mirror
+- **B)** Convex mirror
+- **C)** Plane mirror
+- **D)** Parabolic mirror
+
+**29. If a spherical mirror always gives a virtual, erect, and diminished image, it is a:**
+- **A)** Concave mirror
+- **B)** Convex mirror
+- **C)** Plane mirror
+- **D)** Converging mirror
+
+**30. Shaving mirrors are concave mirrors held close to the face so that the face lies:**
+- **A)** Beyond C
+- **B)** At C
+- **C)** Between F and C
+- **D)** Between P and F
+
+---
+
+## Session 4: Lenses Basics & Ray Diagram Rules
+
+**31. A lens that is thicker in the middle and thinner at the edges is a:**
+- **A)** Concave lens
+- **B)** Convex lens
+- **C)** Plane glass slab
+- **D)** Diverging lens
+
+**32. A concave lens is also called a diverging lens because it:**
+- **A)** Converges parallel rays to a real focus.
+- **B)** Causes parallel rays to appear to diverge from a virtual focus after refraction.
+- **C)** Reflects light back to the source.
+- **D)** Absorbs all light passing through its edges.
+
+**33. The central point of a thin lens through which a ray of light passes without any deviation is the:**
+- **A)** Pole (P)
+- **B)** Centre of curvature (C)
+- **C)** Optical centre (O)
+- **D)** Principal focus (F)
+
+**34. How many centres of curvature does a typical bi-convex or bi-concave lens have?**
+- **A)** One
+- **B)** Two
+- **C)** Three
+- **D)** Four
+
+**35. A ray of light incident parallel to the principal axis of a convex lens, after refraction:**
+- **A)** Passes through the optical centre (O).
+- **B)** Passes through the second principal focus (F_2).
+- **C)** Diverges away from the principal axis.
+- **D)** Reflects back along the same path.
+
+**36. A ray of light incident parallel to the principal axis of a concave lens, after refraction:**
+- **A)** Converges at F_2.
+- **B)** Passes straight without bending.
+- **C)** Appears to diverge from the first principal focus (F_1).
+- **D)** Bends toward the optical centre (O).
+
+**37. A ray of light passing through the first principal focus (F_1) of a convex lens, after refraction:**
+- **A)** Emerges parallel to the principal axis.
+- **B)** Passes through F_2.
+- **C)** Retraces its path.
+- **D)** Bends sharply towards O.
+
+**38. What happens to a ray directed towards the optical centre (O) of either a convex or concave lens?**
+- **A)** It bends towards the focus.
+- **B)** It reflects back.
+- **C)** It passes straight through without deviation.
+- **D)** It emerges parallel to the principal axis.
+
+**39. Which type of lens can form a real image on a screen?**
+- **A)** Only a concave lens
+- **B)** Only a convex lens
+- **C)** Both convex and concave lenses
+- **D)** Neither lens
+
+**40. The distance between the optical centre (O) and the principal focus (F) of a lens is called its:**
+- **A)** Aperture
+- **B)** Focal length (f)
+- **C)** Radius of curvature (R)
+- **D)** Principal axis
+
+---
+
+## Session 5: Six Cases of Image Formation by a Convex Lens
+
+**41. Case 1 — An object is at infinity in front of a convex lens. Where is the image formed?**
+- **A)** At 2F_2
+- **B)** At F_2 (real, inverted, point-sized)
+- **C)** Between F_2 and 2F_2
+- **D)** On the same side as the object
+
+**42. Case 2 — An object is placed beyond 2F_1 of a convex lens. Where is the image formed?**
+- **A)** At 2F_2
+- **B)** Between F_2 and 2F_2
+- **C)** Beyond 2F_2
+- **D)** At F_2
+
+**43. When an object is placed beyond 2F_1 of a convex lens, the image is:**
+- **A)** Real, inverted, and diminished
+- **B)** Real, inverted, and magnified
+- **C)** Virtual, erect, and magnified
+- **D)** Real, inverted, and same size
+
+**44. Case 3 — Where must an object be placed in front of a convex lens to get a real, inverted image of the exact same size?**
+- **A)** At F_1
+- **B)** Between O and F_1
+- **C)** At 2F_1
+- **D)** Beyond 2F_1
+
+**45. If a convex lens has a focal length of 10 cm and an object is placed at 20 cm from it, the image is formed at:**
+- **A)** 10 cm on the other side
+- **B)** 20 cm on the other side
+- **C)** 40 cm on the other side
+- **D)** 20 cm on the same side
+
+**46. Case 4 — An object is placed between F_1 and 2F_1 of a convex lens. The image formed is:**
+- **A)** Between F_2 and 2F_2, diminished
+- **B)** At 2F_2, same size
+- **C)** Beyond 2F_2, real, inverted, and magnified
+- **D)** On the same side, virtual and erect
+
+**47. Case 5 — An object is placed at the principal focus (F_1) of a convex lens. Where is the image formed?**
+- **A)** At F_2
+- **B)** At 2F_2
+- **C)** At infinity
+- **D)** At O
+
+**48. Case 6 — An object is placed between O and F_1 of a convex lens. How is the lens functioning here?**
+- **A)** As a burning glass
+- **B)** As a camera lens
+- **C)** As a simple magnifying glass
+- **D)** As a telescope eyepiece for inverted images
+
+**49. In Case 6 of a convex lens (object between O and F_1), the image is:**
+- **A)** Real, inverted, and magnified
+- **B)** Virtual, erect, and magnified (on the same side as the object)
+- **C)** Virtual, erect, and diminished
+- **D)** Real, inverted, and same size
+
+**50. As an object is brought closer to a convex lens from infinity towards F_1, the real image:**
+- **A)** Moves towards F_2 and gets smaller.
+- **B)** Moves away from F_2 and gets larger.
+- **C)** Stays fixed at 2F_2.
+- **D)** Becomes virtual at 2F_1.
+
+---
+
+## Session 6: Concave Lens Cases & Optical Applications
+
+**51. For a real object placed at any finite distance in front of a concave lens, the image is always:**
+- **A)** Real, inverted, and diminished
+- **B)** Virtual, erect, and magnified
+- **C)** Virtual, erect, and diminished
+- **D)** Real, inverted, and magnified
+
+**52. Where is the image always formed by a concave lens when the object is at a finite distance?**
+- **A)** Beyond 2F_2
+- **B)** On the same side as the object, between O and F_1
+- **C)** On the opposite side, at F_2
+- **D)** At 2F_1
+
+**53. When an object is at infinity in front of a concave lens, the image is formed:**
+- **A)** At F_1 (virtual, erect, point-sized)
+- **B)** At 2F_2 (real, inverted)
+- **C)** At O
+- **D)** Beyond 2F_1
+
+**54. Which lens is used in a simple microscope (magnifying glass) to view small text?**
+- **A)** Concave lens
+- **B)** Convex lens
+- **C)** Plane glass plate
+- **D)** Bi-concave lens
+
+**55. A convex lens used as a projector or slide projector places the slide:**
+- **A)** At infinity
+- **B)** Between F_1 and 2F_1
+- **C)** Beyond 2F_1
+- **D)** Between O and F_1
+
+**56. Which type of image is produced by a camera lens on its sensor/film for a distant landscape?**
+- **A)** Virtual, erect, and diminished
+- **B)** Real, inverted, and diminished
+- **C)** Real, inverted, and magnified
+- **D)** Virtual, erect, and magnified
+
+**57. Which lens can distinguish between a convex lens and a concave lens simply by holding it close to printed text?**
+- **A)** Convex lens makes the text look smaller; concave makes it look larger.
+- **B)** Convex lens makes the text look larger and erect; concave makes it look smaller and erect.
+- **C)** Both make the text appear inverted when held close.
+- **D)** Neither changes the size of the text.
+
+**58. If a burning glass focuses sunlight onto a piece of paper and ignites it, the paper is placed:**
+- **A)** At 2F_2 of a concave lens
+- **B)** At the principal focus (F_2) of a convex lens
+- **C)** Between O and F_1 of a convex lens
+- **D)** At the optical centre (O)
+
+**59. Which of the following optical elements can produce a *virtual and magnified* image?**
+- **A)** Only a convex mirror
+- **B)** Only a concave lens
+- **C)** A concave mirror (object between P and F) or a convex lens (object between O and F_1)
+- **D)** A plane mirror
+
+**60. Which of the following always produces a *virtual and diminished* image regardless of where the real object is placed?**
+- **A)** Concave mirror and convex lens
+- **B)** Convex mirror and concave lens
+- **C)** Plane mirror and convex lens
+- **D)** Concave mirror and concave lens
+
+---
+
+## Answer Key
+
+| Q. No. | Answer | Q. No. | Answer | Q. No. | Answer | Q. No. | Answer |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | **B** | 16 | **B** | 31 | **B** | 46 | **C** |
+| 2 | **C** | 17 | **A** | 32 | **B** | 47 | **C** |
+| 3 | **C** | 18 | **C** | 33 | **C** | 48 | **C** |
+| 4 | **B** | 19 | **B** | 34 | **B** | 49 | **B** |
+| 5 | **B** | 20 | **B** | 35 | **B** | 50 | **B** |
+| 6 | **C** | 21 | **C** | 36 | **C** | 51 | **C** |
+| 7 | **B** | 22 | **B** | 37 | **A** | 52 | **B** |
+| 8 | **B** | 23 | **B** | 38 | **C** | 53 | **A** |
+| 9 | **B** | 24 | **C** | 39 | **B** | 54 | **B** |
+| 10 | **C** | 25 | **C** | 40 | **B** | 55 | **B** |
+| 11 | **C** | 26 | **B** | 41 | **B** | 56 | **B** |
+| 12 | **B** | 27 | **C** | 42 | **B** | 57 | **B** |
+| 13 | **C** | 28 | **C** | 43 | **A** | 58 | **B** |
+| 14 | **A** | 29 | **B** | 44 | **C** | 59 | **C** |
+| 15 | **B** | 30 | **D** | 45 | **B** | 60 | **B** |

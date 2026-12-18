@@ -133,10 +133,10 @@
 - **D)** Liquid nitrogen
 
 **Q18.** What mathematical formula defines pressure in the context of gas particles inside a container? *(Concept: Pressure Formula)*
-- **A)** $\text{Pressure} = \text{Force} \times \text{Area}$
-- **B)** $\text{Pressure} = \frac{\text{Force}}{\text{Area}}$
-- **C)** $\text{Pressure} = \frac{\text{Area}}{\text{Force}}$
-- \textbf{D)} $\text{Pressure} = \text{Mass} \times \text{Acceleration}$
+- **A)** Pressure = Force × Area
+- **B)** Pressure = Force/Area
+- **C)** Pressure = Area/Force
+- \textbf{D)} Pressure = Mass × Acceleration
 
 **Q19.** What happens to the kinetic energy and motion of particles when the temperature of a substance increases? *(Concept: Effect of Temperature on Particles)*
 - **A)** Particles slow down and move closer together.
@@ -162,8 +162,8 @@
 | 14 | **B** | Freezing is the process where a liquid changes into a solid upon cooling. |
 | 15 | **B** | Condensation refers to the change of state from gas to liquid on cooling. |
 | 16 | **C** | Due to very weak forces and rapid random motion, diffusion is fastest in gases. |
-| 17 | **A** | Dry ice is the common name for solid carbon dioxide ($CO_2$). |
-| 18 | **B** | Pressure is calculated as Force divided by Area ($\text{Pressure} = \frac{\text{Force}}{\text{Area}}$). |
+| 17 | **A** | Dry ice is the common name for solid carbon dioxide (CO_2). |
+| 18 | **B** | Pressure is calculated as Force divided by Area (Pressure = Force/Area). |
 | 19 | **C** | Increasing temperature increases particle kinetic energy, making them move faster and spread out. |
 | 20 | **C** | Dissolving is a physical process where solute particles spread out unchanged between solvent particles. |
 
@@ -389,7 +389,7 @@ If you rank these three diffusion processes from **slowest to fastest**, which o
 - **C)** Rice flour is a liquid because the substance itself flows freely like water.
 - **D)** Rice flour is classified scientifically as a solid.
 
-**Q50.** Which of the following analytical statements regarding particle arrangement and packing order ($\text{Solid} > \text{Liquid} > \text{Gas}$) is **INCORRECT**? *(Concept: Particle Packing Order)*
+**Q50.** Which of the following analytical statements regarding particle arrangement and packing order (Solid > Liquid > Gas) is **INCORRECT**? *(Concept: Particle Packing Order)*
 - **A)** Solid particles are the most closely packed together.
 - **B)** Gas particles have the widest spacing among the three states.
 - **C)** Liquid particle spacing is intermediate between solids and gases.
@@ -494,7 +494,7 @@ Reason (R): Both melting and dissolving involve a solid substance seeming to dis
 | 56 | **D** | Rice flour is a solid because each tiny grain has a fixed shape; separate solid particles can slide past each other, making both statements false. |
 | 57 | **C** | Dissolving is physical mixing where solute particles disperse between solvent particles without changing chemically. |
 | 58 | **A** | High particle speed and weak attraction in gases enable rapid and spontaneous diffusion. |
-| 59 | **C** | Particles are most closely packed in solids, moderately spaced in liquids, and widely spaced in gases ($\text{Solid} > \text{Liquid} > \text{Gas}$). |
+| 59 | **C** | Particles are most closely packed in solids, moderately spaced in liquids, and widely spaced in gases (Solid > Liquid > Gas). |
 | 60 | **D** | Melting is a pure substance changing state from solid to liquid upon heating, whereas dissolving is mixing a solute into a solvent, making both statements false. |
 
 ---

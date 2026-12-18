@@ -36,7 +36,7 @@
 * (i) Water level in connected vessels P, Q, R: **Equal in all three vessels**.
 * (ii) Rubber sucker M (smooth) vs. N (rough): **M sticks, N does not**.
 * (iii) More water pressure on ground floor: **Increase the height H** of the tank.
-* (iv) Vessels A and B with same water level but different base areas: **$P_A = P_B$ and $F_A < F_B$**.
+* (iv) Vessels A and B with same water level but different base areas: **P_A = P_B and F_A < F_B**.
 
 **Q2. State True or False:**
 * (i) Air flows from higher pressure to lower pressure. — **True**.
@@ -47,14 +47,14 @@
 **Q3. A boy lies horizontally vs. stands vertically on loose sand. When does he sink more?**  
 **Answer:** **Standing vertically.** Same weight acts over the smaller area of his feet → greater pressure.
 
-**Q4. An elephant weighing 20,000 N stands on four feet, each of area $0.25\text{ m}^2$. Find pressure.**  
+**Q4. An elephant weighing 20,000 N stands on four feet, each of area 0.25 m^2. Find pressure.**  
 **Answer:**
-$$A = 4 \times 0.25 = 1\text{ m}^2 \implies P = \frac{20000}{1} = \mathbf{20,000\text{ Pa}}$$
+$A = 4 × 0.25 = 1 m^2 \implies P = 20000/1 = \mathbf{20,000 Pa}
 
-**Q5. Boat A ($7\text{ m}^2$, 5 people) vs. Boat B ($3.5\text{ m}^2$, 3 people). Each person weighs 700 N. Which experiences more pressure, and by how much?**  
+**Q5. Boat A (7 m^2, 5 people) vs. Boat B (3.5 m^2, 3 people). Each person weighs 700 N. Which experiences more pressure, and by how much?**  
 **Answer:**
-* Boat A: $F_A = 3500\text{ N} \implies P_A = 3500/7 = 500\text{ Pa}$.
-* Boat B: $F_B = 2100\text{ N} \implies P_B = 2100/3.5 = 600\text{ Pa}$.
+* Boat A: F_A = 3500 N \implies P_A = 3500/7 = 500 Pa.
+* Boat B: F_B = 2100 N \implies P_B = 2100/3.5 = 600 Pa$.
 **Boat B experiences 100 Pa more pressure.**
 
 **Q6. Would lightning occur if air and clouds were good conductors?**  

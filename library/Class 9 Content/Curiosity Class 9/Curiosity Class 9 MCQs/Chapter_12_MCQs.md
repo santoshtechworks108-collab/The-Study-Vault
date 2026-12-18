@@ -158,7 +158,7 @@
 | 11 | **B** | Protista contains unicellular eukaryotes that do not fit into Fungi, Plantae, or Animalia. |
 | 12 | **C** | Fungal cell walls are composed of tough, nitrogenous polysaccharide known as chitin. |
 | 13 | **C** | Pteridophytes are vascular cryptogams possessing xylem/phloem but reproducing via spores. |
-| 14 | **B** | Handwritten scientific names must be underlined separately (e.g., $\underline{\text{Homo}}\text{ }\underline{\text{sapiens}}$). |
+| 14 | **B** | Handwritten scientific names must be underlined separately (e.g., \underline{Homo} \underline{sapiens}). |
 | 15 | **C** | Amphibians feature moist skin, a 3-chambered heart, and gill-breathing aquatic larvae. |
 | 16 | **B** | Thallophytes have an undifferentiated thallus body without true roots, stems, or leaves. |
 | 17 | **C** | Viruses are acellular and show zero metabolic activity outside a living host cell. |
@@ -257,10 +257,10 @@
 - **D)** Slide D
 
 **Q32.** Consider three plant specimens: Specimen X has an undifferentiated thallus body without vascular tissue; Specimen Y has a plant body differentiated into roots, stems, and leaves with specialized vascular tissue but produces spores instead of seeds; Specimen Z produces naked seeds on cones without flowers or fruits. What is the correct sequence of these specimens from lowest to highest evolutionary plant division? *(Concept: Plant Kingdom Evolutionary Hierarchy)*
-- **A)** X $\rightarrow$ Y $\rightarrow$ Z
-- **B)** Y $\rightarrow$ X $\rightarrow$ Z
-- **C)** Z $\rightarrow$ Y $\rightarrow$ X
-- **D)** X $\rightarrow$ Z $\rightarrow$ Y
+- **A)** X → Y → Z
+- **B)** Y → X → Z
+- **C)** Z → Y → X
+- **D)** X → Z → Y
 
 **Q33.** A biologist examines an unknown animal specimen and records the following traits: bilateral symmetry, triploblastic tissue organization, a segmented body plan, an exoskeleton composed of chitin, and jointed appendages. Based on these diagnostic criteria, into which phylum and approximate species scale does this organism fit? *(Concept: Phylum Arthropoda Diagnostic Traits)*
 - **A)** Phylum Echinodermata

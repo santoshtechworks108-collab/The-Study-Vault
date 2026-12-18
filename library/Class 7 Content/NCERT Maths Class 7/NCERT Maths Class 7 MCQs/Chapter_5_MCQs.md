@@ -125,11 +125,11 @@
 - **C)** They are perpendicular to each other
 - **D)** They form a linear pair
 
-**Q17.** If line $l$ is parallel to line $m$, and line $m$ is parallel to line $n$, what is the relationship between line $l$ and line $n$? *(Concept: Transitive Property of Parallel Lines)*
-- **A)** Line $l$ is parallel to line $n$
-- **B)** Line $l$ is perpendicular to line $n$
-- **C)** Line $l$ intersects line $n$ at one point
-- **D)** Line $l$ and line $n$ form a linear pair
+**Q17.** If line l is parallel to line m, and line m is parallel to line n, what is the relationship between line l and line n? *(Concept: Transitive Property of Parallel Lines)*
+- **A)** Line l is parallel to line n
+- **B)** Line l is perpendicular to line n
+- **C)** Line l intersects line n at one point
+- **D)** Line l and line n form a linear pair
 
 **Q18.** When a transversal crosses two parallel lines, how are the corresponding angles (occupying the same relative position at each crossing) related? *(Concept: Corresponding Angles Property)*
 - **A)** They add up to 180°
@@ -169,17 +169,17 @@
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Two intersecting roads cross each other, and one of the four angles formed at the intersection measures $40^\circ$. What is the measure of the angle vertically opposite to it? *(Concept: Vertically Opposite Angles Real-World Application)*
-- **A)** $40^\circ$
-- **B)** $50^\circ$
-- **C)** $140^\circ$
-- **D)** $180^\circ$
+**Q21.** Two intersecting roads cross each other, and one of the four angles formed at the intersection measures 40^°. What is the measure of the angle vertically opposite to it? *(Concept: Vertically Opposite Angles Real-World Application)*
+- **A)** 40^°
+- **B)** 50^°
+- **C)** 140^°
+- **D)** 180^°
 
-**Q22.** A student measures two corresponding angles created by a transversal crossing two lines and finds them to be $70^\circ$ and $75^\circ$. What can be concluded about the two lines? *(Concept: Testing Parallelism via Measurements)*
+**Q22.** A student measures two corresponding angles created by a transversal crossing two lines and finds them to be 70^° and 75^°. What can be concluded about the two lines? *(Concept: Testing Parallelism via Measurements)*
 - **A)** They are parallel.
 - **B)** They are perpendicular.
 - **C)** They are not parallel.
-- **D)** They intersect at a single point of $70^\circ$.
+- **D)** They intersect at a single point of 70^°.
 
 **Q23.** Two straight railway tracks run side by side across a plain and never meet, no matter how far they are extended. In geometric terms, how are these tracks best described? *(Concept: Parallel Lines Real-World Application)*
 - **A)** Intersecting lines
@@ -187,13 +187,13 @@
 - **C)** Perpendicular lines
 - **D)** Transversal lines
 
-**Q24.** When using a ruler and a set-square to construct a line parallel to a given line $l$ through a point $A$, what geometric property is fundamentally being preserved? *(Concept: Parallel Line Construction Principle)*
+**Q24.** When using a ruler and a set-square to construct a line parallel to a given line l through a point A, what geometric property is fundamentally being preserved? *(Concept: Parallel Line Construction Principle)*
 - **A)** Equal corresponding angles
 - **B)** Supplementary co-interior angles
 - **C)** Complementary adjacent angles
 - **D)** Vertically opposite equal angles
 
-**Q25.** A carpenter draws a line $t$ on a wooden plank such that it is perpendicular to line $l$, and then folds/draws another line $m$ perpendicular to $t$ passing through a given point. What is the geometric relationship between line $l$ and line $m$? *(Concept: Paper Folding & Perpendicular Lines)*
+**Q25.** A carpenter draws a line t on a wooden plank such that it is perpendicular to line l, and then folds/draws another line m perpendicular to t passing through a given point. What is the geometric relationship between line l and line m? *(Concept: Paper Folding & Perpendicular Lines)*
 - **A)** They are intersecting.
 - **B)** They are perpendicular to each other.
 - **C)** They are parallel to each other.
@@ -205,19 +205,19 @@
 - **C)** Optical illusions
 - **D)** Alternate interior angle theorem
 
-**Q27.** A transversal crosses two parallel lines. The two co-interior angles are represented algebraically as $(2x + 10)^\circ$ and $(3x - 20)^\circ$. What is the primary rule used to set up the equation for finding $x$? *(Concept: Problem-Solving Strategy for Co-Interior Angles)*
+**Q27.** A transversal crosses two parallel lines. The two co-interior angles are represented algebraically as (2x + 10)^° and (3x - 20)^°. What is the primary rule used to set up the equation for finding x? *(Concept: Problem-Solving Strategy for Co-Interior Angles)*
 - **A)** They are equal to each other.
-- **B)** Their sum is equal to $90^\circ$.
-- **C)** Their sum is equal to $180^\circ$.
+- **B)** Their sum is equal to 90^°.
+- **C)** Their sum is equal to 180^°.
 - **D)** They form a vertically opposite pair.
 
-**Q28.** A student looks at an illustration and incorrectly states: *"Co-interior angles of parallel lines are equal."* If one co-interior angle measures $110^\circ$, what is the correct measure of the other co-interior angle according to the chapter rules? *(Concept: Common Mistakes in Co-Interior Angles)*
-- **A)** $110^\circ$
-- **B)** $70^\circ$
-- **C)** $90^\circ$
-- **D)** $20^\circ$
+**Q28.** A student looks at an illustration and incorrectly states: *"Co-interior angles of parallel lines are equal."* If one co-interior angle measures 110^°, what is the correct measure of the other co-interior angle according to the chapter rules? *(Concept: Common Mistakes in Co-Interior Angles)*
+- **A)** 110^°
+- **B)** 70^°
+- **C)** 90^°
+- **D)** 20^°
 
-**Q29.** Two distinct straight lines in a plane are drawn on a sheet of paper. A student claims they intersect at two distinct points, $P$ and $Q$. Based on the fundamental rules of geometry, what is actually true about these lines? *(Concept: Unique Straight Line Property)*
+**Q29.** Two distinct straight lines in a plane are drawn on a sheet of paper. A student claims they intersect at two distinct points, P and Q. Based on the fundamental rules of geometry, what is actually true about these lines? *(Concept: Unique Straight Line Property)*
 - **A)** They form a linear pair at both points.
 - **B)** They are perpendicular to each other.
 - **C)** They must actually be the same single straight line.
@@ -234,14 +234,14 @@
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Vertically opposite angles formed by intersecting lines are always equal, so the opposite angle is also $40^\circ$. |
-| 22 | **C** | Equal corresponding angles are required for lines to be parallel; since $70^\circ \neq 75^\circ$, the lines are not parallel. |
+| 21 | **A** | Vertically opposite angles formed by intersecting lines are always equal, so the opposite angle is also 40^°. |
+| 22 | **C** | Equal corresponding angles are required for lines to be parallel; since 70^° ≠ 75^°, the lines are not parallel. |
 | 23 | **B** | Lines in a plane that never meet, no matter how far extended, are defined as parallel lines. |
 | 24 | **A** | Sliding a set-square along a ruler maintains equal corresponding angles to draw a parallel line. |
-| 25 | **C** | Two lines that are both perpendicular to the same third line ($t$) are parallel to each other. |
+| 25 | **C** | Two lines that are both perpendicular to the same third line (t) are parallel to each other. |
 | 26 | **C** | Slanted background lines create optical illusions that make straight parallel lines appear curved or converging. |
-| 27 | **C** | Co-interior angles formed by a transversal across parallel lines always add up to $180^\circ$. |
-| 28 | **B** | Co-interior angles sum to $180^\circ$, so $180^\circ - 110^\circ = 70^\circ$. |
+| 27 | **C** | Co-interior angles formed by a transversal across parallel lines always add up to 180^°. |
+| 28 | **B** | Co-interior angles sum to 180^°, so 180^° - 110^° = 70^°. |
 | 29 | **C** | Two distinct straight lines can intersect at at most one point; if they meet at two points, they are the same line. |
 | 30 | **B** | To verify parallelism despite optical illusions, measure the constant perpendicular distance at multiple places. |
 
@@ -249,59 +249,59 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Two straight lines intersect each other, and one of the angles formed at the intersection measures $55^\circ$. What is the measure of its adjacent angle that forms a linear pair with it? *(Concept: Linear Pair Calculation)*
-- **A)** $35^\circ$
-- **B)** $55^\circ$
-- **C)** $125^\circ$
-- **D)** $180^\circ$
+**Q31.** Two straight lines intersect each other, and one of the angles formed at the intersection measures 55^°. What is the measure of its adjacent angle that forms a linear pair with it? *(Concept: Linear Pair Calculation)*
+- **A)** 35^°
+- **B)** 55^°
+- **C)** 125^°
+- **D)** 180^°
 
-**Q32.** A transversal crosses two parallel lines $l$ and $m$. An interior angle at line $l$ measures $110^\circ$. What is the measure of the corresponding angle at line $m$? *(Concept: Corresponding Angles Property)*
-- **A)** $70^\circ$
-- **B)** $110^\circ$
-- **C)** $90^\circ$
-- **D)** $180^\circ$
+**Q32.** A transversal crosses two parallel lines l and m. An interior angle at line l measures 110^°. What is the measure of the corresponding angle at line m? *(Concept: Corresponding Angles Property)*
+- **A)** 70^°
+- **B)** 110^°
+- **C)** 90^°
+- **D)** 180^°
 
-**Q33.** The two angles of a linear pair are represented algebraically as $x$ and $x + 40^\circ$. What is the exact numerical value of $x$? *(Concept: Linear Pair Algebra)*
-- **A)** $50^\circ$
-- **B)** $70^\circ$
-- **C)** $110^\circ$
-- **D)** $140^\circ$
+**Q33.** The two angles of a linear pair are represented algebraically as x and x + 40^°. What is the exact numerical value of x? *(Concept: Linear Pair Algebra)*
+- **A)** 50^°
+- **B)** 70^°
+- **C)** 110^°
+- **D)** 140^°
 
-**Q34.** One angle of a linear pair is $30^\circ$ more than twice the other angle. What is the measure of the smaller angle? *(Concept: Multi-step Linear Pair Word Problem)*
-- **A)** $30^\circ$
-- **B)** $50^\circ$
-- **C)** $130^\circ$
-- **D)** $150^\circ$
+**Q34.** One angle of a linear pair is 30^° more than twice the other angle. What is the measure of the smaller angle? *(Concept: Multi-step Linear Pair Word Problem)*
+- **A)** 30^°
+- **B)** 50^°
+- **C)** 130^°
+- **D)** 150^°
 
-**Q35.** A transversal crosses two parallel lines, and the two co-interior angles are represented algebraically as $(2x + 10)^\circ$ and $(3x - 20)^\circ$. What is the value of $x$? *(Concept: Co-Interior Angles Algebraic Problem)*
-- **A)** $20$
-- **B)** $38$
-- **C)** $45$
-- **D)** $50$
+**Q35.** A transversal crosses two parallel lines, and the two co-interior angles are represented algebraically as (2x + 10)^° and (3x - 20)^°. What is the value of x? *(Concept: Co-Interior Angles Algebraic Problem)*
+- **A)** 20
+- **B)** 38
+- **C)** 45
+- **D)** 50
 
-**Q36.** Two straight lines intersect at a point, and two vertically opposite angles are given as $(3x + 10)^\circ$ and $(5x - 30)^\circ$. What is the measure of each of these vertically opposite angles? *(Concept: Vertically Opposite Angles Equation)*
-- **A)** $20^\circ$
-- **B)** $70^\circ$
-- **C)** $110^\circ$
-- **D)** $140^\circ$
+**Q36.** Two straight lines intersect at a point, and two vertically opposite angles are given as (3x + 10)^° and (5x - 30)^°. What is the measure of each of these vertically opposite angles? *(Concept: Vertically Opposite Angles Equation)*
+- **A)** 20^°
+- **B)** 70^°
+- **C)** 110^°
+- **D)** 140^°
 
-**Q37.** Three angles meeting at a point on a straight line are $90^\circ$, $x$, and $67^\circ$. What is the value of $x$? *(Concept: Angles on a Straight Line Sum)*
-- **A)** $23^\circ$
-- **B)** $67^\circ$
-- **C)** $90^\circ$
-- **D)** $157^\circ$
+**Q37.** Three angles meeting at a point on a straight line are 90^°, x, and 67^°. What is the value of x? *(Concept: Angles on a Straight Line Sum)*
+- **A)** 23^°
+- **B)** 67^°
+- **C)** 90^°
+- **D)** 157^°
 
-**Q38.** A student measures two corresponding angles created by a transversal crossing two lines and records them as $70^\circ$ and $75^\circ$. What is the correct analytical conclusion regarding the two lines? *(Concept: Testing Parallelism via Measurements)*
+**Q38.** A student measures two corresponding angles created by a transversal crossing two lines and records them as 70^° and 75^°. What is the correct analytical conclusion regarding the two lines? *(Concept: Testing Parallelism via Measurements)*
 - **A)** The lines must be parallel because corresponding angles are close.
 - **B)** The lines are perpendicular to each other.
 - **C)** The lines are not parallel because corresponding angles are unequal.
 - **D)** The lines coincide into a single line.
 
-**Q39.** Two intersecting roads cross each other, and one of the angles at the crossing is $40^\circ$. What is the sum of the two adjacent linear pair angles formed with this $40^\circ$ angle? *(Concept: Angles Around an Intersection)*
-- **A)** $80^\circ$
-- **B)** $140^\circ$
-- **C)** $280^\circ$
-- **D)** $360^\circ$
+**Q39.** Two intersecting roads cross each other, and one of the angles at the crossing is 40^°. What is the sum of the two adjacent linear pair angles formed with this 40^° angle? *(Concept: Angles Around an Intersection)*
+- **A)** 80^°
+- **B)** 140^°
+- **C)** 280^°
+- **D)** 360^°
 
 **Q40.** In an optical illusion, slanted background lines make two perfectly straight parallel rails look curved and converging. To verify whether the rails are truly parallel, what practical step must be performed? *(Concept: Verifying Parallelism by Measurement)*
 - **A)** Measure the angles of the background slanted lines.
@@ -314,15 +314,15 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Adjacent angles forming a linear pair add up to $180^\circ$, so $180^\circ - 55^\circ = 125^\circ$. |
+| 31 | **C** | Adjacent angles forming a linear pair add up to 180^°, so 180^° - 55^° = 125^°. |
 | 32 | **B** | Corresponding angles formed by a transversal across parallel lines are equal. |
-| 33 | **B** | Setting up the equation $x + (x + 40) = 180$ gives $2x = 140$, resulting in $x = 70^\circ$. |
-| 34 | **B** | Solving $x + (2x + 30) = 180$ yields $3x = 150$, so the smaller angle $x = 50^\circ$. |
-| 35 | **B** | Co-interior angles sum to $180^\circ$, so $(2x + 10) + (3x - 20) = 180$ gives $5x - 10 = 180 \implies x = 38$. |
-| 36 | **B** | Equating vertically opposite angles $3x + 10 = 5x - 30$ gives $x = 20$, and substituting $x$ yields $3(20) + 10 = 70^\circ$. |
-| 37 | **A** | Angles on a straight line add up to $180^\circ$, so $90 + x + 67 = 180 \implies x = 23^\circ$. |
-| 38 | **C** | Corresponding angles must be strictly equal for lines to be parallel ($70^\circ \neq 75^\circ$). |
-| 39 | **C** | Each of the two adjacent linear pair angles measures $140^\circ$ ($180^\circ - 40^\circ$), and their sum is $140^\circ + 140^\circ = 280^\circ$. |
+| 33 | **B** | Setting up the equation x + (x + 40) = 180 gives 2x = 140, resulting in x = 70^°. |
+| 34 | **B** | Solving x + (2x + 30) = 180 yields 3x = 150, so the smaller angle x = 50^°. |
+| 35 | **B** | Co-interior angles sum to 180^°, so (2x + 10) + (3x - 20) = 180 gives 5x - 10 = 180 \implies x = 38. |
+| 36 | **B** | Equating vertically opposite angles 3x + 10 = 5x - 30 gives x = 20, and substituting x yields 3(20) + 10 = 70^°. |
+| 37 | **A** | Angles on a straight line add up to 180^°, so 90 + x + 67 = 180 \implies x = 23^°. |
+| 38 | **C** | Corresponding angles must be strictly equal for lines to be parallel (70^° ≠ 75^°). |
+| 39 | **C** | Each of the two adjacent linear pair angles measures 140^° (180^° - 40^°), and their sum is 140^° + 140^° = 280^°. |
 | 40 | **B** | Measuring the perpendicular distance at multiple points confirms parallelism, bypassing visual optical illusions. |
 
 ---
@@ -347,16 +347,16 @@
 - **C)** Co-interior angles
 - **D)** Vertically opposite angles
 
-**Q44.** Two distinct straight lines are drawn in a plane. A student claims that the lines intersect at two distinct points, $P$ and $Q$. Which geometric fact proves this claim is **INCORRECT**? *(Concept: Unique Straight Line Exception)*
+**Q44.** Two distinct straight lines are drawn in a plane. A student claims that the lines intersect at two distinct points, P and Q. Which geometric fact proves this claim is **INCORRECT**? *(Concept: Unique Straight Line Exception)*
 - **A)** Two distinct straight lines can intersect at most at one point.
 - **B)** Two distinct straight lines must always be parallel.
 - **C)** Intersecting lines form linear pairs that sum to 360°.
 - **D)** Transversals cannot cross lines at two points.
 
-**Q45.** A student measures two corresponding angles created by a transversal crossing two lines and records them as $70^\circ$ and $75^\circ$. What is the correct conclusion regarding these lines? *(Concept: Testing Parallelism Exception)*
+**Q45.** A student measures two corresponding angles created by a transversal crossing two lines and records them as 70^° and 75^°. What is the correct conclusion regarding these lines? *(Concept: Testing Parallelism Exception)*
 - **A)** The lines are parallel because corresponding angles can differ slightly.
 - **B)** The lines are not parallel because corresponding angles must be equal.
-- **C)** The lines are perpendicular because $70^\circ + 75^\circ$ is close to $90^\circ$.
+- **C)** The lines are perpendicular because 70^° + 75^° is close to 90^°.
 - **D)** The lines must be intersecting at exactly 75°.
 
 **Q46.** Which of the following statements about optical illusions and parallel lines is **INCORRECT**? *(Concept: Optical Illusion Verification Trap)*
@@ -374,16 +374,16 @@ Which of these statements is **CORRECT** according to the chapter notes? *(Conce
 - **C)** Both Statement I and Statement II are correct.
 - **D)** Neither Statement I nor Statement II is correct.
 
-**Q48.** When using paper folding to construct a line parallel to a given line $l$ through a point $A$, which geometric property is fundamentally utilized to guarantee parallelism? *(Concept: Paper Folding Construction Exception)*
+**Q48.** When using paper folding to construct a line parallel to a given line l through a point A, which geometric property is fundamentally utilized to guarantee parallelism? *(Concept: Paper Folding Construction Exception)*
 - **A)** Two lines perpendicular to the same line are parallel.
 - **B)** Vertically opposite angles are equal.
 - **C)** Co-interior angles add up to 180°.
 - **D)** Alternate interior angles are equal.
 
 **Q49.** A student writes down justifications for an angle-chasing geometry problem. Which of the following reasons used by the student is **INCORRECT** and violates the rules of geometry? *(Concept: Exam Justification Trap)*
-- **A)** "Angle $x = 110^\circ$ because it is a vertically opposite angle."
-- **B)** "Angle $y = 70^\circ$ because alternate interior angles are equal on non-parallel lines."
-- **C)** "Angle $z = 180^\circ - 70^\circ = 110^\circ$ because they form a linear pair."
+- **A)** "Angle x = 110^° because it is a vertically opposite angle."
+- **B)** "Angle y = 70^° because alternate interior angles are equal on non-parallel lines."
+- **C)** "Angle z = 180^° - 70^° = 110^° because they form a linear pair."
 - **D)** "Co-interior angles add up to 180° when lines are parallel."
 
 **Q50.** In comparing the five angle pairs studied in the chapter (Linear pair, Vertically opposite, Corresponding, Alternate interior, Co-interior), which group of angle pairs always requires **parallel lines** to exhibit their defined relationship? *(Concept: Comprehensive Angle Pair Comparison)*
@@ -401,10 +401,10 @@ Which of these statements is **CORRECT** according to the chapter notes? *(Conce
 | 42 | **C** | Co-interior angles add up to 180°, and they are equal only in the special exception where each angle measures 90°. |
 | 43 | **D** | Vertically opposite angles and linear pairs do not require parallel lines, unlike corresponding, alternate interior, and co-interior angles. |
 | 44 | **A** | Two distinct straight lines can intersect at most at one point; if they meet at two points, they must be the exact same line. |
-| 45 | **B** | Corresponding angles must be strictly equal ($70^\circ = 70^\circ$) for lines to be parallel; unequal measurements prove they are not parallel. |
+| 45 | **B** | Corresponding angles must be strictly equal (70^° = 70^°) for lines to be parallel; unequal measurements prove they are not parallel. |
 | 46 | **B** | Optical illusions fool human vision; they do not actually bend physically straight lines drawn on paper. |
 | 47 | **C** | Both statements are core geometric facts established in the chapter notes regarding parallel and perpendicular relationships. |
-| 48 | **A** | Paper folding creates crease $t$ perpendicular to $l$, and crease $m$ perpendicular to $t$, utilizing the rule that two lines perpendicular to the same line are parallel. |
+| 48 | **A** | Paper folding creates crease t perpendicular to l, and crease m perpendicular to t, utilizing the rule that two lines perpendicular to the same line are parallel. |
 | 49 | **B** | Alternate interior angles are equal **only** when lines are parallel; using this rule on non-parallel lines is invalid. |
 | 50 | **B** | Corresponding, alternate interior, and co-interior angles specifically require parallel lines for their respective angle laws to apply. |
 
@@ -469,11 +469,11 @@ Which of these statements is **CORRECT** according to the chapter notes? *(Conce
 - **D)** (A) is false, but (R) is true.
 *(Note: Refer to Section 8)*
 
-**Q59.** If line $l$ is parallel to line $m$, and line $m$ is parallel to line $n$, what is the relationship between line $l$ and line $n$? *(Concept: Transitive Property of Parallel Lines)*
-- **A)** Line $l$ is perpendicular to line $n$
-- **B)** Line $l$ intersects line $n$ at one point
-- **C)** Line $l$ is parallel to line $n$
-- **D)** Line $l$ and line $n$ form a linear pair
+**Q59.** If line l is parallel to line m, and line m is parallel to line n, what is the relationship between line l and line n? *(Concept: Transitive Property of Parallel Lines)*
+- **A)** Line l is perpendicular to line n
+- **B)** Line l intersects line n at one point
+- **C)** Line l is parallel to line n
+- **D)** Line l and line n form a linear pair
 *(Note: Refer to Section 5)*
 
 **Q60.** When verifying whether two lines affected by an optical illusion are truly parallel, what practical step must be performed? *(Concept: Verifying Parallelism by Measurement)*

@@ -13,7 +13,7 @@
 **Q1. What makes the Earth unique for living beings to grow and survive?**  
 **Solution:** Earth is unique due to five interconnected life-supporting factors:
 1. **Optimal Distance from Sun (Habitable Zone):** Maintains surface temperatures suitable for liquid water.
-2. **Protective Atmosphere:** Rich in $O_2$ (respiration) and $CO_2$ (photosynthesis), with an ozone layer shielding against UV radiation.
+2. **Protective Atmosphere:** Rich in O_2 (respiration) and CO_2 (photosynthesis), with an ozone layer shielding against UV radiation.
 3. **Magnetic Field (Magnetosphere):** Shields Earth from deadly solar wind and cosmic radiation.
 4. **Ideal Mass and Gravity:** Holds an atmospheric envelope without creating crushing atmospheric pressure.
 5. **Plate Tectonics & Water Cycle:** Recycles nutrients and regulates long-term climate.
@@ -48,5 +48,5 @@
 
 **Q5. Designing a new human settlement on Mars: name three things to recreate from Earth, and identify the hardest one to replicate.**  
 **Solution:**
-* **Three Essentials:** (1) Breathable $O_2$-rich pressurized atmosphere, (2) Liquid water supply, (3) Shielded temperature-controlled habitats.
+* **Three Essentials:** (1) Breathable O_2-rich pressurized atmosphere, (2) Liquid water supply, (3) Shielded temperature-controlled habitats.
 * **Hardest to Replicate:** A **pressurized, breathable atmosphere and magnetic radiation shield** across large scales, which requires immense engineering beyond current technological capabilities.

@@ -62,7 +62,7 @@
 **Answer:** Tests for the **presence of starch** to see if saliva breaks starch down into sugars.
 
 **Q10. Rakshita’s lime water experiment (inhaled vs. exhaled air):**  
-**Answer:** Tube B (exhaled air) turns milky due to higher $CO_2$ forming calcium carbonate; Tube A stays clear.
+**Answer:** Tube B (exhaled air) turns milky due to higher CO_2 forming calcium carbonate; Tube A stays clear.
 
 ---
 
@@ -79,4 +79,4 @@
 Pulling rubber sheet (diaphragm) down expands bottle volume → draws air into balloon (inhalation). Pushing up decreases volume → forces air out (exhalation).
 
 ### Activity 9.3: Testing inhaled vs. exhaled air with lime water
-Exhaled air turns lime water milky, confirming higher $CO_2$ concentration.
+Exhaled air turns lime water milky, confirming higher CO_2 concentration.

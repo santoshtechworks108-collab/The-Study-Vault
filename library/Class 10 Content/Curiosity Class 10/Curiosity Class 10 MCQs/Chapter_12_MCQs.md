@@ -13,14 +13,14 @@
 **Q1.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** | Circular Loop | Concentric circles near wire, straight parallel lines at center | Right-Hand Thumb Rule | $B \propto I$, $B \pro
+- **C)** | Circular Loop | Concentric circles near wire, straight parallel lines at center | Right-Hand Thumb Rule | B \propto I, B \pro
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 **Q2.** Which of the following best describes the key concept of **3. Force on a Current-Carrying...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 3. Force on a Current-Carrying...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Forefinger: Magnetic Field ($B$)
+- **D)** Forefinger: Magnetic Field (B)
 
 **Q3.** Which of the following best describes the key concept of **4. Electromagnetic Induction (...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 4. Electromagnetic Induction (...)*
 - **A)** Forefinger: Magnetic Field
@@ -44,7 +44,7 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Magnetic Field ($\vec{B}$): The region around a magnet or current-carrying conductor where magnetic forces can be experienced. Uni
+- **D)** Magnetic Field (\vec{B}): The region around a magnet or current-carrying conductor where magnetic forces can be experienced. Uni
 
 **Q7.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** |---|---|---|---|
@@ -68,21 +68,21 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Neutral Wire (Black/Blue): Completes circuit at $0\text{ V}$ potential. Potential difference = $220\text{ V}$ ($50\text{ Hz}$ AC i
+- **D)** Neutral Wire (Black/Blue): Completes circuit at 0 V potential. Potential difference = 220 V (50 Hz AC i
 
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 1 | **C** | 2. Magnetic Field Due to Curre...: | Circular Loop | Concentric circles near wire, straight parallel lines at center | Right-Hand Thumb. |
-| 2 | **D** | 3. Force on a Current-Carrying...: Forefinger: Magnetic Field ($B$). |
+| 2 | **D** | 3. Force on a Current-Carrying...: Forefinger: Magnetic Field (B). |
 | 3 | **A** | 4. Electromagnetic Induction (...: Forefinger: Magnetic Field. |
 | 4 | **B** | 4. Electromagnetic Induction (...: Electric Fuse: Safety device made of an alloy of tin-lead with a low melting point. Connected in ser. |
 | 5 | **C** | Short & Long Answer Exam Quest...: Electromagnet: Made by inserting a soft iron core inside a current-carrying solenoid. Soft iron magn. |
-| 6 | **D** | 1. Magnetic Field & Field Line...: Magnetic Field ($\vec{B}$): The region around a magnet or current-carrying conductor where magnetic . |
+| 6 | **D** | 1. Magnetic Field & Field Line...: Magnetic Field (\vec{B}): The region around a magnet or current-carrying conductor where magnetic . |
 | 7 | **A** | 2. Magnetic Field Due to Curre...: |---|---|---|---|. |
 | 8 | **B** | 3. Force on a Current-Carrying...: Fleming's Left-Hand Rule (Force / Motor Rule):. |
 | 9 | **C** | 4. Electromagnetic Induction (...: Fleming's Right-Hand Rule (Induced Current / Generator Rule):. |
-| 10 | **D** | 4. Electromagnetic Induction (...: Neutral Wire (Black/Blue): Completes circuit at $0\text{ V}$ potential. Potential difference = $220\. |
+| 10 | **D** | 4. Electromagnetic Induction (...: Neutral Wire (Black/Blue): Completes circuit at 0 V potential. Potential difference = 220\. |
 
 ---
 
@@ -138,7 +138,7 @@
 
 **Q19.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |
+- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
@@ -159,7 +159,7 @@
 | 16 | **C** | 4. Electromagnetic Induction (...: Earth Wire (Green/Yellow): Safety wire connected to a metal plate buried deep in Earth. Provides a l. |
 | 17 | **D** | Short & Long Answer Exam Quest...: Solenoid: A long helical coil of insulated copper wire. When electric current flows through it, magn. |
 | 18 | **A** | General Concepts: # Class 10 Science Chapter 12: Magnetic Effects of Electric Current – Comprehensive Revision Notes &. |
-| 19 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |. |
+| 19 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |. |
 | 20 | **C** | 3. Force on a Current-Carrying...: Zero Force: When current is parallel to magnetic field.. |
 
 ---
@@ -188,7 +188,7 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Magnetic Field ($\vec{B}$): The region around a magnet or current-carrying conductor where magnetic forces can be experienced. Uni
+- **D)** Magnetic Field (\vec{B}): The region around a magnet or current-carrying conductor where magnetic forces can be experienced. Uni
 
 **Q25.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** |---|---|---|---|
@@ -212,7 +212,7 @@
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
 - **C)** It is a non-standard notation used exclusively in preliminary estimation
-- **D)** Neutral Wire (Black/Blue): Completes circuit at $0\text{ V}$ potential. Potential difference = $220\text{ V}$ ($50\text{ Hz}$ AC i
+- **D)** Neutral Wire (Black/Blue): Completes circuit at 0 V potential. Potential difference = 220 V (50 Hz AC i
 
 **Q29.** Which of the following best describes the key concept of **Short & Long Answer Exam Quest...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: Short & Long Answer Exam Quest...)*
 - **A)** Q2. Explain the principle, construction, and working of an Electric Solenoid and Electromagnet.
@@ -232,11 +232,11 @@
 | 21 | **A** | 4. Electromagnetic Induction (...: Forefinger: Magnetic Field. |
 | 22 | **B** | 4. Electromagnetic Induction (...: Electric Fuse: Safety device made of an alloy of tin-lead with a low melting point. Connected in ser. |
 | 23 | **C** | Short & Long Answer Exam Quest...: Electromagnet: Made by inserting a soft iron core inside a current-carrying solenoid. Soft iron magn. |
-| 24 | **D** | 1. Magnetic Field & Field Line...: Magnetic Field ($\vec{B}$): The region around a magnet or current-carrying conductor where magnetic . |
+| 24 | **D** | 1. Magnetic Field & Field Line...: Magnetic Field (\vec{B}): The region around a magnet or current-carrying conductor where magnetic . |
 | 25 | **A** | 2. Magnetic Field Due to Curre...: |---|---|---|---|. |
 | 26 | **B** | 3. Force on a Current-Carrying...: Fleming's Left-Hand Rule (Force / Motor Rule):. |
 | 27 | **C** | 4. Electromagnetic Induction (...: Fleming's Right-Hand Rule (Induced Current / Generator Rule):. |
-| 28 | **D** | 4. Electromagnetic Induction (...: Neutral Wire (Black/Blue): Completes circuit at $0\text{ V}$ potential. Potential difference = $220\. |
+| 28 | **D** | 4. Electromagnetic Induction (...: Neutral Wire (Black/Blue): Completes circuit at 0 V potential. Potential difference = 220\. |
 | 29 | **A** | Short & Long Answer Exam Quest...: Q2. Explain the principle, construction, and working of an Electric Solenoid and Electromagnet.. |
 | 30 | **B** | Short & Long Answer Exam Quest...: Answer: The force acts towards the North.. |
 
@@ -282,7 +282,7 @@
 
 **Q37.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |
+- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
@@ -299,7 +299,7 @@
 - **D)** Electromagnetic Induction (Faraday's Discovery): The phenomenon of generating an induced electric current in a closed circuit by c
 
 **Q40.** Which of the following best describes the key concept of **4. Electromagnetic Induction (...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 4. Electromagnetic Induction (...)*
-- **A)** Live Wire (Red/Brown): Carries current at $220\text{ V}$ potential.
+- **A)** Live Wire (Red/Brown): Carries current at 220 V potential.
 - **B)** It is an unverified assumption superseded by recent experimental findings
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
@@ -313,10 +313,10 @@
 | 34 | **C** | 4. Electromagnetic Induction (...: Earth Wire (Green/Yellow): Safety wire connected to a metal plate buried deep in Earth. Provides a l. |
 | 35 | **D** | Short & Long Answer Exam Quest...: Solenoid: A long helical coil of insulated copper wire. When electric current flows through it, magn. |
 | 36 | **A** | General Concepts: # Class 10 Science Chapter 12: Magnetic Effects of Electric Current – Comprehensive Revision Notes &. |
-| 37 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |. |
+| 37 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |. |
 | 38 | **C** | 3. Force on a Current-Carrying...: Zero Force: When current is parallel to magnetic field.. |
 | 39 | **D** | 4. Electromagnetic Induction (...: Electromagnetic Induction (Faraday's Discovery): The phenomenon of generating an induced electric cu. |
-| 40 | **A** | 4. Electromagnetic Induction (...: Live Wire (Red/Brown): Carries current at $220\text{ V}$ potential.. |
+| 40 | **A** | 4. Electromagnetic Induction (...: Live Wire (Red/Brown): Carries current at 220 V potential.. |
 
 ---
 
@@ -330,7 +330,7 @@
 
 **Q42.** In the context of **1. Magnetic Field & Field Line...**, which of the following assertions is **INCORRECT**? *(Concept: 1. Magnetic Field & Field Line...)*
 - **A)** It represents a fundamental concept discussed in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions
-- **B)** Key observation: Magnetic Field ($\vec{B}$): The region around a magnet or current-carrying conductor where magnetic 
+- **B)** Key observation: Magnetic Field (\vec{B}): The region around a magnet or current-carrying conductor where magnetic 
 - **C)** It aligns directly with standard curriculum guidelines and definitions
 - **D)** The core principle is completely violated in standard equilibrium conditions
 
@@ -354,7 +354,7 @@
 
 **Q46.** In the context of **4. Electromagnetic Induction (...**, which of the following assertions is **INCORRECT**? *(Concept: 4. Electromagnetic Induction (...)*
 - **A)** It represents a fundamental concept discussed in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions
-- **B)** Key observation: Neutral Wire (Black/Blue): Completes circuit at $0\text{ V}$ potential. Potential difference = $220\
+- **B)** Key observation: Neutral Wire (Black/Blue): Completes circuit at 0 V potential. Potential difference = 220\
 - **C)** It aligns directly with standard curriculum guidelines and definitions
 - **D)** The core principle is completely violated in standard equilibrium conditions
 
@@ -378,7 +378,7 @@
 
 **Q50.** In the context of **3. Force on a Current-Carrying...**, which of the following assertions is **INCORRECT**? *(Concept: 3. Force on a Current-Carrying...)*
 - **A)** It represents a fundamental concept discussed in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions
-- **B)** Key observation: Maximum Force: When current direction is perpendicular ($\theta = 90^\circ$) to magnetic field.
+- **B)** Key observation: Maximum Force: When current direction is perpendicular (θ = 90^°) to magnetic field.
 - **C)** It aligns directly with standard curriculum guidelines and definitions
 - **D)** The core principle is completely violated in standard equilibrium conditions
 
@@ -426,7 +426,7 @@
 
 **Q55.** Which of the following best describes the key concept of **2. Magnetic Field Due to Curre...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 2. Magnetic Field Due to Curre...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
-- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |
+- **B)** | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
@@ -443,7 +443,7 @@
 - **D)** Electromagnetic Induction (Faraday's Discovery): The phenomenon of generating an induced electric current in a closed circuit by c
 
 **Q58.** Which of the following best describes the key concept of **4. Electromagnetic Induction (...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: 4. Electromagnetic Induction (...)*
-- **A)** Live Wire (Red/Brown): Carries current at $220\text{ V}$ potential.
+- **A)** Live Wire (Red/Brown): Carries current at 220 V potential.
 - **B)** It is an unverified assumption superseded by recent experimental findings
 - **C)** It refers strictly to external laboratory artifact noise
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
@@ -457,7 +457,7 @@
 **Q60.** Which of the following best describes the key concept of **Short & Long Answer Exam Quest...** in Chapter 12 — Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions? *(Concept: Short & Long Answer Exam Quest...)*
 - **A)** It is an unverified assumption superseded by recent experimental findings
 - **B)** It refers strictly to external laboratory artifact noise
-- **C)** Applying Fleming's Left-Hand Rule: Forefinger points Downwards, Middle finger points East $\rightarrow$ Thumb points North.
+- **C)** Applying Fleming's Left-Hand Rule: Forefinger points Downwards, Middle finger points East → Thumb points North.
 - **D)** It is a non-standard notation used exclusively in preliminary estimation
 
 ### Session 6 — Answer Key & Quick Explanations
@@ -467,10 +467,10 @@
 | 52 | **C** | 4. Electromagnetic Induction (...: Earth Wire (Green/Yellow): Safety wire connected to a metal plate buried deep in Earth. Provides a l. |
 | 53 | **D** | Short & Long Answer Exam Quest...: Solenoid: A long helical coil of insulated copper wire. When electric current flows through it, magn. |
 | 54 | **A** | General Concepts: # Class 10 Science Chapter 12: Magnetic Effects of Electric Current – Comprehensive Revision Notes &. |
-| 55 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength ($B$) |. |
+| 55 | **B** | 2. Magnetic Field Due to Curre...: | Conductor Type | Field Pattern | Direction Rule | Factors Affecting Field Strength (B) |. |
 | 56 | **C** | 3. Force on a Current-Carrying...: Zero Force: When current is parallel to magnetic field.. |
 | 57 | **D** | 4. Electromagnetic Induction (...: Electromagnetic Induction (Faraday's Discovery): The phenomenon of generating an induced electric cu. |
-| 58 | **A** | 4. Electromagnetic Induction (...: Live Wire (Red/Brown): Carries current at $220\text{ V}$ potential.. |
+| 58 | **A** | 4. Electromagnetic Induction (...: Live Wire (Red/Brown): Carries current at 220 V potential.. |
 | 59 | **B** | Short & Long Answer Exam Quest...: Solution: If two magnetic field lines intersected at a point, a magnetic compass placed at that inte. |
 | 60 | **C** | Short & Long Answer Exam Quest...: Applying Fleming's Left-Hand Rule: Forefinger points Downwards, Middle finger points East $\rightarr. |
 

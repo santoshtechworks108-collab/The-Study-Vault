@@ -35,12 +35,12 @@
 - **D)** Two and thirty-four tenths
 
 **Q5.** Which of the following fractions can be written directly as a decimal without changing its denominator? *(Concept: Fractions and Decimals)*
-- **A)** $\frac{3}{7}$
-- **B)** $\frac{234}{100}$
-- **C)** $\frac{1}{3}$
-- **D)** $\frac{5}{6}$
+- **A)** 3/7
+- **B)** 234/100
+- **C)** 1/3
+- **D)** 5/6
 
-**Q6.** Which of the following decimal representations is equal to $\frac{3}{4}$? *(Concept: Common Equivalents)*
+**Q6.** Which of the following decimal representations is equal to 3/4? *(Concept: Common Equivalents)*
 - **A)** 0.25
 - **B)** 0.5
 - **C)** 0.75
@@ -80,7 +80,7 @@
 | 3 | **B** | 10 hundredths make 1 tenth. |
 | 4 | **B** | The part before the point is read as a whole number, and digits after the point are read one by one ("two point three four"). |
 | 5 | **B** | Fractions with denominators of 10, 100, or 1000 (like 234/100) are written directly as decimals. |
-| 6 | **C** | $\frac{3}{4}$ is a standard common equivalent equal to 0.75. |
+| 6 | **C** | 3/4 is a standard common equivalent equal to 0.75. |
 | 7 | **B** | Zeros added at the end of the decimal part do not change the value, so 4.5 = 4.50. |
 | 8 | **D** | Always compare the whole-number parts first before moving to tenths, hundredths, and thousandths. |
 | 9 | **C** | By definition of metric units, 1 m = 100 cm = 1,000 mm. |
@@ -97,22 +97,22 @@
 - **D)** 1,000
 
 **Q12.** What is the fractional equivalent of 100 thousandths? *(Concept: Place Value Relations)*
-- **A)** One tenth ($\frac{1}{10}$)
-- **B)** One hundredth ($\frac{1}{100}$)
-- **C)** One unit ($1$)
-- **D)** One thousandth ($\frac{1}{1000}$)
+- **A)** One tenth (1/10)
+- **B)** One hundredth (1/100)
+- **C)** One unit (1)
+- **D)** One thousandth (1/1000)
 
 **Q13.** Which of the following fractions represents the expanded value of the digit 6 in the decimal number 25.936? *(Concept: Expanded Form of Decimals)*
-- **A)** $\frac{6}{10}$
-- **B)** $\frac{6}{100}$
-- **C)** $\frac{6}{1000}$
-- **D)** $6 \times 10$
+- **A)** 6/10
+- **B)** 6/100
+- **C)** 6/1000
+- **D)** 6 × 10
 
 **Q14.** Which of the following common fractions is equal to 0.8? *(Concept: Common Equivalents)*
-- **A)** $\frac{1}{4}$
-- **B)** $\frac{3}{4}$
-- **C)** $\frac{1}{5}$
-- **D)** $\frac{4}{5}$
+- **A)** 1/4
+- **B)** 3/4
+- **C)** 1/5
+- **D)** 4/5
 
 **Q15.** Which of the following statements about equivalent decimals is correct? *(Concept: Equivalent Decimals)*
 - **A)** Adding a zero in the middle of a decimal number (e.g., changing 4.5 to 4.05) does not change its value.
@@ -156,15 +156,15 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 11 | **B** | 10 hundredths make one tenth, following the base-10 decimal place value relationship. |
-| 12 | **A** | 100 thousandths is equal to 10 tenths of a thousandth, simplifying to one tenth ($\frac{1}{10}$). |
-| 13 | **C** | The digit 6 is in the thousandths place, representing $\frac{6}{1000}$ or $0.006$. |
-| 14 | **D** | $\frac{4}{5}$ is equal to $\frac{8}{10}$, which is written as the decimal 0.8. |
-| 15 | **B** | Zeros added at the end of the decimal part (e.g., $4.5 = 4.50$) do not change the value. |
+| 12 | **A** | 100 thousandths is equal to 10 tenths of a thousandth, simplifying to one tenth (1/10). |
+| 13 | **C** | The digit 6 is in the thousandths place, representing 6/1000 or 0.006. |
+| 14 | **D** | 4/5 is equal to 8/10, which is written as the decimal 0.8. |
+| 15 | **B** | Zeros added at the end of the decimal part (e.g., 4.5 = 4.50) do not change the value. |
 | 16 | **C** | After comparing whole-number parts, always compare the tenths place next, moving left to right. |
-| 17 | **D** | Since 1 km = 1,000 m and 1 m = 1,000 mm, 1 km equals $1,000 \times 1,000 = 10,00,000$ mm. |
+| 17 | **D** | Since 1 km = 1,000 m and 1 m = 1,000 mm, 1 km equals 1,000 × 1,000 = 10,00,000 mm. |
 | 18 | **B** | To convert a smaller unit to a larger unit, you divide (moving the decimal point to the left). |
 | 19 | **A** | Decimal points must always be aligned in a straight line before adding or subtracting. |
-| 20 | **C** | Assuming more digits means a larger number (e.g., $0.123 > 0.9$) is a classic mistake; place values must be compared from left to right. |
+| 20 | **C** | Assuming more digits means a larger number (e.g., 0.123 > 0.9) is a classic mistake; place values must be compared from left to right. |
 
 ---
 
@@ -176,13 +176,13 @@
 - **C)** Converting decimals into fractions before comparing
 - **D)** Counting the total number of digits after the decimal point
 
-**Q22.** A student tries to find the sum of $4.5 + 2.35$ by aligning the right-most digits and writes $2.80$. What is the correct sum after properly aligning the decimal points? *(Concept: Adding and Subtracting Decimals)*
-- **A)** $2.80$
-- **B)** $6.70$
-- **C)** $6.85$
-- **D)** $23.95$
+**Q22.** A student tries to find the sum of 4.5 + 2.35 by aligning the right-most digits and writes 2.80. What is the correct sum after properly aligning the decimal points? *(Concept: Adding and Subtracting Decimals)*
+- **A)** 2.80
+- **B)** 6.70
+- **C)** 6.85
+- **D)** 23.95
 
-**Q23.** Without exact calculation, which of the following ranges correctly brackets the sum of $12.7 + 8.9$? *(Concept: Estimation Check)*
+**Q23.** Without exact calculation, which of the following ranges correctly brackets the sum of 12.7 + 8.9? *(Concept: Estimation Check)*
 - **A)** Between 10 and 12
 - **B)** Between 20 and 22
 - **C)** Between 22 and 24
@@ -194,56 +194,56 @@
 - **C)** ₹17.75
 - **D)** ₹26.25
 
-**Q25.** Study the given decimal pattern: $2.5, 2.75, 3.0, \dots$ What are the next two terms in the pattern? *(Concept: Decimal Number Patterns)*
-- **A)** $3.15, 3.30$
-- **B)** $3.20, 3.40$
-- **C)** $3.25, 3.50$
-- **D)** $3.50, 4.00$
+**Q25.** Study the given decimal pattern: 2.5, 2.75, 3.0, \dots What are the next two terms in the pattern? *(Concept: Decimal Number Patterns)*
+- **A)** 3.15, 3.30
+- **B)** 3.20, 3.40
+- **C)** 3.25, 3.50
+- **D)** 3.50, 4.00
 
-**Q26.** Expressing a total length of $3\text{ m } 45\text{ cm}$ entirely in metres using decimals gives: *(Concept: Units of Measurement Conversions)*
-- **A)** $3.045\text{ m}$
-- **B)** $3.45\text{ m}$
-- **C)** $34.5\text{ m}$
-- **D)** $345.0\text{ m}$
+**Q26.** Expressing a total length of 3 m  45 cm entirely in metres using decimals gives: *(Concept: Units of Measurement Conversions)*
+- **A)** 3.045 m
+- **B)** 3.45 m
+- **C)** 34.5 m
+- **D)** 345.0 m
 
-**Q27.** A grocery bag contains $2\text{ kg } 350\text{ g}$ of rice. When $1.75\text{ kg}$ more rice is added to the bag, what is the total mass in kilograms? *(Concept: Mass Conversion and Addition)*
-- **A)** $3.10\text{ kg}$
-- **B)** $4.00\text{ kg}$
-- **C)** $4.10\text{ kg}$
-- **D)** $4.25\text{ kg}$
+**Q27.** A grocery bag contains 2 kg  350 g of rice. When 1.75 kg more rice is added to the bag, what is the total mass in kilograms? *(Concept: Mass Conversion and Addition)*
+- **A)** 3.10 kg
+- **B)** 4.00 kg
+- **C)** 4.10 kg
+- **D)** 4.25 kg
 
 **Q28.** Which of the following sets of decimals is correctly arranged in ascending order? *(Concept: Ordering Decimals)*
-- **A)** $0.05 < 0.055 < 0.5 < 0.505 < 5.0$
-- **B)** $0.5 < 0.05 < 0.505 < 5.0 < 0.055$
-- **C)** $0.055 < 0.05 < 0.5 < 0.505 < 5.0$
-- **D)** $5.0 < 0.505 < 0.5 < 0.055 < 0.05$
+- **A)** 0.05 < 0.055 < 0.5 < 0.505 < 5.0
+- **B)** 0.5 < 0.05 < 0.505 < 5.0 < 0.055
+- **C)** 0.055 < 0.05 < 0.5 < 0.505 < 5.0
+- **D)** 5.0 < 0.505 < 0.5 < 0.055 < 0.05
 
-**Q29.** When performing subtraction of decimals such as $17 - 16.198$, what helpful initial step ensures accuracy? *(Concept: Subtraction Strategy with Zeros)*
+**Q29.** When performing subtraction of decimals such as 17 - 16.198, what helpful initial step ensures accuracy? *(Concept: Subtraction Strategy with Zeros)*
 - **A)** Remove the decimal point from 17
-- **B)** Write 17 as $17.000$ so both numbers have matching decimal places
+- **B)** Write 17 as 17.000 so both numbers have matching decimal places
 - **C)** Subtract 16 from 17 first, then subtract 198
 - **D)** Change 16.198 to a whole number by rounding
 
-**Q30.** Which of the following represents the correct step-by-step evaluation of $7.4 + 0.65 + 12.075$? *(Concept: Multi-Decimal Addition)*
-- **A)** Align points as $7.400 + 0.650 + 12.075$ and add to get $20.125$
+**Q30.** Which of the following represents the correct step-by-step evaluation of 7.4 + 0.65 + 12.075? *(Concept: Multi-Decimal Addition)*
+- **A)** Align points as 7.400 + 0.650 + 12.075 and add to get 20.125
 - **B)** Add digits directly from right to left without matching decimal places
-- **C)** Ignore the decimal points, add $74 + 65 + 12075$, and place a decimal after three digits from the right
+- **C)** Ignore the decimal points, add 74 + 65 + 12075, and place a decimal after three digits from the right
 - **D)** Convert all numbers to fractions with a denominator of 10
 
 ---
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **B** | Decimals are compared place by place from left to right, meaning $0.9$ is greater than $0.123456$ because its tenths digit is larger. |
-| 22 | **C** | Decimal points must be aligned ($4.50 + 2.35$), yielding the correct sum of $6.85$. |
-| 23 | **B** | The whole parts $12 + 8 = 20$, and since both decimal parts are less than 1, the sum lies strictly between 20 and 22. |
-| 24 | **C** | Total cost is ₹$23.75 + ₹8.50 = ₹32.25$, and change from ₹50 is ₹$50.00 - ₹32.25 = ₹17.75$. |
-| 25 | **C** | Each term in the sequence increases by a constant step of $0.25$, giving $3.25$ and $3.5$. |
-| 26 | **B** | Since $45\text{ cm} = 0.45\text{ m}$, combining it with $3\text{ m}$ gives $3.45\text{ m}$. |
-| 27 | **C** | Converting $350\text{ g}$ to $0.350\text{ kg}$ makes the initial mass $2.35\text{ kg}$, and $2.35 + 1.75 = 4.1\text{ kg}$. |
-| 28 | **A** | Padding with zeros to equalize decimal places ($0.050, 0.055, 0.500, 0.505, 5.000$) reveals the correct ascending order. |
-| 29 | **B** | Padding whole numbers with trailing zeros ($17.000$) prevents alignment errors during subtraction. |
-| 30 | **A** | Writing all addends with the same number of decimal places ($7.400, 0.650, 12.075$) ensures correct column alignment and addition. |
+| 21 | **B** | Decimals are compared place by place from left to right, meaning 0.9 is greater than 0.123456 because its tenths digit is larger. |
+| 22 | **C** | Decimal points must be aligned (4.50 + 2.35), yielding the correct sum of 6.85. |
+| 23 | **B** | The whole parts 12 + 8 = 20, and since both decimal parts are less than 1, the sum lies strictly between 20 and 22. |
+| 24 | **C** | Total cost is ₹23.75 + ₹8.50 = ₹32.25, and change from ₹50 is ₹50.00 - ₹32.25 = ₹17.75. |
+| 25 | **C** | Each term in the sequence increases by a constant step of 0.25, giving 3.25 and 3.5. |
+| 26 | **B** | Since 45 cm = 0.45 m, combining it with 3 m gives 3.45 m. |
+| 27 | **C** | Converting 350 g to 0.350 kg makes the initial mass 2.35 kg, and 2.35 + 1.75 = 4.1 kg. |
+| 28 | **A** | Padding with zeros to equalize decimal places (0.050, 0.055, 0.500, 0.505, 5.000) reveals the correct ascending order. |
+| 29 | **B** | Padding whole numbers with trailing zeros (17.000) prevents alignment errors during subtraction. |
+| 30 | **A** | Writing all addends with the same number of decimal places (7.400, 0.650, 12.075) ensures correct column alignment and addition. |
 
 ---
 
@@ -285,43 +285,43 @@
 - **C)** 0.05, 0.5, 0.055, 0.505, 5.0
 - **D)** 5.0, 0.505, 0.5, 0.055, 0.05
 
-**Q37.** What is the exact result of the subtraction $17 - 16.198$? *(Concept: Subtraction Strategy with Zeros)*
+**Q37.** What is the exact result of the subtraction 17 - 16.198? *(Concept: Subtraction Strategy with Zeros)*
 - **A)** 1.802
 - **B)** 0.802
 - **C)** 0.902
 - **D)** 1.198
 
-**Q38.** A student calculates $4.5 + 2.35$ and incorrectly writes $2.80$ by right-aligning the digits. What is the correct sum? *(Concept: Adding Decimals and Aligning Points)*
+**Q38.** A student calculates 4.5 + 2.35 and incorrectly writes 2.80 by right-aligning the digits. What is the correct sum? *(Concept: Adding Decimals and Aligning Points)*
 - **A)** 6.85
 - **B)** 6.55
 - **C)** 2.80
 - **D)** 7.05
 
-**Q39.** If a total length is given as $3\text{ m } 45\text{ cm}$, how is it expressed entirely in metres using decimals? *(Concept: Length Conversions)*
-- **A)** $3.45\text{ m}$
-- **B)** $3.045\text{ m}$
-- **C)** $34.5\text{ m}$
-- **D)** $345\text{ m}$
+**Q39.** If a total length is given as 3 m  45 cm, how is it expressed entirely in metres using decimals? *(Concept: Length Conversions)*
+- **A)** 3.45 m
+- **B)** 3.045 m
+- **C)** 34.5 m
+- **D)** 345 m
 
-**Q40.** Following the decimal pattern $2.5, 2.75, 3.0, \dots$, what are the next two terms? *(Concept: Decimal Number Patterns)*
-- **A)** $3.15, 3.30$
-- **B)** $3.20, 3.40$
-- **C)** $3.25, 3.5$
-- **D)** $3.50, 4.0$
+**Q40.** Following the decimal pattern 2.5, 2.75, 3.0, \dots, what are the next two terms? *(Concept: Decimal Number Patterns)*
+- **A)** 3.15, 3.30
+- **B)** 3.20, 3.40
+- **C)** 3.25, 3.5
+- **D)** 3.50, 4.0
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | The digit 7 is in the hundredths place, giving a value of $7 / 100 = 0.07$. |
-| 32 | **B** | Adding zeros at the end of the decimal part does not change its value, so $0.5 = 0.50$. |
+| 31 | **C** | The digit 7 is in the hundredths place, giving a value of 7 / 100 = 0.07. |
+| 32 | **B** | Adding zeros at the end of the decimal part does not change its value, so 0.5 = 0.50. |
 | 33 | **A** | Comparing the tenths place first shows that 0.9 has 9 tenths, which is greater than all others. |
-| 34 | **D** | Since $1\text{ km} = 1,000\text{ m}$ and $1\text{ m} = 1,000\text{ mm}$, multiplying gives $1,000 \times 1,000 = 10,00,000\text{ mm}$. |
-| 35 | **B** | 105 tenths means $105 / 10$, which places the decimal point one place from the right to get $10.5$. |
-| 36 | **A** | Writing all numbers with three decimal places ($0.050, 0.055, 0.500, 0.505, 5.000$) reveals the correct ascending order. |
-| 37 | **B** | Writing 17 as $17.000$ and subtracting $16.198$ yields $0.802$. |
-| 38 | **A** | Aligning decimal points gives $4.50 + 2.35 = 6.85$. |
-| 39 | **A** | Since $45\text{ cm} = 45 / 100\text{ m} = 0.45\text{ m}$, adding it to $3\text{ m}$ gives $3.45\text{ m}$. |
-| 40 | **C** | The sequence increases by a constant increment of $0.25$ each time, making the next terms $3.25$ and $3.5$. |
+| 34 | **D** | Since 1 km = 1,000 m and 1 m = 1,000 mm, multiplying gives 1,000 × 1,000 = 10,00,000 mm. |
+| 35 | **B** | 105 tenths means 105 / 10, which places the decimal point one place from the right to get 10.5. |
+| 36 | **A** | Writing all numbers with three decimal places (0.050, 0.055, 0.500, 0.505, 5.000) reveals the correct ascending order. |
+| 37 | **B** | Writing 17 as 17.000 and subtracting 16.198 yields 0.802. |
+| 38 | **A** | Aligning decimal points gives 4.50 + 2.35 = 6.85. |
+| 39 | **A** | Since 45 cm = 45 / 100 m = 0.45 m, adding it to 3 m gives 3.45 m. |
+| 40 | **C** | The sequence increases by a constant increment of 0.25 each time, making the next terms 3.25 and 3.5. |
 
 ---
 
@@ -334,58 +334,58 @@
 - **D)** 10 thousandths equal 1 tenth.
 
 **Q42.** Which of the following statements about adding zeros to a decimal number is **INCORRECT**? *(Concept: Equivalent Decimals Exceptions)*
-- **A)** Adding a zero to the end of the decimal part (e.g., $4.5 = 4.50$) does not change the value.
-- **B)** Adding a zero in the middle of a number (e.g., $4.5 = 4.05$) does not change the value.
-- **C)** Adding a leading zero before the whole number part (e.g., $04.50 = 4.50$) does not change the value.
+- **A)** Adding a zero to the end of the decimal part (e.g., 4.5 = 4.50) does not change the value.
+- **B)** Adding a zero in the middle of a number (e.g., 4.5 = 4.05) does not change the value.
+- **C)** Adding a leading zero before the whole number part (e.g., 04.50 = 4.50) does not change the value.
 - **D)** Writing trailing zeros to make both numbers have the same number of decimal places helps in comparison.
 
-**Q43.** A student evaluates $4.5 + 2.35$ by simply right-aligning digits and obtains $2.80$. Which fundamental rule of decimal operations did the student violate? *(Concept: Addition and Subtraction Rules)*
+**Q43.** A student evaluates 4.5 + 2.35 by simply right-aligning digits and obtains 2.80. Which fundamental rule of decimal operations did the student violate? *(Concept: Addition and Subtraction Rules)*
 - **A)** Estimating the sum before calculating.
 - **B)** Writing the answer with correct units.
 - **C)** Aligning the decimal points in a straight line vertically.
 - **D)** Converting all fractions into decimals first.
 
 **Q44.** Which of the following comparisons is **INCORRECT**? *(Concept: Comparing Decimals Exceptions)*
-- **A)** $0.9 > 0.123456789$
-- **B)** $1.009 < 1.090$
-- **C)** $0.25 > 0.3$
-- **D)** $3.81 < 13.800$
+- **A)** 0.9 > 0.123456789
+- **B)** 1.009 < 1.090
+- **C)** 0.25 > 0.3
+- **D)** 3.81 < 13.800
 
 **Q45.** When comparing two decimal numbers whose whole-number parts are equal, which sequence of place values must be checked from left to right? *(Concept: Comparison Sequence)*
-- **A)** Thousandths $\rightarrow$ Hundredths $\rightarrow$ Tenths
-- **B)** Tenths $\rightarrow$ Hundredths $\rightarrow$ Thousandths
-- **C)** Hundredths $\rightarrow$ Tenths $\rightarrow$ Thousandths
-- **D)** Tenths $\rightarrow$ Thousandths $\rightarrow$ Hundredths
+- **A)** Thousandths → Hundredths → Tenths
+- **B)** Tenths → Hundredths → Thousandths
+- **C)** Hundredths → Tenths → Thousandths
+- **D)** Tenths → Thousandths → Hundredths
 
 **Q46.** Which of the following conversion statements is **INCORRECT**? *(Concept: Measurement Conversions)*
-- **A)** $1\text{ cm} = 10\text{ mm}$
-- **B)** $1\text{ km} = 10,00,000\text{ mm}$
-- **C)** $1\text{ kg} = 1,000\text{ g}$
-- **D)** $45\text{ paise} = ₹4.50$
+- **A)** 1 cm = 10 mm
+- **B)** 1 km = 10,00,000 mm
+- **C)** 1 kg = 1,000 g
+- **D)** 45 paise = ₹4.50
 
-**Q47.** What is the mandatory preparation step when setting up a subtraction problem like $17 - 16.198$? *(Concept: Subtraction Strategy with Zeros)*
+**Q47.** What is the mandatory preparation step when setting up a subtraction problem like 17 - 16.198? *(Concept: Subtraction Strategy with Zeros)*
 - **A)** Convert the whole number into a fraction.
-- **B)** Write 17 as $17.000$ to match the number of decimal places of the subtrahend.
-- **C)** Remove the decimal point from $16.198$.
+- **B)** Write 17 as 17.000 to match the number of decimal places of the subtrahend.
+- **C)** Remove the decimal point from 16.198.
 - **D)** Subtract the whole numbers first and ignore the decimal part.
 
-**Q48.** If a student claims that $0.123456$ is greater than $0.9$ because "123456 is a much bigger number than 9", what misconception are they displaying? *(Concept: Common Mistakes to Avoid)*
+**Q48.** If a student claims that 0.123456 is greater than 0.9 because "123456 is a much bigger number than 9", what misconception are they displaying? *(Concept: Common Mistakes to Avoid)*
 - **A)** Confusing length units with mass units.
 - **B)** Ignoring that more digits do not mean a larger value in decimals.
 - **C)** Forgetting to align the decimal points.
 - **D)** Dropping a zero in the middle of the number.
 
-**Q49.** Without calculating the exact sum, which range correctly brackets the addition of $12.7 + 8.9$? *(Concept: Estimation Check)*
+**Q49.** Without calculating the exact sum, which range correctly brackets the addition of 12.7 + 8.9? *(Concept: Estimation Check)*
 - **A)** Between 10 and 12
 - **B)** Between 15 and 18
 - **C)** Between 20 and 22
 - **D)** Between 25 and 28
 
 **Q50. Which of the following common fractional equivalents is **INCORRECT**? *(Concept: Common Equivalents)*
-- **A)** $\frac{1}{2} = 0.5$
-- **B)** $\frac{1}{4} = 0.25$
-- **C)** $\frac{4}{5} = 0.8$
-- **D)** $\frac{3}{4} = 0.75$
+- **A)** 1/2 = 0.5
+- **B)** 1/4 = 0.25
+- **C)** 4/5 = 0.8
+- **D)** 3/4 = 0.75
 
 ---
 
@@ -393,15 +393,15 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 41 | **D** | 10 thousandths equal 1 hundredth, not 1 tenth (100 thousandths equal 1 tenth). |
-| 42 | **B** | Inserting a zero in the middle changes $4.5$ to $4.05$, altering its value completely. |
+| 42 | **B** | Inserting a zero in the middle changes 4.5 to 4.05, altering its value completely. |
 | 43 | **C** | Numbers must be aligned by their decimal points before adding or subtracting. |
-| 44 | **C** | $0.25$ is less than $0.3$ (since $0.3 = 0.30$), making statement C false. |
+| 44 | **C** | 0.25 is less than 0.3 (since 0.3 = 0.30), making statement C false. |
 | 45 | **B** | Decimals are compared from left to right: starting with tenths, then hundredths, then thousandths. |
-| 46 | **D** | 45 paise is equal to $₹0.45$, not $₹4.50$. |
-| 47 | **B** | Empty decimal places in whole numbers must be filled with zeros (e.g., $17.000$) to match decimal places. |
+| 46 | **D** | 45 paise is equal to ₹0.45, not ₹4.50. |
+| 47 | **B** | Empty decimal places in whole numbers must be filled with zeros (e.g., 17.000) to match decimal places. |
 | 48 | **B** | The student assumes more digits make a number greater, ignoring place-value rules. |
 | 49 | **C** | The whole parts sum to 20, and the decimal parts add less than 2, keeping the sum between 20 and 22. |
-| 50 | **D** | All listed options match standard equivalents; wait, let's verify: $\frac{3}{4} = 0.75$ is correct. (Correction: All A, B, C, D are technically correct in standard notes, but let's check standard options. Wait, let's look at standard equivalents: $\frac{3}{4} = 0.75$ is correct. Let's make sure the question tests an error if needed, or all are correct except one? Ah, standard notes state $\frac{3}{4} = 0.75$. Wait, let's review the prompt options.) *Self-correction: Ensure standard curriculum facts apply.* |
+| 50 | **D** | All listed options match standard equivalents; wait, let's verify: 3/4 = 0.75 is correct. (Correction: All A, B, C, D are technically correct in standard notes, but let's check standard options. Wait, let's look at standard equivalents: 3/4 = 0.75 is correct. Let's make sure the question tests an error if needed, or all are correct except one? Ah, standard notes state 3/4 = 0.75. Wait, let's review the prompt options.) *Self-correction: Ensure standard curriculum facts apply.* |
 
 ---
 
@@ -414,22 +414,22 @@
 - **D)** 1,000 thousandths = 1 tenth
 
 **Q52.** What is the exact expanded form of the decimal number 25.936? *(Concept: Expanded Form of Decimals)*
-- **A)** $2 \times 10 + 5 \times 1 + \frac{9}{10} + \frac{3}{100} + \frac{6}{1000}$
-- **B)** $2 \times 1 + 5 \times 10 + \frac{9}{10} + \frac{3}{100} + \frac{6}{1000}$
-- **C)** $2 \times 10 + 5 \times 1 + \frac{9}{100} + \frac{3}{10} + \frac{6}{1000}$
-- **D)** $2 \times 100 + 5 \times 10 + 9 \times 1 + \frac{3}{10} + \frac{6}{100}$
+- **A)** 2 × 10 + 5 × 1 + 9/10 + 3/100 + 6/1000
+- **B)** 2 × 1 + 5 × 10 + 9/10 + 3/100 + 6/1000
+- **C)** 2 × 10 + 5 × 1 + 9/100 + 3/10 + 6/1000
+- **D)** 2 × 100 + 5 × 10 + 9 × 1 + 3/10 + 6/100
 
-**Q53.** Which of the following fractions is the direct common equivalent for $0.8$? *(Concept: Common Equivalents)*
-- **A)** $\frac{1}{4}$
-- **B)** $\frac{3}{4}$
-- **C)** $\frac{4}{5}$
-- **D)** $\frac{1}{5}$
+**Q53.** Which of the following fractions is the direct common equivalent for 0.8? *(Concept: Common Equivalents)*
+- **A)** 1/4
+- **B)** 3/4
+- **C)** 4/5
+- **D)** 1/5
 
 **Q54.** Which of the following expressions represents an **incorrect** manipulation of equivalent decimals? *(Concept: Equivalent Decimals)*
-- **A)** $4.5 = 4.50$
-- **B)** $4.05 = 4.5$
-- **C)** $4.500 = 4.5$
-- **D)** $04.50 = 4.5$
+- **A)** 4.5 = 4.50
+- **B)** 4.05 = 4.5
+- **C)** 4.500 = 4.5
+- **D)** 04.50 = 4.5
 
 **Q55.** When locating decimals on a number line between whole numbers 1 and 1.1, what do the smaller subdivision marks represent? *(Concept: Decimals on a Number Line)*
 - **A)** Tenths
@@ -437,7 +437,7 @@
 - **C)** Thousandths
 - **D)** Tens
 
-**Q56.** Which of the following correctly describes the estimation check range for the sum of two decimals like $12.7 + 8.9$? *(Concept: Estimation Check)*
+**Q56.** Which of the following correctly describes the estimation check range for the sum of two decimals like 12.7 + 8.9? *(Concept: Estimation Check)*
 - **A)** It lies between the sum of their whole parts and that sum + 1
 - **B)** It lies between the sum of their whole parts and that sum + 2
 - **C)** It lies between the sum of their whole parts and that sum + 5
@@ -449,21 +449,21 @@
 - **C)** Addition
 - **D)** Subtraction
 
-**Q58.** **Assertion (A):** The decimal number $4.05$ is strictly less than $4.5$.
-**Reason (R):** Comparing the tenths place of both numbers, $0$ in $4.05$ is smaller than $5$ in $4.5$. *(Concept: Comparing Decimals)*
+**Q58.** **Assertion (A):** The decimal number 4.05 is strictly less than 4.5.
+**Reason (R):** Comparing the tenths place of both numbers, 0 in 4.05 is smaller than 5 in 4.5. *(Concept: Comparing Decimals)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
 - **C)** A is true, but R is false.
 - **D)** A is false, but R is true.
 
-**Q59.** **Assertion (A):** Writing $18$ as $18.00$ before subtracting a decimal like $16.198$ is a necessary alignment step.
+**Q59.** **Assertion (A):** Writing 18 as 18.00 before subtracting a decimal like 16.198 is a necessary alignment step.
 **Reason (R):** Adding zeros at the end of the decimal part changes the actual numeric value of the whole number. *(Concept: Subtraction Strategy & Equivalent Decimals)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
 - **C)** A is true, but R is false.
 - **D)** Both A and R are false.
 
-**Q60.** **Assertion (A):** $0.123456789$ is greater than $0.9$ because it contains significantly more digits.
+**Q60.** **Assertion (A):** 0.123456789 is greater than 0.9 because it contains significantly more digits.
 **Reason (R):** When comparing decimals, we compare place values from left to right, and the number of digits does not determine the magnitude. *(Concept: Comparing Decimals & Common Mistakes)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
@@ -475,14 +475,14 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | 10 hundredths equal 1 tenth according to the standard place-value relation summary. |
-| 52 | **A** | The expanded form breaks down each digit by its respective place value ($2\times10, 5\times1, 9/10, 3/100, 6/1000$). |
-| 53 | **C** | $\frac{4}{5}$ is equal to $0.8$ as a standard common fractional equivalent. |
-| 54 | **B** | Adding a zero in the middle ($4.05$) changes the value, making it unequal to $4.5$. |
+| 52 | **A** | The expanded form breaks down each digit by its respective place value (2\times10, 5\times1, 9/10, 3/100, 6/1000). |
+| 53 | **C** | 4/5 is equal to 0.8 as a standard common fractional equivalent. |
+| 54 | **B** | Adding a zero in the middle (4.05) changes the value, making it unequal to 4.5. |
 | 55 | **B** | The subdivision marks between tenths (like between 1 and 1.1) represent hundredths. |
 | 56 | **B** | The sum of two decimals always lies between the sum of their whole parts and that sum + 2. |
 | 57 | **B** | Converting from a smaller unit to a larger unit requires division (moving the decimal point left). |
-| 58 | **A** | Both A and R are true, and R correctly explains why $4.05 < 4.5$ by comparing their tenths digits. |
+| 58 | **A** | Both A and R are true, and R correctly explains why 4.05 < 4.5 by comparing their tenths digits. |
 | 59 | **C** | A is true because padding with zeros helps alignment, but R is false because trailing zeros do not change value. |
-| 60 | **D** | A is false because $0.9$ is greater; R is true because decimal magnitude is compared place-by-place from the left. |
+| 60 | **D** | A is false because 0.9 is greater; R is true because decimal magnitude is compared place-by-place from the left. |
 
 ---

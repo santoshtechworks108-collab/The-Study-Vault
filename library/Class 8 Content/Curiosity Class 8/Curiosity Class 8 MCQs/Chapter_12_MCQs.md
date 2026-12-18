@@ -188,7 +188,7 @@
 - **C)** 1,000 kg
 - **D)** 10,000 kg
 
-**Q24.** In a pond food chain of Algae $\rightarrow$ Small fish $\rightarrow$ Large fish $\rightarrow$ Herons, what is the predicted effect on algae if a pollutant kills most of the small fish? *(Concept: Trophic Cascade Downward Effect)*
+**Q24.** In a pond food chain of Algae → Small fish → Large fish → Herons, what is the predicted effect on algae if a pollutant kills most of the small fish? *(Concept: Trophic Cascade Downward Effect)*
 - **A)** Algae will increase
 - **B)** Algae will decrease to zero
 - **C)** Algae will remain completely unaffected
@@ -250,25 +250,25 @@
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** In a terrestrial ecosystem, if a primary producer level (grass) possesses an initial stored energy of $50,000 \text{ kJ}$, how much energy is theoretically available to the secondary consumer (carnivore, such as a frog or small carnivore) at T3? *(Concept: Ten Percent Law Calculation)*
-- **A)** $50,000 \text{ kJ}$
-- **B)** $5,000 \text{ kJ}$
-- **C)** $500 \text{ kJ}$
-- **D)** $50 \text{ kJ}$
+**Q31.** In a terrestrial ecosystem, if a primary producer level (grass) possesses an initial stored energy of 50,000  kJ, how much energy is theoretically available to the secondary consumer (carnivore, such as a frog or small carnivore) at T3? *(Concept: Ten Percent Law Calculation)*
+- **A)** 50,000  kJ
+- **B)** 5,000  kJ
+- **C)** 500  kJ
+- **D)** 50  kJ
 
-**Q32.** An ecologist measures the biomass of three consecutive trophic levels in a forest ecosystem as follows: Level A = $12,000 \text{ kg}$, Level B = $1,150 \text{ kg}$, Level C = $110 \text{ kg}$. Which level represents the primary consumers (herbivores)? *(Concept: Ecological Pyramid Biomass Analysis)*
+**Q32.** An ecologist measures the biomass of three consecutive trophic levels in a forest ecosystem as follows: Level A = 12,000  kg, Level B = 1,150  kg, Level C = 110  kg. Which level represents the primary consumers (herbivores)? *(Concept: Ecological Pyramid Biomass Analysis)*
 - **A)** Level A
 - **B)** Level B
 - **C)** Level C
 - **D)** Cannot be determined from biomass values
 
-**Q33.** A grassland food chain consists of: Grass $\rightarrow$ Grasshopper $\rightarrow$ Frog $\rightarrow$ Snake $\rightarrow$ Hawk. If a severe drought wipes out 95% of the frog population, what is the immediate analytical outcome for snakes and grasshoppers? *(Concept: Trophic Cascade Analysis)*
+**Q33.** A grassland food chain consists of: Grass → Grasshopper → Frog → Snake → Hawk. If a severe drought wipes out 95% of the frog population, what is the immediate analytical outcome for snakes and grasshoppers? *(Concept: Trophic Cascade Analysis)*
 - **A)** Grasshoppers decrease; snakes starve immediately.
 - **B)** Grasshoppers increase due to fewer frogs; snakes face a food shortage and decline or shift prey.
 - **C)** Both grasshoppers and snakes increase in number.
 - **D)** Grasshoppers remain unaffected; snakes increase.
 
-**Q34.** In a pond food chain: Algae $\rightarrow$ Zooplankton $\rightarrow$ Small Fish $\rightarrow$ Large Fish $\rightarrow$ Herons, an industrial pollutant selectively eliminates 90% of the zooplankton population. Step-by-step, what happens to the algae and small fish? *(Concept: Step-by-Step Trophic Cascade)*
+**Q34.** In a pond food chain: Algae → Zooplankton → Small Fish → Large Fish → Herons, an industrial pollutant selectively eliminates 90% of the zooplankton population. Step-by-step, what happens to the algae and small fish? *(Concept: Step-by-Step Trophic Cascade)*
 - **A)** Algae increases (fewer consumers); small fish decrease (starvation).
 - **B)** Algae decreases; small fish increase.
 - **C)** Both algae and small fish increase exponentially.
@@ -298,11 +298,11 @@
 - **C)** Fungi, bacteria, and earthworms secrete enzymes that break down organic matter, releasing inorganic nutrients back into the soil.
 - **D)** Herbivores consume 100% of all fallen leaves before they touch the ground.
 
-**Q39.** If an apex carnivore at trophic level T4 contains $5 \text{ kJ}$ of energy, approximately how much energy was originally present at the producer level (T1) before any losses occurred? *(Concept: Ten Percent Law Reverse Calculation)*
-- **A)** $50 \text{ kJ}$
-- **B)** $500 \text{ kJ}$
-- **C)** $5,000 \text{ kJ}$
-- **D)** $50,000 \text{ kJ}$
+**Q39.** If an apex carnivore at trophic level T4 contains 5  kJ of energy, approximately how much energy was originally present at the producer level (T1) before any losses occurred? *(Concept: Ten Percent Law Reverse Calculation)*
+- **A)** 50  kJ
+- **B)** 500  kJ
+- **C)** 5,000  kJ
+- **D)** 50,000  kJ
 
 **Q40.** Why does an interconnected food web provide superior ecosystem stability against species extinction compared to a simple, isolated food chain? *(Concept: Food Web Stability Analysis)*
 - **A)** Food webs contain synthetic plastics that prevent animal starvation.
@@ -315,15 +315,15 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Energy reduces by 10% each level: $50,000 \rightarrow 5,000 \text{ (T2)} \rightarrow 500 \text{ kJ}$ (T3). |
-| 32 | **B** | Level B ($1,150 \text{ kg}$) represents the primary consumers, fitting the ~10% biomass step down from Level A ($12,000 \text{ kg}$). |
+| 31 | **C** | Energy reduces by 10% each level: 50,000 → 5,000  (T2) → 500  kJ (T3). |
+| 32 | **B** | Level B (1,150  kg) represents the primary consumers, fitting the ~10% biomass step down from Level A (12,000  kg). |
 | 33 | **B** | Fewer frogs mean grasshoppers increase (less predation) while snakes face starvation and decline or shift diet. |
 | 34 | **A** | Losing zooplankton starves small fish, while algae increases because its primary grazers are gone. |
 | 35 | **B** | Removing top predators causes unchecked herbivore growth, leading to overgrazing and eventual starvation. |
 | 36 | **C** | Crop rotation, organic manure, and biological controls restore soil nutrients and disrupt pest cycles sustainably. |
 | 37 | **B** | A single species group is a population; a community interacting with abiotic factors is an ecosystem. |
 | 38 | **C** | Decomposers (fungi, bacteria, earthworms) break down organic debris and recycle inorganic nutrients into the soil. |
-| 39 | **C** | Working backward from T4 ($5 \text{ kJ}$) $\rightarrow$ T3 ($50 \text{ kJ}$) $\rightarrow$ T2 ($500 \text{ kJ}$) $\rightarrow$ T1 ($5,000 \text{ kJ}$). |
+| 39 | **C** | Working backward from T4 (5  kJ) → T3 (50  kJ) → T2 (500  kJ) → T1 (5,000  kJ). |
 | 40 | **B** | Food webs offer alternative prey options when one species declines, protecting the ecosystem from total collapse. |
 
 ---
@@ -417,11 +417,11 @@
 - **C)** All populations of different species in a given area
 - **D)** A linear sequence of energy flow through trophic levels
 
-**Q52.** In a forest food chain, if primary producers (grass) contain $20,000 \text{ kJ}$ of energy, how much energy is theoretically available to primary consumers (herbivores) at the second trophic level (T2)? *(Concept: Ten Percent Law)*
-- **A)** $20,000 \text{ kJ}$
-- **B)** $2,000 \text{ kJ}$
-- **C)** $200 \text{ kJ}$
-- **D)** $20 \text{ kJ}$
+**Q52.** In a forest food chain, if primary producers (grass) contain 20,000  kJ of energy, how much energy is theoretically available to primary consumers (herbivores) at the second trophic level (T2)? *(Concept: Ten Percent Law)*
+- **A)** 20,000  kJ
+- **B)** 2,000  kJ
+- **C)** 200  kJ
+- **D)** 20  kJ
 
 **Q53.** Which of the following organisms is correctly paired with its ecological role in an ecosystem? *(Concept: Organism Classification)*
 - **A)** Tiger — Producer
@@ -449,7 +449,7 @@
 - **C)** Practicing crop rotation and using organic manure
 - **D)** Eliminating all decomposers from the agricultural soil
 
-**Q57.** In a pond food chain (Algae $\rightarrow$ Small fish $\rightarrow$ Large fish $\rightarrow$ Herons), what is the immediate effect on the algae population if an industrial pollutant kills off most of the small fish? *(Concept: Trophic Cascade)*
+**Q57.** In a pond food chain (Algae → Small fish → Large fish → Herons), what is the immediate effect on the algae population if an industrial pollutant kills off most of the small fish? *(Concept: Trophic Cascade)*
 - **A)** Algae population increases because grazing pressure from small fish is reduced.
 - **B)** Algae population decreases immediately due to lack of nutrients.
 - **C)** Algae population remains completely unaffected.
@@ -482,7 +482,7 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | The biosphere is defined as the global sum of all ecosystems on Earth. |
-| 52 | **B** | According to the Ten Percent Law, 10% of $20,000 \text{ kJ}$ is transferred to T2 ($2,000 \text{ kJ}$). |
+| 52 | **B** | According to the Ten Percent Law, 10% of 20,000  kJ is transferred to T2 (2,000  kJ). |
 | 53 | **B** | Earthworms are decomposers (saprotrophs) that break down dead organic matter. |
 | 54 | **B** | Energy and biomass diminish by roughly 90% at each step up due to metabolic heat, movement, and waste losses. |
 | 55 | **A** | Alternative prey availability (R) explains why food webs are more stable than linear food chains (A). |

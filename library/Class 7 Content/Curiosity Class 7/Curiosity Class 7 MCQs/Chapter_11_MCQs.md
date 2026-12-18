@@ -142,11 +142,11 @@
 - **C)** Virtual, inverted, and same size
 - **D)** Real, erect, and enlarged
 
-**Q20.** Inside a periscope, two plane mirrors are fixed at what specific angle to the tube to successfully redirect light through two $90^\circ$ turns? *(Concept: Periscope)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q20.** Inside a periscope, two plane mirrors are fixed at what specific angle to the tube to successfully redirect light through two 90^° turns? *(Concept: Periscope)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 ---
 
@@ -162,7 +162,7 @@
 | 17 | **B** | A plane mirror always produces a virtual, erect image that is the same size and at an equal distance behind the mirror. |
 | 18 | **C** | The letter 'H' possesses vertical-line symmetry and looks unchanged after lateral inversion in a plane mirror. |
 | 19 | **B** | Light rays crossing through a pinhole form a real, inverted image that is smaller than the object on a screen. |
-| 20 | **B** | Plane mirrors inside a periscope must be tilted at $45^\circ$ to the tube to achieve dual $90^\circ$ directional turns. |
+| 20 | **B** | Plane mirrors inside a periscope must be tilted at 45^° to the tube to achieve dual 90^° directional turns. |
 
 ---
 
@@ -222,11 +222,11 @@
 - **C)** Virtual, inverted, and same size
 - **D)** Real, erect, and larger
 
-**Q30.** Inside a periscope, two plane mirrors are fixed at what specific angle to the tube to successfully redirect light through two $90^\circ$ turns? *(Concept: Periscope)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q30.** Inside a periscope, two plane mirrors are fixed at what specific angle to the tube to successfully redirect light through two 90^° turns? *(Concept: Periscope)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 ---
 
@@ -242,7 +242,7 @@
 | 27 | **C** | The letter 'H' has vertical-line symmetry and looks unchanged after lateral inversion in a plane mirror. |
 | 28 | **B** | Mirror-reversed lettering ensures drivers see it correctly oriented via lateral inversion in their rear-view mirrors. |
 | 29 | **B** | Pinhole cameras use a tiny opening where crossing light rays form a real, inverted, and smaller image on a screen. |
-| 30 | **B** | Two plane mirrors are tilted at $45^\circ$ to the tube to redirect light through two $90^\circ$ turns. |
+| 30 | **B** | Two plane mirrors are tilted at 45^° to the tube to redirect light through two 90^° turns. |
 
 ---
 
@@ -266,17 +266,17 @@
 - **C)** Two separate shadows, each falling on the side opposite to its respective light source.
 - **D)** Four shadows due to reflection.
 
-**Q34.** A ray of light strikes a smooth, polished plane mirror surface at an angle of incidence equal to $35^\circ$. According to the law of reflection, what will be the angle of reflection? *(Concept: Law of Reflection)*
-- **A)** $35^\circ$
-- **B)** $70^\circ$
-- **C)** $90^\circ$
-- **D)** $55^\circ$
+**Q34.** A ray of light strikes a smooth, polished plane mirror surface at an angle of incidence equal to 35^°. According to the law of reflection, what will be the angle of reflection? *(Concept: Law of Reflection)*
+- **A)** 35^°
+- **B)** 70^°
+- **C)** 90^°
+- **D)** 55^°
 
-**Q35.** An engineer is designing a periscope to look over a tall barrier. To successfully redirect a light ray through two successive $90^\circ$ turns (one down the tube and one out to the viewer's eye), at what specific angle must the two plane mirrors be tilted relative to the tube? *(Concept: Periscope)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q35.** An engineer is designing a periscope to look over a tall barrier. To successfully redirect a light ray through two successive 90^° turns (one down the tube and one out to the viewer's eye), at what specific angle must the two plane mirrors be tilted relative to the tube? *(Concept: Periscope)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
 **Q36.** A student stands 2 meters in front of a large vertical plane mirror. According to the properties of plane mirror images, what is the distance between the student and their own image? *(Concept: Plane Mirror Image)*
 - **A)** 1 meter
@@ -316,8 +316,8 @@
 | 31 | **B** | Moving an object closer to the light source makes its shadow larger and blurrier because diverging rays spread out more. |
 | 32 | **C** | Shadows are longest in the early morning and late evening when the Sun is near the horizon. |
 | 33 | **C** | Two separate light sources shining from different directions cast two independent shadows. |
-| 34 | **A** | The law of reflection states that the angle of incidence is always equal to the angle of reflection ($35^\circ$). |
-| 35 | **B** | Two plane mirrors fixed at $45^\circ$ to the tube redirect light through two $90^\circ$ turns. |
+| 34 | **A** | The law of reflection states that the angle of incidence is always equal to the angle of reflection (35^°). |
+| 35 | **B** | Two plane mirrors fixed at 45^° to the tube redirect light through two 90^° turns. |
 | 36 | **C** | The image is as far behind the mirror (2 m) as the object is in front (2 m), making the total distance between object and image 4 meters. |
 | 37 | **B** | Letters like H, I, M, and O possess vertical symmetry and look unchanged in a plane mirror. |
 | 38 | **C** | A pinhole camera uses light crossing over through a tiny hole to form a real, inverted, smaller image on a screen. |
@@ -370,7 +370,7 @@
 - **C)** Erect (right-side up)
 - **D)** Same size as the object
 
-**Q48.** Which of the following optical devices relies on two plane mirrors fixed at $45^\circ$ to redirect light through two $90^\circ$ turns, rather than using a tiny hole with crossing rays? *(Concept: Device Comparison Trap)*
+**Q48.** Which of the following optical devices relies on two plane mirrors fixed at 45^° to redirect light through two 90^° turns, rather than using a tiny hole with crossing rays? *(Concept: Device Comparison Trap)*
 - **A)** Pinhole camera
 - **B)** Periscope
 - **C)** Magnifying lens
@@ -400,7 +400,7 @@
 | 45 | **D** | Smooth polished mirrors produce *regular reflection* with clear images, not diffuse scattering. |
 | 46 | **C** | Letter 'F' lacks vertical-line symmetry and shows lateral inversion, unlike A, M, and T. |
 | 47 | **B** | Plane mirrors cause *lateral inversion* (left-to-right), not an upside-down vertical flip. |
-| 48 | **B** | A periscope uses two $45^\circ$ mirrors for $90^\circ$ turns to see around obstacles. |
+| 48 | **B** | A periscope uses two 45^° mirrors for 90^° turns to see around obstacles. |
 | 49 | **A** | Pinhole cameras form real images via ray-crossing on screens, while plane mirrors form virtual images. |
 | 50 | **A** | Moving from near the light source (P) to near the screen (Q) shifts the shadow from large/blurry to small/sharp. |
 
@@ -452,7 +452,7 @@ Reason (R): Light rays coming from the top and bottom of an object cross each ot
 - **D)** A is false, but R is true.
 
 **Q58.** Assertion (A): A periscope allows a person to see over obstacles by using two plane mirrors.
-Reason (R): The two plane mirrors inside a periscope are fixed at an angle of $45^\circ$ to the tube to successfully redirect light through two $90^\circ$ turns. *(Concept: Periscope)*
+Reason (R): The two plane mirrors inside a periscope are fixed at an angle of 45^° to the tube to successfully redirect light through two 90^° turns. *(Concept: Periscope)*
 - **A)** Both A and R are true, and R is the correct explanation of A.
 - **B)** Both A and R are true, but R is not the correct explanation of A.
 - **C)** A is true, but R is false.
@@ -484,7 +484,7 @@ Reason (R): A smooth, polished surface causes regular reflection, whereas an une
 | 55 | **C** | Scattering of light in multiple directions by a rough or uneven surface is called diffuse reflection. |
 | 56 | **C** | The letter 'F' lacks vertical-line symmetry and therefore shows lateral inversion, unlike A, H, and M. |
 | 57 | **A** | Straight-line crossover of rays through a tiny opening creates an inverted real image on the screen. |
-| 58 | **A** | Mirrors fixed at $45^\circ$ correctly turn light twice by $90^\circ$ to navigate obstacles in a periscope. |
+| 58 | **A** | Mirrors fixed at 45^° correctly turn light twice by 90^° to navigate obstacles in a periscope. |
 | 59 | **C** | Assertion is true, but Reason is false because plane mirrors reverse left-to-right (lateral inversion), not top-to-bottom. |
 | 60 | **A** | A smooth still pond produces regular reflection for a clear image, while a rippled pond scatters light via diffuse reflection. |
 

@@ -10,7 +10,7 @@
 
 ## Probe and Ponder — In-Text Questions
 
-* **Is air a solution?** Yes—homogeneous gaseous solution (nitrogen = solvent; oxygen, $CO_2$, argon, etc. = solutes).
+* **Is air a solution?** Yes—homogeneous gaseous solution (nitrogen = solvent; oxygen, CO_2, argon, etc. = solutes).
 * **Adding salt to fixed water:** Dissolves up to the **solubility limit**; beyond that, the solution is **saturated** and excess salt settles.
 * **Do gases dissolve in water?** Yes—dissolved oxygen is vital for aquatic animals.
 * **Sawdust floats, sand sinks:** Sawdust is less dense than water; sand is denser.
@@ -36,28 +36,28 @@
 
 **Q3. Oil floats on water:** Water is denser than oil.
 
-**Q4. Stone sculpture: mass 225 g, volume $90\text{ cm}^3$. Find density and float/sink:**  
-$$\text{Density} = \frac{225}{90} = \mathbf{2.5\text{ g/cm}^3}$$
-Greater than water ($1\text{ g/cm}^3$) → **sinks**.
+**Q4. Stone sculpture: mass 225 g, volume 90 cm^3. Find density and float/sink:**  
+$Density = 225/90 = \mathbf{2.5 g/cm^3}
+Greater than water (1 g/cm^3) → **sinks**.
 
 **Q5. Saturated vs. unsaturated:** A saturated solution cannot dissolve any more solute at a given temperature; an unsaturated solution can.
 
 **Q6. 2 L bottle has 500 mL water. Remaining capacity:**  
-$$2000 - 500 = \mathbf{1500\text{ mL (1.5 L)}}$$
+2000 - 500 = \mathbf{1500 mL (1.5 L)}
 
-**Q7. Object: mass 400 g, volume $40\text{ cm}^3$. Density:**  
-$$\frac{400}{40} = \mathbf{10\text{ g/cm}^3}$$
+**Q7. Object: mass 400 g, volume 40 cm^3. Density:**  
+400/40 = \mathbf{10 g/cm^3}
 
 **Q8. Unpeeled orange floats; peeled sinks:** Peel contains air pockets lowering average density below water’s; removing peel leaves fruit denser than water.
 
-**Q9. Object A (200 g, $40\text{ cm}^3$) vs. Object B (240 g, $60\text{ cm}^3$). Which is denser?**  
-$D_A = 5\text{ g/cm}^3$, $D_B = 4\text{ g/cm}^3$ → **Object A is denser**.
+**Q9. Object A (200 g, 40 cm^3) vs. Object B (240 g, 60 cm^3). Which is denser?**  
+D_A = 5 g/cm^3, D_B = 4 g/cm^3 → **Object A is denser**.
 
-**Q10. 120 g clay ($60\text{ cm}^3$) flattened into a sheet. Effect on density?**  
-Remains **$2\text{ g/cm}^3$** (mass and volume do not change).
+**Q10. 120 g clay (60 cm^3) flattened into a sheet. Effect on density?**  
+Remains **2 g/cm^3** (mass and volume do not change).
 
-**Q11. Iron block: mass 600 g, density $7.9\text{ g/cm}^3$. Find volume:**  
-$$V = \frac{600}{7.9} \approx \mathbf{75.95\text{ cm}^3}$$
+**Q11. Iron block: mass 600 g, density 7.9 g/cm^3. Find volume:**  
+V = 600/7.9 \approx \mathbf{75.95 cm^3}
 
-**Q12. Water heated to $70^\circ\text{C}$ expands in a tube. Effect on density?**  
+**Q12. Water heated to 70^°C$ expands in a tube. Effect on density?**  
 Volume increases at constant mass → density **decreases**.

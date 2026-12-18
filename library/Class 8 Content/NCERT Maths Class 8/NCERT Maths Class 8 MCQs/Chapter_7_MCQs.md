@@ -283,7 +283,7 @@
 - **C)** ₹2,940
 - **D)** ₹3,240
 
-**Q37.** Given that the proportion statement $14 : 21 :: x : 33$ is true, what is the exact numerical value of $x$? *(Concept: Cross-Product Rule)*
+**Q37.** Given that the proportion statement 14 : 21 :: x : 33 is true, what is the exact numerical value of x? *(Concept: Cross-Product Rule)*
 - **A)** 20
 - **B)** 22
 - **C)** 24
@@ -311,16 +311,16 @@
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | Product of speed and time is constant ($12 \times 3 = 36$ km); time at 9 km/h is $36 / 9 = 4$ hours. |
-| 32 | **A** | Using the unitary method, $1\text{ cm} = 25/4\text{ km}$, so $14\text{ cm} = 14 \times 6.25 = 87.5\text{ km}$. |
-| 33 | **A** | Population density of A is $150,000 / 300 = 500$ people/sq km; B is $240,000 / 500 = 480$ people/sq km. |
-| 34 | **C** | Inverse proportion: $18 \times 15 = x \times 10 \implies 270 = 10x \implies x = 27$ total workers. |
-| 35 | **B** | Total parts = $2 + 3 + 4 = 9$. Gamma's share = $(4/9)\times 12600 = 5600$; Alpha's share = $(2/9)\times 12600 = 2800$; Difference = $5600 - 2800 = 2800$. |
-| 36 | **B** | Cost per meter = $1820 / 7 = 260$; Cost for 12 meters = $260 \times 12 = 3120$. |
-| 37 | **B** | Cross-product rule: $14 \times 33 = 21 \times x \implies 462 = 21x \implies x = 22$. |
-| 38 | **A** | Perimeter = $2(7x + 4x) = 22x = 220 \implies x = 10$; Length = $7 \times 10 = 70$ meters. |
-| 39 | **B** | Inverse proportion: $6 \times 20 = 4 \times t \implies 120 = 4t \implies t = 30$ minutes. |
-| 40 | **B** | Zinc parts = 7, which equals 49 g, so 1 part = 7 g. Total parts = $13 + 7 = 20$; Total mass = $20 \times 7 = 130$ grams. |
+| 31 | **B** | Product of speed and time is constant (12 × 3 = 36 km); time at 9 km/h is 36 / 9 = 4 hours. |
+| 32 | **A** | Using the unitary method, 1 cm = 25/4 km, so 14 cm = 14 × 6.25 = 87.5 km. |
+| 33 | **A** | Population density of A is 150,000 / 300 = 500 people/sq km; B is 240,000 / 500 = 480 people/sq km. |
+| 34 | **C** | Inverse proportion: 18 × 15 = x × 10 \implies 270 = 10x \implies x = 27 total workers. |
+| 35 | **B** | Total parts = 2 + 3 + 4 = 9. Gamma's share = (4/9)× 12600 = 5600; Alpha's share = (2/9)× 12600 = 2800; Difference = 5600 - 2800 = 2800. |
+| 36 | **B** | Cost per meter = 1820 / 7 = 260; Cost for 12 meters = 260 × 12 = 3120. |
+| 37 | **B** | Cross-product rule: 14 × 33 = 21 × x \implies 462 = 21x \implies x = 22. |
+| 38 | **A** | Perimeter = 2(7x + 4x) = 22x = 220 \implies x = 10; Length = 7 × 10 = 70 meters. |
+| 39 | **B** | Inverse proportion: 6 × 20 = 4 × t \implies 120 = 4t \implies t = 30 minutes. |
+| 40 | **B** | Zinc parts = 7, which equals 49 g, so 1 part = 7 g. Total parts = 13 + 7 = 20; Total mass = 20 × 7 = 130 grams. |
 
 ---
 
@@ -333,16 +333,16 @@
 - **D)** A ratio itself does not have any physical unit.
 
 **Q42.** In testing whether four numbers are in proportion, which of the following equations is **NOT** a valid test for `a : b :: c : d`? *(Concept: Proportion & Cross-Product Rule)*
-- **A)** $a \times d = b \times c$
-- **B)** $\frac{a}{b} = \frac{c}{d}$
-- **C)** $a \times c = b \times d$
-- **D)** $a : b = c : d$
+- **A)** a × d = b × c
+- **B)** a/b = c/d
+- **C)** a × c = b × d
+- **D)** a : b = c : d
 
 **Q43.** Identify the **INCORRECT** statement regarding the alternendo property of proportions. *(Concept: Alternendo Property)*
-- **A)** If $a : b = c : d$, then $a : c = b : d$ is true.
+- **A)** If a : b = c : d, then a : c = b : d is true.
 - **B)** Alternendo allows the exchange of the means in a proportion statement.
-- **C)** If $a : b = c : d$, it implies $\frac{a}{b} = \frac{c}{d}$, which rearranges to $\frac{a}{c} = \frac{b}{d}$.
-- **D)** The alternendo property changes the equality of the cross products such that $a \times b = c \times d$.
+- **C)** If a : b = c : d, it implies a/b = c/d, which rearranges to a/c = b/d.
+- **D)** The alternendo property changes the equality of the cross products such that a × b = c × d.
 
 **Q44. Which of the following statements about similar figures is FALSE?** *(Concept: Similar Figures Properties)*
 - **A)** Similar figures have corresponding measurements that are all in the same ratio.
@@ -360,7 +360,7 @@
 - **A)** As one quantity increases, the other quantity increases at the same rate.
 - **B)** The ratio of the two quantities remains constant.
 - **C)** The product of the two quantities remains constant.
-- **D)** If $x$ and $y$ are in direct proportion, then $\frac{x}{y} = k$ (where $k$ is a constant).
+- **D)** If x and y are in direct proportion, then x/y = k (where k is a constant).
 
 **Q47.** Which of the following pairs of quantities represents an **INVERSE** proportion rather than a direct proportion? *(Concept: Inverse Proportion vs Direct Proportion)*
 - **A)** The number of identical books purchased and their total cost.
@@ -368,10 +368,10 @@
 - **C)** The side length of a square and its perimeter.
 - **D)** The quantity of petrol consumed by a car and the distance travelled at a constant mileage.
 
-**Q48.** When sharing a total quantity into a given ratio $a : b$, which of the following steps is **INCORRECT**? *(Concept: Sharing in a Given Ratio)*
-- **A)** Find the sum of the ratio's parts by computing $a + b$.
-- **B)** Divide the total quantity by the product of the parts ($a \times b$).
-- **C)** Multiply the fractional share ($\frac{a}{a+b}$) by the total quantity to find the first part's share.
+**Q48.** When sharing a total quantity into a given ratio a : b, which of the following steps is **INCORRECT**? *(Concept: Sharing in a Given Ratio)*
+- **A)** Find the sum of the ratio's parts by computing a + b.
+- **B)** Divide the total quantity by the product of the parts (a × b).
+- **C)** Multiply the fractional share (a/a+b) by the total quantity to find the first part's share.
 - **D)** Ensure the sum of the individual distributed shares equals the original total quantity.
 
 **Q49.** Which of the following statements about the Unitary Method (Rule of Three) is **INCORRECT**? *(Concept: Unitary Method)*
@@ -391,13 +391,13 @@
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 41 | **B** | Quantities of different physical dimensions/units (like kg and meters) cannot be compared as a ratio until converted to identical units. |
-| 42 | **C** | The correct cross-product rule for $a : b :: c : d$ is $a \times d = b \times c$, making $a \times c = b \times d$ mathematically incorrect. |
-| 43 | **D** | Alternendo states that $a : c = b : d$ (or $\frac{a}{c} = \frac{b}{d}$); it does not state that $a \times b = c \times d$. |
+| 42 | **C** | The correct cross-product rule for a : b :: c : d is a × d = b × c, making a × c = b × d mathematically incorrect. |
+| 43 | **D** | Alternendo states that a : c = b : d (or a/c = b/d); it does not state that a × b = c × d. |
 | 44 | **B** | Rotating a figure changes its orientation, not its shape or the proportional ratio of its corresponding measurements. |
 | 45 | **A** | Comparing raw totals without land area ignores population density; regions must be compared on a common basis (people per sq km). |
 | 46 | **C** | A constant product belongs to **inverse** proportion, whereas direct proportion maintains a constant **ratio**. |
 | 47 | **B** | Speed and time for a fixed distance are in inverse proportion because as speed increases, time decreases while their product remains constant. |
-| 48 | **B** | The total quantity must be divided by the **sum** of the parts ($a+b$), not their product. |
+| 48 | **B** | The total quantity must be divided by the **sum** of the parts (a+b), not their product. |
 | 49 | **C** | The unitary method is a versatile tool used extensively for both direct and inverse proportion problems. |
 | 50 | **C** | Ratios **must** always be in the exact same unit before any comparison can take place. |
 
@@ -418,14 +418,14 @@ Reason (R): Ratios are dimensionless comparisons of quantities of the same kind,
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q53.** If the proportion statement $12 : 18 :: 20 : x$ is true, what is the exact numerical value of $x$? *(Concept: Cross-Product Rule)*
+**Q53.** If the proportion statement 12 : 18 :: 20 : x is true, what is the exact numerical value of x? *(Concept: Cross-Product Rule)*
 - **A)** 25
 - **B)** 30
 - **C)** 35
 - **D)** 40
 
-**Q54.** Assertion (A): If $a : b = c : d$, then the alternendo property states that $a : c = b : d$.
-Reason (R): The cross-product rule for proportions dictates that $ad = bc$, which algebraically supports rearranging the internal terms of the proportion. *(Concept: Alternendo Property)*
+**Q54.** Assertion (A): If a : b = c : d, then the alternendo property states that a : c = b : d.
+Reason (R): The cross-product rule for proportions dictates that ad = bc, which algebraically supports rearranging the internal terms of the proportion. *(Concept: Alternendo Property)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -450,14 +450,14 @@ Reason (R): True crowding comparison requires evaluating quantities on a common 
 - **C)** 22.5 days
 - **D)** 25 days
 
-**Q58.** Assertion (A): In a direct proportion relationship between two quantities $x$ and $y$, their ratio $\frac{x}{y}$ remains constant.
+**Q58.** Assertion (A): In a direct proportion relationship between two quantities x and y, their ratio x/y remains constant.
 Reason (R): As one quantity increases in a direct proportion, the other quantity decreases at a proportional rate. *(Concept: Direct Proportion)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
-**Q59.** A cash prize of ₹9,000 is distributed among three winners, P, Q, and R, in the ratio $2 : 3 : 4$ respectively. What is the exact monetary share received by winner Q? *(Concept: Sharing in a Given Ratio)*
+**Q59.** A cash prize of ₹9,000 is distributed among three winners, P, Q, and R, in the ratio 2 : 3 : 4 respectively. What is the exact monetary share received by winner Q? *(Concept: Sharing in a Given Ratio)*
 - **A)** ₹2,000
 - **B)** ₹3,000
 - **C)** ₹4,000
@@ -476,13 +476,13 @@ Reason (R): The unitary method is exclusively applicable to inverse proportions 
 | :--- | :---: | :--- |
 | 51 | **B** | Dividing both terms of a ratio by their HCF reduces it to its simplest form. |
 | 52 | **A** | Both statements are true and correctly linked; unlike units must be unified before ratio comparison. |
-| 53 | **B** | Using cross-products: $12 \times x = 18 \times 20 \implies 12x = 360 \implies x = 30$. |
+| 53 | **B** | Using cross-products: 12 × x = 18 × 20 \implies 12x = 360 \implies x = 30. |
 | 54 | **A** | Both statements are true; the alternendo property directly stems from the cross-product rule. |
 | 55 | **B** | Similar figures are defined by corresponding measurements being in the same ratio, regardless of rotation. |
 | 56 | **A** | Both statements are true; population density must be evaluated on a common per-unit-area basis. |
-| 57 | **C** | Inverse proportion: $12 \times 15 = 8 \times d \implies 180 = 8d \implies d = 22.5$ days. |
+| 57 | **C** | Inverse proportion: 12 × 15 = 8 × d \implies 180 = 8d \implies d = 22.5 days. |
 | 58 | **C** | Statement (A) is true (ratio is constant in direct proportion), but (R) is false because both quantities increase together. |
-| 59 | **B** | Total parts = $2 + 3 + 4 = 9$. Q's share = $\frac{3}{9} \times 9,000 = ₹3,000$. |
+| 59 | **B** | Total parts = 2 + 3 + 4 = 9. Q's share = 3/9 × 9,000 = ₹3,000. |
 | 60 | **C** | Statement (A) is true, but statement (R) is false because the unitary method applies to both direct and inverse proportions. |
 
 ---

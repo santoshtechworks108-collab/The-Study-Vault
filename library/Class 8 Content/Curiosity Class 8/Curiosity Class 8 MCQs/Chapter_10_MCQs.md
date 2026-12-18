@@ -23,10 +23,10 @@
 - **D)** The tangent to the curved edge
 
 **Q3.** If a ray of light strikes a plane mirror precisely along the normal, what will be its angle of incidence and angle of reflection? *(Concept: Normal Incidence)*
-- **A)** Both are $90^\circ$
-- **B)** $90^\circ$ and $0^\circ$ respectively
-- **C)** Both are $0^\circ$
-- **D)** $45^\circ$ and $45^\circ$ respectively
+- **A)** Both are 90^°
+- **B)** 90^° and 0^° respectively
+- **C)** Both are 0^°
+- **D)** 45^° and 45^° respectively
 
 **Q4.** Which of the following is a key characteristic of the image formed by a plane mirror? *(Concept: Plane Mirror Properties)*
 - **A)** Real, inverted, and magnified
@@ -73,9 +73,9 @@
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **B** | The laws of reflection state that $\angle i = \angle r$ and all three rays lie in the same plane. |
+| 1 | **B** | The laws of reflection state that ∠ i = ∠ r and all three rays lie in the same plane. |
 | 2 | **C** | Angles of incidence and reflection are always measured from the normal line perpendicular to the surface. |
-| 3 | **C** | A ray striking along the normal has zero inclination to it, making both incidence and reflection angles $0^\circ$. |
+| 3 | **C** | A ray striking along the normal has zero inclination to it, making both incidence and reflection angles 0^°. |
 | 4 | **B** | Plane mirrors produce virtual, erect images that match object size and exhibit lateral inversion. |
 | 5 | **C** | A concave mirror has an inward-curving reflective surface that converges parallel incident light rays. |
 | 6 | **B** | Convex mirrors diverge light to consistently produce virtual, erect, and diminished images. |
@@ -88,17 +88,17 @@
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** What is the geometric relationship between the angle of incidence ($\angle i$) and the angle of reflection ($\angle r$) according to the laws of reflection? *(Concept: Laws of Reflection Formula)*
-- **A)** $\angle i$ is always greater than $\angle r$
-- **B)** $\angle i$ is always equal to $\angle r$
-- **C)** $\angle i$ plus $\angle r$ always equals $90^\circ$
-- **D)** $\angle i$ is always less than $\angle r$
+**Q11.** What is the geometric relationship between the angle of incidence (∠ i) and the angle of reflection (∠ r) according to the laws of reflection? *(Concept: Laws of Reflection Formula)*
+- **A)** ∠ i is always greater than ∠ r
+- **B)** ∠ i is always equal to ∠ r
+- **C)** ∠ i plus ∠ r always equals 90^°
+- **D)** ∠ i is always less than ∠ r
 
-**Q12.** If a light ray strikes a plane mirror such that the angle it makes with the mirror surface (not the normal) is $35^\circ$, what is the angle of incidence? *(Concept: Angle Calculation)*
-- **A)** $35^\circ$
-- **B)** $45^\circ$
-- **C)** $55^\circ$
-- **D)** $90^\circ$
+**Q12.** If a light ray strikes a plane mirror such that the angle it makes with the mirror surface (not the normal) is 35^°, what is the angle of incidence? *(Concept: Angle Calculation)*
+- **A)** 35^°
+- **B)** 45^°
+- **C)** 55^°
+- **D)** 90^°
 
 **Q13.** Which of the following best describes the image distance relative to the object distance in the case of a plane mirror? *(Concept: Plane Mirror Properties)*
 - **A)** Image distance is greater than object distance
@@ -153,9 +153,9 @@
 ### Session 2 — Answer Key & Quick Revision Concept Table
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | The first law of reflection states that the angle of incidence equals the angle of reflection ($\angle i = \angle r$). |
-| 12 | **C** | The angle of incidence is measured from the normal, so it is $90^\circ - 35^\circ = 55^\circ$. |
-| 13 | **C** | In a plane mirror, the image forms as far behind the mirror as the object is in front of it ($\text{Image distance} = \text{Object distance}$). |
+| 11 | **B** | The first law of reflection states that the angle of incidence equals the angle of reflection (∠ i = ∠ r). |
+| 12 | **C** | The angle of incidence is measured from the normal, so it is 90^° - 35^° = 55^°. |
+| 13 | **C** | In a plane mirror, the image forms as far behind the mirror as the object is in front of it (Image distance = Object distance). |
 | 14 | **D** | A concave mirror curves inward and acts as a converging mirror for parallel rays of light. |
 | 15 | **B** | A convex mirror always forms a virtual, erect, and diminished image regardless of object position. |
 | 16 | **C** | A convex lens is thicker in the middle and thinner at the edges, functioning as a converging lens. |
@@ -210,17 +210,17 @@
 - **C)** Convex mirror; forms a virtual, erect, and diminished image with a wide view
 - **D)** Concave lens; diverges light to create a magnified virtual image
 
-**Q28.** A ray strikes a plane mirror such that the reflected ray is completely perpendicular ($90^\circ$) to the incident ray. What is the angle of incidence? *(Concept: Angle Calculation Numerical)*
-- **A)** $30^\circ$
-- **B)** $45^\circ$
-- **C)** $60^\circ$
-- **D)** $90^\circ$
+**Q28.** A ray strikes a plane mirror such that the reflected ray is completely perpendicular (90^°) to the incident ray. What is the angle of incidence? *(Concept: Angle Calculation Numerical)*
+- **A)** 30^°
+- **B)** 45^°
+- **C)** 60^°
+- **D)** 90^°
 
-**Q29.** An incident ray makes an angle of $35^\circ$ with the plane mirror surface (not the normal). What is the total angle between the incident ray and the reflected ray? *(Concept: Surface Angle Calculation)*
-- **A)** $55^\circ$
-- **B)** $70^\circ$
-- **C)** $90^\circ$
-- **D)** $110^\circ$
+**Q29.** An incident ray makes an angle of 35^° with the plane mirror surface (not the normal). What is the total angle between the incident ray and the reflected ray? *(Concept: Surface Angle Calculation)*
+- **A)** 55^°
+- **B)** 70^°
+- **C)** 90^°
+- **D)** 110^°
 
 **Q30.** Which of the following pairing of instruments and their primary optical components is **incorrect**? *(Concept: Optical Instrument Classification)*
 - **A)** Shaving mirror — Concave mirror
@@ -240,43 +240,43 @@
 | 25 | **B** | A convex lens acts as a magnifier by producing an enlarged virtual image of a nearby object. |
 | 26 | **B** | Cameras use converging convex lenses to project real, inverted images onto sensors. |
 | 27 | **C** | Convex security mirrors provide a diminished, wide-angle view of a large area from one corner. |
-| 28 | **B** | Since $\angle i + \angle r = 90^\circ$ and $\angle i = \angle r$, each angle equals $45^\circ$. |
-| 29 | **D** | Angle of incidence $= 90^\circ - 35^\circ = 55^\circ$; total angle between incident and reflected rays is $55^\circ + 55^\circ = 110^\circ$. |
+| 28 | **B** | Since ∠ i + ∠ r = 90^° and ∠ i = ∠ r, each angle equals 45^°. |
+| 29 | **D** | Angle of incidence = 90^° - 35^° = 55^°; total angle between incident and reflected rays is 55^° + 55^° = 110^°. |
 | 30 | **C** | A simple microscope or magnifying glass uses a *convex lens*, not a concave lens. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** A light ray strikes a plane mirror such that the angle it makes with the mirror surface is $40^\circ$. What is the numerical value of the angle of reflection? *(Concept: Angle Calculation Numerical)*
-- **A)** $40^\circ$
-- **B)** $50^\circ$
-- **C)** $90^\circ$
-- **D)** $80^\circ$
+**Q31.** A light ray strikes a plane mirror such that the angle it makes with the mirror surface is 40^°. What is the numerical value of the angle of reflection? *(Concept: Angle Calculation Numerical)*
+- **A)** 40^°
+- **B)** 50^°
+- **C)** 90^°
+- **D)** 80^°
 
-**Q32.** An incident ray strikes a plane mirror and the angle between the incident ray and the reflected ray is measured to be $70^\circ$. What is the angle of incidence? *(Concept: Incident and Reflected Ray Angle)*
-- **A)** $35^\circ$
-- **B)** $70^\circ$
-- **C)** $140^\circ$
-- **D)** $55^\circ$
+**Q32.** An incident ray strikes a plane mirror and the angle between the incident ray and the reflected ray is measured to be 70^°. What is the angle of incidence? *(Concept: Incident and Reflected Ray Angle)*
+- **A)** 35^°
+- **B)** 70^°
+- **C)** 140^°
+- **D)** 55^°
 
-**Q33. Two plane mirrors are placed perpendicular to each other ($90^\circ$). A light ray strikes the first mirror at an angle of incidence of $25^\circ$. When this ray reflects and strikes the second mirror, what angle does it make with the second mirror's normal? *(Concept: Multi-Mirror Reflection Numerical)*
-- **A)** $25^\circ$
-- **B)** $65^\circ$
-- **C)** $90^\circ$
-- **D)** $45^\circ$
+**Q33. Two plane mirrors are placed perpendicular to each other (90^°). A light ray strikes the first mirror at an angle of incidence of 25^°. When this ray reflects and strikes the second mirror, what angle does it make with the second mirror's normal? *(Concept: Multi-Mirror Reflection Numerical)*
+- **A)** 25^°
+- **B)** 65^°
+- **C)** 90^°
+- **D)** 45^°
 
-**Q34.** If a ray of light travels from an optically denser medium (like water) into an optically rarer medium (like air) at an angle of incidence greater than zero, how do the angle of incidence ($\angle i$) and the angle of refraction ($\angle r$) compare? *(Concept: Refraction Bending Analysis)*
-- **A)** $\angle i$ is always greater than $\angle r$
-- **B)** $\angle r$ is greater than $\angle i$ because light bends away from the normal
-- **C)** $\angle i$ equals $\angle r$ exactly like reflection
-- **D)** $\angle r$ is zero regardless of $\angle i$
+**Q34.** If a ray of light travels from an optically denser medium (like water) into an optically rarer medium (like air) at an angle of incidence greater than zero, how do the angle of incidence (∠ i) and the angle of refraction (∠ r) compare? *(Concept: Refraction Bending Analysis)*
+- **A)** ∠ i is always greater than ∠ r
+- **B)** ∠ r is greater than ∠ i because light bends away from the normal
+- **C)** ∠ i equals ∠ r exactly like reflection
+- **D)** ∠ r is zero regardless of ∠ i
 
-**Q35.** A student places an object $15\text{ cm}$ in front of a clean plane mirror. If the student moves the object $3\text{ cm}$ closer to the mirror, what is the new total distance between the object and its image? *(Concept: Plane Mirror Distance Numerical)*
-- **A)** $12\text{ cm}$
-- **B)** $15\text{ cm}$
-- **C)** $24\text{ cm}$
-- **D)** $30\text{ cm}$
+**Q35.** A student places an object 15 cm in front of a clean plane mirror. If the student moves the object 3 cm closer to the mirror, what is the new total distance between the object and its image? *(Concept: Plane Mirror Distance Numerical)*
+- **A)** 12 cm
+- **B)** 15 cm
+- **C)** 24 cm
+- **D)** 30 cm
 
 **Q36.** Which of the following sequential properties correctly describes the image formed when an object is placed very close to a concave mirror (within its focal length)? *(Concept: Concave Mirror Close-Range Properties)*
 - **A)** Real, inverted, and diminished
@@ -290,7 +290,7 @@
 - **C)** It is a plane glass sheet acting as a lens
 - **D)** It is a concave mirror disguised as a lens
 
-**Q38.** A ray of light passes through three transparent media of increasing optical density: Medium A (rarer) $\to$ Medium B (denser) $\to$ Medium C (densest). How does the path of the light ray change relative to the normal as it progresses? *(Concept: Sequential Refraction Reasoning)*
+**Q38.** A ray of light passes through three transparent media of increasing optical density: Medium A (rarer) \to Medium B (denser) \to Medium C (densest). How does the path of the light ray change relative to the normal as it progresses? *(Concept: Sequential Refraction Reasoning)*
 - **A)** Bends away from the normal in Medium B and further away in Medium C
 - **B)** Bends towards the normal in Medium B and further towards the normal in Medium C
 - **C)** Bends towards the normal in Medium B and away from the normal in Medium C
@@ -314,11 +314,11 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **B** | $\angle i = 90^\circ - 40^\circ = 50^\circ$; angle of reflection equals angle of incidence ($50^\circ$). |
-| 32 | **A** | Total angle between incident and reflected rays is $70^\circ$, so $\angle i = 70^\circ / 2 = 35^\circ$. |
-| 33 | **B** | Reflection angle is $25^\circ$; complementary angle with the perpendicular second mirror normal is $90^\circ - 25^\circ = 65^\circ$. |
-| 34 | **B** | When light travels from a denser to a rarer medium, it bends away from the normal, making $\angle r > \angle i$. |
-| 35 | **C** | New object distance = $12\text{ cm}$; image distance = $12\text{ cm}$, so total distance between object and image = $12 + 12 = 24\text{ cm}$. |
+| 31 | **B** | ∠ i = 90^° - 40^° = 50^°; angle of reflection equals angle of incidence (50^°). |
+| 32 | **A** | Total angle between incident and reflected rays is 70^°, so ∠ i = 70^° / 2 = 35^°. |
+| 33 | **B** | Reflection angle is 25^°; complementary angle with the perpendicular second mirror normal is 90^° - 25^° = 65^°. |
+| 34 | **B** | When light travels from a denser to a rarer medium, it bends away from the normal, making ∠ r > ∠ i. |
+| 35 | **C** | New object distance = 12 cm; image distance = 12 cm, so total distance between object and image = 12 + 12 = 24 cm. |
 | 36 | **B** | When an object is placed close to a concave mirror, it forms an enlarged, virtual, and erect image. |
 | 37 | **B** | A concave lens always forms a virtual, erect, and diminished image of a real object. |
 | 38 | **B** | Moving from a rarer to a denser medium (A to B, then B to C) causes light to bend towards the normal each time. |
@@ -351,7 +351,7 @@
 - **A)** The angle of incidence is always equal to the angle of reflection.
 - **B)** The angle of incidence is measured between the incident ray and the reflecting mirror surface.
 - **C)** The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.
-- **D)** If a ray strikes a mirror along the normal, both the angle of incidence and the angle of reflection are $0^\circ$.
+- **D)** If a ray strikes a mirror along the normal, both the angle of incidence and the angle of reflection are 0^°.
 
 **Q45.** Compare lenses and mirrors. Which of the following statements is **INCORRECT**? *(Concept: Lenses vs Mirrors Exception)*
 - **A)** A convex lens is thicker at the centre and thinner at the edges, acting as a converging lens.
@@ -399,7 +399,7 @@
 | 43 | **D** | Myopia is corrected using a *concave* lens, not a convex lens. |
 | 44 | **B** | The angle of incidence is measured from the *normal*, never from the mirror surface. |
 | 45 | **C** | Convex mirrors *diverge* parallel rays and form virtual foci behind the mirror, they do not converge them to a real focal point. |
-| 46 | **B** | In a plane mirror, image distance always strictly equals object distance ($\text{Image Distance} = \text{Object Distance}$). |
+| 46 | **B** | In a plane mirror, image distance always strictly equals object distance (Image Distance = Object Distance). |
 | 47 | **D** | Concave mirrors form virtual and magnified images only when the object is very close; for other positions, they form real images. |
 | 48 | **B** | A concave lens *can never* form a real image of a real object under any circumstance. |
 | 49 | **D** | When light travels from air (rarer) into water (denser), it bends *towards* the normal, not away from it. |
@@ -421,17 +421,17 @@
 - **C)** Both media have identical optical densities
 - **D)** Medium Y is a vacuum and Medium X is air
 
-**Q53.** A light ray strikes a plane mirror such that the angle between the incident ray and the reflective surface is $50^\circ$. What is the angle of reflection? *(Concept: Surface Angle Calculation)*
-- **A)** $50^\circ$
-- **B)** $90^\circ$
-- **C)** $40^\circ$
-- **D)** $100^\circ$
+**Q53.** A light ray strikes a plane mirror such that the angle between the incident ray and the reflective surface is 50^°. What is the angle of reflection? *(Concept: Surface Angle Calculation)*
+- **A)** 50^°
+- **B)** 90^°
+- **C)** 40^°
+- **D)** 100^°
 
-**Q54.** Two plane mirrors are placed perpendicular to each other ($90^\circ$). An incident ray strikes the first mirror at an angle of incidence of $40^\circ$. When this ray reflects onto the second mirror, what is the angle of reflection at the second mirror? *(Concept: Multi-Mirror Reflection Numerical)*
-- **A)** $40^\circ$
-- **B)** $50^\circ$
-- **C)** $90^\circ$
-- **D)** $10^\circ$
+**Q54.** Two plane mirrors are placed perpendicular to each other (90^°). An incident ray strikes the first mirror at an angle of incidence of 40^°. When this ray reflects onto the second mirror, what is the angle of reflection at the second mirror? *(Concept: Multi-Mirror Reflection Numerical)*
+- **A)** 40^°
+- **B)** 50^°
+- **C)** 90^°
+- **D)** 10^°
 
 **Q55.** *Assertion (A):* A convex mirror is universally preferred as a vehicle rear-view and side mirror.  
 *Reason (R):* A convex mirror converges parallel rays of sunlight to a single bright point, illuminating a large field of view. *(Concept: Assertion-Reason Convex Mirror)*
@@ -447,11 +447,11 @@
 - **C)** A is true, but R is false.
 - **D)** Both A and R are false.
 
-**Q57.** A student places a tiny object $10\text{ cm}$ in front of a flat plane mirror. If the student moves the mirror $2\text{ cm}$ closer to the stationary object, what is the new distance between the object and its newly formed image? *(Concept: Plane Mirror Distance Numerical)*
-- **A)** $10\text{ cm}$
-- **B)** $16\text{ cm}$
-- **C)** $20\text{ cm}$
-- **D)** $8\text{ cm}$
+**Q57.** A student places a tiny object 10 cm in front of a flat plane mirror. If the student moves the mirror 2 cm closer to the stationary object, what is the new distance between the object and its newly formed image? *(Concept: Plane Mirror Distance Numerical)*
+- **A)** 10 cm
+- **B)** 16 cm
+- **C)** 20 cm
+- **D)** 8 cm
 
 **Q58.** *Assertion (A):* A concave lens can never produce a real image of a real object.  
 *Reason (R):* A concave lens diverges incident parallel light rays, ensuring they never actually intersect in front of the lens. *(Concept: Assertion-Reason Concave Lens)*
@@ -466,11 +466,11 @@
 - **C)** Simple reading magnifying glass — Concave lens
 - **D)** Corrective lens for myopia — Concave lens
 
-**Q60.** An incident ray strikes a plane mirror and forms an angle of incidence of $x^\circ$. If the mirror is rotated slightly such that the angle of incidence becomes $(x + 15)^\circ$, by how many degrees does the total angle between the incident ray and the reflected ray increase? *(Concept: Advanced Reflection Rotation)*
-- **A)** $15^\circ$
-- **B)** $30^\circ$
-- **C)** $7.5^\circ$
-- **D)** $60^\circ$
+**Q60.** An incident ray strikes a plane mirror and forms an angle of incidence of x^°. If the mirror is rotated slightly such that the angle of incidence becomes (x + 15)^°, by how many degrees does the total angle between the incident ray and the reflected ray increase? *(Concept: Advanced Reflection Rotation)*
+- **A)** 15^°
+- **B)** 30^°
+- **C)** 7.5^°
+- **D)** 60^°
 
 ---
 
@@ -479,13 +479,13 @@
 | :--- | :---: | :--- |
 | 51 | **C** | Convex mirrors always produce virtual, erect, and diminished images regardless of object distance. |
 | 52 | **B** | Light bends towards the normal when traveling from an optically rarer medium (X) to an optically denser medium (Y). |
-| 53 | **C** | Angle of incidence $= 90^\circ - 50^\circ = 40^\circ$; hence, the angle of reflection is also $40^\circ$. |
-| 54 | **B** | First reflection angle $= 40^\circ$; angle with second normal $= 90^\circ - 40^\circ = 50^\circ$, making second angle of reflection $50^\circ$. |
+| 53 | **C** | Angle of incidence = 90^° - 50^° = 40^°; hence, the angle of reflection is also 40^°. |
+| 54 | **B** | First reflection angle = 40^°; angle with second normal = 90^° - 40^° = 50^°, making second angle of reflection 50^°. |
 | 55 | **C** | A is true (wider field of view), but R is false because convex mirrors *diverge* (not converge) light. |
 | 56 | **A** | Refraction away from the normal when moving from denser water to rarer air makes the pool bottom appear shallower. |
-| 57 | **B** | Object-to-mirror distance is now $8\text{ cm}$, so image distance is $8\text{ cm}$; total distance between object and image $= 8 + 8 = 16\text{ cm}$. |
+| 57 | **B** | Object-to-mirror distance is now 8 cm, so image distance is 8 cm; total distance between object and image = 8 + 8 = 16 cm. |
 | 58 | **A** | Concave lenses diverge light rays, meaning refracted rays never meet physically to form real images. |
 | 59 | **C** | A simple reading magnifying glass uses a *convex lens*, not a concave lens. |
-| 60 | **B** | Increasing the angle of incidence by $15^\circ$ increases the angle of reflection by $15^\circ$, adding a total of $30^\circ$ between the rays. |
+| 60 | **B** | Increasing the angle of incidence by 15^° increases the angle of reflection by 15^°, adding a total of 30^° between the rays. |
 
 ---

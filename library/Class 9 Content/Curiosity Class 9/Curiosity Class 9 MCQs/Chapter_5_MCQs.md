@@ -30,9 +30,9 @@
 
 **Q4.** Why do particles of a true solution not scatter a beam of light? *(Concept: True Solutions & Tyndall Effect)*
 - **A)** Because they are unstable and settle down over time.
-- **B)** Because their particle size is extremely small (less than $1\text{ nm}$).
+- **B)** Because their particle size is extremely small (less than 1 nm).
 - **C)** Because they possess a non-uniform composition.
-- **D)** Because they have a particle size greater than $100\text{ nm}$.
+- **D)** Because they have a particle size greater than 100 nm.
 
 **Q5.** What is the term for the phenomenon by which colloidal particles scatter a beam of visible light? *(Concept: Tyndall Effect)*
 - **A)** Brownian motion
@@ -42,7 +42,7 @@
 
 **Q6.** Which of the following statements is true regarding suspensions? *(Concept: Suspensions)*
 - **A)** Suspensions are very stable and their particles never settle down.
-- **B)** Suspension particles are smaller than $1\text{ nm}$.
+- **B)** Suspension particles are smaller than 1 nm.
 - **C)** Suspensions are unstable, and their particles settle down when left undisturbed.
 - **D)** Suspensions always show a clear homogeneous appearance.
 
@@ -79,7 +79,7 @@
 | 1 | **B** | A pure substance is characterized by a single type of constituent particle with a fixed chemical composition and definite properties. |
 | 2 | **A** | A mixture contains two or more pure substances in any proportion while retaining their individual chemical identities. |
 | 3 | **C** | Salt dissolved in water forms a uniform, single-phase solution, making it a classic example of a homogeneous mixture. |
-| 4 | **B** | True solution particles are sub-microscopic (less than $1\text{ nm}$), which is too small to interact with and scatter light waves. |
+| 4 | **B** | True solution particles are sub-microscopic (less than 1 nm), which is too small to interact with and scatter light waves. |
 | 5 | **C** | The scattering of light by relatively large colloidal-sized particles is known as the Tyndall effect. |
 | 6 | **C** | Suspensions are heterogeneous and unstable mixtures whose suspended particles eventually settle down under gravity. |
 | 7 | **C** | In liquid aerosols, emulsions (like milk), and sols (like paint), liquid acts as the dispersing medium. |
@@ -104,10 +104,10 @@
 - **D)** A system where components completely lose their individual physical and chemical properties.
 
 **Q13.** What is the upper limit of particle size in a true solution? *(Concept: True Solutions & Particle Size)*
-- **A)** Less than $1\text{ nm}$
-- **B)** Between $1\text{ nm}$ and $100\text{ nm}$
-- **C)** Greater than $100\text{ nm}$
-- **D)** Exactly $500\text{ nm}$
+- **A)** Less than 1 nm
+- **B)** Between 1 nm and 100 nm
+- **C)** Greater than 100 nm
+- **D)** Exactly 500 nm
 
 **Q14.** Which of the following mixtures is classified as a colloid where a liquid is dispersed in a gas? *(Concept: Aerosols & Colloids)*
 - **A)** Milk
@@ -159,7 +159,7 @@
 | :--- | :---: | :--- |
 | 11 | **B** | A pure substance is defined as having a fixed chemical composition and a single type of constituent particle. |
 | 12 | **B** | Mixtures retain the individual chemical properties of their constituent pure substances combined in any proportion. |
-| 13 | **A** | True solutions contain extremely small particles with a diameter of less than $1\text{ nm}$. |
+| 13 | **A** | True solutions contain extremely small particles with a diameter of less than 1 nm. |
 | 14 | **B** | Fog is an aerosol where liquid droplets are dispersed in a gas medium. |
 | 15 | **C** | Centrifugation relies on rapid rotation to force denser particles outward/downward while lighter stay atop. |
 | 16 | **C** | A separating funnel uses density differences to separate immiscible liquid layers. |
@@ -208,7 +208,7 @@
 - **C)** Distillation of petroleum fractions
 - **D)** Settling of sand at the bottom of muddy water
 
-**Q27.** When a mixture of iron filings and sulphur powder is heated strongly in a china dish, the resulting greyish-black mass ($\text{FeS}$) behaves as a: *(Concept: Mixtures vs Compounds Behavior)*
+**Q27.** When a mixture of iron filings and sulphur powder is heated strongly in a china dish, the resulting greyish-black mass (FeS) behaves as a: *(Concept: Mixtures vs Compounds Behavior)*
 - **A)** Homogeneous mixture separable by a magnet
 - **B)** Heterogeneous mixture of two elements
 - **C)** Chemical compound with fixed properties
@@ -227,8 +227,8 @@
 - **D)** Vinegar in water
 
 **Q30.** Why does a true solution of table salt in water fail to exhibit the Tyndall effect? *(Concept: True Solution Particle Size)*
-- **A)** Because its particles are larger than $100\text{ nm}$ and settle down quickly.
-- **B)** Because its constituent particles are sub-microscopic and smaller than $1\text{ nm}$, allowing light to pass unscattered.
+- **A)** Because its particles are larger than 100 nm and settle down quickly.
+- **B)** Because its constituent particles are sub-microscopic and smaller than 1 nm, allowing light to pass unscattered.
 - **C)** Because salt absorbs all visible light completely.
 - **D)** Because water molecules chemically destroy the light beam.
 
@@ -243,10 +243,10 @@
 | 24 | **C** | Evaporation can decompose heat-sensitive solids and fails to remove soluble impurities, both of which are prevented during crystallisation. |
 | 25 | **B** | Components with higher solubility in the mobile phase travel faster and higher up the stationary filter paper. |
 | 26 | **A** | Washing machines spin rapidly to force denser water molecules outward through small pores, applying centrifugal principles. |
-| 27 | **C** | Heating iron and sulphur initiates a chemical reaction, yielding a new compound ($\text{FeS}$) with fixed composition and altered properties. |
+| 27 | **C** | Heating iron and sulphur initiates a chemical reaction, yielding a new compound (FeS) with fixed composition and altered properties. |
 | 28 | **B** | Insoluble sand particles are retained on the filter paper as residue, while dissolved salt passes through as filtrate. |
 | 29 | **C** | Chalk powder does not dissolve in water; it forms an unstable suspension whose particles eventually settle down. |
-| 30 | **B** | True solution particles are extremely tiny ($<1\text{ nm}$) and cannot scatter visible light rays. |
+| 30 | **B** | True solution particles are extremely tiny (<1 nm) and cannot scatter visible light rays. |
 
 ---
 
@@ -259,10 +259,10 @@
 - **D)** Both Liquid A and Liquid B are colloidal solutions.
 
 **Q32.** An analytical chemistry student is given a solid mixture containing camphor, common salt, and fine sand. To separate these three components effectively, which of the following correct sequential steps must be performed? *(Concept: Multi-step Separation Sequence)*
-- **A)** Dissolve in water $\rightarrow$ Filter out sand $\rightarrow$ Sublimation of camphor $\rightarrow$ Evaporation
-- **B)** Sublimation to remove camphor $\rightarrow$ Add water and stir $\rightarrow$ Filtration to remove sand $\rightarrow$ Evaporation/Crystallisation to obtain salt
-- **C)** Filtration $\rightarrow$ Sublimation $\rightarrow$ Distillation
-- **D)** Evaporation $\rightarrow$ Centrifugation $\rightarrow$ Sublimation
+- **A)** Dissolve in water → Filter out sand → Sublimation of camphor → Evaporation
+- **B)** Sublimation to remove camphor → Add water and stir → Filtration to remove sand → Evaporation/Crystallisation to obtain salt
+- **C)** Filtration → Sublimation → Distillation
+- **D)** Evaporation → Centrifugation → Sublimation
 
 **Q33.** A laboratory sample containing a dissolved solid has decomposed slightly and retained soluble colored impurities upon heating to complete dryness. Which alternative separation method should have been utilized to yield pure solid crystals without decomposition or soluble impurity retention? *(Concept: Evaporation vs Crystallisation)*
 - **A)** Simple Distillation
@@ -270,23 +270,23 @@
 - **C)** Crystallisation
 - **D)** Centrifugation
 
-**Q34.** Two miscible liquids, Liquid X (boiling point $65^\circ\text{C}$) and Liquid Y (boiling point $100^\circ\text{C}$), are mixed together. The boiling point difference between them is $35^\circ\text{C}$ (which is $>25\text{ K}$). Which standard laboratory apparatus setup is most appropriate for separating them efficiently? *(Concept: Selection of Distillation Technique)*
+**Q34.** Two miscible liquids, Liquid X (boiling point 65^°C) and Liquid Y (boiling point 100^°C), are mixed together. The boiling point difference between them is 35^°C (which is >25 K). Which standard laboratory apparatus setup is most appropriate for separating them efficiently? *(Concept: Selection of Distillation Technique)*
 - **A)** Separating funnel apparatus
 - **B)** Simple distillation apparatus with a Liebig condenser
 - **C)** Centrifuge machine with test tubes
 - **D)** Filter paper and funnel assembly
 
-**Q35.** When iron filings and sulphur powder are mixed at room temperature without heating, a magnetic separation easily pulls out the iron. However, after heating the mixture strongly in a china dish, a black mass ($\text{FeS}$) is formed that fails to respond to a magnet. What does this analytical contrast demonstrate? *(Concept: Mixtures vs Compounds Properties)*
+**Q35.** When iron filings and sulphur powder are mixed at room temperature without heating, a magnetic separation easily pulls out the iron. However, after heating the mixture strongly in a china dish, a black mass (FeS) is formed that fails to respond to a magnet. What does this analytical contrast demonstrate? *(Concept: Mixtures vs Compounds Properties)*
 - **A)** Heating transforms a chemical compound back into a physical mixture.
 - **B)** A mixture retains the individual magnetic properties of its components, whereas a newly formed compound exhibits entirely new chemical and physical properties.
 - **C)** Sulphur becomes magnetic upon heating.
 - **D)** Iron dissolves completely in sulphur during heating.
 
-**Q36.** In an aqueous solution of copper sulphate, if the total mass of the solution is $200\text{ g}$ and it contains $40\text{ g}$ of copper sulphate ($\text{CuSO}_4$) dissolved in water, what is the mass percentage of the solute? *(Concept: Concentration Calculations)*
-- **A)** $10\%$
-- **B)** $20\%$
-- **C)** $25\%$
-- **D)** $40\%$
+**Q36.** In an aqueous solution of copper sulphate, if the total mass of the solution is 200 g and it contains 40 g of copper sulphate (CuSO_4) dissolved in water, what is the mass percentage of the solute? *(Concept: Concentration Calculations)*
+- **A)** 10\%
+- **B)** 20\%
+- **C)** 25\%
+- **D)** 40\%
 
 **Q37.** A biology student analyzes blood and milk samples in a laboratory. Both appear opaque and uniform to the naked eye. Upon placing them in a specialized laboratory machine that spins rapidly, the components separate based on density differences. What physical principle and machine are being utilized? *(Concept: Centrifugation Principle & Application)*
 - **A)** Sublimation using a burner
@@ -306,7 +306,7 @@
 - **C)** Kerosene undergoes sublimation, while acetone undergoes evaporation.
 - **D)** Water reacts chemically with acetone but not with kerosene.
 
-**Q40.** Examine the physical properties of particle size across three distinct dispersion types: Solution ($<1\text{ nm}$), Colloid ($1\text{ nm}$ to $100\text{ nm}$), and Suspension ($>100\text{ nm}$). Based on these size boundaries, why do suspension particles settle down over time while colloidal particles remain permanently suspended? *(Concept: Particle Size & Stability Analysis)*
+**Q40.** Examine the physical properties of particle size across three distinct dispersion types: Solution (<1 nm), Colloid (1 nm to 100 nm), and Suspension (>100 nm). Based on these size boundaries, why do suspension particles settle down over time while colloidal particles remain permanently suspended? *(Concept: Particle Size & Stability Analysis)*
 - **A)** Suspension particles are large and heavy enough for gravity to pull them down, whereas colloidal particles are sufficiently small to experience continuous thermal (Brownian) motion that prevents settling.
 - **B)** Colloidal particles repel each other magnetically, whereas suspension particles attract each other.
 - **C)** Suspension particles dissolve completely into the solvent over time.
@@ -321,9 +321,9 @@
 | 31 | **B** | True solutions do not scatter light (invisible path), whereas colloidal systems exhibit the Tyndall effect (visible path). |
 | 32 | **B** | Sublimation removes camphor first, then water dissolves salt leaving insoluble sand behind via filtration, followed by crystallisation. |
 | 33 | **C** | Crystallisation prevents heat decomposition and excludes soluble impurities, unlike evaporation to dryness. |
-| 34 | **B** | A boiling point difference of $35^\circ\text{C}$ ($>25\text{ K}$) allows clean separation using a standard simple distillation apparatus. |
+| 34 | **B** | A boiling point difference of 35^°C (>25 K) allows clean separation using a standard simple distillation apparatus. |
 | 35 | **B** | Physical mixtures retain component properties (magnetism), whereas chemical compounds form new properties. |
-| 36 | **B** | Mass percentage = $(\text{Mass of solute} / \text{Mass of solution}) \times 100 = (40 / 200) \times 100 = 20\%$. |
+| 36 | **B** | Mass percentage = (Mass of solute / Mass of solution) × 100 = (40 / 200) × 100 = 20\%. |
 | 37 | **B** | Centrifugation forces denser particles downward under rapid spinning in a centrifuge machine. |
 | 38 | **B** | Components with higher solubility in the mobile phase and lower adsorption travel faster and higher up the paper. |
 | 39 | **B** | Kerosene and water are immiscible (separate layers), whereas acetone and water are miscible (need boiling point distillation). |
@@ -343,12 +343,12 @@
 - **A)** True solutions are completely homogeneous and stable.
 - **B)** Colloidal particles are large enough to scatter a beam of visible light.
 - **C)** Suspensions are heterogeneous mixtures whose particles never settle down over time.
-- **D)** The particle size in a true solution is less than $1\text{ nm}$.
+- **D)** The particle size in a true solution is less than 1 nm.
 
 **Q43.** A laboratory technician evaluates various separation techniques. Which pairing of technique and separation principle is **INCORRECT**? *(Concept: Separation Techniques Principles)*
 - **A)** Centrifugation — Separation based on differences in density when spun rapidly.
 - **B)** Sublimation — Separation of volatile components from non-volatile components via direct vaporisation of a solid.
-- **C)** Simple Distillation — Separation of miscible liquids having a boiling point difference of less than $25\text{ K}$.
+- **C)** Simple Distillation — Separation of miscible liquids having a boiling point difference of less than 25 K.
 - **D)** Separating Funnel — Separation of two immiscible liquids forming distinct layers.
 
 **Q44.** In an experiment involving paper chromatography, a student makes several claims about the stationary and mobile phases. Which claim is **INCORRECT**? *(Concept: Paper Chromatography Traps)*
@@ -359,7 +359,7 @@
 
 **Q45.** Consider the heating of an iron and sulphur powder mixture versus iron filings and sulphur powder mixed at room temperature. Which of the following statements is **INCORRECT**? *(Concept: Mixtures vs Compounds Traps)*
 - **A)** Unheated iron and sulphur mixture can be separated easily using a bar magnet.
-- **B)** The heated product ($\text{FeS}$) is a chemical compound with properties identical to uncombined iron and sulphur.
+- **B)** The heated product (FeS) is a chemical compound with properties identical to uncombined iron and sulphur.
 - **C)** The unheated mixture is heterogeneous and non-uniform in its properties across different regions if not thoroughly mixed.
 - **D)** The heated black mass does not respond magnetically in the same way free iron filings do.
 
@@ -383,16 +383,16 @@
 - **D)** Foam and soap lather are sols where a solid is dispersed in a liquid.
 
 **Q48.** Regarding the Tyndall effect exhibited by different types of mixtures, which statement is **INCORRECT**? *(Concept: Tyndall Effect Traps)*
-- **A)** True solutions fail to exhibit the Tyndall effect because their particle size is extremely minute ($<1\text{ nm}$).
-- **B)** Colloidal solutions consistently exhibit the Tyndall effect due to particle dimensions ranging between $1\text{ nm}$ and $100\text{ nm}$.
+- **A)** True solutions fail to exhibit the Tyndall effect because their particle size is extremely minute (<1 nm).
+- **B)** Colloidal solutions consistently exhibit the Tyndall effect due to particle dimensions ranging between 1 nm and 100 nm.
 - **C)** Suspensions never scatter light under any circumstance because their particles are too large to interact with light waves.
 - **D)** The path of a laser beam becomes visible when passed through a colloidal dispersion like soapy water.
 
 **Q49.** A laboratory team attempts to separate various liquid-liquid mixtures. Which pairing of mixture type and required separation apparatus/technique is **INCORRECT**? *(Concept: Liquid-Liquid Separation Traps)*
-- **A)** Kerosene oil and water $\rightarrow$ Separating Funnel
-- **B)** Acetone and water (boiling point difference $>25\text{ K}$) $\rightarrow$ Simple Distillation setup
-- **C)** Two miscible liquids with a boiling point difference of $15\text{ K}$ $\rightarrow$ Simple Distillation setup
-- **D)** Different pigments dissolved in plant extract $\rightarrow$ Paper chromatography
+- **A)** Kerosene oil and water → Separating Funnel
+- **B)** Acetone and water (boiling point difference >25 K) → Simple Distillation setup
+- **C)** Two miscible liquids with a boiling point difference of 15 K → Simple Distillation setup
+- **D)** Different pigments dissolved in plant extract → Paper chromatography
 
 **Q50.** Which of the following general properties of mixtures is **INCORRECT**? *(Concept: General Properties of Mixtures)*
 - **A)** Mixtures can be homogeneous or heterogeneous in nature.
@@ -408,13 +408,13 @@
 | :--- | :---: | :--- |
 | 41 | **B** | Mixtures do not have a fixed composition or mass ratio; components combine in any proportion. |
 | 42 | **C** | Suspensions are unstable heterogeneous mixtures whose particles **settle down** over time when left undisturbed. |
-| 43 | **C** | Simple distillation is used for miscible liquids with boiling point differences **greater than $25\text{ K}$**, whereas fractional distillation is for smaller differences. |
+| 43 | **C** | Simple distillation is used for miscible liquids with boiling point differences **greater than 25 K**, whereas fractional distillation is for smaller differences. |
 | 44 | **C** | Components with higher solubility in the mobile phase travel **faster and higher** up the paper, not slower. |
-| 45 | **B** | The heated product ($\text{FeS}$) is a compound possessing entirely **new properties**, unlike the uncombined starting elements. |
+| 45 | **B** | The heated product (FeS) is a compound possessing entirely **new properties**, unlike the uncombined starting elements. |
 | 46 | **B** | Soluble impurities **remain dissolved** in the mother liquor during evaporation to dryness, contaminating the recovered residue. |
 | 47 | **D** | Foam and soap lather are types of **foams** (gas dispersed in a liquid), not solid sols. |
 | 48 | **C** | Suspensions **may** scatter light if their particles are large enough, though true solutions never do. |
-| 49 | **C** | Miscible liquids with a small boiling point difference ($<25\text{ K}$) require **fractional distillation**, not simple distillation. |
+| 49 | **C** | Miscible liquids with a small boiling point difference (<25 K) require **fractional distillation**, not simple distillation. |
 | 50 | **B** | Formation of a physical mixture is generally **unaccompanied by any energy change** (no chemical reaction occurs). |
 
 ---
@@ -428,7 +428,7 @@
 - **D)** Simple Distillation
 
 **Q52.** Assertion (A): A true solution of copper sulphate in water does not exhibit the Tyndall effect.  
-Reason (R): The constituent particles of a true solution have a particle size greater than $100\text{ nm}$ which allows light to pass straight through. *(Concept: Tyndall Effect & Particle Size Assertion)*
+Reason (R): The constituent particles of a true solution have a particle size greater than 100 nm which allows light to pass straight through. *(Concept: Tyndall Effect & Particle Size Assertion)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -437,7 +437,7 @@ Reason (R): The constituent particles of a true solution have a particle size gr
 **Q53.** Which of the following pairs of separation techniques and their primary physical applications is **INCORRECT**? *(Concept: Separation Techniques Mapping)*
 - **A)** Separating Funnel — Separation of immiscible liquid-liquid mixtures like oil and water
 - **B)** Centrifugation — Separation of cream from milk based on density differences
-- **C)** Simple Distillation — Separation of miscible liquids with boiling point differences less than $25\text{ K}$
+- **C)** Simple Distillation — Separation of miscible liquids with boiling point differences less than 25 K
 - **D)** Sublimation — Separation of volatile solids like camphor from non-volatile impurities like salt
 
 **Q54.** Assertion (A): Crystallisation is considered superior to simple evaporation for obtaining pure solid crystals from impure samples.  
@@ -450,11 +450,11 @@ Reason (R): Evaporation can decompose heat-sensitive substances and leaves solub
 **Q55.** What occurs when a mixture of iron filings and sulphur powder is strongly heated in a china dish? *(Concept: Mixtures vs Compounds Chemical Change)*
 - **A)** A heterogeneous mixture is formed whose components can be separated easily by a magnet.
 - **B)** A homogeneous mixture is formed that retains the individual magnetic properties of iron.
-- **C)** A new chemical compound ($\text{FeS}$) is formed with entirely different properties from its constituent elements.
+- **C)** A new chemical compound (FeS) is formed with entirely different properties from its constituent elements.
 - **D)** The iron melts while the sulphur sublimes directly into gas without any chemical bonding.
 
 **Q56.** Assertion (A): Milk is classified as a colloidal solution and clearly exhibits the Tyndall effect.  
-Reason (R): Colloidal particles are large enough ($1\text{ nm}$ to $100\text{ nm}$) to scatter a beam of visible light passing through them. *(Concept: Colloids & Tyndall Effect Assertion)*
+Reason (R): Colloidal particles are large enough (1 nm to 100 nm) to scatter a beam of visible light passing through them. *(Concept: Colloids & Tyndall Effect Assertion)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
@@ -479,7 +479,7 @@ Reason (R): The proportion of gases in air varies slightly from place to place, 
 - **C)** Suspension
 - **D)** Aerosol Colloid
 
-**Q60.** Assertion (A): Fractional distillation is preferred over simple distillation when separating miscible liquids with boiling point differences less than $25\text{ K}$.  
+**Q60.** Assertion (A): Fractional distillation is preferred over simple distillation when separating miscible liquids with boiling point differences less than 25 K.  
 Reason (R)**:** A fractionating column packed with glass beads provides surfaces for vapours to condense and re-evaporate repeatedly, facilitating efficient separation. *(Concept: Distillation Techniques Assertion)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
@@ -493,14 +493,14 @@ Reason (R)**:** A fractionating column packed with glass beads provides surfaces
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
 | 51 | **B** | Paper chromatography relies on differential adsorption and solubility of components in a stationary medium. |
-| 52 | **C** | Statement (A) is true, but (R) is false because true solution particle size is $<1\text{ nm}$, not $>100\text{ nm}$. |
-| 53 | **C** | Simple distillation is for boiling point differences $>25\text{ K}$; fractional distillation is used for differences $<25\text{ K}$. |
+| 52 | **C** | Statement (A) is true, but (R) is false because true solution particle size is <1 nm, not >100 nm. |
+| 53 | **C** | Simple distillation is for boiling point differences >25 K; fractional distillation is used for differences <25 K. |
 | 54 | **A** | Crystallisation prevents thermal decomposition and excludes soluble impurities unlike evaporation to dryness. |
-| 55 | **C** | Heating iron and sulphur forms $\text{FeS}$ (a compound) with fixed composition and new properties. |
-| 56 | **A** | Milk is a colloid with particle sizes ranging from $1\text{ nm}$ to $100\text{ nm}$, causing light scattering (Tyndall effect). |
+| 55 | **C** | Heating iron and sulphur forms FeS (a compound) with fixed composition and new properties. |
+| 56 | **A** | Milk is a colloid with particle sizes ranging from 1 nm to 100 nm, causing light scattering (Tyndall effect). |
 | 57 | **B** | The filter paper acts as the stationary phase, while the solvent rising via capillary action is the mobile phase. |
 | 58 | **A** | Air is a mixture because its components retain individual properties and can be separated physically. |
-| 59 | **C** | Suspensions are unstable heterogeneous mixtures whose large particles ($>100\text{ nm}$) settle down over time. |
+| 59 | **C** | Suspensions are unstable heterogeneous mixtures whose large particles (>100 nm) settle down over time. |
 | 60 | **A** | Glass beads in a fractionating column allow continuous condensation-evaporation cycles for close-boiling liquids. |
 
 ---
