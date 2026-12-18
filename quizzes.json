@@ -409,9 +409,10 @@
               "id": "mathematics-practice-set-1",
               "title": "Mathematics Practice Set 1",
               "description": "Comprehensive Class 8 practice covering algebra, geometry, numbers, and proportional reasoning.",
-              "quizFile": null,
-              "notesFile": null,
-              "practiceFile": "notes/practice_set/Class 8 Mathematics – Practice Set 1.pdf"
+              "quizFile": "library/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 MCQs/Chapter_1_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 Notes/Chapter_1_Notes.pdf",
+              "practiceFile": "notes/practice_set/Class 8 Mathematics – Practice Set 1.pdf",
+              "solutionsFile": "notes/pdf/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 Solution/Chapter_1_Solutions.pdf"
             },
             {
               "id": "quadrilaterals",
@@ -433,9 +434,10 @@
               "id": "ganita-prakash-chapters-1-to-7",
               "title": "Ganita Prakash: Chapters 1 to 7",
               "description": "Comprehensive NCERT Ganita Prakash Class 8 Mathematics practice worksheet.",
-              "quizFile": null,
-              "notesFile": null,
-              "practiceFile": "notes/practice_set/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf"
+              "quizFile": "library/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 MCQs/Chapter_7_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 Notes/Chapter_7_Notes.pdf",
+              "practiceFile": "notes/practice_set/Ganita_Prakash_Class_8_Mathematics_Worksheet.pdf",
+              "solutionsFile": "notes/pdf/Class 8 Content/NCERT Maths Class 8/NCERT Maths Class 8 Solution/Chapter_7_Solutions.pdf"
             },
             {
               "id": "ncert-8-maths-ch1",
@@ -587,33 +589,37 @@
               "id": "exploring-forces",
               "title": "Chapter 5: Exploring Forces",
               "description": "Class 8 Science notes and question bank on exploring forces.",
-              "quizFile": null,
-              "notesFile": "notes/Class_8_Science_Chapter_5_Exploring_Forces_Notes.pdf",
-              "practiceFile": null
+              "quizFile": "library/Class 8 Content/Curiosity Class 8/Curiosity Class 8 MCQs/Chapter_5_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Notes/Chapter_5_Notes.pdf",
+              "practiceFile": null,
+              "solutionsFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Solution/Chapter_5_Solutions.pdf"
             },
             {
               "id": "nature-of-matter",
               "title": "Chapter 8: Nature of Matter",
               "description": "Class 8 Science MCQ practice on elements, compounds, mixtures, and separation methods.",
-              "quizFile": "content/nature_of_matter_class8.md",
-              "notesFile": "notes/Class_8_Science_Chapter_8_Nature_of_Matter_Notes.pdf",
-              "practiceFile": null
+              "quizFile": "library/Class 8 Content/Curiosity Class 8/Curiosity Class 8 MCQs/Chapter_8_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Notes/Chapter_8_Notes.pdf",
+              "practiceFile": null,
+              "solutionsFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Solution/Chapter_8_Solutions.pdf"
             },
             {
               "id": "solutes-solvents-solutions",
               "title": "Chapter 9: Solutes, Solvents and Solutions",
               "description": "Class 8 Science MCQ practice on solutions, solubility, concentration, and density.",
-              "quizFile": "content/world_of_solute_solvent_and_mixtures_class8.md",
-              "notesFile": "notes/Class_8_Science_Chapter_9_Solutes_Solvents_Solutions_Notes.pdf",
-              "practiceFile": null
+              "quizFile": "library/Class 8 Content/Curiosity Class 8/Curiosity Class 8 MCQs/Chapter_9_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Notes/Chapter_9_Notes.pdf",
+              "practiceFile": null,
+              "solutionsFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Solution/Chapter_9_Solutions.pdf"
             },
             {
               "id": "light-mirrors-lenses",
               "title": "Chapter 10: Light, Mirrors and Lenses",
               "description": "Class 8 Science MCQ practice on reflection, mirrors, lenses, and image formation.",
-              "quizFile": "content/Class8_mirror_and_lenses.md",
-              "notesFile": "notes/Class_8_Science_Chapter_10_Light_Mirrors_Lenses_Notes.pdf",
-              "practiceFile": null
+              "quizFile": "library/Class 8 Content/Curiosity Class 8/Curiosity Class 8 MCQs/Chapter_10_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Notes/Chapter_10_Notes.pdf",
+              "practiceFile": null,
+              "solutionsFile": "notes/pdf/Class 8 Content/Curiosity Class 8/Curiosity Class 8 Solution/Chapter_10_Solutions.pdf"
             },
             {
               "id": "light-and-spherical-mirrors",
@@ -823,7 +829,7 @@
               "id": "ncert-9-maths-ch2",
               "title": "Chapter 2",
               "description": "NCERT Class 9 Mathematics Chapter 2 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 MCQs/Chapter_2_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 Solution/Chapter_2_Solutions.pdf",
               "practiceFile": null
@@ -832,7 +838,7 @@
               "id": "ncert-9-maths-ch3",
               "title": "Chapter 3",
               "description": "NCERT Class 9 Mathematics Chapter 3 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 MCQs/Chapter_3_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 Solution/Chapter_3_Solutions.pdf",
               "practiceFile": null
@@ -841,7 +847,7 @@
               "id": "ncert-9-maths-ch4",
               "title": "Chapter 4",
               "description": "NCERT Class 9 Mathematics Chapter 4 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 MCQs/Chapter_4_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 Solution/Chapter_4_Solutions.pdf",
               "practiceFile": null
@@ -859,7 +865,7 @@
               "id": "ncert-9-maths-ch6",
               "title": "Chapter 6",
               "description": "NCERT Class 9 Mathematics Chapter 6 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 MCQs/Chapter_6_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 9 Content/NCERT Maths Class 9/NCERT Maths Class 9 Solution/Chapter_6_Solutions.pdf",
               "practiceFile": null
@@ -1042,7 +1048,7 @@
               "id": "ncert-10-maths-ch1",
               "title": "Chapter 1",
               "description": "NCERT Class 10 Mathematics Chapter 1 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_1_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_1_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_1_Solutions.pdf",
               "practiceFile": null
@@ -1051,7 +1057,7 @@
               "id": "ncert-10-maths-ch2",
               "title": "Chapter 2",
               "description": "NCERT Class 10 Mathematics Chapter 2 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_2_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_2_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_2_Solutions.pdf",
               "practiceFile": null
@@ -1060,7 +1066,7 @@
               "id": "ncert-10-maths-ch3",
               "title": "Chapter 3",
               "description": "NCERT Class 10 Mathematics Chapter 3 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_3_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_3_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_3_Solutions.pdf",
               "practiceFile": null
@@ -1069,7 +1075,7 @@
               "id": "ncert-10-maths-ch4",
               "title": "Chapter 4",
               "description": "NCERT Class 10 Mathematics Chapter 4 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_4_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_4_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_4_Solutions.pdf",
               "practiceFile": null
@@ -1078,7 +1084,7 @@
               "id": "ncert-10-maths-ch5",
               "title": "Chapter 5",
               "description": "NCERT Class 10 Mathematics Chapter 5 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_5_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_5_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_5_Solutions.pdf",
               "practiceFile": null
@@ -1087,7 +1093,7 @@
               "id": "ncert-10-maths-ch6",
               "title": "Chapter 6",
               "description": "NCERT Class 10 Mathematics Chapter 6 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_6_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_6_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_6_Solutions.pdf",
               "practiceFile": null
@@ -1096,7 +1102,7 @@
               "id": "ncert-10-maths-ch7",
               "title": "Chapter 7",
               "description": "NCERT Class 10 Mathematics Chapter 7 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_7_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_7_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_7_Solutions.pdf",
               "practiceFile": null
@@ -1105,7 +1111,7 @@
               "id": "ncert-10-maths-ch8",
               "title": "Chapter 8",
               "description": "NCERT Class 10 Mathematics Chapter 8 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_8_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_8_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_8_Solutions.pdf",
               "practiceFile": null
@@ -1114,7 +1120,7 @@
               "id": "ncert-10-maths-ch9",
               "title": "Chapter 9",
               "description": "NCERT Class 10 Mathematics Chapter 9 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_9_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_9_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_9_Solutions.pdf",
               "practiceFile": null
@@ -1123,7 +1129,7 @@
               "id": "ncert-10-maths-ch10",
               "title": "Chapter 10",
               "description": "NCERT Class 10 Mathematics Chapter 10 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_10_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_10_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_10_Solutions.pdf",
               "practiceFile": null
@@ -1132,7 +1138,7 @@
               "id": "ncert-10-maths-ch11",
               "title": "Chapter 11",
               "description": "NCERT Class 10 Mathematics Chapter 11 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_11_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_11_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_11_Solutions.pdf",
               "practiceFile": null
@@ -1141,7 +1147,7 @@
               "id": "ncert-10-maths-ch12",
               "title": "Chapter 12",
               "description": "NCERT Class 10 Mathematics Chapter 12 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_12_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_12_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_12_Solutions.pdf",
               "practiceFile": null
@@ -1150,7 +1156,7 @@
               "id": "ncert-10-maths-ch13",
               "title": "Chapter 13",
               "description": "NCERT Class 10 Mathematics Chapter 13 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_13_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_13_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_13_Solutions.pdf",
               "practiceFile": null
@@ -1159,7 +1165,7 @@
               "id": "ncert-10-maths-ch14",
               "title": "Chapter 14",
               "description": "NCERT Class 10 Mathematics Chapter 14 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 MCQs/Chapter_14_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Notes/Chapter_14_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/NCERT Maths Class 10/NCERT Maths Class 10 Solution/Chapter_14_Solutions.pdf",
               "practiceFile": null
@@ -1174,7 +1180,7 @@
               "id": "ncert-10-sci-ch1",
               "title": "Chapter 1",
               "description": "NCERT Curiosity Class 10 Science Chapter 1 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_1_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_1_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_1_Solutions.pdf",
               "practiceFile": null
@@ -1183,7 +1189,7 @@
               "id": "ncert-10-sci-ch2",
               "title": "Chapter 2",
               "description": "NCERT Curiosity Class 10 Science Chapter 2 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_2_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_2_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_2_Solutions.pdf",
               "practiceFile": null
@@ -1192,7 +1198,7 @@
               "id": "ncert-10-sci-ch3",
               "title": "Chapter 3",
               "description": "NCERT Curiosity Class 10 Science Chapter 3 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_3_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_3_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_3_Solutions.pdf",
               "practiceFile": null
@@ -1201,7 +1207,7 @@
               "id": "ncert-10-sci-ch4",
               "title": "Chapter 4",
               "description": "NCERT Curiosity Class 10 Science Chapter 4 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_4_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_4_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_4_Solutions.pdf",
               "practiceFile": null
@@ -1210,7 +1216,7 @@
               "id": "ncert-10-sci-ch5",
               "title": "Chapter 5",
               "description": "NCERT Curiosity Class 10 Science Chapter 5 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_5_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_5_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_5_Solutions.pdf",
               "practiceFile": null
@@ -1219,7 +1225,7 @@
               "id": "ncert-10-sci-ch6",
               "title": "Chapter 6",
               "description": "NCERT Curiosity Class 10 Science Chapter 6 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_6_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_6_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_6_Solutions.pdf",
               "practiceFile": null
@@ -1228,7 +1234,7 @@
               "id": "ncert-10-sci-ch7",
               "title": "Chapter 7",
               "description": "NCERT Curiosity Class 10 Science Chapter 7 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_7_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_7_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_7_Solutions.pdf",
               "practiceFile": null
@@ -1237,7 +1243,7 @@
               "id": "ncert-10-sci-ch8",
               "title": "Chapter 8",
               "description": "NCERT Curiosity Class 10 Science Chapter 8 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_8_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_8_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_8_Solutions.pdf",
               "practiceFile": null
@@ -1246,7 +1252,7 @@
               "id": "ncert-10-sci-ch9",
               "title": "Chapter 9",
               "description": "NCERT Curiosity Class 10 Science Chapter 9 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_9_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_9_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_9_Solutions.pdf",
               "practiceFile": null
@@ -1255,7 +1261,7 @@
               "id": "ncert-10-sci-ch10",
               "title": "Chapter 10",
               "description": "NCERT Curiosity Class 10 Science Chapter 10 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_10_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_10_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_10_Solutions.pdf",
               "practiceFile": null
@@ -1264,7 +1270,7 @@
               "id": "ncert-10-sci-ch11",
               "title": "Chapter 11",
               "description": "NCERT Curiosity Class 10 Science Chapter 11 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_11_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_11_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_11_Solutions.pdf",
               "practiceFile": null
@@ -1273,7 +1279,7 @@
               "id": "ncert-10-sci-ch12",
               "title": "Chapter 12",
               "description": "NCERT Curiosity Class 10 Science Chapter 12 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_12_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_12_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_12_Solutions.pdf",
               "practiceFile": null
@@ -1282,7 +1288,7 @@
               "id": "ncert-10-sci-ch13",
               "title": "Chapter 13",
               "description": "NCERT Curiosity Class 10 Science Chapter 13 notes and solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 10 Content/Curiosity Class 10/Curiosity Class 10 MCQs/Chapter_13_MCQs.md",
               "notesFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Notes/Chapter_13_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 10 Content/Curiosity Class 10/Curiosity Class 10 Solution/Chapter_13_Solutions.pdf",
               "practiceFile": null
@@ -1315,7 +1321,7 @@
               "id": "ncert-11-maths-ch1",
               "title": "Chapter 1",
               "description": "NCERT Class 11 Mathematics Chapter 1 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_1_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_1_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_1_Solutions.pdf",
               "practiceFile": null
@@ -1324,7 +1330,7 @@
               "id": "ncert-11-maths-ch2",
               "title": "Chapter 2",
               "description": "NCERT Class 11 Mathematics Chapter 2 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_2_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_2_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_2_Solutions.pdf",
               "practiceFile": null
@@ -1333,7 +1339,7 @@
               "id": "ncert-11-maths-ch3",
               "title": "Chapter 3",
               "description": "NCERT Class 11 Mathematics Chapter 3 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_3_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_3_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_3_Solutions.pdf",
               "practiceFile": null
@@ -1342,7 +1348,7 @@
               "id": "ncert-11-maths-ch4",
               "title": "Chapter 4",
               "description": "NCERT Class 11 Mathematics Chapter 4 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_4_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_4_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_4_Solutions.pdf",
               "practiceFile": null
@@ -1351,7 +1357,7 @@
               "id": "ncert-11-maths-ch5",
               "title": "Chapter 5",
               "description": "NCERT Class 11 Mathematics Chapter 5 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_5_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_5_Solutions.pdf",
               "practiceFile": null
@@ -1360,7 +1366,7 @@
               "id": "ncert-11-maths-ch6",
               "title": "Chapter 6",
               "description": "NCERT Class 11 Mathematics Chapter 6 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_6_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_6_Solutions.pdf",
               "practiceFile": null
@@ -1369,7 +1375,7 @@
               "id": "ncert-11-maths-ch7",
               "title": "Chapter 7",
               "description": "NCERT Class 11 Mathematics Chapter 7 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_7_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_7_Solutions.pdf",
               "practiceFile": null
@@ -1378,7 +1384,7 @@
               "id": "ncert-11-maths-ch8",
               "title": "Chapter 8",
               "description": "NCERT Class 11 Mathematics Chapter 8 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_8_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_8_Solutions.pdf",
               "practiceFile": null
@@ -1387,7 +1393,7 @@
               "id": "ncert-11-maths-ch9",
               "title": "Chapter 9",
               "description": "NCERT Class 11 Mathematics Chapter 9 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_9_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_9_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_9_Solutions.pdf",
               "practiceFile": null
@@ -1396,7 +1402,7 @@
               "id": "ncert-11-maths-ch10",
               "title": "Chapter 10",
               "description": "NCERT Class 11 Mathematics Chapter 10 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_10_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_10_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_10_Solutions.pdf",
               "practiceFile": null
@@ -1405,7 +1411,7 @@
               "id": "ncert-11-maths-ch11",
               "title": "Chapter 11",
               "description": "NCERT Class 11 Mathematics Chapter 11 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_11_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_11_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_11_Solutions.pdf",
               "practiceFile": null
@@ -1414,7 +1420,7 @@
               "id": "ncert-11-maths-ch12",
               "title": "Chapter 12",
               "description": "NCERT Class 11 Mathematics Chapter 12 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_12_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_12_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_12_Solutions.pdf",
               "practiceFile": null
@@ -1423,7 +1429,7 @@
               "id": "ncert-11-maths-ch13",
               "title": "Chapter 13",
               "description": "NCERT Class 11 Mathematics Chapter 13 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_13_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_13_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_13_Solutions.pdf",
               "practiceFile": null
@@ -1432,7 +1438,7 @@
               "id": "ncert-11-maths-ch14",
               "title": "Chapter 14",
               "description": "NCERT Class 11 Mathematics Chapter 14 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 MCQs/Chapter_14_MCQs.md",
               "notesFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Notes/Chapter_14_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 11 Content/NCERT Maths Class 11/NCERT Maths Class 11 Solution/Chapter_14_Solutions.pdf",
               "practiceFile": null
@@ -1455,7 +1461,7 @@
               "id": "ncert-12-maths-ch1",
               "title": "Chapter 1",
               "description": "NCERT Class 12 Mathematics Chapter 1 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_1_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_1_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_1_Solutions.pdf",
               "practiceFile": null
@@ -1464,7 +1470,7 @@
               "id": "ncert-12-maths-ch2",
               "title": "Chapter 2",
               "description": "NCERT Class 12 Mathematics Chapter 2 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_2_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_2_Solutions.pdf",
               "practiceFile": null
@@ -1473,7 +1479,7 @@
               "id": "ncert-12-maths-ch3",
               "title": "Chapter 3",
               "description": "NCERT Class 12 Mathematics Chapter 3 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_3_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_3_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_3_Solutions.pdf",
               "practiceFile": null
@@ -1482,7 +1488,7 @@
               "id": "ncert-12-maths-ch4",
               "title": "Chapter 4",
               "description": "NCERT Class 12 Mathematics Chapter 4 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_4_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_4_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_4_Solutions.pdf",
               "practiceFile": null
@@ -1491,7 +1497,7 @@
               "id": "ncert-12-maths-ch5",
               "title": "Chapter 5",
               "description": "NCERT Class 12 Mathematics Chapter 5 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_5_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_5_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_5_Solutions.pdf",
               "practiceFile": null
@@ -1500,7 +1506,7 @@
               "id": "ncert-12-maths-ch6",
               "title": "Chapter 6",
               "description": "NCERT Class 12 Mathematics Chapter 6 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_6_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_6_Solutions.pdf",
               "practiceFile": null
@@ -1509,7 +1515,7 @@
               "id": "ncert-12-maths-ch7",
               "title": "Chapter 7",
               "description": "NCERT Class 12 Mathematics Chapter 7 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_7_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_7_Solutions.pdf",
               "practiceFile": null
@@ -1518,7 +1524,7 @@
               "id": "ncert-12-maths-ch8",
               "title": "Chapter 8",
               "description": "NCERT Class 12 Mathematics Chapter 8 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_8_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_8_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_8_Solutions.pdf",
               "practiceFile": null
@@ -1527,7 +1533,7 @@
               "id": "ncert-12-maths-ch9",
               "title": "Chapter 9",
               "description": "NCERT Class 12 Mathematics Chapter 9 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_9_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_9_Solutions.pdf",
               "practiceFile": null
@@ -1536,7 +1542,7 @@
               "id": "ncert-12-maths-ch10",
               "title": "Chapter 10",
               "description": "NCERT Class 12 Mathematics Chapter 10 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_10_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_10_Solutions.pdf",
               "practiceFile": null
@@ -1545,7 +1551,7 @@
               "id": "ncert-12-maths-ch11",
               "title": "Chapter 11",
               "description": "NCERT Class 12 Mathematics Chapter 11 solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_11_MCQs.md",
               "notesFile": null,
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_11_Solutions.pdf",
               "practiceFile": null
@@ -1554,7 +1560,7 @@
               "id": "ncert-12-maths-ch12",
               "title": "Chapter 12",
               "description": "NCERT Class 12 Mathematics Chapter 12 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_12_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_12_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_12_Solutions.pdf",
               "practiceFile": null
@@ -1563,7 +1569,7 @@
               "id": "ncert-12-maths-ch13",
               "title": "Chapter 13",
               "description": "NCERT Class 12 Mathematics Chapter 13 solutions and notes.",
-              "quizFile": null,
+              "quizFile": "library/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 MCQs/Chapter_13_MCQs.md",
               "notesFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Notes/Chapter_13_Notes.pdf",
               "solutionsFile": "notes/pdf/Class 12 Content/NCERT Maths Class 12/NCERT Maths Class 12 Solution/Chapter_13_Solutions.pdf",
               "practiceFile": null
@@ -1586,8 +1592,8 @@
               "id": "icse-8-bio-ch1",
               "title": "Chapter 1: Transport in Plants",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_01_Transport_in_Plants.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_1_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/Transportation_in_Plants1.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/Transportation_in_Plants1.pdf",
               "practiceFile": null
             },
@@ -1595,7 +1601,7 @@
               "id": "icse-8-bio-ch2",
               "title": "Chapter 2: Reproduction in Plants",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_2_MCQs.md",
               "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_02_Reproduction_in_Plants.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/reproduction_in_plants2.pdf",
               "practiceFile": null
@@ -1604,7 +1610,7 @@
               "id": "icse-8-bio-ch3",
               "title": "Chapter 3: Reproduction in Humans",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_3_MCQs.md",
               "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_03_Reproduction_in_Humans.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/reproduction_in_human3.pdf",
               "practiceFile": null
@@ -1613,8 +1619,8 @@
               "id": "icse-8-bio-ch4",
               "title": "Chapter 4: Ecosystems",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_04_Ecosystems.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_4_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/ecosystem.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/ecosystem.pdf",
               "practiceFile": null
             },
@@ -1622,8 +1628,8 @@
               "id": "icse-8-bio-ch5",
               "title": "Chapter 5: Endocrine System and Adolescence",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_05_Endocrine_System_and_Adolescence.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_5_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/Endocrine_System_and_Adolescence.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/Endocrine_System_and_Adolescence.pdf",
               "practiceFile": null
             },
@@ -1631,8 +1637,8 @@
               "id": "icse-8-bio-ch6",
               "title": "Chapter 6: Circulatory System",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_06_Circulatory_System.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_6_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/circulatory_system.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/circulatory_system.pdf",
               "practiceFile": null
             },
@@ -1640,7 +1646,7 @@
               "id": "icse-8-bio-ch7",
               "title": "Chapter 7: Nervous System",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_7_MCQs.md",
               "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_07_Nervous_System.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/nervous_system_solution7.pdf",
               "practiceFile": null
@@ -1649,8 +1655,8 @@
               "id": "icse-8-bio-ch8",
               "title": "Chapter 8: Diseases and First Aid",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_08_Diseases_and_First_Aid.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_8_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/desease_first_Aid.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/desease_first_Aid.pdf",
               "practiceFile": null
             },
@@ -1658,8 +1664,8 @@
               "id": "icse-8-bio-ch9",
               "title": "Chapter 9: Food Production",
               "description": "ICSE Class 8 Selina Biology notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Biology Note/Chapter_09_Food_Production.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Biology MCQs/Chapter_9_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/food_production.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse_8_biology_chapter_solution/food_production.pdf",
               "practiceFile": null
             }
@@ -1673,7 +1679,7 @@
               "id": "icse-8-chem-ch1",
               "title": "Chapter 1: Matter",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_1_MCQs.md",
               "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_01_Matter.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/matter_solution.pdf",
               "practiceFile": null
@@ -1682,8 +1688,8 @@
               "id": "icse-8-chem-ch2",
               "title": "Chapter 2: Physical and Chemical Changes",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_02_Physical_and_Chemical_Changes.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_2_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/physical_and_chamical_change.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/physical_and_chamical_change.pdf",
               "practiceFile": null
             },
@@ -1691,8 +1697,8 @@
               "id": "icse-8-chem-ch3",
               "title": "Chapter 3: Elements, Compounds and Mixtures",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_03_Elements_Compounds_and_Mixtures.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_3_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/element_compound_and_mixture.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/element_compound_and_mixture.pdf",
               "practiceFile": null
             },
@@ -1700,8 +1706,8 @@
               "id": "icse-8-chem-ch4",
               "title": "Chapter 4: Atomic Structure",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_04_Atomic_Structure.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_4_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/atomic_structure.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/atomic_structure.pdf",
               "practiceFile": null
             },
@@ -1709,8 +1715,8 @@
               "id": "icse-8-chem-ch5",
               "title": "Chapter 5: Language of Chemistry",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_05_Language_of_Chemistry.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_5_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/lang_of_chemistery.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/lang_of_chemistery.pdf",
               "practiceFile": null
             },
@@ -1718,8 +1724,8 @@
               "id": "icse-8-chem-ch6",
               "title": "Chapter 6: Chemical Reactions",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_06_Chemical_Reactions.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_6_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/chemical_reactions.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/chemical_reactions.pdf",
               "practiceFile": null
             },
@@ -1727,8 +1733,8 @@
               "id": "icse-8-chem-ch7",
               "title": "Chapter 7: Hydrogen",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_07_Hydrogen.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_7_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/hydrogen.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/hydrogen.pdf",
               "practiceFile": null
             },
@@ -1736,8 +1742,8 @@
               "id": "icse-8-chem-ch8",
               "title": "Chapter 8: Water",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_08_Water.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_8_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/water.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/water.pdf",
               "practiceFile": null
             },
@@ -1745,8 +1751,8 @@
               "id": "icse-8-chem-ch9",
               "title": "Chapter 9: Carbon and its Compounds",
               "description": "ICSE Class 8 Selina Chemistry notes and chapter solutions.",
-              "quizFile": null,
-              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/ICSE 8 Chemistry Note/Chapter_09_Carbon_and_its_Compounds.pdf",
+              "quizFile": "library/Class 8 Content/Selina Class 8/ICSE 8 Chemistry MCQs/Chapter_9_MCQs.md",
+              "notesFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/carbon_and_its_compound.pdf",
               "solutionsFile": "notes/pdf/Class 8 Content/Selina Class 8/icse8_chemistry_solution/carbon_and_its_compound.pdf",
               "practiceFile": null
             }
