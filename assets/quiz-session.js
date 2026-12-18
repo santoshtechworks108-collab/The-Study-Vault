@@ -80,23 +80,29 @@
         let currentQuestion = null;
         let inAnswerKey = false;
         const lines = markdown.split(/\r?\n/);
-        const answerKeyHeading = /^#{0,6}\s*Answer Key(?:\s+with Explanations)?(?:\s*[-–—:]\s*.+)?\s*$/i;
+        const answerKeyHeading = /^#{0,6}\s*(?:Session\s+\d+\s*[-–—:]\s*)?Answer Key(?:\s+with Explanations|\s*&\s*Quick Explanations)?(?:\s*[-–—:]\s*.+)?\s*$/i;
 
         function hasFollowingOptions(startIndex) {
             for (let index = startIndex + 1; index < lines.length; index += 1) {
-                if (/^\s*(?:\*\s*)?[A-D][.)]\s+/.test(lines[index])) return true;
-                if (/^\s*\*?\*?\d+\.\*?\*?/.test(lines[index]) ||
+                if (/^\s*(?:[-*]\s*)?(?:\*\*)?[A-D][.)]\)?\s*/.test(lines[index])) return true;
+                if (/^\s*\*?\*?(?:Q)?\d+\.\*?\*?/.test(lines[index]) ||
                     answerKeyHeading.test(lines[index].trim())) return false;
             }
             return false;
         }
 
         lines.forEach(function (line, lineIndex) {
-            if (answerKeyHeading.test(line.trim())) {
+            const trimmed = line.trim();
+            if (answerKeyHeading.test(trimmed)) {
                 inAnswerKey = true;
                 currentQuestion = null;
                 return;
             }
+            if (/^#{1,6}\s*Session\s+\d+/i.test(trimmed)) {
+                inAnswerKey = false;
+                currentQuestion = null;
+            }
+
             if (inAnswerKey) {
                 const keyEntry = line.match(/^\s*(\d+)\.\s+\*\*([A-D])\*\*/);
                 if (keyEntry) {
@@ -104,7 +110,7 @@
                     return;
                 }
                 const matches = [];
-                const tableEntries = /\|\s*(\d+)\s*\|\s*([A-D])\s*(?=\||$)/g;
+                const tableEntries = /\|\s*(\d+)\s*\|\s*\*\*?([A-D])\*\*?\s*(?=\||$)/g;
                 let tableEntry;
                 while ((tableEntry = tableEntries.exec(line)) !== null) {
                     answerKey.set(Number(tableEntry[1]), tableEntry[2]);
@@ -122,10 +128,11 @@
                 }
                 return;
             }
+
             const standardQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+\*\*(.+?)\*\*\s*$/);
-            const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(\d+)\.\*\*\s*(.+?)\s*$/);
-            const fullyBoldQuestion = line.match(/^\s*#{0,6}\s*\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
-            const plainQuestion = line.match(/^\s*#{0,6}\s*(\d+)\.\s+(.+?)\s*$/);
+            const boldNumberQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\*\*\s*(.+?)\s*$/);
+            const fullyBoldQuestion = line.match(/^\s*#{0,6}\s*\*\*(?:Q)?(\d+)\.\s+(.+?)\*\*\s*$/);
+            const plainQuestion = line.match(/^\s*#{0,6}\s*(?:Q)?(\d+)\.\s+(.+?)\s*$/);
             if (plainQuestion && !standardQuestion && !boldNumberQuestion && !fullyBoldQuestion && !hasFollowingOptions(lineIndex)) return;
             const questionMatch = standardQuestion || boldNumberQuestion || fullyBoldQuestion || plainQuestion;
             if (questionMatch) {
@@ -143,7 +150,7 @@
             }
             if (!currentQuestion) return;
 
-            const optionMatch = line.match(/^\s*(?:\*\s*)?([A-D])[.)]\s*(.*?)\s*$/);
+            const optionMatch = line.match(/^\s*(?:[-*]\s*)?(?:\*\*)?([A-D])[.)]\)?(?:\*\*)?\s*(.*?)\s*$/);
             if (optionMatch) {
                 currentQuestion.options.push({
                     letter: optionMatch[1],
