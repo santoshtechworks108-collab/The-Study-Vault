@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 12 Mathematics Chapter 4: Determinants – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): NCERT Solutions for Class 12 Mathematics Chapter 4: Determinants – Free PDF Download
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 4 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-12-mathematics-chapter-4-determinants-free-pdf-download/ -->
 

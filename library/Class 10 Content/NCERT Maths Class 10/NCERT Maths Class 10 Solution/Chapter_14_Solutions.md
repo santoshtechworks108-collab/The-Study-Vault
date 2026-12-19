@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 14 Probability (2026-27)
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 14 Probability (2026-27)
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 14 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-10-maths-chapter-14-probability-2026-27/ -->
 

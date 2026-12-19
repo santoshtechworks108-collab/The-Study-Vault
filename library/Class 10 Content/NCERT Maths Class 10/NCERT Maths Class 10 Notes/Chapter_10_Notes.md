@@ -1,4 +1,13 @@
-# Class 10 Maths Chapter 10 Revision Notes – Circles
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Class 10 Maths Chapter 10 Revision Notes – Circles
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 10 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-10-maths-chapter-10-revision-notes-circles/ -->
 

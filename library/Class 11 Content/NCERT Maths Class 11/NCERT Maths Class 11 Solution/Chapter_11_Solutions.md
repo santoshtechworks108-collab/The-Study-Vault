@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 11 Maths Chapter 11: Introduction to Three Dimensional Geometry – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 Mathematics (NCERT): NCERT Solutions for Class 11 Maths Chapter 11: Introduction to Three Dimensional Geometry – Free PDF Download
+**Curriculum Coverage:** NCERT Class 11 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 11 | Chapter 11 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-11-introduction-to-three-dimensional-geometry-free-pdf-download/ -->
 

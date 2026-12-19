@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 11 Maths Chapter 9: Straight Lines – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 Mathematics (NCERT): NCERT Solutions for Class 11 Maths Chapter 9: Straight Lines – Free PDF Download
+**Curriculum Coverage:** NCERT Class 11 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 11 | Chapter 9 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-9-straight-lines-free-pdf-download/ -->
 

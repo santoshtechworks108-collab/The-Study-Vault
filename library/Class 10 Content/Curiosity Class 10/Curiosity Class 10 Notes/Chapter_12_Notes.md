@@ -1,4 +1,13 @@
-# Class 10 Science Chapter 12: Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): Magnetic Effects of Electric Current – Comprehensive Revision Notes & Extra Questions
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 12 | Master Study Guide |
+
+---
+
 
 ---
 

@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 10: Circles – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 10: Circles – Free PDF Download
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 10 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-10-maths-chapter-10-circles/ -->
 

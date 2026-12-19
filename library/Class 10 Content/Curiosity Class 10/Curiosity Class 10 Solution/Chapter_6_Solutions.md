@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 6: Control and Coordination
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 6: Control and Coordination
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 6 | Complete Solutions |
+
+---
+
 
 Chapter 6 — Control and Coordination covers how the nervous system and hormones let organisms sense and respond to their environment. Below are complete, original answers to all 12 end-of-chapter exercise questions from the current 2026-27 NCERT textbook.
 

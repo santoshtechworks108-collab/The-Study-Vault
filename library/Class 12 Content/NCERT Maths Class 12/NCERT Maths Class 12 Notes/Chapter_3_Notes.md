@@ -1,4 +1,13 @@
-# Class 12 Mathematics Chapter 3 Matrices – Revision Notes
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): Class 12 Mathematics Chapter 3 Matrices – Revision Notes
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 3 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-12-mathematics-chapter-3-matrices-revision-notes/ -->
 

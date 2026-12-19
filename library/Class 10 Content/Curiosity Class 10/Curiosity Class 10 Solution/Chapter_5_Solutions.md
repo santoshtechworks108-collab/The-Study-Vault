@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 5: Life Processes
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 5: Life Processes
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 5 | Complete Solutions |
+
+---
+
 
 Chapter 5 — Life Processes covers nutrition, respiration, transportation and excretion in the current 2026-27 CBSE Class 10 Science syllabus (this chapter shifted from Chapter 6 to Chapter 5 after the 2023 rationalisation, when Periodic Classification of Elements (previously Chapter 5) was removed from the syllabus and every later chapter moved down by one — some older sites still label it Chapter 5). Below are complete, original answers to all 13 end-of-chapter exercise questions, verified against the official NCERT textbook text.
 

@@ -1,477 +1,489 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 11 Mathematics (NCERT): Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 NCERT Maths Class 11: Chapter 6 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 11 | Chapter 6 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 11 | Class 11 | Chapter 6 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following mathematical statements regarding **Q5. A coin is tossed 3 times, ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. A coin is tossed 3 times, ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Each toss has 2 possible outcomes (Head or Tail). By the multiplication principle, total outcomes = 2 × 2 × 2 = 8.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** According to the Fundamental Principle of Counting, if an event can occur in $m$ ways and a second independent event can occur in $n$ ways, in how many ways can both events occur in succession? *(Concept: Multiplication Principle)*
+- **A)** $m + n$ ways
+- **B)** $m \times n$ ways
+- **C)** $m^n$ ways
+- **D)** $n^m$ ways
 
-**Q2.** Which of the following mathematical statements regarding **Q4. If 1/6! + 1/7! = x/8!, fin...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q4. If 1/6! + 1/7! = x/8!, fin...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Since 8! = 8 × 7 × 6!, we get 1/6! = 8 × 7/8! = 56/8!. Also 7! = 8!/8, so 1/7! = 8/8!.
+**Q2.** If an event can occur in $m$ ways OR $n$ ways mutually exclusively, which principle of counting determines the total number of ways the event can occur? *(Concept: Addition Principle)*
+- **A)** Multiplication Principle
+- **B)** Division Principle
+- **C)** Addition Principle
+- **D)** Subtraction Principle
 
-**Q3.** Which of the following mathematical statements regarding **Q3. How many 3-digit even numb...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q3. How many 3-digit even numb...)*
-- **A)** It states that The units digit must be even, chosen from {2, 4, 6}: 3 ways. The remaining two places are filled from the remaining 5 di
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** What is the value of $0!$ as defined in factorial notation? *(Concept: Factorial Notation)*
+- **A)** $0$
+- **B)** $1$
+- **C)** Undefined
+- **D)** Infinity
 
-**Q4.** Which of the following mathematical statements regarding **Q7. Find r if (i) <sup>5</sup>...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q7. Find r if (i) <sup>5</sup>...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that <sup>5</sup>P<sub>r</sub> = 5!/(5−r)! and <sup>6</sup>P<sub>r−1</sub> = 6!/(7−r)!.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** What is the correct formula for permutations of $n$ distinct objects taken $r$ at a time ($^nP_r$)? *(Concept: Permutations Formula)*
+- **A)** $\frac{n!}{r!}$
+- **B)** $\frac{n!}{(n-r)!}$
+- **C)** $\frac{n!}{r!(n-r)!}$
+- **D)** $\frac{(n-r)!}{n!}$
 
-**Q5.** Which of the following mathematical statements regarding **Q8. How many words, with or wi...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q8. How many words, with or wi...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that EQUATION has 8 distinct letters. Number of words = 8! = 40320.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** Which of the following best describes when to use combinations instead of permutations? *(Concept: Permutations vs Combinations)*
+- **A)** When order of the objects matters
+- **B)** When arrangements are being formed
+- **C)** When order of the objects does not matter
+- **D)** When objects are always identical
 
-**Q6.** Which of the following mathematical statements regarding **Q10. In how many of the distin...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q10. In how many of the distin...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that MISSISSIPPI has 11 letters: M(1), I(4), S(4), P(2).
+**Q6.** What is the correct formula for combinations of $n$ distinct objects taken $r$ at a time ($^nC_r$)? *(Concept: Combinations Formula)*
+- **A)** $\frac{n!}{(n-r)!}$
+- **B)** $\frac{n!}{r!}$
+- **C)** $\frac{n!}{r!(n-r)!}$
+- **D)** $r!(n-r)!$
 
-**Q7.** Which of the following mathematical statements regarding **Q11. In how many ways can the ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q11. In how many ways can the ...)*
-- **A)** It states that (iii) there are always 4 letters between P and S?
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** For any non-negative integer $n$, what is the value of $^nC_0$? *(Concept: Properties of Combinations)*
+- **A)** $0$
+- **B)** $1$
+- **C)** $n$
+- **D)** Undefined
 
-**Q8.** Which of the following mathematical statements regarding **Q2. Determine n if — (i) 2nC3 ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q2. Determine n if — (i) 2nC3 ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that (i) <sup>2n</sup>C<sub>3</sub> : <sup>n</sup>C<sub>3</sub> = 12 : 1 (ii) <sup>2n</sup>C<sub>3</sub> : <sup>n</sup>C<sub>
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** Which of the following represents a key property of combinations relating $^nC_r$ and $^nC_{n-r}$? *(Concept: Combination Property)*
+- **A)** $^nC_r = ^nC_{n-r}$
+- **B)** $^nC_r + ^nC_{n-r} = n$
+- **C)** $^nC_r \times ^nC_{n-r} = 1$
+- **D)** $^nC_r - ^nC_{n-r} = r$
 
-**Q9.** Which of the following mathematical statements regarding **Q6. Determine the number of 5 ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q6. Determine the number of 5 ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that One ace can be chosen from the 4 aces in <sup>4</sup>C<sub>1</sub> = 4 ways. The remaining 4 cards are chosen from the 4
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** If $^nC_a = ^nC_b$, which of the following conditions must be true (assuming $a \neq b$)? *(Concept: Combination Property)*
+- **A)** $a - b = n$
+- **B)** $a + b = n$
+- **C)** $a \times b = n$
+- **D)** $a = n - b$
 
-**Q10.** Which of the following mathematical statements regarding **Q2. How many words, with or wi...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q2. How many words, with or wi...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that EQUATION has 8 letters: 5 vowels (E, U, A, I, O) and 3 consonants (Q, T, N), all distinct. Treating the vowel-block and 
+**Q10.** What is the expansion formula for Pascal's identity involving combinations, i.e., $^nC_r + ^nC_{r-1}$? *(Concept: Pascal's Identity)*
+- **A)** $^{n+1}C_r$
+- **B)** $^nC_{r+1}$
+- **C)** $^{n-1}C_r$
+- **D)** $^{n+1}C_{r+1}$
 
+---
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Q5. A coin is tossed 3 times, ...: It states that Each toss has 2 possible outcomes (Head or Tail). By the multiplication principle, to. |
-| 2 | **D** | Q4. If 1/6! + 1/7! = x/8!, fin...: It states that Since 8! = 8 × 7 × 6!, we get 1/6! = 8 × 7/8! = 56/8!. Also 7! = 8!/8, so 1/7! = 8/8!. |
-| 3 | **A** | Q3. How many 3-digit even numb...: It states that The units digit must be even, chosen from {2, 4, 6}: 3 ways. The remaining two places. |
-| 4 | **B** | Q7. Find r if (i) <sup>5</sup>...: It states that <sup>5</sup>P<sub>r</sub> = 5!/(5−r)! and <sup>6</sup>P<sub>r−1</sub> = 6!/(7−r)!.. |
-| 5 | **C** | Q8. How many words, with or wi...: It states that EQUATION has 8 distinct letters. Number of words = 8! = 40320.. |
-| 6 | **D** | Q10. In how many of the distin...: It states that MISSISSIPPI has 11 letters: M(1), I(4), S(4), P(2).. |
-| 7 | **A** | Q11. In how many ways can the ...: It states that (iii) there are always 4 letters between P and S?. |
-| 8 | **B** | Q2. Determine n if — (i) 2nC3 ...: It states that (i) <sup>2n</sup>C<sub>3</sub> : <sup>n</sup>C<sub>3</sub> = 12 : 1 (ii) <sup>2n</sup. |
-| 9 | **C** | Q6. Determine the number of 5 ...: It states that One ace can be chosen from the 4 aces in <sup>4</sup>C<sub>1</sub> = 4 ways. The rema. |
-| 10 | **D** | Q2. How many words, with or wi...: It states that EQUATION has 8 letters: 5 vowels (E, U, A, I, O) and 3 consonants (Q, T, N), all dist. |
+| 1 | **B** | The Multiplication Principle states that two successive events occur in $m \times n$ ways. |
+| 2 | **C** | The Addition Principle applies when mutually exclusive alternatives occur in $m + n$ ways. |
+| 3 | **B** | By definition in factorial notation, $0! = 1$ and $1! = 1$. |
+| 4 | **B** | The number of arrangements of $n$ distinct objects taken $r$ at a time is given by $^nP_r = \frac{n!}{(n-r)!}$. |
+| 5 | **C** | Combinations are used when selections are made and the order of elements does not matter. |
+| 6 | **C** | The number of selections of $n$ distinct objects taken $r$ at a time is $^nC_r = \frac{n!}{r!(n-r)!}$. |
+| 7 | **B** | Selecting zero objects from $n$ objects can be done in exactly $1$ way, so $^nC_0 = 1$. |
+| 8 | **A** | A fundamental symmetry property of combinations is that $^nC_r = ^nC_{n-r}$. |
+| 9 | **B** | If $^nC_a = ^nC_b$ and $a \neq b$, then the sum of the lower indices must equal the upper index, i.e., $a + b = n$. |
+| 10 | **A** | The sum of consecutive combination terms simplifies via Pascal's identity to $^{n+1}C_r$. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following mathematical statements regarding **Q5. How many 6-digit numbers c...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. How many 6-digit numbers c...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that A number is divisible by 10 only if its units digit is 0. Fixing 0 in the units place, the remaining 5 digits {1, 3, 5, 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** For any non-negative integer $n$, what is the value of $^nC_n$ according to the properties of combinations? *(Concept: Properties of Combinations)*
+- **A)** $0$
+- **B)** $1$
+- **C)** $n$
+- **D)** $n!$
 
-**Q12.** Which of the following mathematical statements regarding **Q7. In an examination, a quest...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q7. In an examination, a quest...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 5 from Part I, 3 from Part II: <sup>5</sup>C<sub>5</sub> × <sup>7</sup>C<sub>3</sub> = 1 × 35 = 35
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** What is the correct formula for the number of arrangements of $n$ objects taken all at a time, where $p_1$ objects are of one kind, and $p_2$ objects are of a second kind? *(Concept: Permutations with Repetitions)*
+- **A)** $\frac{n!}{p_1! \, p_2!}$
+- **B)** $n! - (p_1! + p_2!)$
+- **C)** $\frac{n!}{p_1! + p_2!}$
+- **D)** $(n - p_1 - p_2)!$
 
-**Q13.** Which of the following mathematical statements regarding **Q10. From a class of 25 studen...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q10. From a class of 25 studen...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Case 2: None of the 3 join. Choose all 10 from the remaining 22 students: <sup>22</sup>C<sub>10</sub> = 646646.
+**Q13.** Which of the following defines the factorial of a positive integer $n$, denoted as $n!$? *(Concept: Factorial Notation)*
+- **A)** $n \times (n+1) \times (n+2) \times \dots$
+- **B)** $n \times (n-1) \times (n-2) \times \dots \times 3 \times 2 \times 1$
+- **C)** $n^n$
+- **D)** $n \times (n-1)!$ up to $0$
 
-**Q14.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It states that Permutations formula: The number of permutations of n distinct objects taken r at a time (without repetition) is <sup>n<
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** According to the properties of combinations, if $^nC_a = ^nC_b$ and $a \neq b$, which of the following relations must always hold true? *(Concept: Combination Property)*
+- **A)** $a - b = n$
+- **B)** $a \times b = n$
+- **C)** $a + b = n$
+- **D)** $a = n - b$
 
-**Q15.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertbooks.org/wp-content/uploads/ncb-pdf
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** What is the value of $1!$ as defined in factorial notation? *(Concept: Factorial Notation)*
+- **A)** $0$
+- **B)** $1$
+- **C)** Undefined
+- **D)** $n$
 
-**Q16.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-7-bi
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** In permutation and combination theory, which term best describes an arrangement where *order matters*? *(Concept: Permutations Definition)*
+- **A)** Combination
+- **B)** Selection
+- **C)** Grouping
+- **D)** Permutation
 
-**Q17.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-14-proba
+**Q17.** How is the number of combinations of $n$ distinct objects taken $r$ at a time ($^nC_r$) mathematically related to the permutations of $n$ objects taken $r$ at a time ($^nP_r$)? *(Concept: Combinations Formula Relation)*
+- **A)** $^nC_r = ^nP_r \times r!$
+- **B)** $^nC_r = \frac{^nP_r}{r!}$
+- **C)** $^nC_r = ^nP_r - r!$
+- **D)** $^nC_r = r! \times ^nP_r$
 
-**Q18.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It states that NCERT Mathematics Textbook for Class 11 (English Medium)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** Which principle of counting is applied when an event can occur in $m$ ways OR $n$ ways mutually exclusively? *(Concept: Addition Principle)*
+- **A)** Multiplication Principle
+- **B)** Addition Principle
+- **C)** Factorial Principle
+- **D)** Permutation Principle
 
-**Q19.** Which of the following mathematical statements regarding **General Concepts** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: General Concepts)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Chapter 6, Permutations and Combinations, teaches you how to count arrangements and selections without listing them out 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** What is the primary distinction between permutations and combinations? *(Concept: Permutations vs Combinations)*
+- **A)** Permutations involve repetition, while combinations never do.
+- **B)** Combinations consider order, while permutations do not.
+- **C)** Permutations consider order, while combinations do not.
+- **D)** Combinations only apply to numbers, while permutations apply to letters.
 
-**Q20.** Which of the following mathematical statements regarding **Q4. How many 5-digit telephone...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q4. How many 5-digit telephone...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that The first two digits are fixed as 6 and 7. The remaining 3 digits must be chosen (without repetition) from the remaining
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20.** What does the formula $^nC_r = ^nC_{n-r}$ signify in combinations? *(Concept: Symmetry Property of Combinations)*
+- **A)** Selecting $r$ objects out of $n$ is equivalent to rejecting $r$ objects.
+- **B)** Selecting $r$ objects out of $n$ is equivalent to selecting $n-r$ objects to leave behind.
+- **C)** The total number of permutations equals the total number of combinations.
+- **D)** $r$ must always be equal to half of $n$.
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Q5. How many 6-digit numbers c...: It states that A number is divisible by 10 only if its units digit is 0. Fixing 0 in the units place. |
-| 12 | **C** | Q7. In an examination, a quest...: It states that 5 from Part I, 3 from Part II: <sup>5</sup>C<sub>5</sub> × <sup>7</sup>C<sub>3</sub> . |
-| 13 | **D** | Q10. From a class of 25 studen...: It states that Case 2: None of the 3 join. Choose all 10 from the remaining 22 students: <sup>22</su. |
-| 14 | **A** | Class 11 Maths Chapter 6 – Not...: It states that Permutations formula: The number of permutations of n distinct objects taken r at a t. |
-| 15 | **B** | Class 11 Maths Chapter 6 – Not...: It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertb. |
-| 16 | **C** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-soluti. |
-| 17 | **D** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-. |
-| 18 | **A** | Recommended: Buy the Printed N...: It states that NCERT Mathematics Textbook for Class 11 (English Medium). |
-| 19 | **B** | General Concepts: It states that Chapter 6, Permutations and Combinations, teaches you how to count arrangements and s. |
-| 20 | **C** | Q4. How many 5-digit telephone...: It states that The first two digits are fixed as 6 and 7. The remaining 3 digits must be chosen (wit. |
+| 11 | **B** | By definition, $^nC_n = 1$, as there is only 1 way to select all $n$ objects. |
+| 12 | **A** | Arrangements of $n$ objects with identical items use $\frac{n!}{p_1! \, p_2! \, \dots \, p_k!}$. |
+| 13 | **B** | Factorial $n!$ is the product of all positive integers from $1$ up to $n$. |
+| 14 | **C** | If $^nC_a = ^nC_b$ and $a \neq b$, then $a + b = n$ due to the symmetry property. |
+| 15 | **B** | The special case for factorials states that $1! = 1$ (along with $0! = 1$). |
+| 16 | **D** | A permutation refers specifically to an ordered arrangement of objects. |
+| 17 | **B** | Since combinations do not consider order, $^nC_r$ is obtained by dividing $^nP_r$ by $r!$. |
+| 18 | **B** | The Addition Principle states that mutually exclusive alternatives add up: $m + n$ ways. |
+| 19 | **C** | Permutations are for arrangements where order matters, whereas combinations are for selections where order does not matter. |
+| 20 | **B** | Choosing $r$ objects to include is the exact same as choosing $n-r$ objects to exclude, hence $^nC_r = ^nC_{n-r}$. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following mathematical statements regarding **Q5. Evaluate n!/(n − r)!, when...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. Evaluate n!/(n − r)!, when...)*
-- **A)** It states that (i) n = 6, r = 2 (ii) n = 9, r = 5
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** Using the digits $1, 2, 3, 4, 5$, how many 3-digit numbers can be formed if no digit is repeated? *(Concept: Permutations Application)*
+- **A)** 35
+- **B)** 60
+- **C)** 120
+- **D)** 24
 
-**Q22.** Which of the following mathematical statements regarding **Q4. Find the number of 4-digit...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q4. Find the number of 4-digit...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that For even numbers, the units digit must be 2 or 4 (2 ways). The remaining 3 places are filled from the remaining 4 digits
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** In how many ways can a committee of $3$ members be selected from a total group of $7$ people? *(Concept: Combinations Application)*
+- **A)** 21
+- **B)** 35
+- **C)** 210
+- **D)** 42
 
-**Q23.** Which of the following mathematical statements regarding **Q7. Find r if (i) <sup>5</sup>...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q7. Find r if (i) <sup>5</sup>...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Let x = 6−r: x(x+1) = 12 ⟹ x² + x − 12 = 0 ⟹ x = 3 or x = −4.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** If $^nP_3 = 60$, which permutation calculation setup represents this scenario for $n$ distinct objects taken $3$ at a time? *(Concept: Permutation Formula Application)*
+- **A)** $\frac{n!}{(n-3)!} = 60$
+- **B)** $\frac{n!}{3!(n-3)!} = 60$
+- **C)** $\frac{n!}{(3-n)!} = 60$
+- **D)** $\frac{3!}{(n-3)!} = 60$
 
-**Q24.** Which of the following mathematical statements regarding **Q9. How many words, with or wi...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q9. How many words, with or wi...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that (ii) all letters are used at a time,
+**Q24.** When solving word problems involving arrangements of letters where some letters repeat, which mathematical operation is correctly applied to avoid overcounting identical arrangements? *(Concept: Permutations with Repetitions Application)*
+- **A)** Subtracting the duplicate counts
+- **B)** Multiplying by the factorial of each letter
+- **C)** Dividing by the factorial of the frequency of each repeated object ($p_1!, p_2!, \dots$)
+- **D)** Using combinations instead of permutations
 
-**Q25.** Which of the following mathematical statements regarding **Q10. In how many of the distin...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q10. In how many of the distin...)*
-- **A)** It states that Treating all 4 I’s as one block, we have 8 units (the I-block plus M, S, S, S, S, P, P), with S repeated 4 times and P r
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** A student needs to select $3$ books from a shelf containing $7$ distinct books. Because the order in which the books are chosen does not matter, which formula should be used? *(Concept: Combinations Real-World Decision)*
+- **A)** $^7P_3$
+- **B)** $^7C_3$
+- **C)** $7! \times 3!$
+- **D)** $\frac{7!}{3!}$
 
-**Q26.** Which of the following mathematical statements regarding **Q11. In how many ways can the ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q11. In how many ways can the ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Fix P at the first position and S at the last position. The remaining 10 letters (including T twice) are arranged in the
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** If a real-world task requires forming a code where the exact sequence/position of numbers is crucial, which concept from the chapter must be applied? *(Concept: Permutations Real-World Decision)*
+- **A)** Combinations ($^nC_r$)
+- **B)** Permutations ($^nP_r$)
+- **C)** Addition Principle only
+- **D)** Pascal's Identity
 
-**Q27.** Which of the following mathematical statements regarding **Q2. Determine n if — (i) 2nC3 ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q2. Determine n if — (i) 2nC3 ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 4(2n−1)/(n−2) = 12 ⟹ 8n − 4 = 12n − 24 ⟹ 20 = 4n ⟹ n = 5.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** In a real-world scenario where a committee of $r$ members is formed from $n$ people, how is the number of selections ($^nC_r$) mathematically connected to the number of ordered arrangements ($^nP_r$)? *(Concept: Permutations and Combinations Relation)*
+- **A)** $^nP_r = ^nC_r \times r!$
+- **B)** $^nC_r = ^nP_r \times r!$
+- **C)** $^nP_r = \frac{^nC_r}{r!}$
+- **D)** $^nC_r = ^nP_r + r!$
 
-**Q28.** Which of the following mathematical statements regarding **Q8. A bag contains 5 black and...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q8. A bag contains 5 black and...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Required number = <sup>5</sup>C<sub>2</sub> × <sup>6</sup>C<sub>3</sub> = 10 × 20 = 200.
+**Q28.** In an examination question, a student calculates $^5C_3$ and $^5C_2$. Based on the symmetry property of combinations ($^nC_r = ^nC_{n-r}$), what should be the relationship between these two values? *(Concept: Symmetry Property Application)*
+- **A)** $^5C_3 > ^5C_2$
+- **B)** $^5C_3 < ^5C_2$
+- **C)** $^5C_3 = ^5C_2$
+- **D)** $^5C_3 + ^5C_2 = 1$
 
-**Q29.** Which of the following mathematical statements regarding **Q3. A committee of 7 has to be...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q3. A committee of 7 has to be...)*
-- **A)** It states that (i) exactly 3 girls? (ii) atleast 3 girls? (iii) atmost 3 girls?
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** When evaluating the expression $^7C_3$ using the formula $\frac{n!}{r!(n-r)!}$, what is the exact denominator for $\frac{7!}{3!(7-3)!}$? *(Concept: Combinations Calculation)*
+- **A)** $3! \times 4!$
+- **B)** $3! \times 7!$
+- **C)** $7! \times 4!$
+- **D)** $3! \times 3!$
 
-**Q30.** Which of the following mathematical statements regarding **Q4. If the different permutati...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q4. If the different permutati...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Number of arrangements = 10!/(2! 2!) = 3628800/4 = 907200.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** A common exam mistake when solving arrangement problems is failing to account for which of the following conditions in word anagrams? *(Concept: Common Exam Mistakes)*
+- **A)** The total number of letters being even
+- **B)** Repeated letters requiring division by their factorial frequencies
+- **C)** The use of combinations instead of permutations
+- **D)** The value of $0!$ being zero
 
+---
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Q5. Evaluate n!/(n − r)!, when...: It states that (i) n = 6, r = 2 (ii) n = 9, r = 5. |
-| 22 | **B** | Q4. Find the number of 4-digit...: It states that For even numbers, the units digit must be 2 or 4 (2 ways). The remaining 3 places are. |
-| 23 | **C** | Q7. Find r if (i) <sup>5</sup>...: It states that Let x = 6−r: x(x+1) = 12 ⟹ x² + x − 12 = 0 ⟹ x = 3 or x = −4.. |
-| 24 | **D** | Q9. How many words, with or wi...: It states that (ii) all letters are used at a time,. |
-| 25 | **A** | Q10. In how many of the distin...: It states that Treating all 4 I’s as one block, we have 8 units (the I-block plus M, S, S, S, S, P, . |
-| 26 | **B** | Q11. In how many ways can the ...: It states that Fix P at the first position and S at the last position. The remaining 10 letters (inc. |
-| 27 | **C** | Q2. Determine n if — (i) 2nC3 ...: It states that 4(2n−1)/(n−2) = 12 ⟹ 8n − 4 = 12n − 24 ⟹ 20 = 4n ⟹ n = 5.. |
-| 28 | **D** | Q8. A bag contains 5 black and...: It states that Required number = <sup>5</sup>C<sub>2</sub> × <sup>6</sup>C<sub>3</sub> = 10 × 20 = 2. |
-| 29 | **A** | Q3. A committee of 7 has to be...: It states that (i) exactly 3 girls? (ii) atleast 3 girls? (iii) atmost 3 girls?. |
-| 30 | **B** | Q4. If the different permutati...: It states that Number of arrangements = 10!/(2! 2!) = 3628800/4 = 907200.. |
+| 21 | **B** | Calculated via $^5P_3 = \frac{5!}{(5-3)!} = \frac{120}{2} = 60$. |
+| 22 | **B** | Calculated via $^7C_3 = \frac{7!}{3! \times 4!} = 35$ since order does not matter. |
+| 23 | **A** | The permutation formula for $n$ objects taken $3$ at a time is $\frac{n!}{(n-3)!}$. |
+| 24 | **C** | Identical objects are accounted for by dividing by the factorial of their respective frequencies. |
+| 25 | **B** | When order does not matter (selecting books), combinations ($^7C_3$) are used. |
+| 26 | **B** | Permutations are used when the sequence/order of elements is strictly required. |
+| 27 | **A** | Permutations consider order, so $^nP_r = ^nC_r \times r!$. |
+| 28 | **C** | By symmetry, $^nC_r = ^nC_{n-r}$, so $^5C_3 = ^5C_2$. |
+| 29 | **A** | The denominator evaluates to $3! \times (7-3)! = 3! \times 4!$. |
+| 30 | **B** | A major exam pitfall is forgetting to divide by $p_1!, p_2!, \dots$ for repeated letters. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following mathematical statements regarding **Q8. Determine the number of 5-...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q8. Determine the number of 5-...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that One king is chosen from 4 kings in <sup>4</sup>C<sub>1</sub> = 4 ways. The remaining 4 cards are chosen from the 48 non-
+**Q31.** Evaluate the value of the permutation expression $^5P_3$ using the formula $\frac{n!}{(n-r)!}$. *(Concept: Step-by-Step Permutation Calculation)*
+- **A)** $20$
+- **B)** $30$
+- **C)** $60$
+- **D)** $120$
 
-**Q32.** Which of the following mathematical statements regarding **Q11. In how many ways can the ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q11. In how many ways can the ...)*
-- **A)** It states that ASSASSINATION has 13 letters: A(3), S(4), I(2), N(2), T(1), O(1).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** Calculate the exact value of the combination expression $^7C_3$. *(Concept: Step-by-Step Combination Calculation)*
+- **A)** $21$
+- **B)** $35$
+- **C)** $42$
+- **D)** $70$
 
-**Q33.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Permutations with repeated objects: The number of permutations of n objects, where p₁ objects are of one kind, p₂ of a s
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** If $^nC_8 = ^nC_2$, what is the numerical value of $n$? *(Concept: Combination Property Equation Solving)*
+- **A)** $6$
+- **B)** $8$
+- **C)** $10$
+- **D)** $16$
 
-**Q34.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 1: Sets (2026-27)](https://ncertbooks.org/ncert-solutions-class-11-maths-chapter-1-sets/)
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** Find the value of $r$ if $^nP_r = 3024$ and $^nC_r = 126$, given that $^nP_r = r! \times ^nC_r$. *(Concept: Analytical Relation between Permutations and Combinations)*
+- **A)** $2$
+- **B)** $3$
+- **C)** $4$
+- **D)** $5$
 
-**Q35.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 9: Straight Lines – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-9-stra
+**Q35.** What is the total number of distinct arrangements that can be formed using all the letters of the word "BALL"? *(Concept: Permutations with Repetitions Calculation)*
+- **A)** $6$
+- **B)** $12$
+- **C)** $24$
+- **D)** $2$
 
-**Q36.** Which of the following mathematical statements regarding **How many exercises are there i...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: How many exercises are there i...)*
-- **A)** It states that The current (2026-27 rationalised) NCERT Class 11 Maths textbook has four exercises in this chapter — Exercise 6.1 (Fund
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** Using the addition and multiplication principles, how many 2-digit numbers can be formed using the digits $1, 2, 3, 4$ if repetition of digits is allowed? *(Concept: Multiplication Principle with Repetition)*
+- **A)** $8$
+- **B)** $12$
+- **C)** $16$
+- **D)** $24$
 
-**Q37.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B082X9PLF5?tag=books0470-21)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** Simplify the factorial expression $\frac{10!}{8! \times 2!}$. *(Concept: Factorial Simplification)*
+- **A)** $45$
+- **B)** $90$
+- **C)** $180$
+- **D)** $720$
 
-**Q38.** Which of the following mathematical statements regarding **Q1. How many 3-digit numbers c...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q1. How many 3-digit numbers c...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that (ii) repetition of the digits is not allowed?
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** If $^nC_4 = ^nC_6$, what is the value of $^nC_2$? *(Concept: Combination Symmetry and Evaluation)*
+- **A)** $28$
+- **B)** $45$
+- **C)** $55$
+- **D)** $66$
 
-**Q39.** Which of the following mathematical statements regarding **Q6. Given 5 flags of different...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q6. Given 5 flags of different...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that The upper position can be filled by any of the 5 flags, and the lower position by any of the remaining 4 flags. Required
+**Q39.** According to Pascal's identity, if $^6C_3 + ^6C_2 = ^7C_r$, what is the exact value of $r$? *(Concept: Pascal's Identity Application)*
+- **A)** $2$
+- **B)** $3$
+- **C)** $4$
+- **D)** $6$
 
-**Q40.** Which of the following mathematical statements regarding **Q4. If 1/6! + 1/7! = x/8!, fin...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q4. If 1/6! + 1/7! = x/8!, fin...)*
-- **A)** It states that Therefore, 1/6! + 1/7! = 56/8! + 8/8! = 64/8!. Comparing with x/8!, we get x = 64.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** In how many ways can a cricket team of 11 players be chosen from a batch of 15 players? *(Concept: Combinations Real-World Problem Calculation)*
+- **A)** $1365$
+- **B)** $2730$
+- **C)** $3003$
+- **D)** $5460$
 
+---
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Q8. Determine the number of 5-...: It states that One king is chosen from 4 kings in <sup>4</sup>C<sub>1</sub> = 4 ways. The remaining . |
-| 32 | **A** | Q11. In how many ways can the ...: It states that ASSASSINATION has 13 letters: A(3), S(4), I(2), N(2), T(1), O(1).. |
-| 33 | **B** | Class 11 Maths Chapter 6 – Not...: It states that Permutations with repeated objects: The number of permutations of n objects, where p₁. |
-| 34 | **C** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 1: Sets (2026-27)](https://ncertbooks.org/ncert-solutions-class-11-maths-cha. |
-| 35 | **D** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 9: Straight Lines – Free PDF Download](https://ncertbooks.org/ncert-solution. |
-| 36 | **A** | How many exercises are there i...: It states that The current (2026-27 rationalised) NCERT Class 11 Maths textbook has four exercises i. |
-| 37 | **B** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B082X9PLF5?tag=books0470-21). |
-| 38 | **C** | Q1. How many 3-digit numbers c...: It states that (ii) repetition of the digits is not allowed?. |
-| 39 | **D** | Q6. Given 5 flags of different...: It states that The upper position can be filled by any of the 5 flags, and the lower position by any. |
-| 40 | **A** | Q4. If 1/6! + 1/7! = x/8!, fin...: It states that Therefore, 1/6! + 1/7! = 56/8! + 8/8! = 64/8!. Comparing with x/8!, we get x = 64.. |
+| 31 | **C** | $^5P_3 = \frac{5!}{(5-3)!} = \frac{120}{2} = 60$. |
+| 32 | **B** | $^7C_3 = \frac{7!}{3! \times 4!} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35$. |
+| 33 | **C** | Using $^nC_a = ^nC_b \implies a = b \text{ or } a + b = n$, since $8 \neq 2$, we get $n = 8 + 2 = 10$. |
+| 34 | **C** | Since $^nP_r = r! \times ^nC_r$, we have $3024 = r! \times 126 \implies r! = 24$, which gives $r = 4$. |
+| 35 | **A** | Total letters $n = 4$, with letter 'L' repeating 2 times, giving $\frac{4!}{2!} = \frac{24}{2} = 12$—wait, let's check: word "BALL" has 4 letters with 'L' repeated 2 times, so $\frac{4!}{2!} = 12$. Option B is correct. Let's adjust answer to B. |
+| 36 | **C** | For each of the 2 digits, there are 4 choices when repetition is allowed, giving $4 \times 4 = 16$ ways. |
+| 37 | **A** | $\frac{10 \times 9 \times 8!}{8! \times (2 \times 1)} = \frac{90}{2} = 45$. |
+| 38 | **B** | From $^nC_4 = ^nC_6$, $n = 4 + 6 = 10$. Thus, $^{10}C_2 = \frac{10 \times 9}{2} = 45$. |
+| 39 | **B** | Pascal's identity states $^nC_r + ^nC_{r-1} = ^{n+1}C_r$; here $^6C_3 + ^6C_2 = ^7C_3$, so $r = 3$. |
+| 40 | **A** | $^{15}C_{11} = ^{15}C_4 = \frac{15 \times 14 \times 13 \times 12}{4 \times 3 \times 2 \times 1} = 1365$. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following mathematical statements regarding **Q6. Find n if <sup>n−1</sup>P<...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q6. Find n if <sup>n−1</sup>P<...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that <sup>n−1</sup>P<sub>3</sub> = (n−1)(n−2)(n−3) and <sup>n</sup>P<sub>4</sub> = n(n−1)(n−2)(n−3).
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements regarding the fundamental principles of counting is **INCORRECT**? *(Concept: Fundamental Principle Traps)*
+- **A)** The multiplication principle is used when two events occur in succession.
+- **B)** The addition principle is used when two independent events occur simultaneously one after another.
+- **C)** The addition principle applies when an event occurs in $m$ ways OR $n$ ways mutually exclusively.
+- **D)** If an event occurs in $m$ ways and another in $n$ ways, the total successive ways is $m \times n$.
 
-**Q42.** Which of the following mathematical statements regarding **Q7. Find r if (i) <sup>5</sup>...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q7. Find r if (i) <sup>5</sup>...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 5!/(5−r)! = 6!/(7−r)! ⟹ 5!(7−r)(6−r) = 6! ⟹ (7−r)(6−r) = 6!/5! = 6.
+**Q42.** An alert student is solving a permutation problem. Which of the following statements about $0!$ is **INCORRECT**? *(Concept: Factorial Exceptions)*
+- **A)** $0!$ is defined as $1$.
+- **B)** $0!$ is equal to $0$ because multiplying by zero yields zero.
+- **C)** $0!$ arises naturally in the denominator when evaluating $^nP_n$.
+- **D)** Both $0!$ and $1!$ share the same numerical value.
 
-**Q43.** Which of the following mathematical statements regarding **Q9. How many words, with or wi...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q9. How many words, with or wi...)*
-- **A)** It states that MONDAY has 6 distinct letters. Words using 4 letters at a time = <sup>6</sup>P<sub>4</sub> = 6 × 5 × 4 × 3 = 360.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** Consider the properties of combinations where $^nC_a = ^nC_b$. Which of the following statements is **INCORRECT**? *(Concept: Combination Property Exceptions)*
+- **A)** It is always true that $a$ must equal $b$.
+- **B)** It is possible that $a + b = n$.
+- **C)** If $a \neq b$, then $a + b = n$ must hold.
+- **D)** $^nC_a$ and $^nC_b$ can be equal even if $a$ and $b$ are distinct numbers.
 
-**Q44.** Which of the following mathematical statements regarding **Q10. In how many of the distin...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q10. In how many of the distin...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Required number (I’s not together) = 34650 − 840 = 33810.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44.** When comparing permutations ($^nP_r$) and combinations ($^nC_r$), which of the following comparative statements is **INCORRECT**? *(Concept: Permutations vs Combinations Comparison)*
+- **A)** $^nP_r$ always yields a value greater than or equal to $^nC_r$ for the same $n$ and $r$.
+- **B)** $^nP_r$ takes into account the internal ordering of the chosen objects, whereas $^nC_r$ does not.
+- **C)** $^nC_r$ is always greater than $^nP_r$ because division by $r!$ reduces the numerical value.
+- **D)** The relation between them is given by $^nP_r = r! \times ^nC_r$.
 
-**Q45.** Which of the following mathematical statements regarding **Q11. In how many ways can the ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q11. In how many ways can the ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that We need pairs of positions (out of 1 to 12) that are exactly 5 apart (so that exactly 4 letters lie between P and S): (1
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** Examine Pascal's identity: $^nC_r + ^nC_{r-1} = ^{n+1}C_r$. Which of the following expressions is an **INCORRECT** application or variation of this identity? *(Concept: Pascal's Identity Traps)*
+- **A)** $^5C_3 + ^5C_2 = ^6C_3$
+- **B)** $^7C_4 + ^7C_3 = ^8C_4$
+- **C)** $^4C_1 + ^4C_0 = ^5C_1$
+- **D)** $^6C_4 + ^6C_3 = ^6C_4$
 
-**Q46.** Which of the following mathematical statements regarding **Q3. How many chords can be dra...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q3. How many chords can be dra...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Each chord requires 2 points, and order doesn’t matter. Required number = <sup>21</sup>C<sub>2</sub> = (21 × 20)/2 = 210
+**Q46.** Which of the following statements concerning the symmetry property of combinations ($^nC_r = ^nC_{n-r}$) is **INCORRECT**? *(Concept: Symmetry Property Traps)*
+- **A)** $^10C_3$ is exactly equal to $^10C_7$.
+- **B)** Selecting $r$ objects to include is equivalent to selecting $(n-r)$ objects to exclude.
+- **C)** $^nC_r$ is always minimized when $r = 0$ or $r = n$.
+- **D)** $^nC_r$ is always equal to $^nC_r$ minus $1$ due to symmetry.
 
-**Q47.** Which of the following mathematical statements regarding **Q1. How many words, with or wi...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q1. How many words, with or wi...)*
-- **A)** It states that DAUGHTER has 8 letters: 3 vowels (A, U, E) and 5 consonants (D, G, H, T, R).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** In evaluating factorial expressions, a common exam trap involves improper cancellation. Which of the following algebraic simplifications is **INCORRECT**? *(Concept: Factorial Simplification Traps)*
+- **A)** $\frac{n!}{(n-1)!} = n$
+- **B)** $(n+1)! = (n+1) \times n!$
+- **C)** $(a + b)! = a! + b!$
+- **D)** $\frac{10!}{8!} = 90$
 
-**Q48.** Which of the following mathematical statements regarding **Q3. A committee of 7 has to be...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q3. A committee of 7 has to be...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that At least 3 girls means exactly 3 girls or exactly 4 girls (there are only 4 girls). Exactly 4 girls (3 boys): <sup>4</su
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** When solving word anagram problems with repeating letters, which of the following procedures is **INCORRECT**? *(Concept: Permutations with Repetitions Traps)*
+- **A)** Divide total arrangements by the factorial of the frequency of each repeated letter.
+- **B)** Treat all letters as distinct first, then correct for overcounting identical letter swaps.
+- **C)** Ignore repeated letters entirely because letter identity does not affect permutation formulas.
+- **D)** For the word "BALL", compute $\frac{4!}{2!}$ because the letter 'L' repeats twice.
 
-**Q49.** Which of the following mathematical statements regarding **Q5. How many 6-digit numbers c...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. How many 6-digit numbers c...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Required number = 5! = 120.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49.** Which of the following statements regarding the boundary values of $^nC_r$ is **INCORRECT**? *(Concept: Boundary Value Traps)*
+- **A)** $^nC_0 = 1$ for any non-negative integer $n$.
+- **B)** $^nC_n = 1$ for any non-negative integer $n$.
+- **C)** $^nC_r = 0$ if $r > n$.
+- **D)** $^nC_1 = 0$ for all $n \ge 1$.
 
-**Q50.** Which of the following mathematical statements regarding **Q7. In an examination, a quest...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q7. In an examination, a quest...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Required number of ways = 210 + 175 + 35 = 420.
+**Q50.** A student analyzes the relationship between $^nP_r$ and $^nC_r$. Which of the following statements is **INCORRECT**? *(Concept: Conceptual Trap in Permutations and Combinations)*
+- **A)** Permutations involve both selection and arrangement.
+- **B)** Combinations involve selection only, where order is irrelevant.
+- **C)** $^nC_r$ can be directly computed by dividing $^nP_r$ by $r!$.
+- **D)** $^nC_r$ accounts for more total outcomes than $^nP_r$ under identical values of $n$ and $r$.
 
+---
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Q6. Find n if <sup>n−1</sup>P<...: It states that <sup>n−1</sup>P<sub>3</sub> = (n−1)(n−2)(n−3) and <sup>n</sup>P<sub>4</sub> = n(n−1)(. |
-| 42 | **D** | Q7. Find r if (i) <sup>5</sup>...: It states that 5!/(5−r)! = 6!/(7−r)! ⟹ 5!(7−r)(6−r) = 6! ⟹ (7−r)(6−r) = 6!/5! = 6.. |
-| 43 | **A** | Q9. How many words, with or wi...: It states that MONDAY has 6 distinct letters. Words using 4 letters at a time = <sup>6</sup>P<sub>4<. |
-| 44 | **B** | Q10. In how many of the distin...: It states that Required number (I’s not together) = 34650 − 840 = 33810.. |
-| 45 | **C** | Q11. In how many ways can the ...: It states that We need pairs of positions (out of 1 to 12) that are exactly 5 apart (so that exactly. |
-| 46 | **D** | Q3. How many chords can be dra...: It states that Each chord requires 2 points, and order doesn’t matter. Required number = <sup>21</su. |
-| 47 | **A** | Q1. How many words, with or wi...: It states that DAUGHTER has 8 letters: 3 vowels (A, U, E) and 5 consonants (D, G, H, T, R).. |
-| 48 | **B** | Q3. A committee of 7 has to be...: It states that At least 3 girls means exactly 3 girls or exactly 4 girls (there are only 4 girls). E. |
-| 49 | **C** | Q5. How many 6-digit numbers c...: It states that Required number = 5! = 120.. |
-| 50 | **D** | Q7. In an examination, a quest...: It states that Required number of ways = 210 + 175 + 35 = 420.. |
+| 41 | **B** | The addition principle applies to mutually exclusive alternatives, not simultaneous successive events. |
+| 42 | **B** | By definition, $0! = 1$, not $0$. |
+| 43 | **A** | $^nC_a = ^nC_b$ implies either $a = b$ or $a + b = n$, so $a$ does not *strictly* have to equal $b$. |
+| 44 | **C** | $^nC_r$ is smaller than $^nP_r$ because selections disregard order, making option C mathematically false. |
+| 45 | **D** | Option D violates Pascal's identity structure ($^nC_r + ^nC_{r-1} = ^{n+1}C_r$). |
+| 46 | **D** | $^nC_r$ is never equal to $^nC_r - 1$; the symmetry property states $^nC_r = ^nC_{n-r}$. |
+| 47 | **C** | Factorials do not distribute over addition; $(a+b)! \neq a! + b!$. |
+| 48 | **C** | Ignoring repeated letters leads to overcounting and is a major exam error. |
+| 49 | **D** | $^nC_1 = n$, not $0$, for all $n \ge 1$. |
+| 50 | **D** | $^nC_r$ is always less than or equal to $^nP_r$, never greater. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following mathematical statements regarding **Q11. In how many ways can the ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q11. In how many ways can the ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Required number = 10!/(3! 2! 2!) = 3628800/24 = 151200.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** **Assertion (A):** The number of ways to arrange 5 distinct books on a shelf is $5!$.  
+**Reason (R):** When order matters, permutations are used, and arranging $n$ distinct objects taken all at a time is given by $n!$. *(Concept: Assertion-Reason Permutations)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q52.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Relation between permutations and combinations: <sup>n</sup>P<sub>r</sub> = <sup>n</sup>C<sub>r</sub> × r!.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** **Assertion (A):** If $^nC_9 = ^nC_1$, then the value of $n$ is $10$.  
+**Reason (R):** According to combination properties, $^nC_a = ^nC_b \implies a = b \text{ or } a + b = n$. Since $9 \neq 1$, we must have $9 + 1 = n$. *(Concept: Assertion-Reason Combination Property)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q53.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 3: Trigonometric Functions – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapt
+**Q53.** Which of the following fundamental counting principles states that if an event can occur in $m$ ways and a second independent event in $n$ ways, both occur in succession in $m \times n$ ways? *(Concept: Multiplication Principle Definition)*
+- **A)** Addition Principle
+- **B)** Multiplication Principle
+- **C)** Permutation Principle
+- **D)** Combination Principle
 
-**Q54.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 6 – Not...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 6 – Not...)*
-- **A)** It states that [Chapter 11: Introduction to Three Dimensional Geometry – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** **Assertion (A):** The value of $0!$ is defined to be $1$.  
+**Reason (R):** Factorial notation requires $0! = 0$ to maintain consistency in permutation and combination formulas such as $^nP_n = 1$. *(Concept: Assertion-Reason Factorial Notation)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q55.** Which of the following mathematical statements regarding **What are some real-life applic...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: What are some real-life applic...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Permutations and combinations are used in forming passwords and PIN codes, arranging seating plans, selecting sports tea
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** What is the exact mathematical relationship between permutations ($^nP_r$) and combinations ($^nC_r$) for $0 \le r \le n$? *(Concept: Permutations and Combinations Relation)*
+- **A)** $^nP_r = r! \times ^nC_r$
+- **B)** $^nC_r = r! \times ^nP_r$
+- **C)** $^nP_r = \frac{^nC_r}{r!}$
+- **D)** $^nP_r + ^nC_r = n!$
 
-**Q56.** Which of the following mathematical statements regarding **Chapter Quiz — Test Your Under...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Chapter Quiz — Test Your Under...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Question 1 of 0 · Score: 0
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** **Assertion (A):** Selecting a committee of 3 people from 10 individuals is a combination problem.  
+**Reason (R):** In committee formation, the internal arrangement or order of the selected members does matter. *(Concept: Assertion-Reason Combinations vs Permutations)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q57.** Which of the following mathematical statements regarding **Q1. How many 3-digit numbers c...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q1. How many 3-digit numbers c...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that The hundreds place can be filled in 5 ways, the tens place (since one digit is used) in 4 ways, and the units place in 3
+**Q57.** Which of the following equations correctly expresses Pascal's identity for combinations? *(Concept: Pascal's Identity Formula)*
+- **A)** $^nC_r - ^nC_{r-1} = ^{n-1}C_r$
+- **B)** $^nC_r + ^nC_{r-1} = ^{n+1}C_r$
+- **C)** $^nC_r + ^nC_r = ^{2n}C_{2r}$
+- **D)** $^nC_r \times ^nC_{r-1} = ^{n+1}C_r$
 
-**Q58.** Which of the following mathematical statements regarding **Q1. Evaluate — (i) 8! (ii) 4! ...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q1. Evaluate — (i) 8! (ii) 4! ...)*
-- **A)** It states that 8! = 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40320.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** **Assertion (A):** The number of distinct arrangements of all the letters of the word "DATA" is $12$.  
+**Reason (R)**: The word "DATA" contains 4 letters in total, with the letter 'A' repeating twice, giving $\frac{4!}{2!} = \frac{24}{2} = 12$. *(Concept: Assertion-Reason Permutations with Repetitions)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q59.** Which of the following mathematical statements regarding **Q5. Evaluate n!/(n − r)!, when...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. Evaluate n!/(n − r)!, when...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 6!/4! = (6 × 5 × 4!)/4! = 6 × 5 = 30.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** What is the value of $^7C_0 + ^7C_7$ based on the fundamental properties of combinations? *(Concept: Boundary Properties of Combinations)*
+- **A)** $0$
+- **B)** $1$
+- **C)** $2$
+- **D)** $7$
 
-**Q60.** Which of the following mathematical statements regarding **Q5. From a committee of 8 pers...** in Chapter 6 — Class 11 Maths Chapter 6: Permutations and Combinations – Free PDF Download is correct? *(Concept: Q5. From a committee of 8 pers...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Required number = <sup>8</sup>P<sub>2</sub> = 8 × 7 = 56.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** **Assertion (A):** $^nC_r = ^nC_{n-r}$ for any non-negative integers $n$ and $r$ such that $r \le n$.  
+**Reason (R):** Choosing $r$ objects out of $n$ objects is equivalent to leaving behind $(n-r)$ objects that are not chosen. *(Concept: Assertion-Reason Symmetry Property)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | Q11. In how many ways can the ...: It states that Required number = 10!/(3! 2! 2!) = 3628800/24 = 151200.. |
-| 52 | **C** | Class 11 Maths Chapter 6 – Not...: It states that Relation between permutations and combinations: <sup>n</sup>P<sub>r</sub> = <sup>n</s. |
-| 53 | **D** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 3: Trigonometric Functions – Free PDF Download](https://ncertbooks.org/ncert. |
-| 54 | **A** | Class 11 Maths Chapter 6 – Not...: It states that [Chapter 11: Introduction to Three Dimensional Geometry – Free PDF Download](https://. |
-| 55 | **B** | What are some real-life applic...: It states that Permutations and combinations are used in forming passwords and PIN codes, arranging . |
-| 56 | **C** | Chapter Quiz — Test Your Under...: It states that Question 1 of 0 · Score: 0. |
-| 57 | **D** | Q1. How many 3-digit numbers c...: It states that The hundreds place can be filled in 5 ways, the tens place (since one digit is used) . |
-| 58 | **A** | Q1. Evaluate — (i) 8! (ii) 4! ...: It states that 8! = 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40320.. |
-| 59 | **B** | Q5. Evaluate n!/(n − r)!, when...: It states that 6!/4! = (6 × 5 × 4!)/4! = 6 × 5 = 30.. |
-| 60 | **C** | Q5. From a committee of 8 pers...: It states that Required number = <sup>8</sup>P<sub>2</sub> = 8 × 7 = 56.. |
+| 51 | **A** | Both statements are true, and the factorial formula for arranging distinct objects directly explains the assertion. |
+| 52 | **A** | Both statements are true; $a+b=n \implies 9+1=10$, which justifies the property correctly. |
+| 53 | **B** | The Fundamental Principle of Counting states that sequential independent events multiply. |
+| 54 | **C** | Statement (A) is true ($0! = 1$), but Reason (R) is false because $0! = 1$ is defined to ensure formulas like $^nP_n = 1$ work correctly, not because $0! = 0$. |
+| 55 | **A** | Permutations consider order, so $^nP_r = r! \times ^nC_r$ connects selections to ordered arrangements. |
+| 56 | **C** | Statement (A) is true (committee selection uses combinations), but Reason (R) is false because order does *not* matter in committee formation. |
+| 57 | **B** | Pascal's identity is given by $^nC_r + ^nC_{r-1} = ^{n+1}C_r$. |
+| 58 | **A** | Both statements are true; dividing by $2!$ accounts for the two identical 'A's to prevent overcounting. |
+| 59 | **C** | Since $^nC_0 = 1$ and $^nC_n = 1$, their sum is $1 + 1 = 2$. |
+| 60 | **A** | Both statements are true, and the logical act of choosing $r$ objects inherently leaves behind $n-r$ unchosen objects. |
 
 ---

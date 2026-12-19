@@ -1,4 +1,13 @@
-# Revision Notes Class 10 Maths Chapter 8 – Introduction to Trigonometry
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Revision Notes Class 10 Maths Chapter 8 – Introduction to Trigonometry
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 8 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-revision-notes-class-10-maths-chapter-8-trigonometry/ -->
 

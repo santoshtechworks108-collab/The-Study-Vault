@@ -1,4 +1,13 @@
-# Class 10 Maths Chapter 12 Surface Areas and Volumes Revision Notes
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Class 10 Maths Chapter 12 Surface Areas and Volumes Revision Notes
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 12 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-10-maths-chapter-12-surface-areas-and-volumes-revision-notes/ -->
 

@@ -1,4 +1,13 @@
-# Class 11 Maths Chapter 9 Straight Lines – Revision Notes
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 Mathematics (NCERT): Class 11 Maths Chapter 9 Straight Lines – Revision Notes
+**Curriculum Coverage:** NCERT Class 11 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 11 | Chapter 9 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-11-maths-chapter-9-straight-lines-revision-notes/ -->
 

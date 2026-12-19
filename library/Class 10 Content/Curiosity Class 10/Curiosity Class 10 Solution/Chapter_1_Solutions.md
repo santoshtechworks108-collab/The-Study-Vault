@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 1: Chemical Reactions and Equations
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 1: Chemical Reactions and Equations
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 1 | Complete Solutions |
+
+---
+
 
 Chemical Reactions and Equations is the opening chapter of Class 10 Science and one of the most exam-tested chapters in the whole book — nearly every board paper includes at least one balancing, reaction-identification, or corrosion/rancidity question from it. Here are complete, worked answers to the core exercise-style questions.
 

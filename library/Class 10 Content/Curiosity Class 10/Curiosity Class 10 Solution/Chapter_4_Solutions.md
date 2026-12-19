@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 4: Carbon and its Compounds
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 4: Carbon and its Compounds
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 4 | Complete Solutions |
+
+---
+
 
 Carbon and its Compounds is a concept-heavy organic chemistry chapter in the current 2026-27 CBSE Class 10 Science syllabus. Below are complete, verified solutions to the end-of-chapter exercise.
 

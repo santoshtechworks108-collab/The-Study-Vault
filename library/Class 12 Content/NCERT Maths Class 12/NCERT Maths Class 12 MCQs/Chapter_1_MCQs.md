@@ -1,477 +1,493 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 12 Mathematics (NCERT): Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 NCERT Maths Class 12: Chapter 1 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 12 | Chapter 1 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 12 | Class 12 | Chapter 1 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Key results: if f:A→B and g:B→C are both bijective, gof:A→C is bijective and (gof)⁻¹=f⁻¹og⁻¹.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** What is defined as a subset $R$ of $A \times A$ in set theory and relations? *(Concept: Relation Definition)*
+- **A)** Function
+- **B)** Relation
+- **C)** Partition
+- **D)** Equivalence class
 
-**Q2.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Class 12 Mathematics Book](https://ncertbooks.org/ncert-books/class-12-mathematics-ncert-book-pdf/)
+**Q2.** For a relation $R$ on a set $A$, which condition must hold true for $R$ to be classified as reflexive? *(Concept: Reflexive Relation)*
+- **A)** $(a,b) \in R \implies (b,a) \in R$ for every $a,b \in A$
+- **B)** $(a,b) \in R$ and $(b,c) \in R \implies (a,c) \in R$
+- **C)** $(a,a) \in R$ for every $a \in A$
+- **D)** $(a,b) \in R$ only when $a = b$
 
-**Q3.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It states that [Chapter 6: Applications of Derivatives – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-6-applicat
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** Which property of a relation states that if $(a,b) \in R$, then $(b,a) \in R$? *(Concept: Symmetric Relation)*
+- **A)** Reflexive
+- **B)** Symmetric
+- **C)** Transitive
+- **D)** Equivalence
 
-**Q4.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 13: Probability – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-13-probability-revision-n
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** A relation that is simultaneously reflexive, symmetric, and transitive is known as what type of relation? *(Concept: Equivalence Relation)*
+- **A)** Bijective relation
+- **B)** Injective relation
+- **C)** Equivalence relation
+- **D)** Surjective relation
 
-**Q5.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Skipping a property when checking equivalence relations: verifying reflexive and symmetric but forgetting to check trans
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** An equivalence relation on a set $A$ partitions the set into disjoint collections called what? *(Concept: Equivalence Classes)*
+- **A)** Subsets
+- **B)** Equivalence classes
+- **C)** Domain ranges
+- **D)** Binary operations
 
-**Q6.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that NCERT Mathematics Textbook for Class 12 – Part I + Part II (English Medium)
+**Q6.** A function $f$ is called one-one (injective) if which condition is satisfied? *(Concept: One-One Function)*
+- **A)** $f(x_1) = f(x_2) \implies x_1 = x_2$
+- **B)** Range($f$) = Co-domain
+- **C)** $f(x_1) = x_2 \implies x_1 = f(x_2)$
+- **D)** $f(x_1) = f(x_2) \implies x_1 \neq x_2$
 
-**Q7.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It states that Reflexive: (a,a)∈R for every a∈A.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** For a function to be onto (surjective), what must be true regarding its range and co-domain? *(Concept: Onto Function)*
+- **A)** Range($f$) $\subset$ Co-domain
+- **B)** Range($f$) = Co-domain
+- **C)** Co-domain $\subset$ Range($f$)
+- **D)** Range($f$) $\cap$ Co-domain = $\emptyset$
 
-**Q8.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Key results: if f:A→B and g:B→C are both bijective, gof:A→C is bijective and (gof)⁻¹=f⁻¹og⁻¹.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** What term describes a function that is both one-one and onto, and is also the only kind of function that is invertible? *(Concept: Bijective Function)*
+- **A)** Surjective
+- **B)** Injective
+- **C)** Bijective
+- **D)** Binary
 
-**Q9.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Class 12 Mathematics Book](https://ncertbooks.org/ncert-books/class-12-mathematics-ncert-book-pdf/)
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** If $f: A \to B$ and $g: B \to C$ are both bijective functions, what is the expression for the inverse of their composite function $(g \circ f)^{-1}$? *(Concept: Inverse of Composite Functions)*
+- **A)** $f^{-1} \circ g^{-1}$
+- **B)** $g^{-1} \circ f^{-1}$
+- **C)** $g \circ f$
+- **D)** $f \circ g$
 
-**Q10.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 6: Applications of Derivatives – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-6-applicat
+**Q10.** Which of the following standard functions defined on $\mathbb{R} \to \mathbb{R}$ is noted as being non-injective/non-surjective? *(Concept: Standard Functions on R)*
+- **A)** Modulus function $|x|$
+- **B)** Linear identity function
+- **C)** Constant function with distinct codomain restriction
+- **D)** Bijective polynomial function of odd degree
+
+---
 
 ### Session 1 — Answer Key & Quick Explanations
+
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Class 12 Mathematics Chapter 1...: It states that Key results: if f:A→B and g:B→C are both bijective, gof:A→C is bijective and (gof)⁻¹=. |
-| 2 | **D** | Related: It states that [Class 12 Mathematics Book](https://ncertbooks.org/ncert-books/class-12-mathematics-n. |
-| 3 | **A** | Related: It states that [Chapter 6: Applications of Derivatives – Revision Notes](https://ncertbooks.org/clas. |
-| 4 | **B** | Related: It states that [Chapter 13: Probability – Revision Notes](https://ncertbooks.org/class-12-mathematic. |
-| 5 | **C** | Common Mistakes Students Make ...: It states that Skipping a property when checking equivalence relations: verifying reflexive and symm. |
-| 6 | **D** | Recommended: Buy the Printed N...: It states that NCERT Mathematics Textbook for Class 12 – Part I + Part II (English Medium). |
-| 7 | **A** | Class 12 Mathematics Chapter 1...: It states that Reflexive: (a,a)∈R for every a∈A.. |
-| 8 | **B** | Class 12 Mathematics Chapter 1...: It states that Key results: if f:A→B and g:B→C are both bijective, gof:A→C is bijective and (gof)⁻¹=. |
-| 9 | **C** | Related: It states that [Class 12 Mathematics Book](https://ncertbooks.org/ncert-books/class-12-mathematics-n. |
-| 10 | **D** | Related: It states that [Chapter 6: Applications of Derivatives – Revision Notes](https://ncertbooks.org/clas. |
+| 1 | **B** | A relation is defined as a subset $R$ of $A \times A$. |
+| 2 | **C** | Reflexivity requires $(a,a) \in R$ for every element $a$ in set $A$. |
+| 3 | **B** | Symmetry means that whenever $(a,b)$ is in $R$, $(b,a)$ must also be in $R$. |
+| 4 | **C** | A relation possessing all three properties—reflexive, symmetric, and transitive—is an equivalence relation. |
+| 5 | **B** | An equivalence relation partitions a set into disjoint equivalence classes. |
+| 6 | **A** | A function is one-one (injective) if equal outputs imply equal inputs ($f(x_1) = f(x_2) \implies x_1 = x_2$). |
+| 7 | **B** | An onto (surjective) function requires its range to be exactly equal to its co-domain. |
+| 8 | **C** | A bijective function is both one-one and onto, making it invertible. |
+| 9 | **B** | The inverse of the composite function $(g \circ f)^{-1}$ is equal to $f^{-1} \circ g^{-1}$. |
+| 10 | **A** | Modulus $|x|$, greatest integer $[x]$, and signum functions are standard examples of non-injective/non-surjective functions on $\mathbb{R} \to \mathbb{R}$. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that What are one-one and onto functions?
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** For a relation $R$ defined on a set $A$, if $(a,b) \in R$ implies $(b,a) \in R$ for all $a, b \in A$, then $R$ is known as: *(Concept: Symmetric Relation Definition)*
+- **A)** Reflexive relation
+- **B)** Symmetric relation
+- **C)** Transitive relation
+- **D)** Equivalence relation
 
-**Q12.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Reversing function composition: computing f(g(x)) as g(f(x)).
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** Which property requires that for every element $a \in A$, the ordered pair $(a,a)$ must belong to relation $R$? *(Concept: Reflexive Property)*
+- **A)** Symmetric property
+- **B)** Transitive property
+- **C)** Reflexive property
+- **D)** Equivalence property
 
-**Q13.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org earns from qualifying purchases.
+**Q13.** If $(a,b) \in R$ and $(b,c) \in R$ implies $(a,c) \in R$ for a relation $R$ on set $A$, what property does $R$ satisfy? *(Concept: Transitive Property)*
+- **A)** Reflexive property
+- **B)** Symmetric property
+- **C)** Transitive property
+- **D)** Injective property
 
-**Q14.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It states that Equivalence relation: reflexive + symmetric + transitive together. Partitions the set into disjoint equivalence classes.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** A relation on a set $A$ is called an equivalence relation if and only if it is: *(Concept: Equivalence Relation Definition)*
+- **A)** Only reflexive and symmetric
+- **B)** Only symmetric and transitive
+- **C)** Reflexive, symmetric, and transitive
+- **D)** One-one and onto
 
-**Q15.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Syllabus note (2026-27): 2 exercises + Miscellaneous — 1.1 (16Q), 1.2 (12Q), Miscellaneous (19Q), 47 questions total.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** When a function $f$ satisfies the condition $f(x_1) = f(x_2) \implies x_1 = x_2$, how is $f$ classified? *(Concept: One-One Function Definition)*
+- **A)** Onto function
+- **B)** One-one (injective) function
+- **C)** Bijective function
+- **D)** Binary operation
 
-**Q16.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 2: Inverse Trigonometric Functions – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-2-inve
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** A function $f: A \to B$ is said to be onto (surjective) if: *(Concept: Onto Function Definition)*
+- **A)** range($f$) $\neq$ co-domain
+- **B)** range($f$) = co-domain
+- **C)** domain($f$) = range($f$)
+- **D)** $f$ is non-injective
 
-**Q17.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 9: Differential Equations – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-9-differential-
+**Q17.** Which of the following functions defined from $\mathbb{R}$ to $\mathbb{R}$ is specifically noted as being non-injective/non-surjective? *(Concept: Standard Non-Injective/Non-Surjective Functions)*
+- **A)** Modulus function $|x|$
+- **B)** Identity function
+- **C)** Constant function with distinct range
+- **D)** Linear function $ax + b$ where $a \neq 0$
 
-**Q18.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It states that What are one-one and onto functions?
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** How is a binary operation $*$ defined formally on a set $A$? *(Concept: Binary Operation Definition)*
+- **A)** As a function $*: A \to A \times A$
+- **B)** As a function $*: A \times A \to A$
+- **C)** As a subset of $A \times A$
+- **D)** As a relation from $A$ to $A$
 
-**Q19.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Reversing function composition: computing f(g(x)) as g(f(x)).
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** What condition must an identity element $e$ satisfy for a binary operation $*$ on a set $A$ with an element $a \in A$? *(Concept: Identity Element Definition)*
+- **A)** $a * e = e * a = a$
+- **B)** $a * e = e * a = e$
+- **C)** $a * a = e$
+- **D)** $a * b = b * a$
 
-**Q20.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org earns from qualifying purchases.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20.** According to the current syllabus structure for Class 12 Mathematics Chapter 1, what is the total number of questions across Exercise 1.1, Exercise 1.2, and the Miscellaneous exercise combined? *(Concept: Syllabus Structure)*
+- **A)** 35 questions
+- **B)** 42 questions
+- **C)** 47 questions
+- **D)** 50 questions
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Frequently Asked Questions: It states that What are one-one and onto functions?. |
-| 12 | **C** | Common Mistakes Students Make ...: It states that Reversing function composition: computing f(g(x)) as g(f(x)).. |
-| 13 | **D** | Recommended: Buy the Printed N...: It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org e. |
-| 14 | **A** | Class 12 Mathematics Chapter 1...: It states that Equivalence relation: reflexive + symmetric + transitive together. Partitions the set. |
-| 15 | **B** | Class 12 Mathematics Chapter 1...: It states that Syllabus note (2026-27): 2 exercises + Miscellaneous — 1.1 (16Q), 1.2 (12Q), Miscella. |
-| 16 | **C** | Related: It states that [Chapter 2: Inverse Trigonometric Functions – Revision Notes](https://ncertbooks.org/. |
-| 17 | **D** | Related: It states that [Chapter 9: Differential Equations – Revision Notes](https://ncertbooks.org/class-12-. |
-| 18 | **A** | Frequently Asked Questions: It states that What are one-one and onto functions?. |
-| 19 | **B** | Common Mistakes Students Make ...: It states that Reversing function composition: computing f(g(x)) as g(f(x)).. |
-| 20 | **C** | Recommended: Buy the Printed N...: It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org e. |
+| 11 | **B** | By definition, a symmetric relation requires $(a,b) \in R \implies (b,a) \in R$. |
+| 12 | **C** | The reflexive property dictates that $(a,a) \in R$ for every $a \in A$. |
+| 13 | **C** | Transitivity is satisfied when $(a,b) \in R$ and $(b,c) \in R$ implies $(a,c) \in R$. |
+| 14 | **C** | An equivalence relation must simultaneously be reflexive, symmetric, and transitive. |
+| 15 | **B** | A function is one-one (injective) if $f(x_1) = f(x_2) \implies x_1 = x_2$. |
+| 16 | **B** | An onto (surjective) function requires that the range of $f$ equals its co-domain. |
+| 17 | **A** | The modulus function $|x|$, greatest integer function $[x]$, and signum function are standard examples listed as non-injective/non-surjective on $\mathbb{R} \to \mathbb{R}$. |
+| 18 | **B** | A binary operation $*$ is formally defined as a function from $A \times A$ to $A$. |
+| 19 | **A** | An identity element $e$ satisfies the property $a * e = e * a = a$ for all elements $a$. |
+| 20 | **C** | The revision notes state a total of 47 questions (1.1 has 16, 1.2 has 12, Miscellaneous has 19). |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It states that Bijective: both one-one and onto — the only kind of function that is invertible.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** According to the chapter syllabus structure, what is the exact distribution of questions across Exercise 1.1, Exercise 1.2, and the Miscellaneous exercise? *(Concept: Syllabus Structure Breakdown)*
+- **A)** Exercise 1.1 (12Q), Exercise 1.2 (16Q), Miscellaneous (19Q)
+- **B)** Exercise 1.1 (16Q), Exercise 1.2 (12Q), Miscellaneous (19Q)
+- **C)** Exercise 1.1 (19Q), Exercise 1.2 (16Q), Miscellaneous (12Q)
+- **D)** Exercise 1.1 (16Q), Exercise 1.2 (19Q), Miscellaneous (12Q)
 
-**Q22.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Class 12 Mathematics Formulas Handbook](https://ncertbooks.org/class-12-maths-formulas-handbook/)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** When evaluating standard functions defined from $\mathbb{R} \to \mathbb{R}$, which of the following is explicitly classified in the chapter notes as a non-injective and non-surjective function? *(Concept: Standard Non-Injective Functions)*
+- **A)** Identity function $f(x) = x$
+- **B)** Modulus function $f(x) = |x|$
+- **C)** Linear function $f(x) = 2x + 3$
+- **D)** Constant function $f(x) = c$
 
-**Q23.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 5: Continuity and Differentiability – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-5-con
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** If $f: A \to B$ and $g: B \to C$ are both bijective functions, what is the correct property of their inverse composite function $(g \circ f)^{-1}$? *(Concept: Inverse of Composite Functions)*
+- **A)** $f^{-1} \circ g^{-1}$
+- **B)** $g^{-1} \circ f^{-1}$
+- **C)** $g \circ f$
+- **D)** $(f \circ g)^{-1}$
 
-**Q24.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 12: Linear Programming – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-12-linear-programm
+**Q24.** In the context of binary operations, what condition must an element $e$ satisfy for it to be considered an identity element for a binary operation $*$ on a set $A$? *(Concept: Identity Element Property)*
+- **A)** $a * e = a$ only for some $a \in A$
+- **B)** $a * e = e * a = a$ for all $a \in A$
+- **C)** $a * a = e$ for all $a \in A$
+- **D)** $a * b = b * a = e$
 
-**Q25.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It states that Need full answers or more practice? See the [Class 12 Mathematics Chapter 1 Solutions](https://ncertbooks.org/ncert-solu
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** When checking whether a given relation is an equivalence relation, which of the following common student mistakes is explicitly warned against in the revision notes? *(Concept: Common Exam Mistakes)*
+- **A)** Verifying reflexive and symmetric properties while skipping the transitive check
+- **B)** Using the wrong domain for polynomial functions
+- **C)** Forgetting to evaluate the co-domain of identity functions
+- **D)** Reversing the order of binary operations
 
-**Q26.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that If you’d like a printed copy alongside the PDF, here’s a verified option:
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** Which of the following functions defined on $\mathbb{R} \to \mathbb{R}$ is also listed alongside the modulus function as being non-injective and non-surjective? *(Concept: Special Functions on R)*
+- **A)** Greatest Integer function $[x]$
+- **B)** Polynomial function $x^3$
+- **C)** Exponential function $e^x$
+- **D)** Strictly increasing linear function
 
-**Q27.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Relation: a subset R of A×A; write aRb to mean (a,b)∈R.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** What is the total number of questions across all exercises and the miscellaneous section in Chapter 1 according to the curriculum notes? *(Concept: Chapter Syllabus Total)*
+- **A)** 42 questions
+- **B)** 45 questions
+- **C)** 47 questions
+- **D)** 50 questions
 
-**Q28.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Bijective: both one-one and onto — the only kind of function that is invertible.
+**Q28.** When defining a relation $R$ on a set $A$, how is the statement that elements $a$ and $b$ are related mathematically written using ordered pairs? *(Concept: Relation Notation)*
+- **A)** $(b, a) \in R$
+- **B)** $(a, b) \in R$
+- **C)** $a \in R(b)$
+- **D)** $b = R(a)$
 
-**Q29.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It states that [Class 12 Mathematics Formulas Handbook](https://ncertbooks.org/class-12-maths-formulas-handbook/)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** A binary operation $*$ on a set $A$ is formally defined as a function with which domain and co-domain? *(Concept: Binary Operation Domain)*
+- **A)** $*: A \to A \times A$
+- **B)** $*: A \times A \to A$
+- **C)** $*: A \times A \to A \times A$
+- **D)** $*: A \to A$
 
-**Q30.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 5: Continuity and Differentiability – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-5-con
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** What is the defining characteristic of the range of a function $f: A \to B$ when the function is classified as onto (surjective)? *(Concept: Onto Range Property)*
+- **A)** Range is a strict subset of co-domain $B$
+- **B)** Range is disjoint from co-domain $B$
+- **C)** Range of $f$ equals the co-domain $B$
+- **D)** Range contains only the identity elements of $B$
+
+---
 
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Class 12 Mathematics Chapter 1...: It states that Bijective: both one-one and onto — the only kind of function that is invertible.. |
-| 22 | **B** | Related: It states that [Class 12 Mathematics Formulas Handbook](https://ncertbooks.org/class-12-maths-formul. |
-| 23 | **C** | Related: It states that [Chapter 5: Continuity and Differentiability – Revision Notes](https://ncertbooks.org. |
-| 24 | **D** | Related: It states that [Chapter 12: Linear Programming – Revision Notes](https://ncertbooks.org/class-12-mat. |
-| 25 | **A** | Class 12 Mathematics Chapter 1...: It states that Need full answers or more practice? See the [Class 12 Mathematics Chapter 1 Solutions. |
-| 26 | **B** | Recommended: Buy the Printed N...: It states that If you’d like a printed copy alongside the PDF, here’s a verified option:. |
-| 27 | **C** | Class 12 Mathematics Chapter 1...: It states that Relation: a subset R of A×A; write aRb to mean (a,b)∈R.. |
-| 28 | **D** | Class 12 Mathematics Chapter 1...: It states that Bijective: both one-one and onto — the only kind of function that is invertible.. |
-| 29 | **A** | Related: It states that [Class 12 Mathematics Formulas Handbook](https://ncertbooks.org/class-12-maths-formul. |
-| 30 | **B** | Related: It states that [Chapter 5: Continuity and Differentiability – Revision Notes](https://ncertbooks.org. |
+| 21 | **B** | Exercise 1.1 has 16 questions, Exercise 1.2 has 12 questions, and the Miscellaneous exercise has 19 questions. |
+| 22 | **B** | The modulus function $f(x) = |x|$ is listed as a standard non-injective/non-surjective function on $\mathbb{R} \to \mathbb{R}$. |
+| 23 | **B** | The inverse of the composite function of two bijections satisfies $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$. |
+| 24 | **B** | An identity element $e$ must satisfy $a * e = e * a = a$ for all elements $a$ in the set $A$. |
+| 25 | **A** | A common mistake is skipping a property when checking equivalence relations, such as verifying reflexive/symmetric but forgetting transitive. |
+| 26 | **A** | The Greatest Integer function $[x]$ is categorized alongside the modulus and signum functions as non-injective/non-surjective. |
+| 27 | **C** | The curriculum notes state there are 47 questions total across the exercises and miscellaneous section. |
+| 28 | **B** | The relation $aRb$ means that the ordered pair $(a, b)$ belongs to the relation set $R$. |
+| 29 | **B** | A binary operation $*$ is formally defined as a function mapping from the Cartesian product $A \times A$ to $A$. |
+| 30 | **C** | A function is onto (surjective) if and only if its range equals its co-domain. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that A relation is simply any set of ordered pairs connecting elements of two sets, while a function is a special type of rel
+**Q31.** If a binary operation $*$ on a set $A$ satisfies the condition $a * b = b * a$ for all $a, b \in A$, how is the operation classified? *(Concept: Commutative Binary Operation)*
+- **A)** Associative
+- **B)** Commutative
+- **C)** Distributive
+- **D)** Invertible
 
-**Q32.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It states that Domain errors: not restricting the domain correctly for functions not defined everywhere (division, square roots).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** For a binary operation $*$ on a set $A$, if an element $e \in A$ satisfies $a * e = e * a = a$ for all $a \in A$, what is $e$ called? *(Concept: Identity Element)*
+- **A)** Inverse element
+- **B)** Commutative element
+- **C)** Identity element
+- **D)** Associative element
 
-**Q33.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B0895R17PX?tag=books0470-21)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** When an element $a \in A$ has a corresponding element $b \in A$ such that $a * b = b * a = e$, how is the element $b$ designated with respect to $a$? *(Concept: Invertible Element)*
+- **A)** Identity of $a$
+- **B)** Inverse of $a$
+- **C)** Commutative partner of $a$
+- **D)** Associative partner of $a$
 
-**Q34.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Transitive: (a,b)∈R and (b,c)∈R ⇒ (a,c)∈R.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** If $f: A \to B$ and $g: B \to C$ are both bijective functions, what is the exact expression for the inverse of their composite function $(g \circ f)^{-1}$? *(Concept: Inverse of Composite Functions)*
+- **A)** $f^{-1} \circ g^{-1}$
+- **B)** $g^{-1} \circ f^{-1}$
+- **C)** $f \circ g$
+- **D)** $g \circ f$
 
-**Q35.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Binary operation: a function :A×A→A. Commutative if ab=ba; associative if (ab)c=a(bc); identity e satisfies ae=ea=a; a i
+**Q35.** Which of the following functions defined from $\mathbb{R} \to \mathbb{R}$ is explicitly listed in the notes as being non-injective and non-surjective? *(Concept: Modulus Function Properties)*
+- **A)** Identity function
+- **B)** Modulus function $|x|$
+- **C)** Constant function
+- **D)** Linear function $ax + b$ ($a \neq 0$)
 
-**Q36.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It states that More Class 12 Mathematics Revision Notes -- Chapter-wise:
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** Which of the following functions defined on $\mathbb{R} \to \mathbb{R}$ is classified alongside the modulus function as non-injective and non-surjective? *(Concept: Greatest Integer Function Properties)*
+- **A)** Greatest Integer function $[x]$
+- **B)** Exponential function $e^x$
+- **C)** Sine function
+- **D)** Polynomial function of odd degree
 
-**Q37.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 8: Applications of Integrals – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-8-applicatio
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** Alongside the modulus and greatest integer functions, which other standard function on $\mathbb{R} \to \mathbb{R}$ is noted as non-injective and non-surjective? *(Concept: Signum Function Properties)*
+- **A)** Signum function
+- **B)** Logarithmic function
+- **C)** Rational function
+- **D)** Quadratic function
 
-**Q38.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that A relation is simply any set of ordered pairs connecting elements of two sets, while a function is a special type of rel
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** According to the current syllabus structure notes, what is the exact number of questions contained in Exercise 1.1 of Chapter 1? *(Concept: Syllabus Breakdown Exercise 1.1)*
+- **A)** 12 questions
+- **B)** 16 questions
+- **C)** 19 questions
+- **D)** 47 questions
 
-**Q39.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Domain errors: not restricting the domain correctly for functions not defined everywhere (division, square roots).
+**Q39.** According to the curriculum notes for Chapter 1, how many questions are included in Exercise 1.2? *(Concept: Syllabus Breakdown Exercise 1.2)*
+- **A)** 12 questions
+- **B)** 16 questions
+- **C)** 19 questions
+- **D)** 47 questions
 
-**Q40.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B0895R17PX?tag=books0470-21)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** According to the chapter syllabus structure notes, what is the total number of questions across Exercise 1.1, Exercise 1.2, and the Miscellaneous exercise combined? *(Concept: Total Chapter Questions)*
+- **A)** 12 questions
+- **B)** 16 questions
+- **C)** 19 questions
+- **D)** 47 questions
+
+---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Frequently Asked Questions: It states that A relation is simply any set of ordered pairs connecting elements of two sets, while . |
-| 32 | **A** | Common Mistakes Students Make ...: It states that Domain errors: not restricting the domain correctly for functions not defined everywh. |
-| 33 | **B** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B0895R17PX?tag=books0470-21). |
-| 34 | **C** | Class 12 Mathematics Chapter 1...: It states that Transitive: (a,b)∈R and (b,c)∈R ⇒ (a,c)∈R.. |
-| 35 | **D** | Class 12 Mathematics Chapter 1...: It states that Binary operation: a function :A×A→A. Commutative if ab=ba; associative if (ab)c=a(bc). |
-| 36 | **A** | Related: It states that More Class 12 Mathematics Revision Notes -- Chapter-wise:. |
-| 37 | **B** | Related: It states that [Chapter 8: Applications of Integrals – Revision Notes](https://ncertbooks.org/class-. |
-| 38 | **C** | Frequently Asked Questions: It states that A relation is simply any set of ordered pairs connecting elements of two sets, while . |
-| 39 | **D** | Common Mistakes Students Make ...: It states that Domain errors: not restricting the domain correctly for functions not defined everywh. |
-| 40 | **A** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B0895R17PX?tag=books0470-21). |
+| 31 | **B** | An operation $*$ is commutative if $a * b = b * a$ for all elements in the set. |
+| 32 | **C** | An element $e$ is defined as the identity element if $a * e = e * a = a$. |
+| 33 | **B** | An element $b$ is the inverse of $a$ if operating them together yields the identity element $e$. |
+| 34 | **A** | The inverse of the composite function $(g \circ f)^{-1}$ is equal to $f^{-1} \circ g^{-1}$. |
+| 35 | **B** | The modulus function $|x|$ is explicitly categorized as non-injective and non-surjective on $\mathbb{R} \to \mathbb{R}$. |
+| 36 | **A** | The greatest integer function $[x]$ is noted as being both non-injective and non-surjective. |
+| 37 | **A** | The signum function is listed alongside modulus and greatest integer functions as non-injective/non-surjective. |
+| 38 | **B** | Exercise 1.1 contains exactly 16 questions according to the chapter syllabus structure. |
+| 39 | **A** | Exercise 1.2 contains exactly 12 questions according to the chapter syllabus structure. |
+| 40 | **D** | There are 47 questions in total across the two exercises and the miscellaneous section. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Onto (surjective): range(f) = co-domain.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements is **INCORRECT** regarding standard functions defined from $\mathbb{R} \to \mathbb{R}$? *(Concept: Standard Non-Injective/Non-Surjective Functions)*
+- **A)** The modulus function $|x|$ is non-injective on $\mathbb{R} \to \mathbb{R}$.
+- **B)** The greatest integer function $[x]$ is both injective and surjective on $\mathbb{R} \to \mathbb{R}$.
+- **C)** The signum function is non-surjective on $\mathbb{R} \to \mathbb{R}$.
+- **D)** The modulus function $|x|$ is non-surjective on $\mathbb{R} \to \mathbb{R}$.
 
-**Q42.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Extra Questions (HOTS)](https://ncertbooks.org/class-12-maths-chapter-1-extra-questions-relations-and-functions-hots/)
+**Q42.** When evaluating inverse composite functions where $f: A \to B$ and $g: B \to C$ are both bijective functions, which of the following expressions is **INCORRECT**? *(Concept: Inverse of Composite Functions)*
+- **A)** $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$
+- **B)** $(g \circ f)^{-1} = g^{-1} \circ f^{-1}$
+- **C)** $g \circ f$ maps from $A$ to $C$ and is bijective.
+- **D)** The inverse composite function reverses the order of operations.
 
-**Q43.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It states that [Chapter 4: Determinants – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-4-determinants-revision-n
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** Which of the following conditions is **INCORRECT** for a relation $R$ on a set $A$ to be classified as an equivalence relation? *(Concept: Equivalence Relation Definition)*
+- **A)** $R$ must be reflexive: $(a,a) \in R$ for every $a \in A$.
+- **B)** $R$ must be symmetric: $(a,b) \in R \implies (b,a) \in R$.
+- **C)** $R$ must be transitive: $(a,b) \in R$ and $(b,c) \in R \implies (a,c) \in R$.
+- **D)** $R$ must be commutative for all pairs of elements in $A$.
 
-**Q44.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 11: Three-Dimensional Geometry – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-11-three-d
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44.** In the context of binary operations, which of the following statements is **INCORRECT** regarding the definitions of algebraic properties for a binary operation $*$ on a set $A$? *(Concept: Binary Operation Properties)*
+- **A)** Commutativity requires $a * b = b * a$ for all $a, b \in A$.
+- **B)** Associativity requires $(a * b) * c = a * (b * c)$ for all $a, b, c \in A$.
+- **C)** An identity element $e$ must satisfy $a * e = e * a = e$ for all $a \in A$.
+- **D)** An element $a$ is invertible if there exists $b$ such that $a * b = b * a = e$.
 
-**Q45.** Which of the following statements or mathematical relationships regarding **Chapter Quiz — Test Your Under...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Chapter Quiz — Test Your Under...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Question 1 of 0 · Score: 0
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** Which of the following descriptions regarding the syllabus structure for Chapter 1 is **INCORRECT**? *(Concept: Syllabus Structure Breakdown)*
+- **A)** Exercise 1.1 contains exactly 16 questions.
+- **B)** Exercise 1.2 contains exactly 12 questions.
+- **C)** The Miscellaneous exercise contains exactly 19 questions.
+- **D)** The total number of questions across all exercises and miscellaneous combined is 52.
 
-**Q46.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Contains Amazon affiliate links.
+**Q46.** When analyzing function properties, which of the following statements regarding one-one and onto functions is **INCORRECT**? *(Concept: Function Properties Comparison)*
+- **A)** A one-one function satisfies $f(x_1) = f(x_2) \implies x_1 = x_2$.
+- **B)** An onto function requires its range to be strictly smaller than its co-domain.
+- **C)** A bijective function is both one-one and onto.
+- **D)** Only bijective functions are invertible.
 
-**Q47.** Which of the following statements or mathematical relationships regarding **General Concepts** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: General Concepts)*
-- **A)** It states that <!-- source: https://ncertbooks.org/class-12-maths-chapter-1-revision-notes-relations-and-functions/ -->
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** Which of the following common student mistakes warned against in the revision notes is **INCORRECTLY** described? *(Concept: Common Exam Mistakes)*
+- **A)** Skipping a property when checking equivalence relations.
+- **B)** Mixing up one-one and onto checks during proofs.
+- **C)** Computing $f(g(x))$ correctly as $g(f(x))$ without reversing order.
+- **D)** Failing to restrict domains correctly for functions not defined everywhere.
 
-**Q48.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Onto (surjective): range(f) = co-domain.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** Regarding the structural definition of relations and functions, which statement is **INCORRECT**? *(Concept: Relation vs Function)*
+- **A)** A relation is defined as a subset $R$ of $A \times A$.
+- **B)** A function is a special type of relation where every domain element associates with exactly one range element.
+- **C)** The notation $aRb$ means that the ordered pair $(a,b) \notin R$.
+- **D)** An equivalence relation partitions a set into disjoint equivalence classes.
 
-**Q49.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Extra Questions (HOTS)](https://ncertbooks.org/class-12-maths-chapter-1-extra-questions-relations-and-functions-hots/)
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49.** Which of the following statements about standard non-injective/non-surjective functions on $\mathbb{R} \to \mathbb{R}$ is **INCORRECT**? *(Concept: Special Functions on R)*
+- **A)** The modulus function $|x|$ fails to be one-one because $|-2| = |2|$.
+- **B)** The greatest integer function $[x]$ fails to be onto because non-integers have no pre-image.
+- **C)** The signum function maps all positive numbers to $1$, making it non-injective.
+- **D)** All three functions (modulus, greatest integer, signum) are naturally bijective on $\mathbb{R} \to \mathbb{R}$.
 
-**Q50.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 4: Determinants – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-4-determinants-revision-n
+**Q50.** Which of the following statements concerning binary operations and identity elements is **INCORRECT**? *(Concept: Binary Operation Identity Exception)*
+- **A)** A binary operation $*$ is formally defined as a function from $A \times A \to A$.
+- **B)** An identity element $e$, if it exists for a binary operation, is always unique.
+- **C)** The identity element condition states that $a * e = e * a = a$.
+- **D)** Every binary operation defined on any set $A$ is guaranteed to possess a unique identity element $e$.
+
+---
 
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Class 12 Mathematics Chapter 1...: It states that Onto (surjective): range(f) = co-domain.. |
-| 42 | **D** | Related: It states that [Extra Questions (HOTS)](https://ncertbooks.org/class-12-maths-chapter-1-extra-questi. |
-| 43 | **A** | Related: It states that [Chapter 4: Determinants – Revision Notes](https://ncertbooks.org/class-12-mathematic. |
-| 44 | **B** | Related: It states that [Chapter 11: Three-Dimensional Geometry – Revision Notes](https://ncertbooks.org/clas. |
-| 45 | **C** | Chapter Quiz — Test Your Under...: It states that Question 1 of 0 · Score: 0. |
-| 46 | **D** | Recommended: Buy the Printed N...: It states that Contains Amazon affiliate links.. |
-| 47 | **A** | General Concepts: It states that <!-- source: https://ncertbooks.org/class-12-maths-chapter-1-revision-notes-relations. |
-| 48 | **B** | Class 12 Mathematics Chapter 1...: It states that Onto (surjective): range(f) = co-domain.. |
-| 49 | **C** | Related: It states that [Extra Questions (HOTS)](https://ncertbooks.org/class-12-maths-chapter-1-extra-questi. |
-| 50 | **D** | Related: It states that [Chapter 4: Determinants – Revision Notes](https://ncertbooks.org/class-12-mathematic. |
+| 41 | **B** | The greatest integer function $[x]$ is neither injective nor surjective on $\mathbb{R} \to \mathbb{R}$, making statement B incorrect. |
+| 42 | **B** | The correct inverse composite property is $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$, making option B incorrect. |
+| 43 | **D** | Commutativity is a property of binary operations, not a requirement for an equivalence relation (which requires reflexive, symmetric, and transitive). |
+| 44 | **C** | An identity element $e$ must satisfy $a * e = e * a = a$, whereas option C incorrectly equates it to $e$. |
+| 45 | **D** | The total number of questions is 47 (16 + 12 + 19), not 52, making statement D incorrect. |
+| 46 | **B** | An onto function requires range$(f)$ = co-domain, not that the range is strictly smaller. |
+| 47 | **C** | Computing $f(g(x))$ as $g(f(x))$ is a warning error, whereas statement C frames it as a correct computation. |
+| 48 | **C** | The notation $aRb$ means $(a,b) \in R$, whereas statement C states it means $\notin R$. |
+| 49 | **D** | Modulus, greatest integer, and signum functions are explicitly classified in the notes as non-injective and non-surjective, not bijective. |
+| 50 | **D** | Not every binary operation on any set is guaranteed to possess an identity element. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that What is the difference between a relation and a function?
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** Which of the following statements is **CORRECT** regarding a relation $R$ defined on a set $A$? *(Concept: Relation Definition)*
+- **A)** $R$ must always be equal to the Cartesian product $A \times A$.
+- **B)** $R$ is defined as a subset of the Cartesian product $A \times A$.
+- **C)** $R$ is a function mapping every element of $A$ to a unique element in $A$.
+- **D)** $R$ must always be a symmetric and transitive relation.
 
-**Q52.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Mixing up one-one and onto checks: not testing each with its correct method — one-one needs different inputs to give dif
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** Assertion (A): The modulus function $f: \mathbb{R} \to \mathbb{R}$ given by $f(x) = |x|$ is neither one-one nor onto.  
+Reason (R): For $f(-2) = f(2) = 2$, distinct elements have the same image, and negative real numbers in the co-domain have no pre-image. *(Concept: Modulus Function Properties)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q53.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Check the latest price on Amazon
+**Q53.** If $f: A \to B$ and $g: B \to C$ are two bijective functions, what is the correct expression for the inverse of their composite function $(g \circ f)^{-1}$? *(Concept: Inverse of Composite Functions)*
+- **A)** $g^{-1} \circ f^{-1}$
+- **B)** $f \circ g$
+- **C)** $f^{-1} \circ g^{-1}$
+- **D)** $(f \circ g)^{-1}$
 
-**Q54.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It states that Symmetric: (a,b)∈R ⇒ (b,a)∈R.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** Assertion (A): A function $f: \mathbb{R} \to \mathbb{R}$ defined by $f(x_1) = f(x_2) \implies x_1 = x_2$ is classified as a one-one (injective) function.  
+Reason (R): A one-one function maps distinct elements of the domain to distinct elements of the co-domain. *(Concept: One-One Function Definition)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q55.** Which of the following statements or mathematical relationships regarding **Class 12 Mathematics Chapter 1...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Class 12 Mathematics Chapter 1...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Standard non-injective/non-surjective functions on R→R: Modulus |x|, Greatest Integer [x], Signum function.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** What is the total number of questions across Exercise 1.1, Exercise 1.2, and the Miscellaneous exercise combined in Chapter 1 according to the syllabus notes? *(Concept: Chapter Syllabus Total)*
+- **A)** 40 questions
+- **B)** 45 questions
+- **C)** 47 questions
+- **D)** 50 questions
 
-**Q56.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertbooks.org/wp-content/uploads/ncb-pdf
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** Assertion (A): An equivalence relation on a non-empty set $A$ partitions the set into disjoint equivalence classes.  
+Reason (R): An equivalence relation satisfies reflexivity, symmetry, and transitivity simultaneously. *(Concept: Equivalence Relation & Partitions)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q57.** Which of the following statements or mathematical relationships regarding **Related** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Related)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 7: Integrals – Revision Notes](https://ncertbooks.org/class-12-mathematics-chapter-7-integrals-revision-notes/)
+**Q57.** For a binary operation $*$ defined on a set $A$, what condition must an identity element $e \in A$ satisfy for any element $a \in A$? *(Concept: Identity Element Property)*
+- **A)** $a * e = e * a = e$
+- **B)** $a * e = e * a = a$
+- **C)** $a * a = e$
+- **D)** $a * b = b * a$
 
-**Q58.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It states that What is the difference between a relation and a function?
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** Assertion (A): The Greatest Integer function $f(x) = [x]$ defined from $\mathbb{R} \to \mathbb{R}$ is neither injective nor surjective.  
+Reason (R): The range of $f(x) = [x]$ is the set of integers $\mathbb{Z}$, which is a proper subset of the co-domain $\mathbb{R}$. *(Concept: Greatest Integer Function Properties)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q59.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Mixing up one-one and onto checks: not testing each with its correct method — one-one needs different inputs to give dif
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** Which of the following common student mistakes is explicitly highlighted in the chapter revision notes regarding equivalence relations? *(Concept: Common Exam Mistakes)*
+- **A)** Checking only transitivity while ignoring reflexivity and symmetry.
+- **B)** Skipping a property (like transitive) when checking equivalence relations.
+- **C)** Confusing Cartesian products with direct function composition.
+- **D)** Assuming every function on $\mathbb{R}$ is bijective.
 
-**Q60.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 1 — Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Check the latest price on Amazon
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** Assertion (A): A function is invertible if and only if it is a bijective function.  
+Reason (R): Bijective functions are both one-one and onto, guaranteeing a unique inverse mapping. *(Concept: Bijective & Invertible Functions)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | Frequently Asked Questions: It states that What is the difference between a relation and a function?. |
-| 52 | **C** | Common Mistakes Students Make ...: It states that Mixing up one-one and onto checks: not testing each with its correct method — one-one. |
-| 53 | **D** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
-| 54 | **A** | Class 12 Mathematics Chapter 1...: It states that Symmetric: (a,b)∈R ⇒ (b,a)∈R.. |
-| 55 | **B** | Class 12 Mathematics Chapter 1...: It states that Standard non-injective/non-surjective functions on R→R: Modulus |x|, Greatest Integer. |
-| 56 | **C** | Related: It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertb. |
-| 57 | **D** | Related: It states that [Chapter 7: Integrals – Revision Notes](https://ncertbooks.org/class-12-mathematics-c. |
-| 58 | **A** | Frequently Asked Questions: It states that What is the difference between a relation and a function?. |
-| 59 | **B** | Common Mistakes Students Make ...: It states that Mixing up one-one and onto checks: not testing each with its correct method — one-one. |
-| 60 | **C** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
+| 51 | **B** | By definition, a relation $R$ on set $A$ is a subset of $A \times A$. |
+| 52 | **A** | Both statements are true and correctly connect failure of injectivity/surjectivity to the modulus function properties. |
+| 53 | **C** | The reversal law for inverse composite functions states that $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$. |
+| 54 | **A** | The definition of an injective function directly matches the given condition and explanation. |
+| 55 | **C** | The syllabus structure notes specify a total of 47 questions (16 in 1.1, 12 in 1.2, 19 in Miscellaneous). |
+| 56 | **A** | An equivalence relation partitions a set into disjoint equivalence classes by definition. |
+| 57 | **B** | An identity element $e$ satisfies $a * e = e * a = a$ for all elements $a$ in the set. |
+| 58 | **A** | Both statements are true and explain why the greatest integer function fails to be onto or one-one. |
+| 59 | **B** | Revision notes warn students against skipping any of the three properties when checking equivalence relations. |
+| 60 | **A** | A function must be both one-one and onto (bijective) to possess an inverse function. |
 
 ---

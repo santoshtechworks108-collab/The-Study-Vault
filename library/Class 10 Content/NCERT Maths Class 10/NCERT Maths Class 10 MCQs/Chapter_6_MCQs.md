@@ -1,477 +1,495 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 10 Mathematics (NCERT): Chapter 6 — : Class 10 Maths Chapter 6 Triangles — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 NCERT Maths Class 10: Chapter 6 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 10 | Chapter 6 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 10 | Class 10 | Chapter 6 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Basic Proportionality Theorem (BPT / Thales’ Theorem): a line parallel to one side of a triangle divides the other two s
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** Which of the following statements is true regarding similar figures and congruent figures? *(Concept: Similar Figures Definition)*
+- **A)** Congruent figures are never similar.
+- **B)** Similar figures are always congruent.
+- **C)** Congruent figures are always similar, but similar figures need not be congruent.
+- **D)** Similar figures and congruent figures always have the exact same size and shape.
 
-**Q2.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 2023 rationalisation removed old Exercises 6.4-6.6 (Areas of Similar Triangles, Pythagoras Theorem, Optional) — only 6.1
+**Q2.** What two conditions must be satisfied simultaneously for two polygons of the same number of sides to be similar? *(Concept: Similarity of Polygons)*
+- **A)** Corresponding angles are equal and corresponding sides are equal.
+- **B)** Corresponding angles are equal and corresponding sides are proportional.
+- **C)** Corresponding angles are proportional and corresponding sides are equal.
+- **D)** Corresponding angles and corresponding sides are both proportional.
 
-**Q3.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It states that [Chapter 2: Polynomials](https://ncertbooks.org/revision-notes-class-10-maths-chapter-2-polynomials/)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** What is another name for the Basic Proportionality Theorem (BPT)? *(Concept: Thales’ Theorem)*
+- **A)** Pythagoras Theorem
+- **B)** Midpoint Theorem
+- **C)** Thales’ Theorem
+- **D)** Converse Theorem
 
-**Q4.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 10: Revision Notes - Circles](https://ncertbooks.org/class-10-maths-chapter-10-revision-notes-circles/)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** According to the Basic Proportionality Theorem, if a line is drawn parallel to one side of a triangle to intersect the other two sides, what does it do to those two sides? *(Concept: Basic Proportionality Theorem)*
+- **A)** It divides them in the same ratio.
+- **B)** It bisects them equally.
+- **C)** It makes them perpendicular to each other.
+- **D)** It makes their lengths equal.
 
-**Q5.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that What is the difference between congruent and similar triangles?
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** If a line divides any two sides of a triangle in the same ratio, what can be deduced about that line with respect to the third side? *(Concept: Converse of BPT)*
+- **A)** It is perpendicular to the third side.
+- **B)** It is parallel to the third side.
+- **C)** It is equal in length to the third side.
+- **D)** It bisects the third side.
 
-**Q6.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that NCERT Text Book – Mathematics for Class 10 (Latest Edition)
+**Q6.** Which of the following is listed as a valid similarity criterion for triangles in the chapter notes? *(Concept: Similarity Criteria)*
+- **A)** SSA
+- **B)** AAA
+- **C)** RHS
+- **D)** ASA
 
-**Q7.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It states that Mixing up similarity criteria: applying the wrong criterion (AA, SAS, SSS), or accidentally using a congruence criterion
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** According to the midpoint theorem (via BPT), a line drawn through the midpoint of one side of a triangle and parallel to another side performs which action on the third side? *(Concept: Midpoint Theorem via BPT)*
+- **A)** It squares the third side.
+- **B)** It bisects the third side.
+- **C)** It doubles the third side.
+- **D)** It leaves the third side unaffected.
 
-**Q8.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Basic Proportionality Theorem (BPT / Thales’ Theorem): a line parallel to one side of a triangle divides the other two s
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** What does the ratio of the areas of two similar triangles equal? *(Concept: Ratio of Areas of Similar Triangles)*
+- **A)** The ratio of their corresponding sides
+- **B)** The square root of the ratio of their corresponding sides
+- **C)** The square of the ratio of their corresponding sides
+- **D)** The sum of the ratio of their corresponding sides
 
-**Q9.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 2023 rationalisation removed old Exercises 6.4-6.6 (Areas of Similar Triangles, Pythagoras Theorem, Optional) — only 6.1
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** Drawing an altitude to the hypotenuse of a right triangle creates how many smaller triangles, and how do they relate to the original triangle? *(Concept: Pythagoras Theorem via Similarity)*
+- **A)** Two smaller triangles; each is similar to the original and to each other.
+- **B)** Three smaller triangles; each is congruent to the original.
+- **C)** Two smaller triangles; each is congruent to the original.
+- **D)** Three smaller triangles; each is perpendicular to the original.
 
-**Q10.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 2: Polynomials](https://ncertbooks.org/revision-notes-class-10-maths-chapter-2-polynomials/)
+**Q10.** In height-shadow or pole problems, what geometric concept is used, assuming the sun's rays fall at the same instant? *(Concept: Height-Shadow / Pole Problems)*
+- **A)** Congruent triangles
+- **B)** Similar triangles
+- **C)** Basic Proportionality Theorem
+- **D)** Pythagoras theorem
+
+---
 
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Revision Notes: Triangles: It states that Basic Proportionality Theorem (BPT / Thales’ Theorem): a line parallel to one side of. |
-| 2 | **D** | Revision Notes: Triangles: It states that 2023 rationalisation removed old Exercises 6.4-6.6 (Areas of Similar Triangles, Pytha. |
-| 3 | **A** | How to Use These Notes: It states that [Chapter 2: Polynomials](https://ncertbooks.org/revision-notes-class-10-maths-chapter. |
-| 4 | **B** | How to Use These Notes: It states that [Chapter 10: Revision Notes - Circles](https://ncertbooks.org/class-10-maths-chapter-. |
-| 5 | **C** | Frequently Asked Questions: It states that What is the difference between congruent and similar triangles?. |
-| 6 | **D** | Recommended: Buy the Printed N...: It states that NCERT Text Book – Mathematics for Class 10 (Latest Edition). |
-| 7 | **A** | Common Mistakes Students Make ...: It states that Mixing up similarity criteria: applying the wrong criterion (AA, SAS, SSS), or accide. |
-| 8 | **B** | Revision Notes: Triangles: It states that Basic Proportionality Theorem (BPT / Thales’ Theorem): a line parallel to one side of. |
-| 9 | **C** | Revision Notes: Triangles: It states that 2023 rationalisation removed old Exercises 6.4-6.6 (Areas of Similar Triangles, Pytha. |
-| 10 | **D** | How to Use These Notes: It states that [Chapter 2: Polynomials](https://ncertbooks.org/revision-notes-class-10-maths-chapter. |
+| 1 | **C** | Congruent figures are always similar, but similar figures can differ in size and thus need not be congruent. |
+| 2 | **B** | Similarity of polygons requires corresponding angles to be equal **and** corresponding sides to be proportional. |
+| 3 | **C** | The Basic Proportionality Theorem (BPT) is also widely known as Thales’ Theorem. |
+| 4 | **A** | BPT states that a line parallel to one side divides the other two sides in the same ratio. |
+| 5 | **B** | The converse of BPT establishes that if a line divides two sides in the same ratio, it is parallel to the third side. |
+| 6 | **B** | AA (or AAA), SSS, and SAS are the standard similarity criteria for triangles. |
+| 7 | **B** | A line through the midpoint of one side, parallel to another, bisects the third side. |
+| 8 | **C** | The ratio of areas of similar triangles equals the square of the ratio of corresponding sides. |
+| 9 | **A** | The altitude to the hypotenuse forms two smaller triangles, each similar to the original and to each other. |
+| 10 | **B** | Height-shadow problems rely on the similar triangles formed by the sun’s rays at the same instant. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 13: Statistics Revision Notes](https://ncertbooks.org/class-10-maths-chapter-13-statistics-revision-notes/)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** According to the chapter notes, are congruent figures always similar, and are similar figures always congruent? *(Concept: Similar vs. Congruent Figures)*
+- **A)** Congruent figures are always similar, but similar figures need not be congruent
+- **B)** Similar figures are always congruent, but congruent figures need not be similar
+- **C)** Congruent figures and similar figures are completely identical in definition
+- **D)** Neither congruent nor similar figures have any relationship to each other
 
-**Q12.** Which of the following statements or mathematical relationships regarding **Class 10 Mathematics Chapter 6...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Class 10 Mathematics Chapter 6...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Need full answers or more practice? See the [Class 10 Mathematics Chapter 6 Solutions](https://ncertbooks.org/ncert-solu
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** What exact conditions must be met simultaneously for two polygons with the same number of sides to be similar? *(Concept: Similarity of Polygons)*
+- **A)** Corresponding angles are proportional and corresponding sides are equal
+- **B)** Corresponding angles are equal and corresponding sides are equal
+- **C)** Corresponding angles are equal and corresponding sides are proportional
+- **D)** Corresponding angles are proportional and corresponding sides are proportional
 
-**Q13.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org earns from qualifying purchases.
+**Q13.** According to the Basic Proportionality Theorem (BPT), if a line is drawn parallel to one side of a triangle, what does it do to the other two sides? *(Concept: Basic Proportionality Theorem Statement)*
+- **A)** It divides them in equal lengths
+- **B)** It divides them in the same ratio
+- **C)** It bisects both sides perpendicularly
+- **D)** It makes them equal to the parallel line segment
 
-**Q14.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It states that Area-ratio mistakes: forgetting the ratio of areas of similar triangles equals the square of the ratio of corresponding 
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** What is the primary function of the Converse of the Basic Proportionality Theorem? *(Concept: Converse of BPT)*
+- **A)** To prove two triangles are congruent
+- **B)** To find the area of a right-angled triangle
+- **C)** To prove a line is parallel to the third side of a triangle when it divides two sides in the same ratio
+- **D)** To bisect angles inside a triangle
 
-**Q15.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Midpoint theorem (via BPT): a line through the midpoint of one side, parallel to another side, bisects the third side — 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** Which of the following is explicitly listed in the chapter notes as a valid similarity criterion for triangles? *(Concept: Similarity Criteria)*
+- **A)** SAS (Side-Angle-Side)
+- **B)** RHS (Right angle-Hypotenuse-Side)
+- **C)** ASA (Angle-Side-Angle)
+- **D)** AAS (Angle-Angle-Side)
 
-**Q16.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that These revision notes are meant for quick recall in the last few days before an exam or unit test — they are not a substi
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** According to the midpoint theorem (via BPT), what happens when a line is drawn through the midpoint of one side of a triangle and parallel to another side? *(Concept: Midpoint Theorem via BPT)*
+- **A)** It is perpendicular to the third side
+- **B)** It bisects the third side
+- **C)** It doubles the length of the third side
+- **D)** It forms a congruent triangle
 
-**Q17.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 5: Arithmetic Progressions](https://ncertbooks.org/revision-notes-class-10-maths-chapter-5-arithmetic-progressi
+**Q17.** According to the extended extension notes, what does the ratio of the areas of two similar triangles equal? *(Concept: Ratio of Areas of Similar Triangles)*
+- **A)** The ratio of their corresponding sides
+- **B)** The square root of the ratio of corresponding sides
+- **C)** The square of the ratio of corresponding sides
+- **D)** The cube of the ratio of corresponding sides
 
-**Q18.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It states that [Chapter 13: Statistics Revision Notes](https://ncertbooks.org/class-10-maths-chapter-13-statistics-revision-notes/)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** When an altitude is drawn to the hypotenuse of a right triangle, how do the resulting smaller triangles relate to the original triangle? *(Concept: Pythagoras Theorem via Similarity)*
+- **A)** They are congruent to the original triangle
+- **B)** Each smaller triangle is similar to the original triangle and to each other
+- **C)** They have equal areas to each other
+- **D)** They are equilateral triangles
 
-**Q19.** Which of the following statements or mathematical relationships regarding **Class 10 Mathematics Chapter 6...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Class 10 Mathematics Chapter 6...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Need full answers or more practice? See the [Class 10 Mathematics Chapter 6 Solutions](https://ncertbooks.org/ncert-solu
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** In height-shadow or pole problems, why can similar triangles be reliably formed and used? *(Concept: Height-Shadow / Pole Problems)*
+- **A)** Because the sun's rays fall at the same instant, making the ratio of height to shadow length constant
+- **B)** Because all shadow lengths are always equal to object heights
+- **C)** Because poles are always perpendicular to the hypotenuse
+- **D)** Because shadows form congruent angles with the ground
 
-**Q20.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org earns from qualifying purchases.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20.** According to the curriculum notes, which numbered exercises of Chapter 6 remain in the active syllabus after the 2023 rationalisation? *(Concept: Rationalised Syllabus Structure)*
+- **A)** Exercises 6.1, 6.2, 6.3, 6.4, 6.5, and 6.6
+- **B)** Only Exercises 6.4, 6.5, and 6.6
+- **C)** Only Exercises 6.1, 6.2, and 6.3
+- **D)** All exercises from the old textbook without any changes
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
+
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | How to Use These Notes: It states that [Chapter 13: Statistics Revision Notes](https://ncertbooks.org/class-10-maths-chapter. |
-| 12 | **C** | Class 10 Mathematics Chapter 6...: It states that Need full answers or more practice? See the [Class 10 Mathematics Chapter 6 Solutions. |
-| 13 | **D** | Recommended: Buy the Printed N...: It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org e. |
-| 14 | **A** | Common Mistakes Students Make ...: It states that Area-ratio mistakes: forgetting the ratio of areas of similar triangles equals the sq. |
-| 15 | **B** | Revision Notes: Triangles: It states that Midpoint theorem (via BPT): a line through the midpoint of one side, parallel to anot. |
-| 16 | **C** | How to Use These Notes: It states that These revision notes are meant for quick recall in the last few days before an exam o. |
-| 17 | **D** | How to Use These Notes: It states that [Chapter 5: Arithmetic Progressions](https://ncertbooks.org/revision-notes-class-10-m. |
-| 18 | **A** | How to Use These Notes: It states that [Chapter 13: Statistics Revision Notes](https://ncertbooks.org/class-10-maths-chapter. |
-| 19 | **B** | Class 10 Mathematics Chapter 6...: It states that Need full answers or more practice? See the [Class 10 Mathematics Chapter 6 Solutions. |
-| 20 | **C** | Recommended: Buy the Printed N...: It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org e. |
+| 11 | **A** | Congruent figures are always similar, but similar figures need not be congruent due to differences in size. |
+| 12 | **C** | Two polygons are similar if their corresponding angles are equal and their corresponding sides are proportional. |
+| 13 | **B** | BPT states that a line parallel to one side divides the other two sides in the same ratio. |
+| 14 | **C** | The converse proves parallelism if a line divides two sides of a triangle in the same ratio. |
+| 15 | **A** | SAS, along with AA (AAA) and SSS, is listed as a core similarity criterion for triangles. |
+| 16 | **B** | A line through the midpoint parallel to another side bisects the third side of the triangle. |
+| 17 | **C** | The ratio of areas of two similar triangles equals the square of the ratio of their corresponding sides. |
+| 18 | **B** | The altitude to the hypotenuse creates smaller triangles that are each similar to the original and to each other. |
+| 19 | **A** | Sun rays at the same instant create constant height-to-shadow ratios, forming similar triangles. |
+| 20 | **C** | Post-2023 rationalisation, only Exercises 6.1, 6.2, and 6.3 remain in the active curriculum. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It states that Similarity of polygons: corresponding angles equal and corresponding sides proportional — both conditions needed togethe
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** If two geometric figures have the exact same shape but are not necessarily of the same size, how are they classified in geometry? *(Concept: Similar Figures Definition)*
+- **A)** Congruent figures
+- **B)** Similar figures
+- **C)** Symmetric figures
+- **D)** Equivalent figures
 
-**Q22.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Height-shadow / pole problems: use similar triangles formed by the sun’s rays at the same instant — ratio of height to s
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** When analyzing two polygons of the same number of sides to determine similarity, which two mandatory conditions must be verified simultaneously? *(Concept: Similarity of Polygons Conditions)*
+- **A)** Corresponding angles are equal and corresponding sides are equal
+- **B)** Corresponding angles are proportional and corresponding sides are equal
+- **C)** Corresponding angles are equal and corresponding sides are proportional
+- **D)** Corresponding angles are proportional and corresponding sides are proportional
 
-**Q23.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 1: Real Numbers](https://ncertbooks.org/ncert-revision-notes-class-10-maths-chapter-1-real-numbers/)
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** According to the Basic Proportionality Theorem, if a line is drawn parallel to one side of a triangle to intersect the other two sides, what property do those divided sides possess? *(Concept: Basic Proportionality Theorem Application)*
+- **A)** They are divided in the same ratio
+- **B)** They are bisected into equal halves
+- **C)** They are equal in absolute length
+- **D)** They are perpendicular to the third side
 
-**Q24.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 9: Revision Notes - Some Applications of Trigonometry](https://ncertbooks.org/class-10-maths-chapter-9-revision
+**Q24.** If a line divides any two sides of a triangle in the same ratio, what conclusion can be drawn about that line regarding the third side? *(Concept: Converse of BPT Application)*
+- **A)** It is perpendicular to the third side
+- **B)** It is equal in length to the third side
+- **C)** It is parallel to the third side
+- **D)** It bisects the third side at a 90-degree angle
 
-**Q25.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It states that It states that if a line is drawn parallel to one side of a triangle, intersecting the other two sides, it divides those
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** Which of the following is listed in the chapter notes as a valid similarity criterion for triangles? *(Concept: Triangle Similarity Criteria)*
+- **A)** SSA (Side-Side-Angle)
+- **B)** AAA (Angle-Angle-Angle)
+- **C)** AAA and SSA combined
+- **D)** AAS with equal areas
 
-**Q26.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that If you’d like a printed copy alongside the PDF, here’s a verified option:
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** According to the midpoint theorem (derived via BPT), if a line is drawn through the midpoint of one side of a triangle and parallel to another side, what does it do to the third side? *(Concept: Midpoint Theorem via BPT)*
+- **A)** It triples the third side
+- **B)** It bisects the third side
+- **C)** It is perpendicular to the third side
+- **D)** It leaves the third side unaffected
 
-**Q27.** Which of the following statements or mathematical relationships regarding **General Concepts** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: General Concepts)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that A fast, one-glance recap of Class 10 Maths Chapter 6 (Triangles) — for the full worked explanations, see the [Solutions]
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** Based on the extended concepts in the chapter notes, what does the ratio of the areas of two similar triangles equal? *(Concept: Ratio of Areas of Similar Triangles)*
+- **A)** The ratio of their corresponding sides
+- **B)** The square root of the ratio of their corresponding sides
+- **C)** The square of the ratio of their corresponding sides
+- **D)** The cube of the ratio of their corresponding sides
 
-**Q28.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Similarity of polygons: corresponding angles equal and corresponding sides proportional — both conditions needed togethe
+**Q28.** When an altitude is drawn to the hypotenuse of a right triangle, how do the resulting smaller triangles relate to each other and to the original triangle? *(Concept: Pythagoras Theorem via Similarity)*
+- **A)** They are congruent to the original triangle and to each other
+- **B)** They are each similar to the original triangle and to each other
+- **C)** They are completely unrelated in shape and size
+- **D)** They are inversely proportional to the original triangle
 
-**Q29.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It states that Height-shadow / pole problems: use similar triangles formed by the sun’s rays at the same instant — ratio of height to s
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** In real-world height-shadow or pole problems, why can similar triangles be reliably formed and utilized? *(Concept: Height-Shadow / Pole Problems)*
+- **A)** Because the sun’s rays fall at the same instant, making the ratio of height to shadow length constant
+- **B)** Because all vertical poles have identical physical heights
+- **C)** Because shadows always equal the object's height at any time of day
+- **D)** Because ground surfaces are always perfectly level triangles
 
-**Q30.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 1: Real Numbers](https://ncertbooks.org/ncert-revision-notes-class-10-maths-chapter-1-real-numbers/)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** Following the 2023 rationalisation of the NCERT Class 10 mathematics syllabus, which specific numbered exercises of Chapter 6 remain in the active curriculum? *(Concept: Rationalised Syllabus Structure)*
+- **A)** Exercises 6.1, 6.2, 6.3, 6.4, 6.5, and 6.6
+- **B)** Exercises 6.4, 6.5, and 6.6 only
+- **C)** Exercises 6.1, 6.2, and 6.3 only
+- **D)** Exercise 6.1 and Optional exercises only
+
+---
 
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Revision Notes: Triangles: It states that Similarity of polygons: corresponding angles equal and corresponding sides proportion. |
-| 22 | **B** | Revision Notes: Triangles: It states that Height-shadow / pole problems: use similar triangles formed by the sun’s rays at the . |
-| 23 | **C** | How to Use These Notes: It states that [Chapter 1: Real Numbers](https://ncertbooks.org/ncert-revision-notes-class-10-maths-. |
-| 24 | **D** | How to Use These Notes: It states that [Chapter 9: Revision Notes - Some Applications of Trigonometry](https://ncertbooks.or. |
-| 25 | **A** | Frequently Asked Questions: It states that It states that if a line is drawn parallel to one side of a triangle, intersecting th. |
-| 26 | **B** | Recommended: Buy the Printed N...: It states that If you’d like a printed copy alongside the PDF, here’s a verified option:. |
-| 27 | **C** | General Concepts: It states that A fast, one-glance recap of Class 10 Maths Chapter 6 (Triangles) — for the full worke. |
-| 28 | **D** | Revision Notes: Triangles: It states that Similarity of polygons: corresponding angles equal and corresponding sides proportion. |
-| 29 | **A** | Revision Notes: Triangles: It states that Height-shadow / pole problems: use similar triangles formed by the sun’s rays at the . |
-| 30 | **B** | How to Use These Notes: It states that [Chapter 1: Real Numbers](https://ncertbooks.org/ncert-revision-notes-class-10-maths-. |
+| 21 | **B** | Similar figures share the exact same shape but can differ in size. |
+| 22 | **C** | Polygon similarity requires both equal corresponding angles and proportional corresponding sides. |
+| 23 | **A** | BPT states that a line parallel to one side divides the other two sides in the same ratio. |
+| 24 | **C** | The converse of BPT establishes that if a line divides two sides proportionally, it is parallel to the third side. |
+| 25 | **B** | AAA (or AA) is an officially recognized similarity criterion for triangles. |
+| 26 | **B** | The midpoint theorem via BPT dictates that a parallel line through a midpoint bisects the third side. |
+| 27 | **C** | The ratio of the areas of two similar triangles equals the square of the ratio of their corresponding sides. |
+| 28 | **B** | Drawing an altitude to the hypotenuse splits a right triangle into smaller triangles similar to the original and each other. |
+| 29 | **A** | Height-shadow problems rely on similar triangles formed by sun rays at the same instant keeping a constant height-to-shadow ratio. |
+| 30 | **C** | Following the 2023 rationalisation, only exercises 6.1, 6.2, and 6.3 remain active in the syllabus. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 12: Surface Areas and Volumes Revision Notes](https://ncertbooks.org/class-10-maths-chapter-12-surface-areas-an
+**Q31.** If two similar triangles have a ratio of their corresponding sides equal to $2:3$, what is the ratio of their areas according to the extended chapter concepts? *(Concept: Area Ratio of Similar Triangles)*
+- **A)** $2:3$
+- **B)** $4:9$
+- **C)** $8:27$
+- **D)** $\sqrt{2}:\sqrt{3}$
 
-**Q32.** Which of the following statements or mathematical relationships regarding **Chapter Quiz — Test Your Under...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Chapter Quiz — Test Your Under...)*
-- **A)** It states that Question 1 of 0 · Score: 0
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** A vertical pole of length $6\text{ m}$ casts a shadow $4\text{ m}$ long on the ground, and at the same time a tower casts a shadow $28\text{ m}$ long. Using the principles of height-shadow similar triangles, what is the height of the tower? *(Concept: Height-Shadow / Pole Problems)*
+- **A)** $36\text{ m}$
+- **B)** $42\text{ m}$
+- **C)** $48\text{ m}$
+- **D)** $56\text{ m}$
 
-**Q33.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B085HS7T28?tag=books0470-21)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** In $\triangle ABC$, a line segment $DE$ is drawn parallel to side $BC$ such that it intersects $AB$ at $D$ and $AC$ at $E$. If $AD = 2\text{ cm}$, $DB = 3\text{ cm}$, and $AE = 4\text{ cm}$, what is the length of $EC$ using the Basic Proportionality Theorem? *(Concept: BPT Ratio Calculation)*
+- **A)** $5\text{ cm}$
+- **B)** $6\text{ cm}$
+- **C)** $8\text{ cm}$
+- **D)** $10\text{ cm}$
 
-**Q34.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Mislabeling the hypotenuse: especially in triangles drawn in an unusual orientation, before applying Pythagoras theorem.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** An altitude is drawn to the hypotenuse of a right-angled triangle. If the length of the hypotenuse is divided into two segments of lengths $9\text{ cm}$ and $16\text{ cm}$, what is the analytical property of the altitude length $h$ relative to these segments based on similarity? *(Concept: Pythagoras via Similarity Altitude Property)*
+- **A)** $h = 12\text{ cm}$
+- **B)** $h = 14\text{ cm}$
+- **C)** $h = \sqrt{90}\text{ cm}$
+- **D)** $h = 25\text{ cm}$
 
-**Q35.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Similarity criteria: AA (AAA), SSS, SAS
+**Q35.** A student attempts to prove two triangles are similar by mixing up criteria, stating that because two sides are proportional and an non-included angle is equal, the triangles must be similar by SAS. Why is this reasoning analytically flawed based on chapter definitions? *(Concept: Similarity Criteria Pitfalls)*
+- **A)** SAS requires three proportional sides instead of two.
+- **B)** SAS requires the equal angle to be the included angle between the proportional sides.
+- **C)** SAS is a congruence criterion and cannot be used for similarity under any circumstance.
+- **D)** Proportionality of sides is irrelevant if angles are known.
 
-**Q36.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It states that See also: [Extra Questions (HOTS)](https://ncertbooks.org/extra-questions-class-10-maths-chapter-6-triangles/) | [Formul
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** Consider two polygons of the same number of sides. Polygon $P_1$ has all corresponding sides proportional to polygon $P_2$, but their corresponding angles are not equal. What can be deduced about their similarity? *(Concept: Polygon Similarity Conditions)*
+- **A)** They are completely similar because side proportionality is sufficient.
+- **B)** They are similar only if the number of sides is even.
+- **C)** They are not similar because both corresponding angles equal and corresponding sides proportional conditions must be met simultaneously.
+- **D)** They are congruent.
 
-**Q37.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 4: Quadratic Equations](https://ncertbooks.org/revision-notes-class-10-maths-chapter-4-quadratic-equations/)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** In $\triangle PQR$, point $X$ lies on $PQ$ and point $Y$ lies on $PR$. If $PX = 4\text{ cm}$, $XQ = 2\text{ cm}$, $PY = 6\text{ cm}$, and $YR = 3\text{ cm}$, what can be concluded about line $XY$ with respect to side $QR$ using the Converse of BPT? *(Concept: Converse of BPT Analysis)*
+- **A)** $XY$ intersects $QR$ perpendicularly.
+- **B)** $XY$ is parallel to $QR$ because $\frac{PX}{XQ} = \frac{PY}{YR} = 2$.
+- **C)** $XY$ bisects the angle $P$.
+- **D)** $XY$ is not parallel to $QR$.
 
-**Q38.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 12: Surface Areas and Volumes Revision Notes](https://ncertbooks.org/class-10-maths-chapter-12-surface-areas-an
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** A vertical meter-rod casts a shadow of length $40\text{ cm}$ at a certain time of day. At the same instant, a building casts a shadow of length $12\text{ m}$. Using similar triangle properties for sun rays, what is the height of the building? *(Concept: Height-Shadow Calculation)*
+- **A)** $25\text{ m}$
+- **B)** $30\text{ m}$
+- **C)** $35\text{ m}$
+- **D)** $40\text{ m}$
 
-**Q39.** Which of the following statements or mathematical relationships regarding **Chapter Quiz — Test Your Under...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Chapter Quiz — Test Your Under...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Question 1 of 0 · Score: 0
+**Q39.** If the ratio of the areas of two similar triangles is $81:121$, what is the ratio of their corresponding altitudes (which share the same scaling factor as corresponding sides)? *(Concept: Area Ratio to Side/Altitude Ratio)*
+- **A)** $9:11$
+- **B)** $81:121$
+- **C)** $18:22$
+- **D)** $3:4$
 
-**Q40.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B085HS7T28?tag=books0470-21)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** When applying the Basic Proportionality Theorem, a student incorrectly sets up the ratio for a line parallel to $BC$ intersecting $AB$ at $D$ and $AC$ at $E$ as $\frac{AD}{AB} = \frac{AE}{EC}$ instead of $\frac{AD}{DB} = \frac{AE}{EC}$ (or $\frac{AD}{AB} = \frac{AE}{AC}$). Which common student error does this represent? *(Concept: BPT Segment Identification Error)*
+- **A)** Confusing similarity criteria with congruence criteria.
+- **B)** Mixing up part-to-part ratios with part-to-whole ratios incorrectly on one side of the equation.
+- **C)** Mislabeling the hypotenuse of a non-right triangle.
+- **D)** Forgetting to square the area ratio.
+
+---
 
 ### Session 4 — Answer Key & Quick Explanations
+
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | How to Use These Notes: It states that [Chapter 12: Surface Areas and Volumes Revision Notes](https://ncertbooks.org/class-1. |
-| 32 | **A** | Chapter Quiz — Test Your Under...: It states that Question 1 of 0 · Score: 0. |
-| 33 | **B** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B085HS7T28?tag=books0470-21). |
-| 34 | **C** | Common Mistakes Students Make ...: It states that Mislabeling the hypotenuse: especially in triangles drawn in an unusual orientation, . |
-| 35 | **D** | Revision Notes: Triangles: It states that Similarity criteria: AA (AAA), SSS, SAS. |
-| 36 | **A** | Revision Notes: Triangles: It states that See also: [Extra Questions (HOTS)](https://ncertbooks.org/extra-questions-class-10-ma. |
-| 37 | **B** | How to Use These Notes: It states that [Chapter 4: Quadratic Equations](https://ncertbooks.org/revision-notes-class-10-maths. |
-| 38 | **C** | How to Use These Notes: It states that [Chapter 12: Surface Areas and Volumes Revision Notes](https://ncertbooks.org/class-1. |
-| 39 | **D** | Chapter Quiz — Test Your Under...: It states that Question 1 of 0 · Score: 0. |
-| 40 | **A** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B085HS7T28?tag=books0470-21). |
+| 31 | **B** | The ratio of the areas of two similar triangles equals the square of the ratio of their corresponding sides ($2^2 : 3^2 = 4:9$). |
+| 32 | **B** | Using constant height-to-shadow ratios ($\frac{\text{Height}_1}{\text{Shadow}_1} = \frac{\text{Height}_2}{\text{Shadow}_2}$), $\frac{6}{4} = \frac{h}{28} \implies h = 42\text{ m}$. |
+| 33 | **B** | By BPT, $\frac{AD}{DB} = \frac{AE}{EC} \implies \frac{2}{3} = \frac{4}{EC} \implies EC = 6\text{ cm}$. |
+| 34 | **A** | The altitude to the hypotenuse divides it such that $h^2 = p \times q = 9 \times 16 = 144$, giving $h = 12\text{ cm}$. |
+| 35 | **B** | The SAS similarity criterion strictly requires the equal angle to be the *included* angle between the two pairs of proportional sides. |
+| 36 | **C** | Two polygons are similar if and only if their corresponding angles are equal **and** corresponding sides are proportional simultaneously. |
+| 37 | **B** | Since $\frac{PX}{XQ} = \frac{4}{2} = 2$ and $\frac{PY}{YR} = \frac{6}{3} = 2$, the ratios are equal, so by the Converse of BPT, $XY \parallel QR$. |
+| 38 | **B** | Converting units ($12\text{ m} = 1200\text{ cm}$), building height $= \frac{100\text{ cm} \times 1200\text{ cm}}{40\text{ cm}} = 3000\text{ cm} = 30\text{ m}$. |
+| 39 | **A** | Taking the square root of the area ratio ($\sqrt{81}:\sqrt{121}$) gives the linear ratio of corresponding sides or altitudes as $9:11$. |
+| 40 | **B** | This is a classic BPT error where the student mixes part-to-part ($\frac{AD}{DB}$) with part-to-whole incorrectly across the equality. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Similar figures: same shape, not necessarily same size; congruent figures are always similar, but similar figures need n
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements regarding similar and congruent figures is **INCORRECT**? *(Concept: Similar vs. Congruent Exam Trap)*
+- **A)** All congruent figures are similar.
+- **B)** All similar figures are congruent.
+- **C)** Two figures having the same shape are similar.
+- **D)** Congruent figures have both the same shape and the same size.
 
-**Q42.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Pythagoras theorem via similarity: the altitude to the hypotenuse of a right triangle creates two smaller triangles, eac
+**Q42.** When determining whether two polygons of the same number of sides are similar, which of the following conditions taken alone is **NOT** sufficient? *(Concept: Polygon Similarity Conditions Exception)*
+- **A)** All corresponding angles are equal.
+- **B)** Both corresponding angles are equal and corresponding sides are proportional.
+- **C)** All corresponding sides are proportional.
+- **D)** Both A and C independently.
 
-**Q43.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It states that More Class 10 Mathematics Revision Notes -- Chapter-wise:
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** Identify the **INCORRECT** statement regarding the Basic Proportionality Theorem (BPT) and its application: *(Concept: BPT Common Error Trap)*
+- **A)** BPT is also known as Thales’ Theorem.
+- **B)** A line parallel to one side of a triangle divides the other two sides in the same ratio.
+- **C)** The converse of BPT states that if a line divides two sides of a triangle in the same ratio, it is parallel to the third side.
+- **D)** BPT requires that the intersecting line must be perpendicular to the third side.
 
-**Q44.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 8: – Introduction to Trigonometry](https://ncertbooks.org/ncert-revision-notes-class-10-maths-chapter-8-trigono
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44. Which of the following is NOT listed as a valid similarity criterion for triangles in the chapter notes?** *(Concept: Triangle Similarity Criteria Exception)*
+- **A)** AA (or AAA)
+- **B)** SSS
+- **C)** SAS
+- **D)** RHS
 
-**Q45.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that What is the Basic Proportionality Theorem (Thales’ Theorem) used for?
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** A student attempts to find the ratio of the areas of two similar triangles. Which of the following common mistakes highlights an **INCORRECT** conceptual formula? *(Concept: Area Ratio Student Error Trap)*
+- **A)** Ratio of areas = Ratio of corresponding sides
+- **B)** Ratio of areas = Square of the ratio of corresponding sides
+- **C)** Ratio of areas = $(\text{Ratio of corresponding sides})^2$
+- **D)** Both A and C represent errors, but A is specifically highlighted as the misconception.
 
-**Q46.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Contains Amazon affiliate links.
+**Q46.** Which statement is **INCORRECT** regarding the properties of an altitude drawn to the hypotenuse of a right-angled triangle? *(Concept: Pythagoras via Similarity Exception)*
+- **A)** It divides the right triangle into two smaller triangles.
+- **B)** Each of the smaller triangles is similar to the original triangle.
+- **C)** The two smaller triangles are not similar to each other.
+- **D)** The altitude to the hypotenuse is part of the geometric foundation for proving Pythagoras theorem via similarity.
 
-**Q47.** Which of the following statements or mathematical relationships regarding **General Concepts** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: General Concepts)*
-- **A)** It states that <!-- source: https://ncertbooks.org/revision-notes-class-10-maths-chapter-6-triangles/ -->
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** In height-shadow or pole problems, which assumption or principle is **CRITICAL** for forming valid similar triangles? *(Concept: Height-Shadow Assumptions Trap)*
+- **A)** The sun's rays fall at different angles for different objects at the same instant.
+- **B)** The ratio of height to shadow length is constant at a given time.
+- **C)** The objects must be right circular cylinders.
+- **D)** The shadow length must always equal the height of the object.
 
-**Q48.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Similar figures: same shape, not necessarily same size; congruent figures are always similar, but similar figures need n
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** Following the 2023 syllabus rationalisation of NCERT Class 10 Mathematics Chapter 6, which of the following exercises were **REMOVED** from the active syllabus? *(Concept: Rationalised Syllabus Structure Exception)*
+- **A)** Exercise 6.1
+- **B)** Exercise 6.2
+- **C)** Exercise 6.3
+- **D)** Exercise 6.4, 6.5, and 6.6
 
-**Q49.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Pythagoras theorem via similarity: the altitude to the hypotenuse of a right triangle creates two smaller triangles, eac
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49.** Which of the following assertions about the Midpoint Theorem (derived via BPT) is **INCORRECT**? *(Concept: Midpoint Theorem via BPT Trap)*
+- **A)** A line drawn through the midpoint of one side of a triangle parallel to another side bisects the third side.
+- **B)** The converse of this midpoint statement is also valid.
+- **C)** This theorem applies exclusively to equilateral triangles.
+- **D)** It is a direct consequence of the Basic Proportionality Theorem.
 
-**Q50.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that More Class 10 Mathematics Revision Notes -- Chapter-wise:
+**Q50.** When setting up proportional segments for a line parallel to side $BC$ intersecting $AB$ at $D$ and $AC$ at $E$, which of the following student setups represents an **INCORRECT** application of BPT? *(Concept: BPT Segment Identification Trap)*
+- **A)** $\frac{AD}{DB} = \frac{AE}{EC}$
+- **B)** $\frac{AD}{AB} = \frac{AE}{AC}$
+- **C)** $\frac{AB}{AD} = \frac{AC}{AE}$
+- **D)** $\frac{AD}{AE} = \frac{DB}{AE}$
+
+---
 
 ### Session 5 — Answer Key & Quick Explanations
+
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Revision Notes: Triangles: It states that Similar figures: same shape, not necessarily same size; congruent figures are always . |
-| 42 | **D** | Revision Notes: Triangles: It states that Pythagoras theorem via similarity: the altitude to the hypotenuse of a right triangle. |
-| 43 | **A** | How to Use These Notes: It states that More Class 10 Mathematics Revision Notes -- Chapter-wise:. |
-| 44 | **B** | How to Use These Notes: It states that [Chapter 8: – Introduction to Trigonometry](https://ncertbooks.org/ncert-revision-not. |
-| 45 | **C** | Frequently Asked Questions: It states that What is the Basic Proportionality Theorem (Thales’ Theorem) used for?. |
-| 46 | **D** | Recommended: Buy the Printed N...: It states that Contains Amazon affiliate links.. |
-| 47 | **A** | General Concepts: It states that <!-- source: https://ncertbooks.org/revision-notes-class-10-maths-chapter-6-triangles. |
-| 48 | **B** | Revision Notes: Triangles: It states that Similar figures: same shape, not necessarily same size; congruent figures are always . |
-| 49 | **C** | Revision Notes: Triangles: It states that Pythagoras theorem via similarity: the altitude to the hypotenuse of a right triangle. |
-| 50 | **D** | How to Use These Notes: It states that More Class 10 Mathematics Revision Notes -- Chapter-wise:. |
+| 41 | **B** | Similar figures need not be congruent because they can differ in size while sharing the same shape. |
+| 42 | **D** | Neither equal angles alone nor proportional sides alone are sufficient; both conditions must be met simultaneously for polygon similarity. |
+| 43 | **D** | BPT only requires the line to be *parallel* to one side, not perpendicular. |
+| 44 | **D** | RHS is a congruence criterion for right triangles, whereas AA, SSS, and SAS are the listed similarity criteria. |
+| 45 | **A** | A common student error is equating the ratio of areas to the linear ratio of sides instead of its square. |
+| 46 | **C** | The altitude divides the triangle into two smaller triangles that are actually similar to each other as well as to the original. |
+| 47 | **B** | Similar triangles rely on the constant ratio of height to shadow length formed by sun rays at the same instant. |
+| 48 | **D** | Exercises 6.4 through 6.6 (Areas, Pythagoras, Optional) were removed in the 2023 rationalisation, leaving only 6.1, 6.2, and 6.3. |
+| 49 | **C** | The midpoint theorem applies to *any* triangle, not exclusively equilateral triangles. |
+| 50 | **D** | $\frac{AD}{AE} = \frac{DB}{AE}$ mixes unmatched denominators and does not preserve the corresponding proportional split of the two sides. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 11: Areas Related to Circles Revision Notes](https://ncertbooks.org/class-10-maths-chapter-11-areas-related-to-
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** Which of the following fundamental statements regarding geometric figures is correct according to the chapter notes? *(Concept: Similar vs. Congruent Figures)*
+- **A)** Similar figures are always congruent.
+- **B)** Congruent figures are always similar.
+- **C)** Figures with the same size are always similar regardless of shape.
+- **D)** Congruent figures must have different shapes.
 
-**Q52.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Congruent triangles are identical in both shape AND size (all corresponding sides and angles are equal); similar triangl
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** What two mandatory conditions must be satisfied simultaneously for two polygons of the same number of sides to be similar? *(Concept: Similarity of Polygons Conditions)*
+- **A)** Corresponding angles are equal and corresponding sides are equal.
+- **B)** Corresponding angles are proportional and corresponding sides are equal.
+- **C)** Corresponding angles are equal and corresponding sides are proportional.
+- **D)** Corresponding angles are proportional and corresponding sides are proportional.
 
-**Q53.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Check the latest price on Amazon
+**Q53.** **Assertion (A):** If a line is drawn parallel to one side of a triangle to intersect the other two sides, it divides the two sides in the same ratio.  
+**Reason (R):** This principle is known as the Basic Proportionality Theorem or Thales’ Theorem. *(Concept: Assertion-Reason BPT)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q54.** Which of the following statements or mathematical relationships regarding **Common Mistakes Students Make ...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Common Mistakes Students Make ...)*
-- **A)** It states that Basic Proportionality Theorem errors: not correctly identifying which sides actually correspond as proportional.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** Which of the following is explicitly recognized in the chapter notes as a valid similarity criterion for triangles? *(Concept: Triangle Similarity Criteria)*
+- **A)** SSA (Side-Side-Angle)
+- **B)** AAA (or AA)
+- **C)** AAA and Congruence combined
+- **D)** Perimeter-Perimeter-Perimeter (PPP)
 
-**Q55.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Converse of BPT: if a line divides two sides of a triangle in the same ratio, it is parallel to the third side
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** **Assertion (A):** The ratio of the areas of two similar triangles equals the ratio of their corresponding sides.  
+**Reason (R):** According to the extended chapter notes, the ratio of the areas of two similar triangles equals the square of the ratio of their corresponding sides. *(Concept: Assertion-Reason Area Ratio)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q56.** Which of the following statements or mathematical relationships regarding **Revision Notes: Triangles** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Revision Notes: Triangles)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that ![Similar triangles: same shape, corresponding angles equal and sides proportional.](https://ncertbooks.org/wp-content/u
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** When an altitude is drawn to the hypotenuse of a right-angled triangle, what is formed according to the Pythagoras theorem via similarity notes? *(Concept: Altitude to Hypotenuse Property)*
+- **A)** Two smaller triangles that are each similar to the original triangle and to each other.
+- **B)** Two congruent triangles of equal area.
+- **C)** Two obtuse-angled triangles unrelated to the original triangle.
+- **D)** Two smaller triangles whose areas sum to zero.
 
-**Q57.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 3: Pair of Linear Equations in Two Variables](https://ncertbooks.org/revision-notes-class-10-maths-chapter-3-pa
+**Q57.** In height-shadow or pole problems, why can similar triangles be reliably formed and used at a given time? *(Concept: Height-Shadow Principles)*
+- **A)** Because objects always cast shadows equal to their own height.
+- **B)** Because the sun’s rays fall at the same instant, maintaining a constant ratio of height to shadow length.
+- **C)** Because all shadows are formed at a 90-degree angle to the vertical pole.
+- **D)** Because shadow lengths never change throughout the day.
 
-**Q58.** Which of the following statements or mathematical relationships regarding **How to Use These Notes** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: How to Use These Notes)*
-- **A)** It states that [Chapter 11: Areas Related to Circles Revision Notes](https://ncertbooks.org/class-10-maths-chapter-11-areas-related-to-
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** Following the 2023 syllabus rationalisation of NCERT Class 10 Mathematics Chapter 6, which numbered exercises remain in the active curriculum? *(Concept: Rationalised Syllabus Structure)*
+- **A)** Exercises 6.1, 6.2, 6.3, 6.4, 6.5, and 6.6
+- **B)** Exercises 6.4, 6.5, and 6.6 only
+- **C)** Exercises 6.1, 6.2, and 6.3 only
+- **D)** All exercises from 6.1 through the optional exercise
 
-**Q59.** Which of the following statements or mathematical relationships regarding **Frequently Asked Questions** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Congruent triangles are identical in both shape AND size (all corresponding sides and angles are equal); similar triangl
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** **Assertion (A):** A line drawn through the midpoint of one side of a triangle, parallel to another side, bisects the third side.  
+**Reason (R):** This is a direct consequence of the Basic Proportionality Theorem (Midpoint Theorem via BPT). *(Concept: Assertion-Reason Midpoint Theorem)*
+- **A)** Both (A) and (R) are true and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true but (R) is not the correct explanation of (A).
+- **C)** (A) is true but (R) is false.
+- **D)** (A) is false but (R) is true.
 
-**Q60.** Which of the following statements or mathematical relationships regarding **Recommended: Buy the Printed N...** in Chapter 6 — : Class 10 Maths Chapter 6 Triangles is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Check the latest price on Amazon
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** Which of the following common student mistakes is explicitly highlighted as an error in the chapter notes? *(Concept: Common Student Errors Pitfall)*
+- **A)** Using similarity criteria (AA, SSS, SAS) correctly without mixing them up with congruence criteria.
+- **B)** Remembering that the ratio of areas of similar triangles equals the square of the corresponding side ratio.
+- **C)** Accidentally using a congruence criterion for a similarity proof or mixing up similarity criteria.
+- **D)** Correctly identifying the hypotenuse before applying the Pythagoras theorem.
+
+---
 
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | How to Use These Notes: It states that [Chapter 11: Areas Related to Circles Revision Notes](https://ncertbooks.org/class-10. |
-| 52 | **C** | Frequently Asked Questions: It states that Congruent triangles are identical in both shape AND size (all corresponding sides and. |
-| 53 | **D** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
-| 54 | **A** | Common Mistakes Students Make ...: It states that Basic Proportionality Theorem errors: not correctly identifying which sides actually . |
-| 55 | **B** | Revision Notes: Triangles: It states that Converse of BPT: if a line divides two sides of a triangle in the same ratio, it is p. |
-| 56 | **C** | Revision Notes: Triangles: It states that ![Similar triangles: same shape, corresponding angles equal and sides proportional.](. |
-| 57 | **D** | How to Use These Notes: It states that [Chapter 3: Pair of Linear Equations in Two Variables](https://ncertbooks.org/revisio. |
-| 58 | **A** | How to Use These Notes: It states that [Chapter 11: Areas Related to Circles Revision Notes](https://ncertbooks.org/class-10. |
-| 59 | **B** | Frequently Asked Questions: It states that Congruent triangles are identical in both shape AND size (all corresponding sides and. |
-| 60 | **C** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
+| 51 | **B** | Congruent figures are always similar, though similar figures need not be congruent. |
+| 52 | **C** | Polygons are similar if corresponding angles are equal and corresponding sides are proportional. |
+| 53 | **A** | Both assertion and reason are true, and the reason correctly names the theorem. |
+| 54 | **B** | AAA (or AA) is listed as a valid similarity criterion in the chapter notes. |
+| 55 | **D** | Assertion is false because the ratio of areas equals the *square* of the side ratio, making Reason true. |
+| 56 | **A** | An altitude to the hypotenuse creates two smaller triangles similar to the original and each other. |
+| 57 | **B** | Sun rays falling at the same instant ensure a constant height-to-shadow ratio via similar triangles. |
+| 58 | **C** | Only Exercises 6.1, 6.2, and 6.3 remain active after the 2023 rationalisation. |
+| 59 | **A** | Both assertion and reason are true, with the reason accurately explaining the midpoint theorem via BPT. |
+| 60 | **C** | Mixing up similarity criteria or using congruence criteria for similarity proofs is a noted student error. |
 
 ---

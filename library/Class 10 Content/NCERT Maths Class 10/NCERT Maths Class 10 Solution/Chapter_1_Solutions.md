@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 1: Real Numbers – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 1: Real Numbers – Free PDF Download
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 1 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-class-10-maths-chapter-1-real-numbers/ -->
 

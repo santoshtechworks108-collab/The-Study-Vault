@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 7: How do Organisms Reproduce? (2026-27)
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 7: How do Organisms Reproduce? (2026-27)
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 7 | Complete Solutions |
+
+---
+
 
 Reproduction is the biological process that lets a species continue across generations even though it isn’t essential for any single organism’s own survival. Chapter 7 covers both asexual and sexual reproduction, human reproductive anatomy, and contraception — a regularly-tested chapter in the board exam.
 

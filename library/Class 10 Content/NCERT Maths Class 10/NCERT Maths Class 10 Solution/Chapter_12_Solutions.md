@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 12: Surface Areas and Volumes (2026-27) – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 12: Surface Areas and Volumes (2026-27) – Free PDF Download
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 12 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-10-maths-chapter-12-surface-areas-and-volumes-ncert-solutions-2026-27/ -->
 

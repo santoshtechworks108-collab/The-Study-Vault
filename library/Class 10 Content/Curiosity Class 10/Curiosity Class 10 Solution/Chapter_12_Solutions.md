@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 12 Magnetic Effects of Electric Current (2026-27)
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 12 Magnetic Effects of Electric Current (2026-27)
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 12 | Complete Solutions |
+
+---
+
 
 Class 10 Science Chapter 12, **Magnetic Effects of Electric Current**, has a single consolidated end-of-chapter exercise (18 questions) in the current 2023-rationalised, 2026-27 session syllabus. Below are original, concept-based solutions to all 18.
 

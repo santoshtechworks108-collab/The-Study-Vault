@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 2: Acids, Bases and Salts
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 2: Acids, Bases and Salts
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 2 | Complete Solutions |
+
+---
+
 
 Acids, Bases and Salts is one of the most exam-heavy chapters in the current 2026-27 CBSE Class 10 Science syllabus, mixing conceptual reasoning with reaction-writing. Below are complete, verified solutions to the end-of-chapter exercise.
 

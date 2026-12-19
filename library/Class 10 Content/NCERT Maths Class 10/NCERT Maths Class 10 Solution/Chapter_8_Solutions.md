@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 8: Introduction to Trigonometry (2026-27) – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 8: Introduction to Trigonometry (2026-27) – Free PDF Download
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 8 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-class-10-maths-chapter-8-introduction-to-trigonometry/ -->
 

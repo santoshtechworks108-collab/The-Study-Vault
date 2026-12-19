@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 10: The Human Eye and the Colourful World (2026-27)
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 10: The Human Eye and the Colourful World (2026-27)
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 10 | Complete Solutions |
+
+---
+
 
 Class 10 Science Chapter 10, **The Human Eye and the Colourful World**, has 17 end-of-chapter exercise questions in the current 2026-27 rationalised session (this is Chapter 10 in the current rationalised numbering; it was Chapter 11 before Periodic Classification of Elements was removed from the syllabus in 2023 — confirmed via multiple independent sources before writing). Below are original, concept-based solutions to all 17.
 

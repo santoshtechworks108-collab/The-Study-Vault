@@ -1,4 +1,13 @@
-# Class 10 Maths Chapter 14 Probability Revision Notes
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Class 10 Maths Chapter 14 Probability Revision Notes
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 14 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-10-maths-chapter-14-probability-revision-notes/ -->
 

@@ -1,4 +1,13 @@
-# Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): Class 12 Mathematics Chapter 1 Revision Notes – Relations and Functions
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 1 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-12-maths-chapter-1-revision-notes-relations-and-functions/ -->
 

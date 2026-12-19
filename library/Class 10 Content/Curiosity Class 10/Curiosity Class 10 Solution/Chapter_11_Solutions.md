@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 11: Electricity (2026-27)
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 11: Electricity (2026-27)
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 11 | Complete Solutions |
+
+---
+
 
 **Electricity** is one of the most numerically-intensive chapters in Class 10 Science and consistently one of the highest-weightage chapters in the board exam (around 12% of the Science paper). Unlike many other Physics chapters, nearly every exercise question here is a calculation, so a solid grip on Ohm’s law, series/parallel resistance rules, and power formulas is essential — not just definitions.
 

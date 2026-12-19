@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 8: Heredity
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 8: Heredity
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 8 | Complete Solutions |
+
+---
+
 
 ## Class 10 Science Chapter 8 – Heredity: NCERT Solutions
 

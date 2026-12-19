@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 12 Mathematics Chapter 9: Differential Equations – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): NCERT Solutions for Class 12 Mathematics Chapter 9: Differential Equations – Free PDF Download
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 9 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-12-mathematics-chapter-9-differential-equations-free-pdf-download/ -->
 

@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 3: Metals and Non-metals
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 3: Metals and Non-metals
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 3 | Complete Solutions |
+
+---
+
 
 Metals and Non-metals is one of the most reaction-heavy chapters in the current 2026-27 CBSE Class 10 Science syllabus, testing both conceptual understanding of the reactivity series and the ability to write balanced equations. Below are complete, original, step-by-step solutions to the end-of-chapter exercise.
 

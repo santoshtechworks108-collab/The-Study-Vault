@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Science Chapter 13: Our Environment
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): NCERT Solutions for Class 10 Science Chapter 13: Our Environment
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 13 | Complete Solutions |
+
+---
+
 
 Our Environment is the closing chapter of Class 10 Science and the current, correct Chapter 13 in the 2023-rationalised, 2026-27 session NCERT textbook — it was Chapter 15 in the pre-2023 book. It covers ecosystems, food chains and food webs, the ozone layer, and how we manage the waste we generate. Below are complete, original answers to all 16 end-of-chapter exercise questions, cross-checked against multiple current sources.
 

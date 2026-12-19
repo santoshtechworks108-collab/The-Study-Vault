@@ -1,477 +1,497 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 12 Mathematics (NCERT): Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 NCERT Maths Class 12: Chapter 6 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 12 | Chapter 6 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 12 | Class 12 | Chapter 6 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: V=x³, dV/dt=3x²(dx/dt)=3(100)(3)=900 cm³/s.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** If $y = f(x)$ represents a dependent quantity varying with $x$, what does the derivative $\frac{dy}{dx}$ mathematically signify in terms of quantities? *(Concept: Rate of Change)*
+- **A)** Total accumulated value of $y$ over $x$
+- **B)** Rate of change of $y$ with respect to $x$
+- **C)** The average value of $y$ on the interval
+- **D)** The area under the curve of $y = f(x)$
 
-**Q2.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 8. A balloon, which always remains spherical, has a variable radius. Find the rate at which its volume is increasing wit
+**Q2.** When two variables $x$ and $y$ both vary with respect to time $t$, by the chain rule, the rate of change of $y$ with respect to time $\frac{dy}{dt}$ is correctly expressed as: *(Concept: Time Derivative Chain Rule)*
+- **A)** $\frac{dy}{dt} = \frac{dy}{dx} + \frac{dx}{dt}$
+- **B)** $\frac{dy}{dt} = \frac{dx}{dt} \div \frac{dy}{dx}$
+- **C)** $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$
+- **D)** $\frac{dy}{dt} = \frac{d^2y}{dx^2} \cdot \left(\frac{dx}{dt}\right)^2$
 
-**Q3.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It states that Ans: Differentiating, 6(dy/dt)=3x²(dx/dt), so dy/dt=(x²/2)(dx/dt). Given dy/dt=8(dx/dt): x²/2=8, so x²=16, x=±4. At x=4:
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** A function $f(x)$ is defined as strictly increasing on an open interval $(a, b)$ if for all $x \in (a, b)$, which of the following conditions holds for its first derivative? *(Concept: Strictly Increasing Function)*
+- **A)** $f'(x) \geq 0$
+- **B)** $f'(x) > 0$
+- **C)** $f'(x) < 0$
+- **D)** $f'(x) = 0$
 
-**Q4.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 15. The total cost C(x) in Rupees associated with the production of x units of an item is given by C(x)=0.007x³−0.003x²+
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** A function $f(x)$ is defined as strictly decreasing on an open interval $(a, b)$ if for all $x \in (a, b)$, its derivative satisfies: *(Concept: Strictly Decreasing Function)*
+- **A)** $f'(x) < 0$
+- **B)** $f'(x) > 0$
+- **C)** $f'(x) \leq 0$
+- **D)** $f'(x) \neq 0$
 
-**Q5.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: Marginal revenue=dR/dx=6x+36. At x=15: 6(15)+36=90+36=126. So the answer is (D) 126.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** In the Second Derivative Test for local extrema, what is the initial step to find the critical points $x = c$ for a continuous and differentiable function $f(x)$? *(Concept: Critical Points)*
+- **A)** Set $f''(c) = 0$
+- **B)** Set $f'(x) = 0$
+- **C)** Evaluate $f(0)$
+- **D)** Set $f'(x) > 0$
 
-**Q6.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 4. Find the intervals in which the function f(x)=2x²−3x is (a) increasing (b) decreasing.
+**Q6.** According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) < 0$, then the point $x = c$ is a point of: *(Concept: Local Maximum)*
+- **A)** Local Minimum
+- **B)** Inflection point
+- **C)** Local Maximum
+- **D)** Absolute zero
 
-**Q7.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It states that Ans: dy/dx=1/(1+x)−[2(2+x)−2x]/(2+x)²=1/(1+x)−4/(2+x)²=[(2+x)²−4(1+x)]/[(1+x)(2+x)²]=x²/[(1+x)(2+x)²]. For x>−1, (1+x)>0
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) > 0$, then the point $x = c$ is a point of: *(Concept: Local Minimum)*
+- **A)** Local Maximum
+- **B)** Local Minimum
+- **C)** Saddle point
+- **D)** Discontinuity
 
-**Q8.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 11. Prove that the function f given by f(x)=x²−x+1 is neither strictly increasing nor strictly decreasing on (−1,1).
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** What conclusion can be drawn if for a critical point $c$, the second derivative evaluates to zero ($f''(c) = 0$)? *(Concept: Second Derivative Test Failure)*
+- **A)** The point is always a local maximum.
+- **B)** The point is always a local minimum.
+- **C)** The test fails, and one must use the First Derivative Test.
+- **D)** The function is constant at $x = c$.
 
-**Q9.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: f′(x)=2x+a. For f to be increasing on (1,2), we need f′(x)≥0 for all x∈(1,2), i.e. a≥−2x for all such x. Since −2x 
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** Based on Worked Example 1, for the function $f(x) = x^2 - 4x + 6$, what is the derivative $f'(x)$ used to test monotonicity? *(Concept: Derivative of Quadratic Function)*
+- **A)** $2x - 4$
+- **B)** $2x + 4$
+- **C)** $x - 2$
+- **D)** $4x - 2$
 
-**Q10.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 18. Prove that the function given by f(x)=x³−3x²+3x−100 is increasing in R.
+**Q10.** According to the common exam mistakes highlighted in the chapter notes, what crucial check must be performed when evaluating Absolute Maxima and Minima on a closed interval $[a, b]$? *(Concept: Closed Interval Extrema)*
+- **A)** Check only the critical points inside $(a, b)$.
+- **B)** Check boundary endpoints.
+- **C)** Verify that $f''(x) = 0$ everywhere.
+- **D)** Ensure the function is strictly increasing.
 
+---
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Exercise 6.1 Solutions (All 18...: It states that Ans: V=x³, dV/dt=3x²(dx/dt)=3(100)(3)=900 cm³/s.. |
-| 2 | **D** | Exercise 6.1 Solutions (All 18...: It states that 8. A balloon, which always remains spherical, has a variable radius. Find the rate at. |
-| 3 | **A** | Exercise 6.1 Solutions (All 18...: It states that Ans: Differentiating, 6(dy/dt)=3x²(dx/dt), so dy/dt=(x²/2)(dx/dt). Given dy/dt=8(dx/d. |
-| 4 | **B** | Exercise 6.1 Solutions (All 18...: It states that 15. The total cost C(x) in Rupees associated with the production of x units of an ite. |
-| 5 | **C** | Exercise 6.1 Solutions (All 18...: It states that Ans: Marginal revenue=dR/dx=6x+36. At x=15: 6(15)+36=90+36=126. So the answer is (D) . |
-| 6 | **D** | Exercise 6.2 Solutions (All 19...: It states that 4. Find the intervals in which the function f(x)=2x²−3x is (a) increasing (b) decreas. |
-| 7 | **A** | Exercise 6.2 Solutions (All 19...: It states that Ans: dy/dx=1/(1+x)−[2(2+x)−2x]/(2+x)²=1/(1+x)−4/(2+x)²=[(2+x)²−4(1+x)]/[(1+x)(2+x)²]=. |
-| 8 | **B** | Exercise 6.2 Solutions (All 19...: It states that 11. Prove that the function f given by f(x)=x²−x+1 is neither strictly increasing nor. |
-| 9 | **C** | Exercise 6.2 Solutions (All 19...: It states that Ans: f′(x)=2x+a. For f to be increasing on (1,2), we need f′(x)≥0 for all x∈(1,2), i.. |
-| 10 | **D** | Exercise 6.2 Solutions (All 19...: It states that 18. Prove that the function given by f(x)=x³−3x²+3x−100 is increasing in R.. |
+| 1 | **B** | By definition, $\frac{dy}{dx}$ represents the rate of change of $y$ with respect to $x$. |
+| 2 | **C** | The chain rule states $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$ when variables depend on time $t$. |
+| 3 | **B** | A function is strictly increasing on $(a, b)$ if $f'(x) > 0$ for all $x \in (a, b)$. |
+| 4 | **A** | A function is strictly decreasing on $(a, b)$ if $f'(x) < 0$ for all $x \in (a, b)$. |
+| 5 | **B** | Critical points are found by setting the first derivative equal to zero ($f'(x) = 0$). |
+| 6 | **C** | If $f'(c) = 0$ and $f''(c) < 0$, the point $x = c$ is a local maximum. |
+| 7 | **B** | If $f'(c) = 0$ and $f''(c) > 0$, the point $x = c$ is a local minimum. |
+| 8 | **C** | When $f''(c) = 0$, the second derivative test fails and the First Derivative Test must be used. |
+| 9 | **A** | Differentiating $f(x) = x^2 - 4x + 6$ gives $f'(x) = 2x - 4$. |
+| 10 | **B** | Always remember to check boundary endpoints when evaluating Absolute Maxima/Minima on $[a, b]$. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 4. Prove that the following functions do not have maxima or minima: (i) f(x)=eˣ (ii) g(x)=log x (iii) h(x)=x³+x²+x+1.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** For a function $f(x)$ that is strictly decreasing on an open interval $(a, b)$, what is the exact sign condition required for its first derivative $f'(x)$? *(Concept: Strictly Decreasing Condition)*
+- **A)** $f'(x) \ge 0$ for all $x \in (a, b)$
+- **B)** $f'(x) \le 0$ for all $x \in (a, b)$
+- **C)** $f'(x) < 0$ for all $x \in (a, b)$
+- **D)** $f'(x) > 0$ for all $x \in (a, b)$
 
-**Q12.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: f′(x)=12x³−24x²+24x−48=12(x³−2x²+2x−4)=12[x²(x−2)+2(x−2)]=12(x−2)(x²+2). Since x²+2>0 always, the only critical poi
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** In the context of rate of change of quantities, if $y = f(x)$ and both $x$ and $y$ are functions of time $t$, the correct application of the chain rule to find $\frac{dy}{dt}$ is given by: *(Concept: Chain Rule for Rates)*
+- **A)** $\frac{dy}{dt} = \frac{dx}{dt} \cdot \frac{dy}{dx}$
+- **B)** $\frac{dy}{dt} = \frac{dy}{dx} / \frac{dx}{dt}$
+- **C)** $\frac{dy}{dt} = \frac{dx}{dx} + \frac{dy}{dt}$
+- **D)** $\frac{dy}{dt} = \frac{dy}{dt} \cdot \frac{dx}{dx}$
 
-**Q13.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 11. It is given that at x=1, the function x⁴−62x²+ax+9 attains its maximum value, on the interval [0,2]. Find the value 
+**Q13.** According to the Second Derivative Test, the critical points of a continuous and differentiable function $f(x)$ are initially found by setting which of the following equal to zero? *(Concept: Critical Point Definition)*
+- **A)** $f(x) = 0$
+- **B)** $f''(x) = 0$
+- **C)** $f'(x) = 0$
+- **D)** $\int f(x) dx = 0$
 
-**Q14.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It states that Ans: Let y=60−x, so f(x)=x(60−x)³. f′(x)=(60−x)³−3x(60−x)²=(60−x)²[(60−x)−3x]=(60−x)²(60−4x), zero at x=15 or x=60. Test
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** In Worked Example 1, for the function $f(x) = x^2 - 4x + 6$, what is the derivative $f'(x)$ obtained to determine its monotonicity? *(Concept: Derivative of Quadratic Functions)*
+- **A)** $2x + 4$
+- **B)** $2x - 4$
+- **C)** $x - 4$
+- **D)** $2x$
 
-**Q15.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 18. A rectangular sheet of tin 45 cm by 24 cm is to be made into a box without top, by cutting off square from each corn
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** Based on Worked Example 1, the interval in which the function $f(x) = x^2 - 4x + 6$ is strictly increasing is: *(Concept: Interval of Increase)*
+- **A)** $(-\infty, 2)$
+- **B)** $(0, \infty)$
+- **C)** $(2, \infty)$
+- **D)** $(-2, 2)$
 
-**Q16.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: With V=πr²h=100, h=100/(πr²). Surface area S(r)=2πr²+2πrh=2πr²+200/r. S′(r)=4πr−200/r²=0 gives r³=50/π, so r=(50/π)
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) < 0$, then the point $x = c$ is classified as a: *(Concept: Local Maximum Condition)*
+- **A)** Point of inflection
+- **B)** Point of Local Minimum
+- **C)** Point of Local Maximum
+- **D)** Saddle point
 
-**Q17.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 25. Show that the semi-vertical angle of the cone of the maximum volume and of given slant height is cos⁻¹(1/√3).
+**Q17.** According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) > 0$, then the point $x = c$ is classified as a: *(Concept: Local Minimum Condition)*
+- **A)** Point of Local Maximum
+- **B)** Point of Local Minimum
+- **C)** Discontinuity
+- **D)** Boundary maximum
 
-**Q18.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It states that Ans: Let y=(1−x+x²)/(1+x+x²). Cross-multiplying and rearranging as a quadratic in x: (y−1)x²+(y+1)x+(y−1)=0. For real x,
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** If for a critical point $c$ of a function, the second derivative evaluates to zero ($f''(c) = 0$), what standard action is recommended by the notes? *(Concept: Second Derivative Test Failure Action)*
+- **A)** Assume it is a local maximum
+- **B)** Assume it is a local minimum
+- **C)** Use the First Derivative Test
+- **D)** Ignore the point completely
 
-**Q19.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 3. Find the intervals in which the function f given by f(x)=(4 sin x−2x−x cos x)/(2+cos x) is (i) increasing (ii) decrea
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** In Worked Example 2, when dividing the number $15$ into two parts $x$ and $15 - x$ such that the square of one multiplied by the cube of the other is maximized, the function to be optimized is: *(Concept: Optimization Setup)*
+- **A)** $P(x) = x^3 (15 - x)^2$
+- **B)** $P(x) = x (15 - x)$
+- **C)** $P(x) = x^2 (15 - x)^3$
+- **D)** $P(x) = x^2 + (15 - x)^3$
 
-**Q20.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: Let the base have sides l and w, so lw·2=8, giving lw=4, i.e. w=4/l. Cost C(l)=70(lw)+45·2·2(l+w)=280+180(l+4/l). d
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20. According to the common exam mistakes highlighted in the chapter notes, what specific area must always be checked when evaluating Absolute Maxima and Minima? *(Concept: Closed Interval Boundary Check)*
+- **A)** Only the critical points inside the interval
+- **B)** Boundary endpoints on closed intervals $[a, b]$
+- **C)** The second derivative at infinity
+- **D)** The third derivative of the function
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Exercise 6.3 Solutions (All 29...: It states that 4. Prove that the following functions do not have maxima or minima: (i) f(x)=eˣ (ii) . |
-| 12 | **C** | Exercise 6.3 Solutions (All 29...: It states that Ans: f′(x)=12x³−24x²+24x−48=12(x³−2x²+2x−4)=12[x²(x−2)+2(x−2)]=12(x−2)(x²+2). Since x. |
-| 13 | **D** | Exercise 6.3 Solutions (All 29...: It states that 11. It is given that at x=1, the function x⁴−62x²+ax+9 attains its maximum value, on . |
-| 14 | **A** | Exercise 6.3 Solutions (All 29...: It states that Ans: Let y=60−x, so f(x)=x(60−x)³. f′(x)=(60−x)³−3x(60−x)²=(60−x)²[(60−x)−3x]=(60−x)². |
-| 15 | **B** | Exercise 6.3 Solutions (All 29...: It states that 18. A rectangular sheet of tin 45 cm by 24 cm is to be made into a box without top, b. |
-| 16 | **C** | Exercise 6.3 Solutions (All 29...: It states that Ans: With V=πr²h=100, h=100/(πr²). Surface area S(r)=2πr²+2πrh=2πr²+200/r. S′(r)=4πr−. |
-| 17 | **D** | Exercise 6.3 Solutions (All 29...: It states that 25. Show that the semi-vertical angle of the cone of the maximum volume and of given . |
-| 18 | **A** | Exercise 6.3 Solutions (All 29...: It states that Ans: Let y=(1−x+x²)/(1+x+x²). Cross-multiplying and rearranging as a quadratic in x: . |
-| 19 | **B** | Miscellaneous Exercise Solutio...: It states that 3. Find the intervals in which the function f given by f(x)=(4 sin x−2x−x cos x)/(2+c. |
-| 20 | **C** | Miscellaneous Exercise Solutio...: It states that Ans: Let the base have sides l and w, so lw·2=8, giving lw=4, i.e. w=4/l. Cost C(l)=7. |
+| 11 | **C** | A function is strictly decreasing on $(a, b)$ if $f'(x) < 0$ for all $x$ in that interval. |
+| 12 | **A** | By the chain rule, $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$ when both variables depend on time $t$. |
+| 13 | **C** | Critical points are determined by setting the first derivative $f'(x) = 0$. |
+| 14 | **B** | Differentiating $f(x) = x^2 - 4x + 6$ gives $f'(x) = 2x - 4$. |
+| 15 | **C** | Solving $2x - 4 > 0$ yields $x > 2$, giving the interval $(2, \infty)$. |
+| 16 | **C** | A negative second derivative ($f''(c) < 0$) at a critical point indicates a local maximum. |
+| 17 | **B** | A positive second derivative ($f''(c) > 0$) at a critical point indicates a local minimum. |
+| 18 | **C** | If $f''(c) = 0$, the test fails and one must resort to the First Derivative Test. |
+| 19 | **C** | The function is given by $P(x) = x^2 (15 - x)^3$ as per Worked Example 2. |
+| 20 | **B** | Always remember to check boundary endpoints when evaluating Absolute Maxima/Minima on closed intervals $[a, b]$. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It states that Ans: f′(x)=−2cos x sin x+cos x=cos x(1−2sin x), which is zero when cos x=0 (x=π/2) or sin x=1/2 (x=π/6 or 5π/6). Evaluat
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** In Worked Example 1, for the function $f(x) = x^2 - 4x + 6$, what is the specific derivative $f'(x)$ computed to analyze its monotonicity? *(Concept: Worked Example Derivative)*
+- **A)** $2x + 4$
+- **B)** $2x - 4$
+- **C)** $4x - 2$
+- **D)** $x - 2$
 
-**Q22.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 15. Show that the height of the cylinder of greatest volume which can be inscribed in a right circular cone of height h 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** Based on Worked Example 1, when setting $f'(x) > 0$ for the function $f(x) = x^2 - 4x + 6$, the resulting inequality to solve is: *(Concept: Monotonicity Inequality)*
+- **A)** $2x + 4 > 0$
+- **B)** $x^2 - 4x > 0$
+- **C)** $2x - 4 > 0$
+- **D)** $x^2 - 4x + 6 > 0$
 
-**Q23.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 2: Inverse Trigonometric Functions – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-12-mat
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** According to Worked Example 1, solving the inequality $2x - 4 > 0$ yields which interval where the function $f(x) = x^2 - 4x + 6$ is strictly increasing? *(Concept: Interval of Increase Example)*
+- **A)** $(-\infty, 2)$
+- **B)** $(2, \infty)$
+- **C)** $(0, \infty)$
+- **D)** $(-2, 2)$
 
-**Q24.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 10: Vectors – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-12-mathematics-chapter-10-vec
+**Q24.** In Worked Example 2, when dividing the number $15$ into two parts $x$ and $15 - x$, how is the product function $P(x)$ structured where the square of one part is multiplied by the cube of the other? *(Concept: Optimization Function Setup)*
+- **A)** $P(x) = x^3 (15 - x)^2$
+- **B)** $P(x) = x^2 (15 - x)^3$
+- **C)** $P(x) = x (15 - x)^4$
+- **D)** $P(x) = x^2 + (15 - x)^3$
 
-**Q25.** Which of the following mathematical statements regarding **Frequently Asked Questions** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Frequently Asked Questions)*
-- **A)** It states that f′(x) ≥ 0 for all x in that interval (strictly increasing if f′(x)>0).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** Based on the solution steps of Worked Example 2, what optimal values for the two parts of the number $15$ are obtained after differentiating and finding the critical points? *(Concept: Optimization Solution)*
+- **A)** $5$ and $10$
+- **B)** $7$ and $8$
+- **C)** $6$ and $9$
+- **D)** $4$ and $11$
 
-**Q26.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that If you’d like a printed copy alongside the PDF, here’s a verified option:
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** When applying the Second Derivative Test to find local extrema, if the first derivative $f'(c) = 0$ at a critical point $c$ and the second derivative evaluates to $f''(c) < 0$, what does this indicate? *(Concept: Second Derivative Test Application)*
+- **A)** Local Minimum
+- **B)** Local Maximum
+- **C)** Point of Inflection
+- **D)** Test Failure
 
-**Q27.** Which of the following mathematical statements regarding **General Concepts** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: General Concepts)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Derivatives aren’t just abstract slopes — they help find rates of change, maxima and minima, and approximate values. Thi
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** According to the Second Derivative Test guidelines, if $f'(c) = 0$ and $f''(c) > 0$ for a continuous and differentiable function $f(x)$, the point $x = c$ is classified as a: *(Concept: Local Minimum Application)*
+- **A)** Local Maximum
+- **B)** Local Minimum
+- **C)** Strictly Increasing Point
+- **D)** Constant Point
 
-**Q28.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 4. An edge of a variable cube is increasing at the rate of 3cm/s. How fast is the volume of the cube increasing when the
+**Q28.** If during the Second Derivative Test, the second derivative at a critical point evaluates to zero ($f''(c) = 0$), what standard action is prescribed by the chapter notes? *(Concept: Test Failure Protocol)*
+- **A)** Accept the point as a local maximum
+- **B)** Accept the point as a local minimum
+- **C)** Use the First Derivative Test
+- **D)** Discard the critical point completely
 
-**Q29.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It states that Ans: dx/dt=−5, dy/dt=4. (a) P=2(x+y), dP/dt=2(dx/dt+dy/dt)=2(−5+4)=−2, so the perimeter is decreasing at 2 cm/min. (b) A
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** In real-world rate of change problems where both variables $x$ and $y$ vary with respect to time $t$, which formula correctly connects $\frac{dy}{dt}$ and $\frac{dx}{dt}$? *(Concept: Time Rate Equation)*
+- **A)** $\frac{dy}{dt} = \frac{dx}{dt} + \frac{dy}{dx}$
+- **B)** $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$
+- **C)** $\frac{dy}{dt} = \frac{dy}{dx} / \frac{dx}{dt}$
+- **D)** $\frac{dy}{dt} = \frac{dx}{dt} - \frac{dy}{dx}$
 
-**Q30.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 11. A particle moves along the curve 6y=x³+2. Find the points on the curve at which the y-coordinate is changing 8 times
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** According to the common exam mistakes highlighted in the chapter notes, what specific area must students always remember to check when evaluating Absolute Maxima and Minima? *(Concept: Boundary Endpoint Check)*
+- **A)** Only the critical points inside the interval
+- **B)** Only the midpoint of the interval
+- **C)** Boundary endpoints on closed intervals $[a, b]$
+- **D)** The second derivative at infinity
+
+---
 
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Miscellaneous Exercise Solutio...: It states that Ans: f′(x)=−2cos x sin x+cos x=cos x(1−2sin x), which is zero when cos x=0 (x=π/2) or. |
-| 22 | **B** | Miscellaneous Exercise Solutio...: It states that 15. Show that the height of the cylinder of greatest volume which can be inscribed in. |
-| 23 | **C** | Miscellaneous Exercise Solutio...: It states that [Chapter 2: Inverse Trigonometric Functions – Free PDF Download](https://ncertbooks.o. |
-| 24 | **D** | Miscellaneous Exercise Solutio...: It states that [Chapter 10: Vectors – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-. |
-| 25 | **A** | Frequently Asked Questions: It states that f′(x) ≥ 0 for all x in that interval (strictly increasing if f′(x)>0).. |
-| 26 | **B** | Recommended: Buy the Printed N...: It states that If you’d like a printed copy alongside the PDF, here’s a verified option:. |
-| 27 | **C** | General Concepts: It states that Derivatives aren’t just abstract slopes — they help find rates of change, maxima and . |
-| 28 | **D** | Exercise 6.1 Solutions (All 18...: It states that 4. An edge of a variable cube is increasing at the rate of 3cm/s. How fast is the vol. |
-| 29 | **A** | Exercise 6.1 Solutions (All 18...: It states that Ans: dx/dt=−5, dy/dt=4. (a) P=2(x+y), dP/dt=2(dx/dt+dy/dt)=2(−5+4)=−2, so the perimet. |
-| 30 | **B** | Exercise 6.1 Solutions (All 18...: It states that 11. A particle moves along the curve 6y=x³+2. Find the points on the curve at which t. |
+| 21 | **B** | Differentiating $f(x) = x^2 - 4x + 6$ gives $f'(x) = 2x - 4$. |
+| 22 | **C** | For strictly increasing functions, we set $f'(x) > 0$, yielding $2x - 4 > 0$. |
+| 23 | **B** | Solving $2x - 4 > 0 \implies x > 2$, which corresponds to the interval $(2, \infty)$. |
+| 24 | **B** | The function is set up as $P(x) = x^2 (15 - x)^3$ per Worked Example 2. |
+| 25 | **C** | Maximizing the function yields the two parts $x = 6$ and $15 - x = 9$. |
+| 26 | **B** | A negative second derivative ($f''(c) < 0$) at a critical point denotes a Local Maximum. |
+| 27 | **B** | A positive second derivative ($f''(c) > 0$) at a critical point denotes a Local Minimum. |
+| 28 | **C** | When $f''(c) = 0$, the test fails and one must resort to the First Derivative Test. |
+| 29 | **B** | The chain rule for time-varying quantities is given by $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$. |
+| 30 | **C** | Always check boundary endpoints when evaluating Absolute Maxima/Minima on closed intervals $[a, b]$. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 16. The total revenue in Rupees received from the sale of x units of a product is given by R(x)=13x²+26x+15. Find the ma
+**Q31.** In an analysis of the function $f(x) = x^2 - 4x + 6$, what exact numerical value does the first derivative $f'(x)$ yield at $x = 3$? *(Concept: Derivative Evaluation)*
+- **A)** $2$
+- **B)** $4$
+- **C)** $6$
+- **D)** $-2$
 
-**Q32.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It states that Ans: For any x₁<x₂ in R, f(x₂)−f(x₁)=3(x₂−x₁)>0, so f(x₁)<f(x₂). Also f′(x)=3>0 for all x∈R. Hence f is strictly increas
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** When evaluating the monotonicity of $f(x) = x^2 - 4x + 6$, solving the inequality $2x - 4 > 0$ strictly determines that the function increases for which of the following ranges? *(Concept: Step-by-Step Inequality Resolution)*
+- **A)** $(-\infty, 2)$
+- **B)** $[2, \infty)$
+- **C)** $(2, \infty)$
+- **D)** $(-\infty, -2)$
 
-**Q33.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 5. Find the intervals in which the function f(x)=2x³−3x²−36x+7 is (a) increasing (b) decreasing.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** Consider Worked Example 2 where the number $15$ is divided into two parts $x$ and $15 - x$ to maximize $P(x) = x^2(15 - x)^3$. What is the exact exponent of the second binomial term $(15 - x)$ in the function? *(Concept: Optimization Function Structure)*
+- **A)** $1$
+- **B)** $2$
+- **C)** $3$
+- **D)** $4$
 
-**Q34.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: y=(x²−2x)², dy/dx=2(x²−2x)(2x−2)=4x(x−2)(x−1), zero at x=0,1,2. Testing signs across the four intervals shows dy/dx
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** If a spherical balloon's radius is increasing at a rate of $\frac{dr}{dt} = 3 \text{ cm/s}$, and its volume $V = \frac{4}{3}\pi r^3$, what is the analytical expression for $\frac{dV}{dt}$ in terms of $r$ and $\frac{dr}{dt}$? *(Concept: Analytical Rate of Change)*
+- **A)** $4\pi r^2 \frac{dr}{dt}$
+- **B)** $\frac{4}{3}\pi r^2 \frac{dr}{dt}$
+- **C)** $8\pi r \frac{dr}{dt}$
+- **D)** $4\pi r \frac{dr}{dt}$
 
-**Q35.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 12. Which of the following functions are strictly decreasing on (0,π/2)? (A) cos x (B) cos 2x (C) cos 3x (D) tan x
+**Q35.** For a continuous function where $f'(c) = 0$, if the second derivative evaluated at $c$ gives $f''(c) = -5$, what numerical and qualitative deduction is made regarding $x = c$? *(Concept: Second Derivative Numerical Test)*
+- **A)** Point of Local Minimum
+- **B)** Point of Local Maximum
+- **C)** Point of Inflection
+- **D)** Test Inconclusive
 
-**Q36.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It states that Ans: f′(x)=1−1/x²=(x²−1)/x². For any x in an interval disjoint from (−1,1), we have x²>1 (i.e. x<−1 or x>1), so x²−1>0, 
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** If a continuous function yields $f''(c) = 4$ at a critical point where $f'(c) = 0$, what specific conclusion does the Second Derivative Test provide? *(Concept: Second Derivative Minimum Analysis)*
+- **A)** The function has a local maximum at $x = c$.
+- **B)** The function has a local minimum at $x = c$.
+- **C)** The test fails and requires the First Derivative Test.
+- **D)** The function is strictly increasing at $x = c$.
 
-**Q37.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 19. The interval in which y=x²e⁻ˣ is increasing is (A) (−∞,∞) (B) (−2,0) (C) (2,∞) (D) (0,2)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** In the context of Worked Example 2, if the function to be maximized is $P(x) = x^2(15 - x)^3$, what are the two numerical parts of $15$ identified as the optimal solution? *(Concept: Optimization Numerical Solution)*
+- **A)** $5$ and $10$
+- **B)** $6$ and $9$
+- **C)** $7$ and $8$
+- **D)** $4$ and $11$
 
-**Q38.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: (i) f′(x)=2x=0 at x=0; f″(x)=2>0, so x=0 is a point of local minima, with local minimum value f(0)=0. (ii) g′(x)=3x
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** When applying the chain rule to related rates where variable $y = 3x^2 + 1$ and $\frac{dx}{dt} = 2 \text{ units/s}$, what is the analytical value of $\frac{dy}{dt}$ evaluated specifically at $x = 2$? *(Concept: Step-by-Step Chain Rule Calculation)*
+- **A)** $12$ units/s
+- **B)** $24$ units/s
+- **C)** $14$ units/s
+- **D)** $28$ units/s
 
-**Q39.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 7. Find both the maximum value and the minimum value of 3x⁴−8x³+12x²−48x+25 on the interval [0,3].
+**Q39.** If a function $f(x)$ is strictly decreasing on an open interval $(a, b)$, which of the following mathematical inequalities must hold true for every $x$ in that interval according to the chapter notes? *(Concept: Strictly Decreasing Analytical Condition)*
+- **A)** $f'(x) > 0$
+- **B)** $f'(x) = 0$
+- **C)** $f'(x) < 0$
+- **D)** $f'(x) \ge 0$
 
-**Q40.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It states that Ans: f′(x)=6x²−24=0 at x=±2. On [1,3]: comparing f(1)=85, f(2)=75, f(3)=89, the maximum value is 89 (at x=3). On [−3,−1]
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** When tasked with finding Absolute Maxima and Minima on a closed interval $[a, b]$, failing to evaluate the function at which specific locations constitutes a major exam error according to the chapter notes? *(Concept: Boundary Endpoint Analytical Check)*
+- **A)** Critical points inside $(a, b)$ only
+- **B)** Boundary endpoints $x = a$ and $x = b$
+- **C)** Inflection points only
+- **D)** Midpoints of the interval
+
+---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Exercise 6.1 Solutions (All 18...: It states that 16. The total revenue in Rupees received from the sale of x units of a product is giv. |
-| 32 | **A** | Exercise 6.2 Solutions (All 19...: It states that Ans: For any x₁<x₂ in R, f(x₂)−f(x₁)=3(x₂−x₁)>0, so f(x₁)<f(x₂). Also f′(x)=3>0 for a. |
-| 33 | **B** | Exercise 6.2 Solutions (All 19...: It states that 5. Find the intervals in which the function f(x)=2x³−3x²−36x+7 is (a) increasing (b) . |
-| 34 | **C** | Exercise 6.2 Solutions (All 19...: It states that Ans: y=(x²−2x)², dy/dx=2(x²−2x)(2x−2)=4x(x−2)(x−1), zero at x=0,1,2. Testing signs ac. |
-| 35 | **D** | Exercise 6.2 Solutions (All 19...: It states that 12. Which of the following functions are strictly decreasing on (0,π/2)? (A) cos x (B. |
-| 36 | **A** | Exercise 6.2 Solutions (All 19...: It states that Ans: f′(x)=1−1/x²=(x²−1)/x². For any x in an interval disjoint from (−1,1), we have x. |
-| 37 | **B** | Exercise 6.2 Solutions (All 19...: It states that 19. The interval in which y=x²e⁻ˣ is increasing is (A) (−∞,∞) (B) (−2,0) (C) (2,∞) (D. |
-| 38 | **C** | Exercise 6.3 Solutions (All 29...: It states that Ans: (i) f′(x)=2x=0 at x=0; f″(x)=2>0, so x=0 is a point of local minima, with local . |
-| 39 | **D** | Exercise 6.3 Solutions (All 29...: It states that 7. Find both the maximum value and the minimum value of 3x⁴−8x³+12x²−48x+25 on the in. |
-| 40 | **A** | Exercise 6.3 Solutions (All 29...: It states that Ans: f′(x)=6x²−24=0 at x=±2. On [1,3]: comparing f(1)=85, f(2)=75, f(3)=89, the maxim. |
+| 31 | **A** | Substituting $x = 3$ into $f'(x) = 2x - 4$ yields $2(3) - 4 = 2$. |
+| 32 | **C** | Solving $2x - 4 > 0$ gives $x > 2$, which corresponds to the open interval $(2, \infty)$. |
+| 33 | **C** | Worked Example 2 defines the product function with the cube of the second part, i.e., $(15 - x)^3$. |
+| 34 | **A** | Differentiating $V = \frac{4}{3}\pi r^3$ with respect to $t$ gives $\frac{dV}{dt} = 4\pi r^2 \frac{dr}{dt}$. |
+| 35 | **B** | Since $f'(c) = 0$ and $f''(c) < 0$ ($-5 < 0$), the point is a local maximum. |
+| 36 | **B** | Since $f'(c) = 0$ and $f''(c) > 0$ ($4 > 0$), the point is classified as a local minimum. |
+| 37 | **B** | Differentiation and critical point analysis of $P(x) = x^2(15 - x)^3$ yields the parts $6$ and $9$. |
+| 38 | **B** | $\frac{dy}{dt} = 6x \cdot \frac{dx}{dt}$; at $x = 2$ and $\frac{dx}{dt} = 2$, this equals $6(2)(2) = 24$. |
+| 39 | **C** | A function is strictly decreasing on an open interval if its first derivative satisfies $f'(x) < 0$. |
+| 40 | **B** | Common exam guidelines emphasize never forgetting to check the boundary endpoints $x = a$ and $x = b$. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: Let y=35−x, so f(x)=x²(35−x)⁵. f′(x)=2x(35−x)⁵−5x²(35−x)⁴=x(35−x)⁴[2(35−x)−5x]=x(35−x)⁴(70−7x), zero at x=0, 35, or
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements regarding a function $f(x)$ that is strictly increasing on an open interval $(a, b)$ is **INCORRECT** based on the chapter definitions? *(Concept: Strictly Increasing Function Trap)*
+- **A)** $f'(x) > 0$ for all $x \in (a, b)$
+- **B)** $f'(x) \ge 0$ for all $x \in (a, b)$ strictly
+- **C)** The function values increase as $x$ increases across the interval
+- **D)** The first derivative test condition for strict increase is satisfied
 
-**Q42.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 19. Show that of all the rectangles inscribed in a given fixed circle, the square has the maximum area.
+**Q42.** Consider the Second Derivative Test for a function $f(x)$ at a critical point $c$ where $f'(c) = 0$. Which of the following outcomes indicates a **FAILURE** of the Second Derivative Test, necessitating a fallback method? *(Concept: Second Derivative Test Failure Trap)*
+- **A)** $f''(c) < 0$
+- **B)** $f''(c) > 0$
+- **C)** $f''(c) = 0$
+- **D)** $f''(c)$ is undefined
 
-**Q43.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It states that Ans: Let x be the length used for the square (so the side is x/4) and 28−x the length used for the circle (so the radius
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** When evaluating Absolute Maxima and Minima on a closed interval $[a, b]$, which critical omission is highlighted in the chapter notes as a frequent student exam error? *(Concept: Closed Interval Boundary Trap)*
+- **A)** Failing to calculate the first derivative $f'(x)$
+- **B)** Forgetting to check boundary endpoints $a$ and $b$
+- **C)** Setting the second derivative equal to zero instead of the first
+- **D)** Using the wrong time derivative chain rule formula
 
-**Q44.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 26. Show that semi-vertical angle of right circular cone of given surface area and maximum volume is sin⁻¹(1/3).
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44.** For two variables $x$ and $y$ that both vary with respect to time $t$, which of the following expressions for $\frac{dy}{dt}$ is **INCORRECT** according to the rate of change formulas? *(Concept: Rate of Change Formula Trap)*
+- **A)** $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$
+- **B)** $\frac{dy}{dt} = \frac{dy}{dx} / \frac{dt}{dx}$
+- **C)** $\frac{dy}{dt} = \left(\frac{dx}{dt}\right) \cdot \left(\frac{dy}{dx}\right)$
+- **D)** $\frac{dy}{dt} = \frac{dx}{dt} + \frac{dy}{dx}$
 
-**Q45.** Which of the following mathematical statements regarding **Exercise 6.3 Solutions (All 29...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.3 Solutions (All 29...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: Let g(x)=x(x−1)+1=x²−x+1. Since the cube root function is increasing, maximizing [g(x)]<sup>1/3</sup> is equivalent
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** In the analysis of Worked Example 1 for $f(x) = x^2 - 4x + 6$, the derivative is $f'(x) = 2x - 4$. Which of the following statements is **INCORRECT** regarding its monotonicity? *(Concept: Monotonicity Interval Trap)*
+- **A)** The function is strictly increasing when $2x - 4 > 0$
+- **B)** The function is strictly increasing on the interval $(2, \infty)$
+- **C)** The critical point obtained by setting $f'(x) = 0$ is $x = 2$
+- **D)** The function is strictly increasing on the entire real line $(-\infty, \infty)$
 
-**Q46.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 4. Find the intervals in which the function f given by f(x)=x³+1/x³, x≠0, is (i) increasing (ii) decreasing.
+**Q46.** According to the Second Derivative Test guidelines, if $f'(c) = 0$ and $f''(c) > 0$ for a continuous and differentiable function $f(x)$, which of the following conclusions is **INCORRECT**? *(Concept: Local Extrema Classification Trap)*
+- **A)** The point $x = c$ is a point of local minimum
+- **B)** The point $x = c$ is a point of local maximum
+- **C)** The second derivative condition $f''(c) > 0$ confirms local minimum
+- **D)** The critical point $c$ yields a minimum value in its immediate neighborhood
 
-**Q47.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It states that Ans: Let the circle have radius r and the square have side x, so 2πr+4x=k, giving x=(k−2πr)/4. The combined area is A(r)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** In the setup of Worked Example 2, where the number $15$ is divided into two parts $x$ and $15 - x$ to maximize $P(x) = x^2(15 - x)^3$, which of the following alternative formulations of the product function $P(x)$ is **INCORRECT** if parts are designated as $y$ and $15 - y$? *(Concept: Optimization Setup Trap)*
+- **A)** $P(y) = y^2(15 - y)^3$
+- **B)** $P(x) = (15 - x)^2 x^3$
+- **C)** $P(x) = x^2(15 - x)^3$
+- **D)** $P(y) = y^3(15 - y)^2$
 
-**Q48.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 11. Find the absolute maximum and minimum values of the function f given by f(x)=cos²x+sin x, x∈[0,π].
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** When checking the condition for a function to be strictly decreasing on an open interval $(a, b)$, which inequality must hold true for all $x$ in that interval? *(Concept: Strictly Decreasing Comparison)*
+- **A)** $f'(x) > 0$
+- **B)** $f'(x) < 0$
+- **C)** $f'(x) = 0$
+- **D)** $f'(x) \ge 0$
 
-**Q49.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: For a cylinder of height h inscribed in a sphere of radius R, the base radius satisfies r²=R²−h²/4. Volume V(h)=πr²
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49.** In rate of change problems where $y = f(x)$, if $x$ represents a dependent quantity varying with time $t$, what does the derivative $\frac{dy}{dx}$ specifically signify mathematically before applying the chain rule? *(Concept: Derivative Significance Comparison)*
+- **A)** The rate of change of $y$ with respect to time $t$
+- **B)** The rate of change of $y$ with respect to $x$
+- **C)** The total change in $x$ over time $t$
+- **D)** The second derivative of $y$ with respect to time $t$
 
-**Q50.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 1: Relations and Functions – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-12-maths-chapt
+**Q50.** When comparing the First and Second Derivative Tests for local extrema, under what specific circumstance must a student abandon the Second Derivative Test and resort to the First Derivative Test? *(Concept: Derivative Test Comparison Trap)*
+- **A)** When $f'(c)$ is strictly positive
+- **B)** When $f''(c)$ evaluates to zero ($f''(c) = 0$)
+- **C)** When the function is a polynomial of degree 2
+- **D)** When the critical point $c$ is a boundary endpoint
 
+---
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Exercise 6.3 Solutions (All 29...: It states that Ans: Let y=35−x, so f(x)=x²(35−x)⁵. f′(x)=2x(35−x)⁵−5x²(35−x)⁴=x(35−x)⁴[2(35−x)−5x]=x. |
-| 42 | **D** | Exercise 6.3 Solutions (All 29...: It states that 19. Show that of all the rectangles inscribed in a given fixed circle, the square has. |
-| 43 | **A** | Exercise 6.3 Solutions (All 29...: It states that Ans: Let x be the length used for the square (so the side is x/4) and 28−x the length. |
-| 44 | **B** | Exercise 6.3 Solutions (All 29...: It states that 26. Show that semi-vertical angle of right circular cone of given surface area and ma. |
-| 45 | **C** | Exercise 6.3 Solutions (All 29...: It states that Ans: Let g(x)=x(x−1)+1=x²−x+1. Since the cube root function is increasing, maximizing. |
-| 46 | **D** | Miscellaneous Exercise Solutio...: It states that 4. Find the intervals in which the function f given by f(x)=x³+1/x³, x≠0, is (i) incr. |
-| 47 | **A** | Miscellaneous Exercise Solutio...: It states that Ans: Let the circle have radius r and the square have side x, so 2πr+4x=k, giving x=(. |
-| 48 | **B** | Miscellaneous Exercise Solutio...: It states that 11. Find the absolute maximum and minimum values of the function f given by f(x)=cos². |
-| 49 | **C** | Miscellaneous Exercise Solutio...: It states that Ans: For a cylinder of height h inscribed in a sphere of radius R, the base radius sa. |
-| 50 | **D** | Miscellaneous Exercise Solutio...: It states that [Chapter 1: Relations and Functions – Free PDF Download](https://ncertbooks.org/ncert. |
+| 41 | **B** | Strict increase requires strict inequality $f'(x) > 0$, making $f'(x) \ge 0$ incorrect for strict monotonicity. |
+| 42 | **C** | When $f''(c) = 0$, the Second Derivative Test fails and the First Derivative Test must be used instead. |
+| 43 | **B** | A major exam error is forgetting to evaluate functions at the boundary endpoints $a$ and $b$ on closed intervals. |
+| 44 | **D** | Rates multiply via the chain rule ($\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$); addition is incorrect. |
+| 45 | **D** | The function $f(x) = x^2 - 4x + 6$ is only increasing for $x > 2$, not across the entire real line. |
+| 46 | **B** | When $f''(c) > 0$, the point is a local minimum, so claiming it is a local maximum is incorrect. |
+| 47 | **B** | Swapping exponents changes the function to square of the second part multiplied by cube of the first, violating the prompt's wording. |
+| 48 | **B** | A strictly decreasing function on $(a, b)$ requires $f'(x) < 0$ for all $x$ in the interval. |
+| 49 | **B** | The derivative $\frac{dy}{dx}$ mathematically signifies the rate of change of $y$ with respect to $x$. |
+| 50 | **B** | The Second Derivative Test fails when $f''(c) = 0$, requiring the First Derivative Test. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following mathematical statements regarding **Miscellaneous Exercise Solutio...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Miscellaneous Exercise Solutio...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 12: Linear Programming – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-12-mathematics-cha
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** Assertion (A): If $y = f(x)$ and both $x$ and $y$ vary with respect to time $t$, then the rate of change of $y$ with respect to time is given by $\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}$.
+Reason (R): This relationship is a direct application of the chain rule for derivatives involving functions of time. *(Concept: Assertion-Reason Rate of Change)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q52.** Which of the following mathematical statements regarding **Class 12 Mathematics Chapter 6...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Class 12 Mathematics Chapter 6...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Along with these NCERT Solutions, students can also use the [Class 12 Mathematics Chapter 6 Extra Questions](https://nce
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** Assertion (A): A function $f(x)$ is strictly increasing on an open interval $(a, b)$ if $f'(x) > 0$ for all $x \in (a, b)$.
+Reason (R): A positive first derivative signifies that the tangent to the curve at any point in the interval has a negative slope. *(Concept: Assertion-Reason Increasing Function)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q53.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Check the latest price on Amazon
+**Q53.** Assertion (A): According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) < 0$, then $x = c$ is a point of local maximum.
+Reason (R): A negative second derivative indicates that the graph of the function is concave downward at that critical point. *(Concept: Assertion-Reason Local Maximum)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q54.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It states that Ans: A=πr², so dA/dr=2πr. (a) At r=3cm: dA/dr=6π cm²/cm. (b) At r=4cm: dA/dr=8π cm²/cm.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** Assertion (A): For the function $f(x) = x^2 - 4x + 6$, the function is strictly increasing on the interval $(2, \infty)$.
+Reason (R): Solving the inequality $f'(x) > 0$ yields $2x - 4 > 0$, which simplifies to $x > 2$. *(Concept: Assertion-Reason Worked Example 1)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q55.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 5. A stone is dropped into a quiet lake and waves move in circles at a speed of 5cm/s. At the instant when the radius of
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** Assertion (A): When evaluating Absolute Maxima and Minima on a closed interval $[a, b]$, students must remember to check the boundary endpoints.
+Reason (R): Absolute extrema on a closed interval can occur either at critical points inside the interval or at the boundary endpoints $a$ and $b$. *(Concept: Assertion-Reason Closed Interval Extrema)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q56.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: V=(4/3)πr³, dV/dr=4πr²=4π(100)=400π cm³/cm.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** Assertion (A): If $f'(c) = 0$ and $f''(c) = 0$ for a continuous and differentiable function $f(x)$, the Second Derivative Test successfully classifies $x = c$ as a point of inflection.
+Reason (R): When $f''(c) = 0$, the Second Derivative Test fails, and the First Derivative Test must be used instead. *(Concept: Assertion-Reason Second Derivative Test Failure)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is false, but (R) is true.
+- **D)** Both (A) and (R) are false.
 
-**Q57.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 12. The radius of an air bubble is increasing at the rate of ½cm/s. At what rate is the volume of the bubble increasing 
+**Q57.** Assertion (A): In Worked Example 2, when dividing $15$ into two parts such that the square of one multiplied by the cube of the other is maximized, the objective function is structured as $P(x) = x^2(15 - x)^3$.
+Reason (R): Designating the parts as $x$ and $15 - x$ directly translates the word problem into a single-variable optimization function. *(Concept: Assertion-Reason Optimization Setup)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q58.** Which of the following mathematical statements regarding **Exercise 6.1 Solutions (All 18...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.1 Solutions (All 18...)*
-- **A)** It states that Ans: Marginal cost=dC/dx=0.021x²−0.006x+15. At x=17: 0.021(289)−0.006(17)+15=6.069−0.102+15=20.967. So the marginal cost
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** Assertion (A): A function $f(x)$ is strictly decreasing on an open interval $(a, b)$ if $f'(x) < 0$ for all $x \in (a, b)$.
+Reason (R): A negative first derivative ensures that the function values decrease as the input variable $x$ increases across the interval. *(Concept: Assertion-Reason Strictly Decreasing)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q59.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that 1. Show that the function given by f(x)=3x+17 is increasing on R.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** Assertion (A): Critical points of a continuous and differentiable function $f(x)$ are found by setting the first derivative $f'(x)$ equal to zero.
+Reason (R): Critical points represent locations where the tangent line to the curve is strictly vertical. *(Concept: Assertion-Reason Critical Points)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q60.** Which of the following mathematical statements regarding **Exercise 6.2 Solutions (All 19...** in Chapter 6 — Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download is correct? *(Concept: Exercise 6.2 Solutions (All 19...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Ans: f′(x)=4x−3, which is zero at x=3/4. For x<3/4, f′(x)<0 (decreasing); for x>3/4, f′(x)>0 (increasing). So f is incre
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** Assertion (A): According to the Second Derivative Test, if $f'(c) = 0$ and $f''(c) > 0$, then $x = c$ is a point of local minimum.
+Reason (R): A positive second derivative indicates that the curve is concave upward at the critical point, forming a valley. *(Concept: Assertion-Reason Local Minimum)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
+
+---
 
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | Miscellaneous Exercise Solutio...: It states that [Chapter 12: Linear Programming – Free PDF Download](https://ncertbooks.org/ncert-sol. |
-| 52 | **C** | Class 12 Mathematics Chapter 6...: It states that Along with these NCERT Solutions, students can also use the [Class 12 Mathematics Cha. |
-| 53 | **D** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
-| 54 | **A** | Exercise 6.1 Solutions (All 18...: It states that Ans: A=πr², so dA/dr=2πr. (a) At r=3cm: dA/dr=6π cm²/cm. (b) At r=4cm: dA/dr=8π cm²/c. |
-| 55 | **B** | Exercise 6.1 Solutions (All 18...: It states that 5. A stone is dropped into a quiet lake and waves move in circles at a speed of 5cm/s. |
-| 56 | **C** | Exercise 6.1 Solutions (All 18...: It states that Ans: V=(4/3)πr³, dV/dr=4πr²=4π(100)=400π cm³/cm.. |
-| 57 | **D** | Exercise 6.1 Solutions (All 18...: It states that 12. The radius of an air bubble is increasing at the rate of ½cm/s. At what rate is t. |
-| 58 | **A** | Exercise 6.1 Solutions (All 18...: It states that Ans: Marginal cost=dC/dx=0.021x²−0.006x+15. At x=17: 0.021(289)−0.006(17)+15=6.069−0.. |
-| 59 | **B** | Exercise 6.2 Solutions (All 19...: It states that 1. Show that the function given by f(x)=3x+17 is increasing on R.. |
-| 60 | **C** | Exercise 6.2 Solutions (All 19...: It states that Ans: f′(x)=4x−3, which is zero at x=3/4. For x<3/4, f′(x)<0 (decreasing); for x>3/4, . |
+| 51 | **A** | Both statements are true, and the chain rule correctly explains time-dependent rate relationships. |
+| 52 | **C** | (R) is false because a positive first derivative signifies a *positive* (not negative) slope. |
+| 53 | **A** | Both statements are true, and concavity downward correctly explains a local maximum. |
+| 54 | **A** | Both statements are true, and solving $2x - 4 > 0$ directly proves the interval $(2, \infty)$. |
+| 55 | **A** | Both statements are true; boundary checks are essential because closed interval extrema can occur at endpoints. |
+| 56 | **C** | (A) is false because $f''(c) = 0$ indicates test failure, not a guaranteed point of inflection. |
+| 57 | **A** | Both statements are true, and designating parts as $x$ and $15-x$ correctly sets up the optimization function. |
+| 58 | **A** | Both statements are true, and a negative derivative logically results in decreasing function values. |
+| 59 | **C** | (R) is false because critical points have *horizontal* tangent lines where $f'(x) = 0$, not vertical. |
+| 60 | **A** | Both statements are true, and upward concavity correctly explains a local minimum. |
 
 ---

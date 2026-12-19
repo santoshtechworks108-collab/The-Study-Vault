@@ -1,4 +1,13 @@
-# Revision Notes: Class 10 Maths Chapter 6 Triangles
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Revision Notes: Class 10 Maths Chapter 6 Triangles
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 6 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/revision-notes-class-10-maths-chapter-6-triangles/ -->
 

@@ -1,4 +1,13 @@
-# Class 10 Science Chapter 8 Revision Notes – Heredity & Extra Questions
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): Class 10 Science Chapter 8 Revision Notes – Heredity & Extra Questions
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 8 | Master Study Guide |
+
+---
+
 
 ## Part I: Core Revision Notes & Concept Summary
 

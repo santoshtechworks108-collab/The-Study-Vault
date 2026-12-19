@@ -1,4 +1,13 @@
-# Revision Notes: Class 10 Maths Chapter 2 Polynomials
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Revision Notes: Class 10 Maths Chapter 2 Polynomials
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 2 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/revision-notes-class-10-maths-chapter-2-polynomials/ -->
 

@@ -1,4 +1,13 @@
-# Class 10 Maths Chapter 9 Revision Notes – Some Applications of Trigonometry
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Class 10 Maths Chapter 9 Revision Notes – Some Applications of Trigonometry
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 9 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-10-maths-chapter-9-revision-notes-some-applications-of-trigonometry/ -->
 

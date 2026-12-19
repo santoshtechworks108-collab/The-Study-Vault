@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 11 Maths Chapter 1 Sets (2026-27)
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 Mathematics (NCERT): NCERT Solutions for Class 11 Maths Chapter 1 Sets (2026-27)
+**Curriculum Coverage:** NCERT Class 11 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 11 | Chapter 1 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-class-11-maths-chapter-1-sets/ -->
 

@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 10 Maths Chapter 3: Pair of Linear Equations in Two Variables – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): NCERT Solutions for Class 10 Maths Chapter 3: Pair of Linear Equations in Two Variables – Free PDF Download
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 3 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-class-10-maths-chapter-3-pair-of-linear-equations-in-two-variables-exercise-3-1/ -->
 

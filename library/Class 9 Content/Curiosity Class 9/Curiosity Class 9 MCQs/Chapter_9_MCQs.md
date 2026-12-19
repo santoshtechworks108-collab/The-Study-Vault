@@ -1,4 +1,4 @@
-# SANTOSH TECHWORKS — EXPLORATION SERIES
+# SANTOSH TECHWORKS — CURIOSITY SERIES
 ## Class 9 Curiosity Class 9: Chapter 9 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
@@ -10,61 +10,61 @@
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** What fundamental principle dictates that mass can neither be created nor destroyed in a chemical reaction? *(Concept: Law of Conservation of Mass)*
-- **A)** Law of Constant Proportions
+**Q1.** Which of the following statements best describes the Law of Conservation of Mass in a chemical reaction? *(Concept: Conservation of Mass)*
+- **A)** Mass of reactants is always greater than the mass of products.
+- **B)** Mass can neither be created nor destroyed in a chemical reaction.
+- **C)** Total volume of reactants always equals the total volume of products.
+- **D)** The mass of elements changes depending on the source of preparation.
+
+**Q2.** The principle stating that elements in a chemical substance are always present in definite proportions by mass regardless of the source is known as: *(Concept: Constant Proportions)*
+- **A)** Dalton’s Atomic Theory
 - **B)** Law of Conservation of Mass
-- **C)** Dalton's Atomic Theory
-- **D)** Law of Definite Proportions
-
-**Q2.** Which law states that elements in a chemical substance are always present in definite proportions by mass regardless of the source? *(Concept: Law of Constant Proportions)*
-- **A)** Law of Conservation of Mass
-- **B)** Dalton's Atomic Theory
 - **C)** Law of Constant Proportions
-- **D)** Law of Multiple Proportions
+- **D)** Criss-Cross Method
 
-**Q3.** According to Dalton’s atomic theory, what are all matter composed of? *(Concept: Dalton's Atomic Theory)*
-- **A)** Molecules only
-- **B)** Tiny, indivisible particles called atoms
-- **C)** Subatomic particles like protons and electrons
-- **D)** Continuous fluid matter
+**Q3.** According to Dalton’s atomic theory, matter is made of tiny, indivisible particles called: *(Concept: Dalton's Theory)*
+- **A)** Molecules
+- **B)** Ions
+- **C)** Atoms
+- **D)** Subatomic particles
 
-**Q4.** How is an ionic bond formed between atoms? *(Concept: Ionic Bonding)*
-- **A)** By the mutual sharing of valence electrons between non-metals
-- **B)** By the complete transfer of electrons from a metal to a non-metal
-- **C)** By the electrostatic attraction between two non-metals
-- **D)** By the creation of neutrons in the atomic nucleus
+**Q4.** What type of chemical bond is formed by the complete transfer of electrons from a metal to a non-metal? *(Concept: Ionic Bonding)*
+- **A)** Covalent bond
+- **B)** Ionic bond
+- **C)** Metallic bond
+- **D)** Hydrogen bond
 
-**Q5.** What type of bonding involves the mutual sharing of valence electrons between non-metal atoms? *(Concept: Covalent Bonding)*
-- **A)** Ionic bonding
-- **B)** Metallic bonding
-- **C)** Covalent bonding
-- **D)** Electrovalent bonding
+**Q5.** Covalent bonds are formed by which of the following mechanisms between non-metal atoms? *(Concept: Covalent Bonding)*
+- **A)** Complete transfer of protons
+- **B)** Mutual sharing of valence electrons
+- **C)** Loss of electrons by both atoms
+- **D)** Electrostatic attraction between free radicals
 
-**Q6.** What is the technique used to write chemical formulae by crossing over the respective valencies as subscripts? *(Concept: Criss-Cross Method)*
-- **A)** Balancing equation method
+**Q6.** The technique used to write chemical formulae by crossing over the valencies of constituent elements or ions as subscripts is called: *(Concept: Criss-Cross Method)*
+- **A)** Balancing method
 - **B)** Criss-cross method
-- **C)** Isotopic balancing
-- **D)** Lattice summation method
+- **C)** Isotopic notation
+- **D)** Lattice summation
 
-**Q7.** Which mass term is appropriately used to represent the sum of atomic masses in an ionic compound like sodium chloride? *(Concept: Formula Unit Mass)*
-- **A)** Molecular mass
-- **B)** Formula unit mass
-- **C)** Atomic mass unit
-- **D)** Isotopic mass
+**Q7.** What is defined as the sum of the atomic masses of all atoms in a molecule of a substance? *(Concept: Molecular Mass)*
+- **A)** Atomic Number (Z)
+- **B)** Mass Number (A)
+- **C)** Molecular Mass
+- **D)** Formula Unit Mass
 
-**Q8.** What term is defined as the total number of protons present in the nucleus of an atom? *(Concept: Atomic Number)*
-- **A)** Mass number (A)
-- **B)** Atomic number (Z)
-- **C)** Neutron count
-- **D)** Valency
+**Q8.** For ionic compounds like sodium chloride, which term is used instead of molecular mass because they form continuous lattices of ions? *(Concept: Formula Unit Mass)*
+- **A)** Atomic Number
+- **B)** Formula Unit Mass
+- **C)** Isotopic Mass
+- **D)** Covalent Mass
 
-**Q9.** What does the mass number (A) of an atom represent? *(Concept: Mass Number)*
-- **A)** Total number of electrons
-- **B)** Total number of protons only
-- **C)** Total sum of protons and neutrons in the atomic nucleus
-- **D)** Total number of valence electrons
+**Q9.** The total number of protons present in the nucleus of an atom that uniquely identifies an element is known as its: *(Concept: Atomic Number)*
+- **A)** Mass Number (A)
+- **B)** Atomic Number (Z)
+- **C)** Valency
+- **D)** Formula Unit
 
-**Q10.** What are atoms of the same element having the same atomic number but different mass numbers called? *(Concept: Isotopes)*
+**Q10.** What are atoms of the same element having the same atomic number but different mass numbers due to a differing number of neutrons called? *(Concept: Isotopes)*
 - **A)** Isobars
 - **B)** Isotopes
 - **C)** Ions
@@ -75,160 +75,159 @@
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **B** | The Law of Conservation of Mass states that mass is neither created nor destroyed during chemical reactions. |
-| 2 | **C** | The Law of Constant Proportions ensures elements in a compound are always present in fixed mass ratios. |
-| 3 | **B** | Dalton postulated that all matter consists of tiny, indivisible building blocks called atoms. |
-| 4 | **B** | Ionic bonds form through the complete transfer of electrons from metallic to non-metallic atoms. |
-| 5 | **C** | Covalent bonds are established when non-metal atoms mutually share their valence electrons. |
-| 6 | **B** | The criss-cross method utilizes element symbols and crossed-over valency numbers to write chemical formulae. |
-| 7 | **B** | Ionic compounds form extended lattices, requiring the term formula unit mass instead of molecular mass. |
-| 8 | **B** | Atomic number (Z) represents the unique proton count inside an atom's nucleus. |
-| 9 | **C** | Mass number (A) is calculated as the sum of an atom's protons and neutrons. |
-| 10 | **B** | Isotopes share the same atomic number but possess varying neutron counts, altering their mass numbers. |
+| 1 | **B** | The Law of Conservation of Mass states that mass can neither be created nor destroyed in a chemical reaction. |
+| 2 | **C** | The Law of Constant Proportions ensures elements are present in definite mass proportions regardless of source. |
+| 3 | **C** | Dalton postulated that all matter is composed of tiny, indivisible particles called atoms. |
+| 4 | **B** | Ionic bonds form through the complete transfer of electrons from a metal to a non-metal. |
+| 5 | **B** | Covalent bonds involve the mutual sharing of valence electrons between non-metal atoms. |
+| 6 | **B** | The criss-cross method utilizes element valencies crossed over as subscripts to write chemical formulae. |
+| 7 | **C** | Molecular mass is the total sum of atomic masses of all atoms within a discrete molecule. |
+| 8 | **B** | Formula unit mass is used for ionic compounds since they exist as crystal lattices rather than isolated molecules. |
+| 9 | **B** | Atomic number (Z) represents the proton count, which uniquely identifies each chemical element. |
+| 10 | **B** | Isotopes share the same atomic number but differ in mass numbers because of varying neutron counts. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following laws states that the total mass of reactants equals the total mass of products in a chemical reaction? *(Concept: Law of Conservation of Mass)*
-- **A)** Law of Constant Proportions
-- **B)** Law of Conservation of Mass
-- **C)** Dalton's Atomic Theory
-- **D)** Law of Multiple Proportions
+**Q11.** According to the Law of Conservation of Mass, which of the following remains constant during a chemical reaction? *(Concept: Conservation of Mass)*
+- **A)** The total volume of the reacting species
+- **B)** The total mass of reactants and products
+- **C)** The total number of molecules present
+- **D)** The total number of moles of gases evolved
 
-**Q12.** In any given chemical substance, elements are always present in definite proportions by mass, regardless of the source. What is this law called? *(Concept: Law of Constant Proportions)*
-- **A)** Law of Conservation of Mass
-- **B)** Law of Definite Proportions
-- **C)** Law of Chemical Equilibrium
-- **D)** Law of Combining Volumes
+**Q12.** What does the Law of Constant Proportions state regarding elements in a chemical substance? *(Concept: Constant Proportions)*
+- **A)** Elements are always present in random proportions depending on temperature.
+- **B)** Elements are always present in definite proportions by mass regardless of the source.
+- **C)** Elements combine only in equal volumes to form compounds.
+- **D)** Elements can vary their mass ratios depending on the method of preparation.
 
-**Q13.** According to Dalton’s atomic theory, what are all matter composed of? *(Concept: Dalton's Atomic Theory)*
-- **A)** Molecules
-- **B)** Ions
-- **C)** Tiny, indivisible particles called atoms
-- **D)** Subatomic particles
+**Q13.** Which of the following postulates is a central part of Dalton’s Atomic Theory? *(Concept: Dalton's Theory)*
+- **A)** Atoms can be created or destroyed during high-temperature chemical reactions.
+- **B)** Atoms of different elements have identical masses and chemical properties.
+- **C)** Atoms combine in the ratio of small whole numbers to form compounds.
+- **D)** Atoms are composed of smaller electrons, protons, and neutrons.
 
 **Q14.** What type of bond is formed by the complete transfer of electrons from a metal to a non-metal? *(Concept: Ionic Bonding)*
 - **A)** Covalent bond
-- **B)** Hydrogen bond
-- **C)** Ionic bond
-- **D)** Metallic bond
+- **B)** Metallic bond
+- **C)** Hydrogen bond
+- **D)** Ionic bond
 
-**Q15.** Which type of chemical bonding involves the mutual sharing of valence electrons between non-metal atoms? *(Concept: Covalent Bonding)*
-- **A)** Ionic bonding
-- **B)** Covalent bonding
-- **C)** Coordinate bonding
-- **D)** Electrovalent bonding
+**Q15.** How do covalent bonds form between non-metal atoms? *(Concept: Covalent Bonding)*
+- **A)** By the mutual sharing of valence electrons
+- **B)** By the complete transfer of protons
+- **C)** By electrostatic attraction between free ions
+- **D)** By the loss of electrons from both atoms
 
-**Q16.** What is the name of the technique used to write chemical formulae by crossing over the respective valencies as subscripts? *(Concept: Criss-Cross Method)*
-- **A)** Balancing method
+**Q16.** What is the technique used to write chemical formulae by crossing over the respective valencies of constituent ions as subscripts called? *(Concept: Criss-Cross Method)*
+- **A)** Isotopic labelling method
 - **B)** Criss-cross method
-- **C)** Substitution method
-- **D)** Isotopic labeling
+- **C)** Lattice mapping method
+- **D)** Stoichiometric balancing method
 
-**Q17.** What is the physical state at room temperature that typically characterizes ionic compounds like sodium chloride? *(Concept: Ionic Compounds Properties)*
-- **A)** Gases
-- **B)** Liquids
-- **C)** Soft solids
-- **D)** Solid crystalline structures
+**Q17.** What is defined as the sum of the atomic masses of all atoms in a molecule of a substance? *(Concept: Molecular Mass)*
+- **A)** Formula unit mass
+- **B)** Atomic number
+- **C)** Molecular mass
+- **D)** Mass number
 
-**Q18.** Which specific mass term is appropriately used to represent the sum of atomic masses in a compound like sodium chloride (NaCl)? *(Concept: Formula Unit Mass)*
-- **A)** Molecular mass
-- **B)** Formula unit mass
-- **C)** Average atomic mass
-- **D)** Molar mass
+**Q18.** Why is the term "formula unit mass" used for ionic compounds instead of molecular mass? *(Concept: Formula Unit Mass)*
+- **A)** Because ionic compounds consist of discrete, isolated gas molecules.
+- **B)** Because ionic compounds form continuous lattices of oppositely charged ions rather than isolated molecules.
+- **C)** Because ionic compounds do not contain any mass.
+- **D)** Because ionic compounds only contain a single atom.
 
-**Q19.** What does the atomic number (Z) of an element uniquely represent? *(Concept: Atomic Number)*
-- **A)** Total number of neutrons
-- **B)** Total number of protons in the nucleus
-- **C)** Sum of protons and neutrons
-- **D)** Total number of valence electrons
+**Q19.** Which parameter uniquely identifies a specific chemical element by representing the total number of protons in its nucleus? *(Concept: Atomic Number)*
+- **A)** Mass number
+- **B)** Isotopic mass
+- **C)** Atomic number
+- **D)** Formula unit mass
 
-**Q20.** What term is used to describe atoms of the same element that have the same atomic number but different mass numbers? *(Concept: Isotopes)*
+**Q20.** What are atoms of the same element having the same atomic number but different mass numbers due to a varying number of neutrons called? *(Concept: Isotopes)*
 - **A)** Isobars
 - **B)** Isomers
 - **C)** Isotopes
-- **D)** Isotones
+- **D)** Ions
 
 ---
-
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | The Law of Conservation of Mass dictates that mass is neither created nor destroyed during chemical changes. |
-| 12 | **B** | The Law of Constant (or Definite) Proportions ensures element mass ratios remain invariant regardless of source. |
-| 13 | **C** | Dalton postulated that all matter consists of tiny, indivisible foundational particles called atoms. |
-| 14 | **C** | Ionic bonds form through electron transfer from a metal to a non-metal, producing electrostatic attraction. |
-| 15 | **B** | Covalent bonds rely on the mutual sharing of valence electron pairs between non-metal atoms. |
-| 16 | **B** | The criss-cross method converts constituent valencies into lowest-ratio chemical formula subscripts. |
-| 17 | **D** | Ionic compounds form rigid solid crystalline structures due to strong electrostatic lattice forces. |
-| 18 | **B** | Formula unit mass is used for ionic lattices rather than molecular mass because they lack discrete molecules. |
-| 19 | **B** | Atomic number (Z) equals the proton count, which uniquely identifies and defines a chemical element. |
-| 20 | **C** | Isotopes share identical atomic numbers (Z) but differ in neutron counts, resulting in different mass numbers (A). |
+| 11 | **B** | Mass can neither be created nor destroyed, meaning total mass of reactants equals total mass of products. |
+| 12 | **B** | The Law of Constant Proportions ensures elements in a chemical substance are always in definite mass proportions. |
+| 13 | **C** | Dalton stated that atoms combine in ratios of small whole numbers to form compounds. |
+| 14 | **D** | Ionic bonds form via the complete transfer of electrons from a metal to a non-metal. |
+| 15 | **A** | Covalent bonds form through the mutual sharing of valence electrons between non-metals. |
+| 16 | **B** | The criss-cross method uses valencies crossed over as subscripts to write chemical formulae. |
+| 17 | **C** | Molecular mass is the sum of atomic masses of all atoms in a molecule. |
+| 18 | **B** | Ionic compounds form continuous lattices of ions, requiring formula unit mass instead of molecular mass. |
+| 19 | **C** | The atomic number ($Z$) counts the number of protons and uniquely identifies an element. |
+| 20 | **C** | Isotopes are atoms of the same element with identical atomic numbers but different numbers of neutrons. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** In a laboratory experiment, 10 g of calcium carbonate is completely decomposed by heating to produce calcium oxide and carbon dioxide gas. If the mass of the calcium oxide produced is 5.6 g, what mass of carbon dioxide gas is released, assuming no matter escapes except the gas? *(Concept: Law of Conservation of Mass)*
-- **A)** 3.4 g
-- **B)** 4.4 g
-- **C)** 5.6 g
-- **D)** 10.0 g
-
-**Q22.** A pure sample of water obtained from a river in India and another sample synthesized in a laboratory in the USA are both analyzed. Both samples are found to contain hydrogen and oxygen combined in a mass ratio of 1:8. Which foundational law does this observation exemplify? *(Concept: Law of Constant Proportions)*
-- **A)** Law of Conservation of Mass
-- **B)** Dalton’s Atomic Theory
+**Q21.** Which chemical law is directly demonstrated when a 10 g sample of water is decomposed into hydrogen and oxygen, and the combined mass of the resulting gases equals exactly 10 g? *(Concept: Conservation of Mass Application)*
+- **A)** Law of Multiple Proportions
+- **B)** Law of Conservation of Mass
 - **C)** Law of Constant Proportions
 - **D)** Avogadro’s Law
 
-**Q23.** According to Dalton’s atomic theory, which of the following statements correctly describes the nature of atoms during a chemical reaction? *(Concept: Dalton's Atomic Theory)*
-- **A)** Atoms are created to form new heavy products.
-- **B)** Atoms of one element can be transformed into atoms of another element.
-- **C)** Atoms are neither created nor destroyed, but simply rearrange themselves.
-- **D)** Atoms break down into subatomic electrons and protons.
+**Q22.** A student performs two separate experiments on water formation: Experiment 1 uses 2 g of hydrogen and 16 g of oxygen, while Experiment 2 uses 4 g of hydrogen and 32 g of oxygen. Which law of chemical combination explains why both experiments are valid? *(Concept: Constant Proportions Application)*
+- **A)** Law of Conservation of Mass
+- **B)** Dalton’s Atomic Theory
+- **C)** Law of Constant Proportions
+- **D)** Law of Reciprocal Proportions
 
-**Q24.** When sodium (a reactive metal) reacts with chlorine gas (a poisonous non-metal), sodium chloride (NaCl) is formed. Which type of bonding holds the ions together in the solid crystal lattice of sodium chloride? *(Concept: Ionic Bonding)*
-- **A)** Covalent bonding via electron sharing
-- **B)** Metallic bonding via a sea of electrons
-- **C)** Ionic bonding via complete electron transfer
-- **D)** Hydrogen bonding via dipole attraction
+**Q23.** When applying the criss-cross method to write the chemical formula for aluminium oxide, given that aluminium has a valency of 3 and oxygen has a valency of 2, what is the resulting subscript for oxygen? *(Concept: Criss-Cross Method Example)*
+- **A)** 1
+- **B)** 2
+- **C)** 3
+- **D)** 6
 
-**Q25.** Carbon dioxide (CO_2) and water (H_2O) are typical compounds that are gases or liquids at room temperature. What specific type of bonding characterizes these neutral molecular substances? *(Concept: Covalent Bonding)*
-- **A)** Ionic bonding
-- **B)** Covalent bonding
-- **C)** Coordinate bonding
-- **D)** Metallic bonding
+**Q24.** Why is the term "formula unit mass" used for sodium chloride ($NaCl$) instead of "molecular mass"? *(Concept: Ionic Compounds Structure)*
+- **A)** $NaCl$ exists as discrete, isolated gaseous molecules.
+- **B)** $NaCl$ forms a continuous three-dimensional lattice of oppositely charged ions rather than isolated molecules.
+- **C)** Sodium and chlorine atoms share electrons covalently.
+- **D)** $NaCl$ has a variable mass depending on its source.
 
-**Q26.** When applying the criss-cross method to write the chemical formula for aluminium oxide, aluminium has a valency of 3 (Al^{3+}) and oxygen has a valency of 2 (O^{2-}). What is the correct resulting chemical formula? *(Concept: Criss-Cross Method)*
-- **A)** Al_3O_2
-- **B)** Al_2O_3
-- **C)** AlO
-- **D)** Al_6O_6
+**Q25.** Which of the following substances represents a covalent compound formed by the mutual sharing of valence electrons? *(Concept: Covalent Bonding Examples)*
+- **A)** $NaCl$ (Sodium chloride)
+- **B)** $CaO$ (Calcium oxide)
+- **C)** $H_2O$ (Water)
+- **D)** $MgCl_2$ (Magnesium chloride)
 
-**Q27.** Why is the term "formula unit mass" specifically used rather than "molecular mass" when calculating the mass sum for sodium chloride (NaCl)? *(Concept: Formula Unit Mass)*
-- **A)** Because NaCl consists of independent, isolated molecules in the gas phase at room temperature.
-- **B)** Because NaCl is an ionic compound existing as a continuous three-dimensional lattice rather than discrete molecules.
-- **C)** Because NaCl contains shared electron pairs instead of ions.
-- **D)** Because sodium and chlorine atoms have identical atomic masses.
+**Q26.** Calcium has a valency of 2, and the carbonate radical ($CO_3$) has a valency of 2. Using the criss-cross method, what is the chemical formula of calcium carbonate? *(Concept: Formula Derivation)*
+- **A)** $CaCO_3$
+- **B)** $Ca_2(CO_3)_2$
+- **C)** $Ca_3CO_2$
+- **D)** $Ca(CO_3)_2$
 
-**Q28.** An atom of an element has an atomic number (Z) of 17 and a mass number (A) of 35. How many protons and neutrons are present in its nucleus? *(Concept: Atomic Number & Mass Number)*
-- **A)** 17 protons and 18 neutrons
-- **B)** 18 protons and 17 neutrons
-- **C)** 17 protons and 35 neutrons
-- **D)** 35 protons and 17 neutrons
+**Q27.** Using the atomic masses $Ca = 40\text{ u}$, $C = 12\text{ u}$, and $O = 16\text{ u}$, what is the calculated formula unit mass of calcium carbonate ($CaCO_3$)? *(Concept: Formula Unit Mass Calculation)*
+- **A)** $68\text{ u}$
+- **B)** $84\text{ u}$
+- **C)** $100\text{ u}$
+- **D)** $116\text{ u}$
 
-**Q29.** Two atoms of chlorine have the exact same atomic number (17), but one has a mass number of 35 and the other has a mass number of 37. What term describes these two distinct atoms? *(Concept: Isotopes)*
-- **A)** Isobars
-- **B)** Allotropes
-- **C)** Isotopes
-- **D)** Isomers
+**Q28.** Why do isotopes of the same element exhibit identical chemical properties in real-world chemical reactions? *(Concept: Isotopic Chemical Properties)*
+- **A)** They have an identical number of neutrons in their nucleus.
+- **B)** They possess the exact same number of protons and electrons, which dictates electronic configuration and bonding behavior.
+- **C)** They have identical mass numbers.
+- **D)** They exist in equal percentages in nature.
 
-**Q30.** Why do different isotopes of the same chemical element exhibit identical chemical properties in laboratory reactions? *(Concept: Isotopes & Chemical Properties)*
-- **A)** They have the exact same mass number and total nuclear mass.
-- **B)** They possess the same number of protons and electrons, which dictate electronic configuration and bonding behavior.
-- **C)** They contain an identical number of neutrons in their atomic nuclei.
-- **D)** They exist in equal physical proportions in nature.
+**Q29.** Which of the following physical states at room temperature is most characteristic of ionic compounds like sodium chloride due to strong electrostatic forces of attraction? *(Concept: Physical State of Ionic Compounds)*
+- **A)** Volatile liquid
+- **B)** Crystalline solid
+- **C)** Diatomic gas
+- **D)** Soft waxy solid
+
+**Q30.** According to Dalton’s atomic theory, which of the following statements explains why atoms cannot be created or destroyed in a chemical reaction? *(Concept: Dalton's Postulates Application)*
+- **A)** Atoms are infinitely divisible subatomic bundles.
+- **B)** Chemical reactions only involve the rearrangement of indivisible atoms, not their creation or destruction.
+- **C)** All atoms of a given element have variable masses.
+- **D)** Atoms combine in random whole-number ratios.
 
 ---
 
@@ -236,160 +235,160 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **Q21** | **B** | Total mass of reactants (10 g) equals total mass of products (5.6 g + mass of CO_2), giving 10 - 5.6 = 4.4 g. |
-| **Q22** | **C** | The Law of Constant Proportions dictates that a chemical substance always contains its constituent elements in fixed mass ratios regardless of origin. |
-| **Q23** | **C** | Dalton’s atomic theory states that chemical reactions involve only the rearrangement of atoms; atoms themselves are neither created nor destroyed. |
-| **Q24** | **C** | Ionic bonds form via the complete transfer of valence electrons from a metal (sodium) to a non-metal (chlorine), creating oppositely charged ions. |
-| **Q25** | **B** | Covalent bonding involves the mutual sharing of valence electrons between non-metal atoms to form discrete neutral molecules like CO_2 and H_2O. |
-| **Q26** | **B** | Crossing over the valencies (Al^3 and O^2) as subscripts yields Al_2O_3. |
-| **Q27** | **B** | Ionic compounds do not form discrete isolated molecules, requiring the term formula unit mass to sum ions in a crystal lattice. |
-| **Q28** | **A** | Atomic number (17) gives the number of protons; neutrons equal mass number minus atomic number (35 - 17 = 18). |
-| **Q29** | **C** | Atoms of the same element having the same atomic number but different mass numbers due to variable neutrons are called isotopes. |
-| **Q30** | **B** | Chemical behavior is determined by electron configuration, which depends entirely on the atomic number (number of protons and electrons). |
+| 21 | **B** | Total mass of reactants equals total mass of products, demonstrating the Law of Conservation of Mass. |
+| 22 | **C** | The mass ratios remain constant (1:8) regardless of absolute quantities, proving the Law of Constant Proportions. |
+| 23 | **C** | Cross-crossing valencies ($Al^{3+}$ and $O^{2-}$) brings the 2 to aluminium and the 3 to oxygen, yielding $Al_2O_3$. |
+| 24 | **B** | Ionic compounds form continuous crystal lattices of ions, so formula unit mass is used instead of molecular mass. |
+| 25 | **C** | Water ($H_2O$) is a covalent compound formed by the mutual sharing of valence electrons between non-metals. |
+| 26 | **A** | Simplifying the 2:2 valency ratio gives a 1:1 simplest whole-number ratio, yielding $CaCO_3$. |
+| 27 | **C** | $40 + 12 + (3 \times 16) = 40 + 12 + 48 = 100\text{ u}$. |
+| 28 | **B** | Chemical reactivity is governed by electrons and protons, which remain identical among isotopes. |
+| 29 | **B** | Strong electrostatic forces between oppositely charged ions result in rigid crystalline solid structures at room temperature. |
+| 30 | **B** | Dalton stated that chemical reactions are merely a rearrangement of unchanged, indestructible atoms. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** In a laboratory experiment, 14 g of nitrogen gas (N_2) completely reacts with 3 g of hydrogen gas (H_2) to form ammonia (NH_3). Assuming no reactants remain unreacted, what total mass of ammonia is produced according to the law of conservation of mass? *(Concept: Law of Conservation of Mass)*
-- **A)** 11 g
-- **B)** 14 g
-- **C)** 17 g
-- **D)** 42 g
+**Q31.** In a laboratory experiment, exactly 12 g of carbon reacts completely with 32 g of oxygen gas to form 44 g of carbon dioxide ($CO_2$). If 24 g of carbon were reacted with 32 g of oxygen gas instead, what mass of $CO_2$ would be produced, and which law explains this? *(Concept: Law of Conservation of Mass & Reacting Proportions)*
+- **A)** 44 g of $CO_2$ is produced; Law of Constant Proportions
+- **B)** 44 g of $CO_2$ is produced along with unreacted carbon; Law of Conservation of Mass
+- **C)** 88 g of $CO_2$ is produced; Law of Conservation of Mass
+- **D)** 76 g of $CO_2$ is produced; Law of Constant Proportions
 
-**Q32.** A pure sample of carbon dioxide (CO_2) is analyzed and found to contain carbon and oxygen combined in a fixed mass ratio of 3:8. If a chemist decomposes a separate pure sample of carbon dioxide and obtains 24 g of oxygen, what mass of carbon must have been present in that sample? *(Concept: Law of Constant Proportions)*
-- **A)** 3 g
-- **B)** 6 g
-- **C)** 9 g
-- **D)** 12 g
+**Q32.** A chemist decomposes two separate purified samples of carbon dioxide obtained from different geological sources. Sample A yields 3 g of carbon and 8 g of oxygen, while Sample B yields 6 g of carbon and 16 g of oxygen. Which chemical law is directly illustrated by these findings? *(Concept: Law of Constant Proportions Application)*
+- **A)** Law of Conservation of Mass
+- **B)** Law of Definite Proportions (Constant Proportions)
+- **C)** Dalton's Law of Multiple Proportions
+- **D)** Law of Combining Volumes
 
-**Q33.** According to Dalton’s atomic theory, which of the following statements best explains why atoms of the same element are identical in mass and chemical properties? *(Concept: Dalton's Atomic Theory)*
-- **A)** Atoms are indestructible and cannot be created or destroyed in chemical reactions.
-- **B)** Atoms of a given element share identical internal atomic structures, numbers of protons, and weights.
-- **C)** Atoms combine in small whole-number ratios to form compounds.
-- **D)** Atoms can be subdivided into protons, neutrons, and electrons during bonding.
+**Q33.** When determining the chemical formula for aluminium sulphate using the criss-cross method, aluminium has a valency of $3$ ($Al^{3+}$) and the sulphate radical has a valency of $2$ ($SO_4^{2-}$). What is the correct chemical formula obtained? *(Concept: Criss-Cross Formula Derivation)*
+- **A)** $AlSO_4$
+- **B)** $Al_2(SO_4)_3$
+- **C)** $Al_3(SO_4)_2$
+- **D)** $Al_2SO_4$
 
-**Q34.** When sodium metal (Na) reacts with chlorine gas (Cl_2) to form sodium chloride (NaCl), what specific sub-microscopic process accounts for the formation of the ionic bond? *(Concept: Ionic Bonding)*
-- **A)** Mutual sharing of a pair of valence electrons between sodium and chlorine atoms
-- **B)** Complete transfer of valence electrons from the sodium atom to the chlorine atom
-- **C)** Overlapping of atomic orbitals to form a continuous network of covalent links
-- **D)** Fusion of the atomic nuclei of sodium and chlorine under high electrostatic pressure
+**Q34.** What is the calculated formula unit mass of calcium carbonate ($CaCO_3$), given the individual atomic masses: $Ca = 40\text{ u}$, $C = 12\text{ u}$, and $O = 16\text{ u}$? *(Concept: Formula Unit Mass Calculation)*
+- **A)** $68\text{ u}$
+- **B)** $84\text{ u}$
+- **C)** $100\text{ u}$
+- **D)** $116\text{ u}$
 
-**Q35.** Which of the following sets of substances exclusively contains compounds characterized by covalent bonding (mutual sharing of valence electrons between non-metal atoms)? *(Concept: Covalent Bonding)*
-- **A)** NaCl, CaO, Al_2O_3
-- **B)** H_2O, CO_2, NaCl
-- **C)** H_2O, CO_2, CH_4 (implied by non-metal sharing)
-- **D)** Na, Cl_2, MgO
+**Q35.** Why is the term "formula unit mass" strictly preferred over "molecular mass" when calculating the aggregate mass of sodium chloride ($NaCl$) in solid form? *(Concept: Ionic Compounds vs Molecules)*
+- **A)** Because sodium chloride molecules exist independently as discrete gaseous particles at room temperature.
+- **B)** Because ionic compounds form continuous three-dimensional lattices of oppositely charged ions rather than isolated molecules.
+- **C)** Because sodium chloride contains covalent bonds that alter its molecular weight distribution.
+- **D)** Because formula unit mass measures only the mass of the metal atom, ignoring the non-metal.
 
-**Q36.** Using the criss-cross method to write chemical formulae, what is the correct chemical formula when magnesium (Mg, valency 2) combines with the phosphate ion (PO_4, valency 3)? *(Concept: Criss-Cross Method)*
-- **A)** Mg_3(PO_4)_2
-- **B)** Mg_2(PO_4)_3
-- **C)** Mg_3PO_4
-- **D)** Mg(PO_4)_2
+**Q36.** Two neutral atoms of the same element possess atomic numbers equal to $17$, but Atom X has a mass number of $35$ while Atom Y has a mass number of $37$. How many neutrons are present in Atom X and Atom Y respectively? *(Concept: Isotopic Neutron Calculation)*
+- **A)** X = 17 neutrons, Y = 17 neutrons
+- **B)** X = 18 neutrons, Y = 20 neutrons
+- **C)** X = 35 neutrons, Y = 37 neutrons
+- **D)** X = 18 neutrons, Y = 18 neutrons
 
-**Q37.** Why is the term "formula unit mass" used instead of "molecular mass" when calculating the quantitative mass sum for calcium chloride (CaCl_2)? *(Concept: Formula Unit Mass)*
-- **A)** Calcium chloride is a gas at room temperature and does not possess a fixed mass.
-- **B)** Ionic compounds form continuous three-dimensional crystal lattices of ions rather than existing as discrete, isolated molecules.
-- **C)** Covalent compounds always use formula unit mass instead of molecular mass.
-- **D)** The atomic mass of chlorine varies too much to permit a molecular mass calculation.
+**Q37.** An unknown chemical compound is found to possess a high melting point, conducts electricity exceptionally well when melted or dissolved in water, and exists as a solid crystalline structure at room temperature. Based on these properties, how is this compound bonded? *(Concept: Ionic vs Covalent Properties)*
+- **A)** By the mutual sharing of valence electrons between two non-metal atoms.
+- **B)** By weak intermolecular forces holding neutral molecules together.
+- **C)** By the complete transfer of electrons from a metal to a non-metal, forming electrostatic ionic bonds.
+- **D)** By metallic pooling of free electrons exclusively among metal atoms.
 
-**Q38.** An uncharged atom of an element has a mass number (A) of 31 and contains 15 protons in its nucleus. How many neutrons and electrons does this neutral atom possess? *(Concept: Atomic Number & Mass Number)*
-- **A)** 15 neutrons and 31 electrons
-- **B)** 16 neutrons and 15 electrons
-- **C)** 31 neutrons and 15 electrons
-- **D)** 16 neutrons and 31 electrons
+**Q38.** Given that magnesium has a valency of $2$ ($Mg^{2+}$) and hydroxide has a valency of $1$ ($OH^{-}$), apply the criss-cross method to find the correct chemical formula for magnesium hydroxide. *(Concept: Polyatomic Ion Formula Writing)*
+- **A)** $MgOH_2$
+- **B)** $Mg_2OH$
+- **C)** $Mg(OH)_2$
+- **D)** $Mg_2(OH)_2$
 
-**Q39.** Two neutral atoms, Element X and Element Y, both have an atomic number (Z) of 17 and identical electron configurations, but Element X has 18 neutrons while Element Y has 20 neutrons. How do their chemical properties compare? *(Concept: Isotopes & Chemical Properties)*
-- **A)** Element X is more reactive because it has fewer neutrons in its nucleus.
-- **B)** Element Y is metallic while Element X is a non-metal due to the mass difference.
-- **C)** Their chemical properties are identical because chemical behavior is governed by protons and electrons, not neutron count.
-- **D)** Element Y has a different valency because its mass number is higher.
+**Q39.** Why do isotopes of the same element exhibit identical chemical reactions and behavior in laboratory settings, despite having different atomic masses? *(Concept: Isotopic Chemical Behavior)*
+- **A)** Because chemical properties depend on the number of protons and electrons, which remain identical across isotopes of the same element.
+- **B)** Because neutrons dictate all bonding behavior and electron exchange mechanisms in chemical reactions.
+- **C)** Because isotopes have identical mass numbers and identical nuclear densities.
+- **D)** Because physical mass is the sole factor determining how elements combine chemically.
 
-**Q40.** Magnesium has an atomic number (Z) of 12 and a mass number (A) of 24. Another neutral atom of magnesium has a mass number of 26. What term correctly describes the relationship between these two magnesium atoms, and what causes the difference in their mass numbers? *(Concept: Isotopes)*
-- **A)** Isobars; caused by a difference in the number of protons.
-- **B)** Allotropes; caused by different bonding arrangements in solid form.
-- **C)** Isotopes; caused by a difference in the number of neutrons in the nucleus.
-- **D)** Ions; caused by the loss or gain of valence electrons.
+**Q40.** What is the molecular mass of carbon dioxide ($CO_2$), given that the atomic mass of carbon is $12\text{ u}$ and oxygen is $16\text{ u}$? *(Concept: Molecular Mass Calculation)*
+- **A)** $28\text{ u}$
+- **B)** $32\text{ u}$
+- **C)** $44\text{ u}$
+- **D)** $56\text{ u}$
 
 ---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **C** | Total mass of products equals reactants (14 g + 3 g = 17 g). |
-| 32 | **C** | Mass ratio of C to O is 3:8; for 24 g of oxygen (8 × 3), carbon is 3 × 3 = 9 g. |
-| 33 | **B** | Dalton stated that atoms of a given element are identical in mass and properties due to identical internal composition. |
-| 34 | **B** | Ionic bonding involves the complete transfer of valence electrons from a metal to a non-metal. |
-| 35 | **C** | H_2O, CO_2, and CH_4 are formed by mutual sharing of electrons between non-metals (covalent bonding). |
-| 36 | **A** | Criss-crossing Mg^{2+} and PO_4^{3-} gives Mg_3(PO_4)_2. |
-| 37 | **B** | Ionic compounds exist as crystal lattices of ions, so formula unit mass represents the simplest ionic ratio. |
-| 38 | **B** | Neutrons = Mass Number - Protons (31 - 15 = 16); neutral atom electrons equal protons (15). |
-| 39 | **C** | Isotopes share identical chemical properties because chemical behavior depends on protons and electrons. |
-| 40 | **C** | Atoms of the same element with different mass numbers are isotopes, differing only in neutron count. |
+| 31 | **B** | Excess carbon remains unreacted because 32 g of oxygen can only combine with 12 g of carbon, illustrating mass conservation. |
+| 32 | **B** | The constant mass ratio of carbon to oxygen in both samples demonstrates the Law of Constant (Definite) Proportions. |
+| 33 | **B** | Crossing over valencies $3$ and $2$ for aluminium and sulphate gives the subscript formula $Al_2(SO_4)_3$. |
+| 34 | **C** | $40 + 12 + (3 \times 16) = 40 + 12 + 48 = 100\text{ u}$. |
+| 35 | **B** | Ionic compounds do not form discrete molecules; they form crystal lattices, making formula unit mass appropriate. |
+| 36 | **B** | Neutrons = Mass Number ($A$) − Atomic Number ($Z$). For X: $35 - 17 = 18$; For Y: $37 - 17 = 20$. |
+| 37 | **C** | High melting points, crystallinity, and electrical conductivity in solution are classic traits of ionic bonding. |
+| 38 | **C** | Crossing over $Mg^{2+}$ and $OH^{-}$ requires enclosing the polyatomic ion in parentheses: $Mg(OH)_2$. |
+| 39 | **A** | Chemical properties depend strictly on atomic number ($Z$)/electronic configuration, not the number of neutrons. |
+| 40 | **C** | Molecular mass = $12 + (2 \times 16) = 12 + 32 = 44\text{ u}$. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following statements regarding the Law of Conservation of Mass is **INCORRECT**? *(Concept: Law of Conservation of Mass Traps)*
-- **A)** The total mass of reactants must equal the total mass of products in any closed chemical system.
-- **B)** Mass can be created during exothermic combustion reactions due to the release of heat energy.
-- **C)** Atoms are neither created nor destroyed, only rearranged during a chemical reaction.
-- **D)** This law forms one of the foundational pillars upon which Dalton built his atomic theory.
+**Q41.** Which of the following statements regarding the Law of Conservation of Mass is **INCORRECT**? *(Concept: Conservation of Mass Traps)*
+- **A)** Mass is neither created nor destroyed in a chemical reaction.
+- **B)** The total mass of reactants must always be less than the total mass of products in an open system.
+- **C)** The total mass of reactants equals the total mass of products in a closed system.
+- **D)** Chemical reactions involve only the rearrangement of atoms, maintaining total mass.
 
-**Q42. In comparing Ionic Compounds and Covalent Compounds, which of the following comparative statements is **INCORRECT**? *(Concept: Ionic vs. Covalent Comparison)*
-- **A)** Ionic compounds are formed by the complete transfer of valence electrons from metals to non-metals.
-- **B)** Covalent compounds are typically composed of neutral molecules formed by electron sharing between non-metal atoms.
-- **C)** Ionic compounds exist as discrete, isolated neutral molecules at room temperature.
-- **D)** Covalent compounds can exist as gases, liquids, or soft solids at room temperature.
+**Q42.** Identify the **INCORRECT** statement regarding Dalton’s Atomic Theory. *(Concept: Dalton's Theory Traps)*
+- **A)** All matter is made of tiny, indivisible particles called atoms.
+- **B)** Atoms of a given element are identical in mass and chemical properties.
+- **C)** Atoms can be divided into smaller subatomic particles during standard chemical reactions.
+- **D)** Atoms combine in the ratio of small whole numbers to form compounds.
 
-**Q43. Consider Dalton’s Atomic Theory. Which of the following assertions is **INCORRECT** based strictly on his postulates? *(Concept: Dalton's Atomic Theory Traps)*
-- **A)** All matter is composed of tiny, indivisible particles called atoms.
-- **B)** Atoms of the same element possess identical masses and chemical properties.
-- **C)** Atoms can be split, created, or destroyed during high-energy chemical reactions.
-- **D)** Atoms combine in small whole-number ratios to form compounds.
+**Q43.** Which statement concerning Ionic Bonding and Ionic Compounds is **INCORRECT**? *(Concept: Ionic Bonding Traps)*
+- **A)** They are formed by the complete transfer of electrons from a metal to a non-metal.
+- **B)** They consist of discrete, isolated neutral molecules at room temperature.
+- **C)** They form strong electrostatic forces of attraction between oppositely charged ions.
+- **D)** They typically exist as solid crystalline structures at room temperature.
 
-**Q44. Which of the following statements concerning Formula Unit Mass versus Molecular Mass is **INCORRECT**? *(Concept: Formula Unit Mass vs Molecular Mass)*
-- **A)** Molecular mass is used for substances that consist of discrete, independent molecules like H_2O or CO_2.
-- **B)** Formula unit mass is used for ionic compounds like NaCl because they form extended crystal lattices rather than discrete molecules.
-- **C)** The numerical calculation method (summing atomic masses) differs fundamentally in mathematical procedure between formula unit mass and molecular mass.
-- **D)** NaCl uses formula unit mass because its solid state is held together by electrostatic forces between oppositely charged ions.
+**Q44. Which of the following comparisons between Molecular Mass and Formula Unit Mass is INCORRECT?** *(Concept: Mass Terminology Traps)*
+- **A)** Molecular mass is used for substances that exist as discrete molecules like covalent compounds.
+- **B)** Formula unit mass is used for ionic compounds that form continuous crystal lattices.
+- **C)** Both terms are measured in atomic mass units (u).
+- **D)** Formula unit mass applies strictly to molecular substances sharing electrons, while molecular mass applies to ionic crystal lattices.
 
-**Q45. Regarding Atomic Number (Z) and Mass Number (A), which of the following statements is **INCORRECT**? *(Concept: Atomic Number vs Mass Number)*
-- **A)** The atomic number (Z) represents the total count of protons in an atomic nucleus and uniquely identifies the chemical element.
-- **B)** The mass number (A) represents the total sum of protons and neutrons in the nucleus.
-- **C)** Two atoms belonging to different chemical elements can occasionally share the exact same atomic number (Z).
-- **D)** The number of neutrons in an atom can be found by subtracting the atomic number from the mass number (A - Z).
+**Q45.** Identify the **INCORRECT** fact regarding Isotopes. *(Concept: Isotope Properties Traps)*
+- **A)** Isotopes of the same element have the same atomic number.
+- **B)** Isotopes of the same element have different mass numbers due to a varying number of neutrons.
+- **C)** Isotopes of the same element exhibit vastly different chemical properties in laboratory reactions.
+- **D)** Isotopes share identical chemical properties because their number of protons and electrons are the same.
 
-**Q46. Which of the following statements about Isotopes is **INCORRECT**? *(Concept: Isotope Properties Traps)*
-- **A)** Isotopes are atoms of the exact same element that share an identical atomic number (Z).
-- **B)** Isotopes of the same element exhibit different physical masses because they possess a varying number of neutrons.
-- **C)** Isotopes of the same element display drastically different chemical properties in laboratory reactions.
-- **D)** Because their proton and electron numbers are identical, isotopes undergo the same chemical reactions.
+**Q46.** Which statement regarding Covalent Bonding is **INCORRECT**? *(Concept: Covalent Bonding Traps)*
+- **A)** Covalent bonds are formed by the mutual sharing of valence electrons.
+- **B)** Covalent bonds typically occur between non-metal atoms.
+- **C)** Covalent compounds always form rigid solid crystalline lattices that conduct electricity in solid form.
+- **D)** Examples of covalent substances include water ($H_2O$) and carbon dioxide ($CO_2$).
 
-**Q47. When applying the Criss-Cross Method to write chemical formulae, which of the following procedures or outcomes is **INCORRECT**? *(Concept: Criss-Cross Method Traps)*
-- **A)** The valencies of the constituent ions are written as superscripts and then crossed over to become subscripts.
-- **B)** If the subscript ratio can be simplified to smaller whole numbers, it must be reduced to its simplest empirical ratio.
-- **C)** When aluminium (Al^{3+}) combines with oxygen (O^{2-}), the resulting formula is Al_2O_3.
-- **D)** The positive ion (cation) is always placed on the right side and the negative ion (anion) on the left side of the formula.
+**Q47.** Which of the following interpretations of the Law of Constant Proportions is **INCORRECT**? *(Concept: Constant Proportions Traps)*
+- **A)** Elements in a chemical substance are always present in definite proportions by mass.
+- **B)** The absolute mass of each element in a sample must be identical regardless of the sample size.
+- **C)** The source or method of preparation of a chemical compound does not change its mass ratio composition.
+- **D)** Water obtained from a river or synthesized in a lab has hydrogen and oxygen in the same mass ratio.
 
-**Q48. Which of the following statements concerning the Law of Constant Proportions is **INCORRECT**? *(Concept: Law of Constant Proportions Traps)*
-- **A)** Elements in a given chemical compound are always present in definite proportions by mass.
-- **B)** The mass ratio of elements in a pure compound changes depending on the geographical source or method of preparation.
-- **C)** Pure water obtained from a river and pure water synthesized in a laboratory both exhibit an identical hydrogen-to-oxygen mass ratio of 1:8.
-- **D)** This law implies that the percentage composition by mass of a specific compound is constant.
+**Q48.** Identify the **INCORRECT** statement about Atomic Number ($Z$) and Mass Number ($A$). *(Concept: Z and A Traps)*
+- **A)** Atomic number ($Z$) represents the total number of protons in the nucleus.
+- **B)** Atomic number uniquely identifies a specific chemical element.
+- **C)** Mass number ($A$) is the sum of protons and electrons in an atom.
+- **D)** Mass number represents the total nuclear mass contributed by protons and neutrons.
 
-**Q49. Which of the following exceptions or distinctions regarding subatomic particles and mass is **INCORRECT**? *(Concept: Subatomic Particles & Mass Traps)*
-- **A)** Protons and neutrons reside inside the dense central core known as the nucleus.
-- **B)** The mass number is strictly equal to the atomic number for all known stable elements.
-- **C)** Neutrons are neutral subatomic particles that contribute to atomic mass without affecting the atomic number (Z).
-- **D)** An uncharged neutral atom has an equal number of protons and electrons.
+**Q49.** Which rule or application regarding the Criss-Cross Method is **INCORRECT**? *(Concept: Criss-Cross Traps)*
+- **A)** The symbols of constituent elements or ions are written side by side.
+- **B)** The respective valencies of the ions are crossed over to become subscripts.
+- **C)** When applying the criss-cross method for aluminium oxide ($Al^{3+}$ and $O^{2-}$), the resulting formula is $Al_2O_3$.
+- **D)** The final formula must always show the valencies multiplied directly as net charges rather than simplified subscripts.
 
-**Q50. In the context of chemical bonding and physical states, which of the following comparisons is **INCORRECT**? *(Concept: Bonding & Physical States Traps)*
-- **A)** Ionic compounds like sodium chloride typically form solid crystalline structures at room temperature.
-- **B)** Covalent substances like carbon dioxide (CO_2) and water (H_2O) typically exist as gases or liquids at room temperature.
-- **C)** Ionic bonding involves the mutual sharing of valence electrons between identical non-metal atoms.
-- **D)** Covalent bonding involves the mutual sharing of valence electrons between non-metal atoms.
+**Q50.** Which of the following physical and chemical comparisons between Ionic and Covalent Compounds is **INCORRECT**? *(Concept: Comparative Properties Traps)*
+- **A)** Ionic compounds are represented by formula unit mass, whereas covalent compounds use molecular mass.
+- **B)** Ionic compounds form solid crystal lattices, whereas covalent compounds can be gases, liquids, or soft solids.
+- **C)** Ionic bonding involves electron transfer, whereas covalent bonding involves electron sharing.
+- **D)** Covalent compounds consist of oppositely charged ions held by electrostatic forces, whereas ionic compounds consist of neutral molecules.
 
 ---
 
@@ -397,97 +396,97 @@
 
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **41** | **B** | Mass can neither be created nor destroyed in a chemical reaction; energy changes do not create mass. |
-| **42** | **C** | Ionic compounds do not form discrete molecules; they form continuous 3D crystal lattices of ions. |
-| **43** | **C** | Dalton explicitly stated that atoms cannot be created, destroyed, or split during standard chemical reactions. |
-| **44** | **C** | Both molecular mass and formula unit mass are calculated by simply summing the atomic masses of constituent atoms/ions. |
-| **45** | **C** | Each chemical element is uniquely defined by its atomic number (Z); no two different elements share the same Z. |
-| **46** | **C** | Isotopes share identical chemical properties because chemical behavior is governed by electrons and protons, not neutrons. |
-| **47** | **D** | By convention, the electropositive ion (cation) is written on the left and the electronegative ion (anion) on the right. |
-| **48** | **B** | The Law of Constant Proportions states element mass ratios remain invariant regardless of source or preparation method. |
-| **49** | **B** | Mass number equals atomic number only for ordinary hydrogen (^1_1H); for all other atoms, neutrons make mass number greater. |
-| **50** | **C** | Ionic bonding involves the *transfer* of electrons from a metal to a non-metal, not mutual sharing. |
+| 41 | **B** | Mass is always conserved; total mass of reactants equals total mass of products in any closed system, never less. |
+| 42 | **C** | Dalton's theory states atoms are indivisible and cannot be broken into subatomic particles in standard chemical reactions. |
+| 43 | **B** | Ionic compounds form continuous crystal lattices of ions, not discrete, isolated neutral molecules. |
+| 44 | **D** | Formula unit mass applies strictly to ionic lattices, while molecular mass applies to discrete molecular substances. |
+| 45 | **C** | Isotopes share identical chemical properties because chemical behavior is governed by electrons and protons, which remain unchanged. |
+| 46 | **C** | Covalent compounds do not form rigid ionic crystal lattices or conduct electricity like ionic solids do. |
+| 47 | **B** | The Law of Constant Proportions dictates the *ratio* of masses, not identical absolute masses for different sample sizes. |
+| 48 | **C** | Mass number ($A$) is the sum of protons and neutrons, not protons and electrons. |
+| 49 | **D** | Subscripts in chemical formulae derived via the criss-cross method represent the simplest whole-number combining ratio, not net charges. |
+| 50 | **D** | Oppositely charged ions held by electrostatic forces characterize ionic compounds, whereas neutral molecules characterize covalent compounds. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** In a laboratory combustion experiment, exactly 12 g of carbon reacts completely with 32 g of oxygen gas (O_2) to form 44 g of carbon dioxide (CO_2), leaving no unreacted substances. Which fundamental scientific law does this quantitative observation directly verify? *(Concept: Law of Conservation of Mass)*
-- **A)** Law of Constant Proportions
+**Q51.** Which of the following experimental observations directly validates the Law of Conservation of Mass during a chemical reaction? *(Concept: Conservation of Mass Verification)*
+- **A)** The total volume of gases produced is always equal to the total volume of liquid reactants used.
+- **B)** The total mass of reactants consumed equals the total mass of products generated in a closed container.
+- **C)** The number of atoms doubles when a solid decomposes into two different gases.
+- **D)** The density of a chemical substance changes depending on where it is extracted from.
+
+**Q52.** Given that two independent samples of pure carbon dioxide ($CO_2$) obtained from different geographical regions always contain carbon and oxygen in a fixed mass ratio of $3:8$, which chemical law is being illustrated? *(Concept: Constant Proportions Law)*
+- **A)** Law of Multiple Proportions
 - **B)** Law of Conservation of Mass
-- **C)** Dalton's Law of Partial Pressures
-- **D)** Law of Multiple Proportions
+- **C)** Law of Constant Proportions
+- **D)** Dalton’s Law of Partial Pressures
 
-**Q52.** A pure sample of ammonia (NH_3) synthesized in an industrial chemical plant always contains nitrogen and hydrogen combined in a fixed mass ratio of 14:3, irrespective of whether it is derived from organic decay or synthetic nitrogen fixation. Which foundational law is illustrated here? *(Concept: Law of Constant Proportions)*
-- **A)** Law of Conservation of Mass
-- **B)** Law of Constant Proportions
-- **C)** Avogadro's Hypothesis
-- **D)** Law of Reciprocal Proportions
+**Q53.** According to Dalton’s Atomic Theory, which statement correctly explains the nature of chemical reactions? *(Concept: Dalton's Postulates)*
+- **A)** Atoms are created and destroyed to form entirely new elemental species.
+- **B)** Atoms of the same element can possess completely different chemical properties.
+- **C)** Chemical reactions involve rearrangement, combination, or separation of indivisible atoms in small whole-number ratios.
+- **D)** Atoms can be split into subatomic protons and electrons during standard combustion reactions.
 
-**Q53.** According to John Dalton’s atomic theory, which of the following postulates correctly accounts for the fact that all atoms of a specific chemical element (such as pure copper) possess identical masses and chemical characteristics? *(Concept: Dalton's Atomic Theory)*
-- **A)** Atoms can be created or destroyed in extreme chemical reactions.
-- **B)** Atoms of a given element are identical in mass and chemical properties.
-- **C)** Atoms of different elements combine in complex fractional ratios.
-- **D)** Atoms are divisible sub-microscopic spheres made of protons and electrons.
-
-**Q54.** When solid sodium (Na) reacts with poisonous chlorine gas (Cl_2), a violent reaction occurs producing solid sodium chloride (NaCl). What sub-microscopic structural mechanism holds the sodium ions and chloride ions together within the solid crystal lattice? *(Concept: Ionic Bonding)*
-- **A)** Mutual sharing of valence electron pairs
-- **B)** Complete transfer of valence electrons followed by electrostatic attraction of oppositely charged ions
-- **C)** Intermolecular hydrogen bonding between neutral molecules
-- **D)** Metallic electron-sea delocalization across atoms
-
-**Q55.** Carbon dioxide (CO_2) and water (H_2O) are typical substances that exist as gases or liquids at standard room temperature. What specific type of interatomic chemical bonding characterizes these neutral molecular compounds? *(Concept: Covalent Bonding)*
-- **A)** Ionic bonding via electron transfer
-- **B)** Metallic bonding via mobile valence electrons
-- **C)** Covalent bonding via the mutual sharing of valence electrons between non-metal atoms
-- **D)** Coordinate covalent bonding exclusively
-
-**Q56.** When applying the criss-cross method to write the correct chemical formula for aluminium sulfate, aluminium has a valency of 3 (Al^{3+}) and the sulfate polyatomic ion has a valency of 2 (SO_4^{2-}). What is the correct resulting chemical formula? *(Concept: Criss-Cross Method)*
-- **A)** AlSO_4
-- **B)** Al_2(SO_4)_3
-- **C)** Al_3(SO_4)_2
-- **D)** Al_2SO_4
-
-**Q57.** Why is the term "formula unit mass" specifically utilized rather than "molecular mass" when calculating the quantitative mass sum for an ionic crystalline compound like sodium chloride (NaCl)? *(Concept: Formula Unit Mass)*
-- **A)** Because ionic compounds exist as discrete isolated neutral molecules in gaseous states.
-- **B)** Because ionic compounds do not form discrete molecules; instead, they exist as continuous three-dimensional lattices of oppositely charged ions represented by a simplest whole-number ratio.
-- **C)** Because sodium chloride contains covalent bonds that alter its molecular weight calculation.
-- **D)** Because formula unit mass ignores the mass of valence electrons entirely.
-
-**Q58.** An uncharged neutral atom of a chemical element has an atomic number (Z) of 19 and a mass number (A) of 39. How many protons, neutrons, and orbital electrons does this neutral atom possess respectively? *(Concept: Atomic Number & Mass Number)*
-- **A)** 19 protons, 20 neutrons, 19 electrons
-- **B)** 19 protons, 19 neutrons, 20 electrons
-- **C)** 20 protons, 19 neutrons, 19 electrons
-- **D)** 39 protons, 19 neutrons, 39 electrons
-
-**Q59.** Chlorine has two primary naturally occurring isotopes: Chlorine-35 and Chlorine-37. Why do both isotopic forms exhibit identical chemical behavior and reactivity in laboratory precipitation or neutralization reactions? *(Concept: Isotopes & Chemical Properties)*
-- **A)** Because they possess different numbers of neutrons in their respective atomic nuclei.
-- **B)** Because chemical reactivity is dictated by the number and arrangement of electrons (and protons), which are identical for isotopes of the same element.
-- **C)** Because their mass numbers are both odd integers.
-- **D)** Because neutrons directly participate in covalent bond formation during chemical changes.
-
-**Q60.** **Assertion (A):** The atomic number (Z) of an element uniquely identifies that element, whereas the mass number (A) can vary among atoms of the same element without changing the element's identity.  
-**Reason (R):** The atomic number counts the invariant number of protons in the nucleus, while isotopes possess differing numbers of neutrons while keeping the same proton count. *(Concept: Atomic Number & Isotopes Assertion-Reason)*
+**Q54.** Assertion (A): Ionic compounds like sodium chloride ($NaCl$) have high melting and boiling points. 
+Reason (R): Ionic compounds are formed by the mutual sharing of valence electrons between identical non-metal atoms. *(Concept: Ionic Bonding Assertion-Reason)*
 - **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
 - **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
 - **C)** (A) is true, but (R) is false.
 - **D)** (A) is false, but (R) is true.
 
+**Q55.** When applying the criss-cross method to write the chemical formula for aluminium sulphate, given aluminium ($Al^{3+}$) and sulphate ($SO_4^{2-}$), what is the resulting subscript for the sulphate radical? *(Concept: Criss-Cross Application)*
+- **A)** $1$
+- **B)** $2$
+- **C)** $3$
+- **D)** $4$
+
+**Q56.** Why is the term "formula unit mass" specifically utilized for ionic compounds such as magnesium chloride ($MgCl_2$) instead of "molecular mass"? *(Concept: Formula Unit Mass Terminology)*
+- **A)** Because ionic compounds exist as discrete, isolated molecules containing exactly two atoms.
+- **B)** Because ionic compounds form continuous 3D lattices of ions rather than discrete molecules.
+- **C)** Because ionic compounds have variable atomic masses depending on room temperature.
+- **D)** Because covalent bonds prevent the use of molecular mass calculations.
+
+**Q57.** Assertion (A): Isotopes of the same chemical element exhibit nearly identical chemical properties in laboratory reactions. 
+Reason (R): Isotopes possess the exact same atomic number (number of protons) and electronic configuration, which governs chemical behavior. *(Concept: Isotopic Properties Assertion-Reason)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
+
+**Q58.** What is the calculated molecular mass of carbon dioxide ($CO_2$), given that the atomic masses of carbon and oxygen are $12\text{ u}$ and $16\text{ u}$ respectively? *(Concept: Molecular Mass Calculation)*
+- **A)** $28\text{ u}$
+- **B)** $32\text{ u}$
+- **C)** $44\text{ u}$
+- **D)** $56\text{ u}$
+
+**Q59.** Which of the following physical properties is most characteristic of typical covalent compounds at room temperature? *(Concept: Covalent Compounds Properties)*
+- **A)** High electrical conductivity in solid state
+- **B)** High melting point and rigid crystalline structure
+- **C)** Existence primarily as gases, liquids, or soft solids
+- **D)** Complete transfer of electrons from metal to non-metal
+
+**Q60.** An atom has an atomic number ($Z$) of $17$ and a mass number ($A$) of $35$. How many neutrons are present in its nucleus? *(Concept: Subatomic Particle Calculation)*
+- **A)** $17$
+- **B)** $18$
+- **C)** $35$
+- **D)** $52$
+
 ---
 
 ### Session 6 — Answer Key & Quick Explanations
-
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| **Q51** | **B** | Total mass of reactants (12 g + 32 g = 44 g) equals the mass of products (44 g), verifying the Law of Conservation of Mass. |
-| **Q52** | **B** | Fixed mass ratio (14:3) regardless of origin demonstrates the Law of Constant Proportions. |
-| **Q53** | **B** | Dalton postulated that all atoms of a given element are identical in mass and chemical properties. |
-| **Q54** | **B** | Ionic bonds form via complete electron transfer from a metal to a non-metal, creating electrostatic attraction between oppositely charged ions. |
-| **Q55** | **C** | Covalent bonds involve the mutual sharing of valence electron pairs between non-metal atoms. |
-| **Q56** | **B** | Criss-crossing valencies 3 (Al^{3+}) and 2 (SO_4^{2-}); yields Al_2(SO_4)_3. |
-| **Q57** | **B** | Ionic compounds form continuous crystal lattices rather than isolated discrete molecules, necessitating formula unit mass. |
-| **Q58** | **A** | For neutral atom: Protons = Z = 19, Electrons = 19, Neutrons = A - Z = 39 - 19 = 20. |
-| **Q59** | **B** | Chemical properties depend on electron/proton configuration, which remains identical across isotopes of the same element. |
-| **Q60** | **A** | Proton count (Z) defines the element, while variable neutron counts create isotopes without altering chemical identity. |
+| 51 | **B** | Total mass of reactants equals total mass of products in a closed system according to the Law of Conservation of Mass. |
+| 52 | **C** | The Law of Constant Proportions states that chemical substances contain elements in definite mass ratios regardless of source. |
+| 53 | **C** | Dalton stated that chemical reactions involve rearrangement, combination, or separation of atoms in small whole-number ratios. |
+| 54 | **C** | Assertion is true (strong electrostatic forces cause high melting points), but Reason is false (ionic bonds involve transfer, not sharing, of electrons). |
+| 55 | **C** | Criss-crossing $Al^{3+}$ and $SO_4^{2-}$ brings the $3$ charge down as a subscript for the sulphate group, yielding $Al_2(SO_4)_3$. |
+| 56 | **B** | Ionic compounds do not form discrete molecules; they form continuous crystalline lattices requiring formula unit mass representation. |
+| 57 | **A** | Both statements are true and correctly linked because chemical reactivity is dictated by nuclear charge and electron arrangement, not neutron count. |
+| 58 | **C** | Molecular mass of $CO_2 = 12 + (2 \times 16) = 12 + 32 = 44\text{ u}$. |
+| 59 | **C** | Covalent compounds consist of neutral molecules held by weak intermolecular forces, typically existing as gases, liquids, or soft solids. |
+| 60 | **B** | Neutrons = Mass Number ($A$) $-$ Atomic Number ($Z$) $= 35 - 17 = 18$. |
 
 ---

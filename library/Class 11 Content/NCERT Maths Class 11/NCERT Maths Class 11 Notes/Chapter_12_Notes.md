@@ -1,4 +1,13 @@
-# Class 11 Maths Chapter 12 Limits and Derivatives – Revision Notes
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 Mathematics (NCERT): Class 11 Maths Chapter 12 Limits and Derivatives – Revision Notes
+**Curriculum Coverage:** NCERT Class 11 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 11 | Chapter 12 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/class-11-maths-chapter-12-limits-and-derivatives-revision-notes/ -->
 

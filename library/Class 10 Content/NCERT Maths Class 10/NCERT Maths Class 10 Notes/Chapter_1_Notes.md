@@ -1,4 +1,13 @@
-# Revision Notes: Class 10 Maths Chapter 1 Real Numbers
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 10 Mathematics (NCERT): Revision Notes: Class 10 Maths Chapter 1 Real Numbers
+**Curriculum Coverage:** NCERT Class 10 Mathematics (NCERT) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 10 | Chapter 1 | Master Study Guide |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-revision-notes-class-10-maths-chapter-1-real-numbers/ -->
 

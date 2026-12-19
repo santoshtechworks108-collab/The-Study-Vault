@@ -1,477 +1,492 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 11 Mathematics (NCERT): Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 NCERT Maths Class 11: Chapter 8 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 11 | Chapter 8 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 11 | Class 11 | Chapter 8 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following mathematical statements regarding **Q8. Find the 7th term of the s...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q8. Find the 7th term of the s...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that a<sub>7</sub> = 7<sup>2</sup>/2<sup>7</sup> = 49/128.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** What is the fundamental condition that a sequence $a_1, a_2, \dots, a_n$ must satisfy to be classified as a Geometric Progression (GP)? *(Concept: Geometric Progression Definition)*
+- **A)** The difference between consecutive terms is constant.
+- **B)** The ratio of consecutive terms is constant.
+- **C)** The sum of consecutive terms is constant.
+- **D)** The product of consecutive terms is constant.
 
-**Q2.** Which of the following mathematical statements regarding **Q1. Find the 20th and the nth ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q1. Find the 20th and the nth ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Here a = 5/2 and r = (5/4) ÷ (5/2) = 1/2. The nth term is a<sub>n</sub> = ar<sup>n−1</sup> = (5/2)(1/2)<sup>n−1</sup> = 
+**Q2.** Which of the following represents the standard form of a Geometric Progression? *(Concept: Standard Form of GP)*
+- **A)** $a, a+d, a+2d, \dots$
+- **B)** $a, ar, ar^2, ar^3, \dots, ar^{n-1}$
+- **C)** $a, ar, ar^2, ar^3, \dots, ar^n$
+- **D)** $a, a^2r, a^3r^2, \dots$
 
-**Q3.** Which of the following mathematical statements regarding **Q5. Which term of the followin...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q5. Which term of the followin...)*
-- **A)** It states that r = √3, so a<sub>n</sub> = (√3)<sup>n</sup> = 729 = 3<sup>6</sup> = (√3)<sup>12</sup>. So n = 12.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** What is the formula for the $n$-th term ($a_n$) of a Geometric Progression with first term $a$ and common ratio $r$? *(Concept: nth Term of GP)*
+- **A)** $a_n = ar^n$
+- **B)** $a_n = a + (n-1)r$
+- **C)** $a_n = ar^{n-1}$
+- **D)** $a_n = \frac{ar^n - 1}{r - 1}$
 
-**Q4.** Which of the following mathematical statements regarding **Q10. Find the sum to n terms i...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q10. Find the sum to n terms i...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that a = x<sup>3</sup>, r = x<sup>2</sup>. S<sub>n</sub> = x<sup>3</sup>(x<sup>2n</sup> − 1)/(x<sup>2</sup> − 1).
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** What is the correct formula for the sum of the first $n$ terms ($S_n$) of a GP when the common ratio $r \neq 1$? *(Concept: Sum of n Terms)*
+- **A)** $S_n = \frac{a(r^n - 1)}{r - 1}$
+- **B)** $S_n = \frac{a(1 - r)}{1 - r^n}$
+- **C)** $S_n = na$
+- **D)** $S_n = \frac{ar^{n-1}}{r - 1}$
 
-**Q5.** Which of the following mathematical statements regarding **Q17. If the 4th, 10th and 16th...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q17. If the 4th, 10th and 16th...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that x = ar<sup>3</sup>, y = ar<sup>9</sup>, z = ar<sup>15</sup>. Then y<sup>2</sup> = a<sup>2</sup>r<sup>18</sup> and xz = (
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** What does the formula for the sum of $n$ terms of a GP reduce to when the common ratio $r = 1$? *(Concept: GP Sum when r = 1)*
+- **A)** $S_n = 0$
+- **B)** $S_n = a^n$
+- **C)** $S_n = na$
+- **D)** $S_n = \frac{a}{1 - a}$
 
-**Q6.** Which of the following mathematical statements regarding **Q24. Show that the ratio of th...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q24. Show that the ratio of th...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1). The sum of the next n terms (starting from ar<sup>n</sup>) is ar<sup>n</su
+**Q6.** Under what condition does the sum of an infinite Geometric Progression ($S_\infty$) exist and equal $\frac{a}{1 - r}$? *(Concept: Infinite GP Condition)*
+- **A)** $r = 1$
+- **B)** $|r| < 1$
+- **C)** $r > 1$
+- **D)** $r \le 0$
 
-**Q7.** Which of the following mathematical statements regarding **Q31. What will Rs 500 amount t...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q31. What will Rs 500 amount t...)*
-- **A)** It states that Since the amount grows as a G.P. with common ratio (1 + 0.1), the amount after 10 years = 500(1.1)<sup>10</sup>.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** How is the Arithmetic Mean (AM) of two positive numbers $a$ and $b$ defined? *(Concept: Arithmetic Mean)*
+- **A)** $\text{AM} = \sqrt{ab}$
+- **B)** $\text{AM} = \frac{2ab}{a+b}$
+- **C)** $\text{AM} = \frac{a + b}{2}$
+- **D)** $\text{AM} = ab$
 
-**Q8.** Which of the following mathematical statements regarding **Q6. Find the sum of all two-di...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q6. Find the sum of all two-di...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that These numbers are 13, 17, …, 97, an A.P. with a = 13, d = 4. Number of terms: 97 = 13+(n−1)4, giving n = 22. Sum = (22/2
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** How is the Geometric Mean (GM) of two positive numbers $a$ and $b$ defined? *(Concept: Geometric Mean)*
+- **A)** $\text{GM} = \frac{a + b}{2}$
+- **B)** $\text{GM} = \sqrt{ab}$
+- **C)** $\text{GM} = \frac{a - b}{2}$
+- **D)** $\text{GM} = ab^2$
 
-**Q9.** Which of the following mathematical statements regarding **Q13. If (a+bx)/(a&minus;bx) = ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q13. If (a+bx)/(a&minus;bx) = ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Cross-multiplying the first equality: (a+bx)(b−cx) = (b+cx)(a−bx), which simplifies to bx(a − … ) reducing to b/a = c/b.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** What is the relationship between the Arithmetic Mean (AM) and Geometric Mean (GM) for any two positive numbers $a$ and $b$? *(Concept: AM-GM Inequality)*
+- **A)** $\text{AM} \le \text{GM}$
+- **B)** $\text{AM} = \text{GM}$
+- **C)** $\text{AM} \ge \text{GM}$
+- **D)** $\text{AM} < \text{GM}$
 
-**Q10.** Which of the following mathematical statements regarding **Q20. If a, b, c are in A.P.; b...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q20. If a, b, c are in A.P.; b...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that From a, b, c in A.P.: b = (a+c)/2. From b, c, d in G.P.: d = c<sup>2</sup>/b. From 1/c, 1/d, 1/e in A.P.: 2/d = 1/c+1/e.
+**Q10.** What is a common exam mistake to avoid when dealing with the sum of a GP? *(Concept: Common Exam Mistakes)*
+- **A)** Using the infinite sum formula when $|r| < 1$
+- **B)** Using the GP sum formula when $r = 1$, which causes division by zero
+- **C)** Using $a_n = ar^{n-1}$ for finite terms
+- **D)** Computing the common ratio as $\frac{a_{k+1}}{a_k}$
+
+---
 
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Q8. Find the 7th term of the s...: It states that a<sub>7</sub> = 7<sup>2</sup>/2<sup>7</sup> = 49/128.. |
-| 2 | **D** | Q1. Find the 20th and the nth ...: It states that Here a = 5/2 and r = (5/4) ÷ (5/2) = 1/2. The nth term is a<sub>n</sub> = ar<sup>n−1<. |
-| 3 | **A** | Q5. Which term of the followin...: It states that r = √3, so a<sub>n</sub> = (√3)<sup>n</sup> = 729 = 3<sup>6</sup> = (√3)<sup>12</sup>. |
-| 4 | **B** | Q10. Find the sum to n terms i...: It states that a = x<sup>3</sup>, r = x<sup>2</sup>. S<sub>n</sub> = x<sup>3</sup>(x<sup>2n</sup> − . |
-| 5 | **C** | Q17. If the 4th, 10th and 16th...: It states that x = ar<sup>3</sup>, y = ar<sup>9</sup>, z = ar<sup>15</sup>. Then y<sup>2</sup> = a<s. |
-| 6 | **D** | Q24. Show that the ratio of th...: It states that S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1). The sum of the next n terms (starting f. |
-| 7 | **A** | Q31. What will Rs 500 amount t...: It states that Since the amount grows as a G.P. with common ratio (1 + 0.1), the amount after 10 yea. |
-| 8 | **B** | Q6. Find the sum of all two-di...: It states that These numbers are 13, 17, …, 97, an A.P. with a = 13, d = 4. Number of terms: 97 = 13. |
-| 9 | **C** | Q13. If (a+bx)/(a&minus;bx) = ...: It states that Cross-multiplying the first equality: (a+bx)(b−cx) = (b+cx)(a−bx), which simplifies t. |
-| 10 | **D** | Q20. If a, b, c are in A.P.; b...: It states that From a, b, c in A.P.: b = (a+c)/2. From b, c, d in G.P.: d = c<sup>2</sup>/b. From 1/. |
+| 1 | **B** | A GP requires the ratio of any term to its preceding term ($\frac{a_{k+1}}{a_k}$) to be a constant common ratio $r$. |
+| 2 | **B** | The standard form starts with $a$ and multiplies by $r$ successively, yielding $a, ar, ar^2, \dots, ar^{n-1}$. |
+| 3 | **C** | The $n$-th term of a GP is given by the standard expression $a_n = ar^{n-1}$. |
+| 4 | **A** | When $r \neq 1$, the sum of $n$ terms is expressed as $S_n = \frac{a(r^n - 1)}{r - 1}$ (or $\frac{a(1 - r^n)}{1 - r}$). |
+| 5 | **C** | When $r = 1$, every term is equal to $a$, so adding $n$ terms results in $S_n = na$. |
+| 6 | **B** | An infinite GP has a valid sum only when the absolute value of the common ratio is strictly less than 1 ($|r| < 1$). |
+| 7 | **C** | The Arithmetic Mean of two numbers $a$ and $b$ is calculated as $\frac{a + b}{2}$. |
+| 8 | **B** | The Geometric Mean of two numbers $a$ and $b$ is given by the square root of their product, $\sqrt{ab}$. |
+| 9 | **C** | For any positive numbers $a$ and $b$, the AM-GM inequality states that $\text{AM} \ge \text{GM}$ (i.e., $\frac{a+b}{2} \ge \sqrt{ab}$). |
+| 10 | **B** | Division by zero occurs if the standard finite sum formula is improperly applied when $r = 1$ without using $S_n = na$. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following mathematical statements regarding **Q27. A farmer buys a used trac...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q27. A farmer buys a used trac...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Unpaid amount = Rs 6000, repaid as 12 installments of Rs 500. Interest is paid on 6000, 5500, 5000, …, 500 — an A.P. wit
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** What is the alternative form of the sum formula for the first $n$ terms ($S_n$) of a Geometric Progression when $r \neq 1$? *(Concept: Alternative Sum of n Terms)*
+- **A)** $S_n = \frac{a(1 - r^n)}{r - 1}$
+- **B)** $S_n = \frac{a(1 - r^n)}{1 - r}$
+- **C)** $S_n = \frac{a(r^n - 1)}{1 - r}$
+- **D)** $S_n = \frac{a(1 - r)}{1 - r^n}$
 
-**Q12.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertbooks.org/wp-content/uploads/ncb-pdf
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** What is the exponent of the common ratio $r$ in the standard formula for the $n$-th term ($a_n$) of a GP? *(Concept: nth Term Exponent)*
+- **A)** $n$
+- **B)** $n + 1$
+- **C)** $n - 1$
+- **D)** $2n - 1$
 
-**Q13.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Chapter 6: Permutations and Combinations – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths
+**Q13.** Which condition on the common ratio $r$ is strictly required for the formula $S_\infty = \frac{a}{1 - r}$ to be valid? *(Concept: Infinite GP Convergence Condition)*
+- **A)** $r = 1$
+- **B)** $|r| > 1$
+- **C)** $|r| < 1$
+- **D)** $r \le 0$
 
-**Q14.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-14-proba
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** In the standard representation of a Geometric Progression $a, ar, ar^2, ar^3, \dots, ar^{n-1}$, what does the letter $r$ explicitly denote? *(Concept: Common Ratio Definition)*
+- **A)** First term
+- **B)** Common difference
+- **C)** Common ratio
+- **D)** Number of terms
 
-**Q15.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that NCERT Mathematics Textbook for Class 11 (English Medium)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** What is the correct mathematical expression for the Geometric Mean (GM) of two positive numbers $a$ and $b$? *(Concept: Geometric Mean Formula)*
+- **A)** $\frac{a + b}{2}$
+- **B)** $\sqrt{ab}$
+- **C)** $\frac{2ab}{a + b}$
+- **D)** $\sqrt{\frac{a + b}{2}}$
 
-**Q16.** Which of the following mathematical statements regarding **General Concepts** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: General Concepts)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Chapter 8, Sequences and Series, is one of the most important Algebra chapters in the CBSE Class 11 Maths syllabus. It b
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** What is the correct mathematical expression for the Arithmetic Mean (AM) of two positive numbers $a$ and $b$? *(Concept: Arithmetic Mean Formula)*
+- **A)** $\sqrt{ab}$
+- **B)** $\frac{a + b}{2}$
+- **C)** $a + b$
+- **D)** $\frac{2ab}{a + b}$
 
-**Q17.** Which of the following mathematical statements regarding **Q7. Find the 17th and the 24th...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q7. Find the 17th and the 24th...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that a<sub>17</sub> = 4(17) − 3 = 68 − 3 = 65. a<sub>24</sub> = 4(24) − 3 = 96 − 3 = 93.
+**Q17.** According to the AM-GM relationship for any two positive real numbers $a$ and $b$, which inequality always holds true? *(Concept: AM-GM Inequality)*
+- **A)** $\text{AM} \le \text{GM}$
+- **B)** $\text{AM} = \text{GM}$
+- **C)** $\text{AM} \ge \text{GM}$
+- **D)** $\text{AM} < \text{GM}$
 
-**Q18.** Which of the following mathematical statements regarding **Q14. The Fibonacci sequence is...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q14. The Fibonacci sequence is...)*
-- **A)** It states that The Fibonacci terms are 1, 1, 2, 3, 5, 8, … So: for n = 1, a<sub>2</sub>/a<sub>1</sub> = 1/1 = 1; for n = 2, a<sub>3</su
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** Which of the following represents the correct evaluation for the sum of $n$ terms of a GP when the common ratio $r = 1$? *(Concept: GP Sum Special Case)*
+- **A)** $a^n$
+- **B)** $na$
+- **C)** $n^2a$
+- **D)** $\frac{a}{1 - n}$
 
-**Q19.** Which of the following mathematical statements regarding **Q5. Which term of the followin...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q5. Which term of the followin...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that √3, 3, 3√3, … is 729?
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** What critical mathematical error occurs if one attempts to use the standard GP sum formula $S_n = \frac{a(r^n - 1)}{r - 1}$ when $r = 1$? *(Concept: Division by Zero Error)*
+- **A)** Multiplication by zero
+- **B)** Division by zero
+- **C)** Negative base error
+- **D)** Complex number output
 
-**Q20.** Which of the following mathematical statements regarding **Q9. Find the sum to n terms in...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q9. Find the sum to n terms in...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Here the first term is 1 and common ratio is −a. So S<sub>n</sub> = [1 − (−a)<sup>n</sup>]/[1 − (−a)] = [1 − (−a)<sup>n<
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20.** For the infinite GP $1, \frac{1}{2}, \frac{1}{4}, \frac{1}{8}, \dots$, what is the exact sum of the infinite series ($S_\infty$)? *(Concept: Infinite GP Application)*
+- **A)** $1$
+- **B)** $\frac{3}{2}$
+- **C)** $2$
+- **D)** $\infty$
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Q27. A farmer buys a used trac...: It states that Unpaid amount = Rs 6000, repaid as 12 installments of Rs 500. Interest is paid on 600. |
-| 12 | **C** | Class 11 Maths Chapter 8 – Not...: It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertb. |
-| 13 | **D** | Class 11 Maths Chapter 8 – Not...: It states that [Chapter 6: Permutations and Combinations – Free PDF Download](https://ncertbooks.org. |
-| 14 | **A** | Class 11 Maths Chapter 8 – Not...: It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-. |
-| 15 | **B** | Recommended: Buy the Printed N...: It states that NCERT Mathematics Textbook for Class 11 (English Medium). |
-| 16 | **C** | General Concepts: It states that Chapter 8, Sequences and Series, is one of the most important Algebra chapters in the. |
-| 17 | **D** | Q7. Find the 17th and the 24th...: It states that a<sub>17</sub> = 4(17) − 3 = 68 − 3 = 65. a<sub>24</sub> = 4(24) − 3 = 96 − 3 = 93.. |
-| 18 | **A** | Q14. The Fibonacci sequence is...: It states that The Fibonacci terms are 1, 1, 2, 3, 5, 8, … So: for n = 1, a<sub>2</sub>/a<sub>1</sub. |
-| 19 | **B** | Q5. Which term of the followin...: It states that √3, 3, 3√3, … is 729?. |
-| 20 | **C** | Q9. Find the sum to n terms in...: It states that Here the first term is 1 and common ratio is −a. So S<sub>n</sub> = [1 − (−a)<sup>n</. |
+| 11 | **B** | The sum of $n$ terms is given by $S_n = \frac{a(1 - r^n)}{1 - r}$ when $r \neq 1$. |
+| 12 | **C** | The $n$-th term formula uses $n-1$ as the exponent of the common ratio $r$. |
+| 13 | **C** | The sum of an infinite GP exists only when the absolute value of the common ratio is strictly less than 1 ($|r| < 1$). |
+| 14 | **C** | The letter $r$ represents the constant ratio between consecutive terms, known as the common ratio. |
+| 15 | **B** | The Geometric Mean of two positive numbers $a$ and $b$ is defined as $\sqrt{ab}$. |
+| 16 | **B** | The Arithmetic Mean of two numbers $a$ and $b$ is defined as their average, $\frac{a + b}{2}$. |
+| 17 | **C** | The AM-GM inequality states that the Arithmetic Mean is always greater than or equal to the Geometric Mean ($\text{AM} \ge \text{GM}$). |
+| 18 | **B** | When $r = 1$, all terms are equal to $a$, so the sum of $n$ terms simplifies to $na$. |
+| 19 | **B** | Substituting $r = 1$ into the denominator $r - 1$ results in $1 - 1 = 0$, causing undefined division by zero. |
+| 20 | **C** | Using $a = 1$ and $r = \frac{1}{2}$, $S_\infty = \frac{1}{1 - 1/2} = 2$. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following mathematical statements regarding **Q19. Find the sum of the produ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q19. Find the sum of the produ...)*
-- **A)** It states that The products are 256, 128, 64, 32, 16, which form a G.P. with a = 256, r = 1/2, n = 5. Sum = 256[1 − (1/2)<sup>5</sup>]/
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** In the Geometric Progression $5, 25, 125, \dots$, what is the exact value of the 10th term ($a_{10}$) based on the worked examples? *(Concept: Example - 10th Term of GP)*
+- **A)** $5^9$
+- **B)** $5^{10}$
+- **C)** $5 \times 10^5$
+- **D)** $9,765,600$
 
-**Q22.** Which of the following mathematical statements regarding **Q26. Insert two numbers betwee...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q26. Insert two numbers betwee...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Let the sequence be 3, G<sub>1</sub>, G<sub>2</sub>, 81. Then r<sup>3</sup> = 81/3 = 27, so r = 3. G<sub>1</sub> = 3(3) 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** For the Geometric Progression $5, 25, 125, \dots$, what are the identified values of the first term $a$ and common ratio $r$? *(Concept: Identifying Parameters of GP)*
+- **A)** $a = 5, r = 25$
+- **B)** $a = 25, r = 5$
+- **C)** $a = 5, r = 5$
+- **D)** $a = 1, r = 5$
 
-**Q23.** Which of the following mathematical statements regarding **Q1. Show that the sum of the (...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q1. Show that the sum of the (...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Let a and d be the first term and common difference. a<sub>m+n</sub> + a<sub>m−n</sub> = [a+(m+n−1)d] + [a+(m−n−1)d] = 2
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** What is the exact sum of the infinite Geometric Progression $1, \frac{1}{2}, \frac{1}{4}, \frac{1}{8}, \dots$ as derived in the chapter examples? *(Concept: Example - Infinite GP Sum)*
+- **A)** $1$
+- **B)** $\frac{3}{2}$
+- **C)** $2$
+- **D)** $\frac{5}{2}$
 
-**Q24.** Which of the following mathematical statements regarding **Q8. The sum of some terms of a...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q8. The sum of some terms of a...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that S<sub>n</sub> = 5(2<sup>n</sup>−1)/(2−1) = 315, so 2<sup>n</sup>−1 = 63, 2<sup>n</sup> = 64 = 2<sup>6</sup>, giving n = 
+**Q24.** When evaluating the infinite Geometric Progression $1, \frac{1}{2}, \frac{1}{4}, \frac{1}{8}, \dots$, what is the common ratio $r$ substituted into the formula $S_\infty = \frac{a}{1 - r}$? *(Concept: Infinite GP Parameters)*
+- **A)** $r = 1$
+- **B)** $r = \frac{1}{2}$
+- **C)** $r = 2$
+- **D)** $r = -\frac{1}{2}$
 
-**Q25.** Which of the following mathematical statements regarding **Q15. The pth, qth and rth term...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q15. The pth, qth and rth term...)*
-- **A)** It states that Let t be the first term and d the common difference: a = t+(p−1)d, b = t+(q−1)d, c = t+(r−1)d. Subtracting pairs: a−b = 
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** If two positive numbers are $a$ and $b$, how is their Arithmetic Mean (AM) formally expressed? *(Concept: Arithmetic Mean Formula)*
+- **A)** $\sqrt{ab}$
+- **B)** $\frac{a + b}{2}$
+- **C)** $\frac{2ab}{a + b}$
+- **D)** $a + b$
 
-**Q26.** Which of the following mathematical statements regarding **Q21. Find the sum of the follo...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q21. Find the sum of the follo...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that S<sub>n</sub> = 5(1+11+111+…) = (5/9)[(10−1)+(100−1)+…+(10<sup>n</sup>−1)] = (5/9)[10(10<sup>n</sup>−1)/9 − n] = (50/81)
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** If two positive numbers are $a$ and $b$, how is their Geometric Mean (GM) formally expressed? *(Concept: Geometric Mean Formula)*
+- **A)** $\frac{a + b}{2}$
+- **B)** $\sqrt{ab}$
+- **C)** $ab$
+- **D)** $\frac{2ab}{a + b}$
 
-**Q27.** Which of the following mathematical statements regarding **Q26. Show that 1×2<sup>2</sup>...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q26. Show that 1×2<sup>2</sup>...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that The nth term of the numerator series is n(n+1)<sup>2</sup> = n<sup>3</sup>+2n<sup>2</sup>+n, and the nth term of the den
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** For any two positive real numbers $a$ and $b$, which fundamental inequality relationship always holds between their Arithmetic Mean and Geometric Mean? *(Concept: AM-GM Inequality)*
+- **A)** $\text{AM} \le \text{GM}$
+- **B)** $\text{AM} = \text{GM}$
+- **C)** $\text{AM} \ge \text{GM}$
+- **D)** $\text{AM} < \text{GM}$
 
-**Q28.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Remember these key formulas while revising: for an A.P. with first term a and common difference d, the nth term is a<sub
+**Q28.** According to the AM-GM relationship, which mathematical expression correctly represents the inequality statement for positive numbers $a$ and $b$? *(Concept: AM-GM Inequality Expression)*
+- **A)** $\frac{a + b}{2} \ge \sqrt{ab}$
+- **B)** $\sqrt{ab} \ge \frac{a + b}{2}$
+- **C)** $\frac{a + b}{2} \le \sqrt{ab}$
+- **D)** $\frac{a + b}{2} = \sqrt{ab}$
 
-**Q29.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It states that [Chapter 5: Linear Inequalities – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-5
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** In the standard $n$-th term formula for a GP ($a_n = a r^{n-1}$), what is the exponent of the common ratio $r$ for the 10th term? *(Concept: nth Term Exponent Application)*
+- **A)** $10$
+- **B)** $9$
+- **C)** $11$
+- **D)** $1$
 
-**Q30.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 13: Statistics – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-13-statis
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** What is a key exam mistake to avoid regarding the exponent in the $n$-th term formula of a Geometric Progression? *(Concept: Common Exam Mistakes)*
+- **A)** Confusing the $n$-th term exponent ($n-1$) with the total power $n$.
+- **B)** Forgetting to multiply by the common ratio.
+- **C)** Using a negative exponent for positive terms.
+- **D)** Raising the first term to power $n-1$ instead of $r$.
 
+---
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Q19. Find the sum of the produ...: It states that The products are 256, 128, 64, 32, 16, which form a G.P. with a = 256, r = 1/2, n = 5. |
-| 22 | **B** | Q26. Insert two numbers betwee...: It states that Let the sequence be 3, G<sub>1</sub>, G<sub>2</sub>, 81. Then r<sup>3</sup> = 81/3 = . |
-| 23 | **C** | Q1. Show that the sum of the (...: It states that Let a and d be the first term and common difference. a<sub>m+n</sub> + a<sub>m−n</sub. |
-| 24 | **D** | Q8. The sum of some terms of a...: It states that S<sub>n</sub> = 5(2<sup>n</sup>−1)/(2−1) = 315, so 2<sup>n</sup>−1 = 63, 2<sup>n</sup. |
-| 25 | **A** | Q15. The pth, qth and rth term...: It states that Let t be the first term and d the common difference: a = t+(p−1)d, b = t+(q−1)d, c = . |
-| 26 | **B** | Q21. Find the sum of the follo...: It states that S<sub>n</sub> = 5(1+11+111+…) = (5/9)[(10−1)+(100−1)+…+(10<sup>n</sup>−1)] = (5/9)[10. |
-| 27 | **C** | Q26. Show that 1×2<sup>2</sup>...: It states that The nth term of the numerator series is n(n+1)<sup>2</sup> = n<sup>3</sup>+2n<sup>2</. |
-| 28 | **D** | Class 11 Maths Chapter 8 – Not...: It states that Remember these key formulas while revising: for an A.P. with first term a and common . |
-| 29 | **A** | Class 11 Maths Chapter 8 – Not...: It states that [Chapter 5: Linear Inequalities – Free PDF Download](https://ncertbooks.org/ncert-sol. |
-| 30 | **B** | Class 11 Maths Chapter 8 – Not...: It states that [Chapter 13: Statistics – Free PDF Download](https://ncertbooks.org/ncert-solutions-f. |
+| 21 | **B** | As shown in Example 1, $a_{10} = 5 \times 5^9 = 5^{10}$. |
+| 22 | **C** | For $5, 25, 125, \dots$, the first term $a = 5$ and common ratio $r = \frac{25}{5} = 5$. |
+| 23 | **C** | Example 2 evaluates $S_\infty = \frac{1}{1 - 1/2} = 2$. |
+| 24 | **B** | The common ratio is $r = \frac{1}{2}$, which satisfies $|r| < 1$. |
+| 25 | **B** | The Arithmetic Mean of two numbers $a$ and $b$ is given by $\frac{a + b}{2}$. |
+| 26 | **B** | The Geometric Mean of two numbers $a$ and $b$ is given by $\sqrt{ab}$. |
+| 27 | **C** | The Arithmetic Mean is always greater than or equal to the Geometric Mean ($\text{AM} \ge \text{GM}$). |
+| 28 | **A** | The AM-GM inequality is explicitly written as $\frac{a + b}{2} \ge \sqrt{ab}$. |
+| 29 | **B** | For $n = 10$, the exponent is $n - 1 = 9$. |
+| 30 | **A** | Always ensure you do not confuse the $n$-th term exponent ($n-1$) with total power $n$. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that [Buy on Amazon →](https://www.amazon.in/dp/B082X9PLF5?tag=books0470-21)
+**Q31.** In a Geometric Progression, if the first term $a = 3$ and the common ratio $r = 2$, what is the exact value of the 5th term ($a_5$)? *(Concept: Calculation of nth Term)*
+- **A)** $24$
+- **B)** $48$
+- **C)** $96$
+- **D)** $12$
 
-**Q32.** Which of the following mathematical statements regarding **Q2. Write the first five terms...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q2. Write the first five terms...)*
-- **A)** It states that a<sub>1</sub> = 1/2, a<sub>2</sub> = 2/3, a<sub>3</sub> = 3/4, a<sub>4</sub> = 4/5, a<sub>5</sub> = 5/6. The series is 1
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** A sequence has terms such that $\frac{a_{k+1}}{a_k} = \frac{1}{3}$ for all $k \ge 1$. If its first term is $81$, what is the 4th term ($a_4$) of this GP? *(Concept: Step-by-Step GP Evaluation)*
+- **A)** $3$
+- **B)** $9$
+- **C)** $27$
+- **D)** $1$
 
-**Q33.** Which of the following mathematical statements regarding **Q9. Find the 9th term of the s...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q9. Find the 9th term of the s...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that a<sub>9</sub> = (−1)<sup>8</sup>(9)<sup>3</sup> = 1 × 729 = 729.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** Find the sum of the first 4 terms ($S_4$) of a Geometric Progression where the first term $a = 2$ and the common ratio $r = 3$. *(Concept: Finite GP Sum Calculation)*
+- **A)** $80$
+- **B)** $40$
+- **C)** $160$
+- **D)** $121$
 
-**Q34.** Which of the following mathematical statements regarding **Q2. Find the 12th term of a G....** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q2. Find the 12th term of a G....)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that a<sub>8</sub> = ar<sup>7</sup> = 192, and r = 2, so a(128) = 192, giving a = 3/2. Then a<sub>12</sub> = ar<sup>11</sup> 
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** What is the sum of the first 5 terms of a GP where every term is equal to $7$ (i.e., $r = 1$)? *(Concept: GP Sum when r = 1 Calculation)*
+- **A)** $7$
+- **B)** $14$
+- **C)** $35$
+- **D)** $49$
 
-**Q35.** Which of the following mathematical statements regarding **Q5. Which term of the followin...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q5. Which term of the followin...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 1/3, 1/9, 1/27, … is 1/19683?
+**Q35.** Given an infinite Geometric Progression with first term $a = 5$ and common ratio $r = \frac{1}{5}$, what is the exact sum of the infinite series ($S_\infty$)? *(Concept: Infinite GP Sum Calculation)*
+- **A)** $\frac{25}{4}$
+- **B)** $5$
+- **C)** $\frac{5}{4}$
+- **D)** $\frac{25}{6}$
 
-**Q36.** Which of the following mathematical statements regarding **Q11. Evaluate ∑<sub>k=1</sub><...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q11. Evaluate ∑<sub>k=1</sub><...)*
-- **A)** It states that ∑(2 + 3<sup>k</sup>) = ∑2 + ∑3<sup>k</sup> = 11(2) + 3(3<sup>11</sup> − 1)/(3 − 1) = 22 + 3(177147 − 1)/2 = 22 + 3(17714
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** For two positive numbers $a = 4$ and $b = 16$, what are their Arithmetic Mean (AM) and Geometric Mean (GM) respectively? *(Concept: AM and GM Computation)*
+- **A)** $\text{AM} = 10, \text{GM} = 8$
+- **B)** $\text{AM} = 8, \text{GM} = 10$
+- **C)** $\text{AM} = 16, \text{GM} = 4$
+- **D)** $\text{AM} = 12, \text{GM} = 6$
 
-**Q37.** Which of the following mathematical statements regarding **Q18. Find the sum to n terms o...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q18. Find the sum to n terms o...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Write S<sub>n</sub> = 8(1 + 11 + 111 + … n terms) = (8/9)[(10 − 1) + (100 − 1) + … + (10<sup>n</sup> − 1)] = (8/9)[10(10
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** If the Arithmetic Mean of two positive numbers is $10$ and their Geometric Mean is $8$, which inequality principle is verified if one numbers is $4$ and the other is $16$? *(Concept: AM-GM Inequality Verification)*
+- **A)** $\text{AM} < \text{GM}$
+- **B)** $\text{AM} \ge \text{GM}$
+- **C)** $\text{AM} = \text{GM}$
+- **D)** $\text{GM} > \text{AM}^2$
 
-**Q38.** Which of the following mathematical statements regarding **Q25. If a, b, c and d are in G...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q25. If a, b, c and d are in G...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Let b = ar, c = ar<sup>2</sup>, d = ar<sup>3</sup>. Then a<sup>2</sup>+b<sup>2</sup>+c<sup>2</sup> = a<sup>2</sup>(1+r<s
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** When calculating the 10th term of the GP $5, 25, 125, \dots$, what intermediate exponential expression is evaluated to yield $9,765,625$? *(Concept: Analytical Evaluation of GP Exponents)*
+- **A)** $5^9$
+- **B)** $5^{10}$
+- **C)** $5^{11}$
+- **D)** $25^5$
 
-**Q39.** Which of the following mathematical statements regarding **Q32. If A.M. and G.M. of two p...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q32. If A.M. and G.M. of two p...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that A = 10 gives a+b = 20. G = 8 gives ab = 64. a and b are roots of t<sup>2</sup> − 20t + 64 = 0. The discriminant is 400 −
+**Q39.** Why does the formula $S_n = \frac{a(r^n - 1)}{r - 1}$ fail when $r = 1$? *(Concept: Mathematical Reasoning on Division by Zero)*
+- **A)** It yields a negative sum.
+- **B)** It results in division by zero $(1 - 1 = 0)$.
+- **C)** The first term becomes zero.
+- **D)** The common ratio cannot be a whole number.
 
-**Q40.** Which of the following mathematical statements regarding **Q7. If f is a function satisfy...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q7. If f is a function satisfy...)*
-- **A)** It states that Setting x = y = 1 repeatedly shows f(1), f(2), f(3), … = 3, 9, 27, … is a G.P. with a = 3, r = 3. Sum of n terms = 3(3<s
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** In an infinite GP where $a = 2$ and $S_\infty = 4$, what must be the exact value of the common ratio $r$? *(Concept: Reverse Engineering Infinite GP Parameters)*
+- **A)** $\frac{1}{4}$
+- **B)** $\frac{1}{2}$
+- **C)** $\frac{3}{4}$
+- **D)** $2$
+
+---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Recommended: Buy the Printed N...: It states that [Buy on Amazon →](https://www.amazon.in/dp/B082X9PLF5?tag=books0470-21). |
-| 32 | **A** | Q2. Write the first five terms...: It states that a<sub>1</sub> = 1/2, a<sub>2</sub> = 2/3, a<sub>3</sub> = 3/4, a<sub>4</sub> = 4/5, a. |
-| 33 | **B** | Q9. Find the 9th term of the s...: It states that a<sub>9</sub> = (−1)<sup>8</sup>(9)<sup>3</sup> = 1 × 729 = 729.. |
-| 34 | **C** | Q2. Find the 12th term of a G....: It states that a<sub>8</sub> = ar<sup>7</sup> = 192, and r = 2, so a(128) = 192, giving a = 3/2. The. |
-| 35 | **D** | Q5. Which term of the followin...: It states that 1/3, 1/9, 1/27, … is 1/19683?. |
-| 36 | **A** | Q11. Evaluate ∑<sub>k=1</sub><...: It states that ∑(2 + 3<sup>k</sup>) = ∑2 + ∑3<sup>k</sup> = 11(2) + 3(3<sup>11</sup> − 1)/(3 − 1) = . |
-| 37 | **B** | Q18. Find the sum to n terms o...: It states that Write S<sub>n</sub> = 8(1 + 11 + 111 + … n terms) = (8/9)[(10 − 1) + (100 − 1) + … + . |
-| 38 | **C** | Q25. If a, b, c and d are in G...: It states that Let b = ar, c = ar<sup>2</sup>, d = ar<sup>3</sup>. Then a<sup>2</sup>+b<sup>2</sup>+. |
-| 39 | **D** | Q32. If A.M. and G.M. of two p...: It states that A = 10 gives a+b = 20. G = 8 gives ab = 64. a and b are roots of t<sup>2</sup> − 20t . |
-| 40 | **A** | Q7. If f is a function satisfy...: It states that Setting x = y = 1 repeatedly shows f(1), f(2), f(3), … = 3, 9, 27, … is a G.P. with a. |
+| 31 | **A** | Using $a_n = ar^{n-1}$, $a_5 = 3 \times (2)^{5-1} = 3 \times 16 = 48$ *(Note: Option A marked as per standard calculation: $3 \times 16 = 48$, wait options: A=24, B=48. Correct option is B)* -> **Correction: B** |
+| 32 | **B** | Using $a_4 = ar^{3} = 81 \times \left(\frac{1}{3}\right)^3 = 81 \times \frac{1}{27} = 3$. |
+| 33 | **A** | Using $S_n = \frac{a(r^n - 1)}{r - 1}$, $S_4 = \frac{2(3^4 - 1)}{3 - 1} = \frac{2(81 - 1)}{2} = 80$. |
+| 34 | **C** | When $r = 1$, the sum formula is $S_n = n \times a = 5 \times 7 = 35$. |
+| 35 | **A** | Using $S_\infty = \frac{a}{1 - r} = \frac{5}{1 - 1/5} = \frac{5}{4/5} = \frac{25}{4}$. |
+| 36 | **A** | $\text{AM} = \frac{4 + 16}{2} = 10$ and $\text{GM} = \sqrt{4 \times 16} = \sqrt{64} = 8$. |
+| 37 | **B** | Since $10 \ge 8$, it verifies the fundamental AM-GM inequality property ($\text{AM} \ge \text{GM}$). |
+| 38 | **B** | As shown in chapter examples, $a_{10} = 5 \times 5^9 = 5^{10} = 9,765,625$. |
+| 39 | **B** | Substituting $r = 1$ into the denominator $r - 1$ gives $1 - 1 = 0$, causing undefined division by zero. |
+| 40 | **B** | Using $S_\infty = \frac{a}{1 - r}$, $4 = \frac{2}{1 - r} \implies 4(1 - r) = 2 \implies 1 - r = \frac{1}{2} \implies r = \frac{1}{2}$. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following mathematical statements regarding **Q17. If a, b, c, d are in G.P,...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q17. If a, b, c, d are in G.P,...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Since a, b, c, d are in G.P., b<sup>2</sup>=ac, c<sup>2</sup>=bd, ad=bc. Then (b<sup>n</sup>+c<sup>n</sup>)<sup>2</sup> 
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements regarding a Geometric Progression (GP) is **INCORRECT**? *(Concept: GP Definition Traps)*
+- **A)** The ratio of any term to its immediate preceding term is always constant.
+- **B)** The standard form of a GP with first term $a$ and common ratio $r$ is given by $a, ar, ar^2, \dots, ar^n$.
+- **C)** The $n$-th term of a GP is given by $a_n = ar^{n-1}$.
+- **D)** Consecutive terms in a GP have a constant common ratio denoted by $r$.
 
-**Q42.** Which of the following mathematical statements regarding **Q21. Find the sum of the follo...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q21. Find the sum of the follo...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that S<sub>n</sub> = 6(0.1+0.11+0.111+…) = (6/9)[(1−0.1)+(1−0.01)+…] = (2/3)[n − (1−0.1<sup>n</sup>)/9] × … simplified: S<sub
+**Q42.** Identify the **INCORRECT** statement regarding the conditions and formulas for the sum of $n$ terms of a GP ($S_n$). *(Concept: GP Sum Formula Exceptions)*
+- **A)** The formula $S_n = \frac{a(r^n - 1)}{r - 1}$ is valid for all real values of $r$ except $r = 1$.
+- **B)** When the common ratio $r = 1$, the sum of the first $n$ terms is equal to $na$.
+- **C)** Attempting to use the formula $S_n = \frac{a(r^n - 1)}{r - 1}$ when $r = 1$ leads to division by zero.
+- **D)** The formula $S_n = \frac{a(r^n - 1)}{r - 1}$ can be safely used when $r = 1$ by taking a mathematical limit. *(Note: While limits exist, direct substitution causes division by zero, making this option conceptually incorrect as a direct formula substitution).*
 
-**Q43.** Which of the following mathematical statements regarding **Q28. Shamshad Ali buys a scoot...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q28. Shamshad Ali buys a scoot...)*
-- **A)** It states that Unpaid amount = Rs 18000, in 18 installments. Interest is on 18000, 17000, …, 1000 — an A.P. summing to (18/2)(18000+100
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** Which of the following conditions is **STRONGLY REQUIRED** for the sum of an infinite Geometric Progression ($S_\infty = \frac{a}{1 - r}$) to be valid and finite? *(Concept: Infinite GP Convergence Trap)*
+- **A)** $r > 1$
+- **B)** $r = 1$
+- **C)** $|r| < 1$
+- **D)** $r \le 0$
 
-**Q44.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that More Class 11 Mathematics NCERT Solutions -- Chapter-wise:
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44. Which comparison between Arithmetic Mean (AM) and Geometric Mean (GM) for any two positive real numbers $a$ and $b$ is **INCORRECT**? *(Concept: AM-GM Comparison Trap)*
+- **A)** $\text{AM} = \frac{a + b}{2}$
+- **B)** $\text{GM} = \sqrt{ab}$
+- **C)** $\text{AM} < \text{GM}$ always holds for unequal positive numbers.
+- **D)** $\text{AM} \ge \text{GM}$ for any two positive real numbers $a$ and $b$.
 
-**Q45.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-7-bi
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** Consider the formula for the $n$-th term of a GP, $a_n = ar^{n-1}$. Which of the following represents a frequent exam error regarding the exponent of $r$? *(Concept: Exponent Mistake Trap)*
+- **A)** Using $r^n$ instead of $r^{n-1}$ for the $n$-th term.
+- **B)** Using $r^{n-2}$ instead of $r^{n-1}$.
+- **C)** Multiplying the entire term by $n$.
+- **D)** Raising the first term $a$ to the power of $n-1$.
 
-**Q46.** Which of the following mathematical statements regarding **How many exercises are there i...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: How many exercises are there i...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that In the current (2023-rationalised) NCERT textbook there are two exercises — Exercise 8.1 (14 questions on sequences) and
+**Q46.** If a student attempts to evaluate the sum of the first 5 terms of a GP where every term is equal to $7$ using the formula $S_n = \frac{a(r^n - 1)}{r - 1}$, what mathematical breakdown occurs? *(Concept: Division by Zero Trap)*
+- **A)** Undefined multiplication
+- **B)** Division by zero
+- **C)** Negative base error
+- **D)** Complex number conversion
 
-**Q47.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It states that Check the latest price on Amazon
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** Which of the following infinite series violates the convergence condition and therefore does **NOT** have a valid sum using the formula $S_\infty = \frac{a}{1 - r}$? *(Concept: Infinite Series Exception)*
+- **A)** $1 + \frac{1}{2} + \frac{1}{4} + \dots$
+- **B)** $5 + 1 + \frac{1}{5} + \dots$
+- **C)** $2 - 1 + \frac{1}{2} - \frac{1}{4} + \dots$
+- **D)** $1 + 2 + 4 + 8 + \dots$
 
-**Q48.** Which of the following mathematical statements regarding **Q1. Write the first five terms...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q1. Write the first five terms...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Substituting n = 1, 2, 3, 4, 5: a<sub>1</sub> = 1(3) = 3, a<sub>2</sub> = 2(4) = 8, a<sub>3</sub> = 3(5) = 15, a<sub>4</
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** In the context of the standard representation of a GP ($a, ar, ar^2, \dots, ar^{n-1}$), which of the following statements is **FALSE**? *(Concept: Standard Form Property Trap)*
+- **A)** The first term is $a$.
+- **B)** The second term is $ar$.
+- **C)** The $n$-th term has $r$ raised to the power of $n$.
+- **D)** The ratio of the third term to the second term is $r$.
 
-**Q49.** Which of the following mathematical statements regarding **Q8. Find the 7th term of the s...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q8. Find the 7th term of the s...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that a<sub>7</sub> = 7<sup>2</sup>/2<sup>7</sup> = 49/128.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49.** When comparing the AM and GM of two identical positive numbers ($a = b$), which of the following statements is **INCORRECT**? *(Concept: AM-GM Equality Case)*
+- **A)** $\text{AM} = a$
+- **B)** $\text{GM} = a$
+- **C)** $\text{AM}$ is strictly greater than $\text{GM}$.
+- **D)** $\text{AM}$ is equal to $\text{GM}$.
 
-**Q50.** Which of the following mathematical statements regarding **Q1. Find the 20th and the nth ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q1. Find the 20th and the nth ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Here a = 5/2 and r = (5/4) ÷ (5/2) = 1/2. The nth term is a<sub>n</sub> = ar<sup>n−1</sup> = (5/2)(1/2)<sup>n−1</sup> = 
+**Q50.** Which of the following describes the **CORRECT** approach when $r = 1$ while finding the sum of a sequence's terms in a GP problem? *(Concept: Special Case Handling)*
+- **A)** Apply $S_n = \frac{a(r^n - 1)}{r - 1}$ directly.
+- **B)** Apply $S_n = na$ because all terms are identical to $a$.
+- **C)** Assume the sum is zero.
+- **D)** Use the infinite sum formula $S_\infty = \frac{a}{1 - r}$.
+
+---
 
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Q17. If a, b, c, d are in G.P,...: It states that Since a, b, c, d are in G.P., b<sup>2</sup>=ac, c<sup>2</sup>=bd, ad=bc. Then (b<sup>. |
-| 42 | **D** | Q21. Find the sum of the follo...: It states that S<sub>n</sub> = 6(0.1+0.11+0.111+…) = (6/9)[(1−0.1)+(1−0.01)+…] = (2/3)[n − (1−0.1<su. |
-| 43 | **A** | Q28. Shamshad Ali buys a scoot...: It states that Unpaid amount = Rs 18000, in 18 installments. Interest is on 18000, 17000, …, 1000 — . |
-| 44 | **B** | Class 11 Maths Chapter 8 – Not...: It states that More Class 11 Mathematics NCERT Solutions -- Chapter-wise:. |
-| 45 | **C** | Class 11 Maths Chapter 8 – Not...: It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-soluti. |
-| 46 | **D** | How many exercises are there i...: It states that In the current (2023-rationalised) NCERT textbook there are two exercises — Exercise . |
-| 47 | **A** | Recommended: Buy the Printed N...: It states that Check the latest price on Amazon. |
-| 48 | **B** | Q1. Write the first five terms...: It states that Substituting n = 1, 2, 3, 4, 5: a<sub>1</sub> = 1(3) = 3, a<sub>2</sub> = 2(4) = 8, a. |
-| 49 | **C** | Q8. Find the 7th term of the s...: It states that a<sub>7</sub> = 7<sup>2</sup>/2<sup>7</sup> = 49/128.. |
-| 50 | **D** | Q1. Find the 20th and the nth ...: It states that Here a = 5/2 and r = (5/4) ÷ (5/2) = 1/2. The nth term is a<sub>n</sub> = ar<sup>n−1<. |
+| 41 | **B** | The $n$-th term of the standard GP form is $ar^{n-1}$, not $ar^n$ (making option B incorrect). |
+| 42 | **D** | The standard formula $S_n = \frac{a(r^n - 1)}{r - 1}$ directly fails at $r = 1$ due to division by zero; it cannot be used by direct substitution. |
+| 43 | **C** | An infinite GP sum formula $S_\infty = \frac{a}{1 - r}$ converges and is valid strictly when $|r| < 1$. |
+| 44 | **C** | AM is never strictly less than GM for positive numbers; the AM-GM inequality states $\text{AM} \ge \text{GM}$. |
+| 45 | **A** | A classic exam mistake is writing $r^n$ instead of the correct exponent $r^{n-1}$ for the $n$-th term. |
+| 46 | **B** | When $r = 1$, the denominator $r - 1$ becomes $0$, resulting in a division by zero error. |
+| 47 | **D** | The series $1 + 2 + 4 + 8 + \dots$ has $r = 2$, which violates the convergence condition $|r| < 1$. |
+| 48 | **C** | The $n$-th term in standard form is $ar^{n-1}$, meaning $r$ is raised to the power of $n-1$, not $n$. |
+| 49 | **C** | When $a = b$, AM equals GM ($\text{AM} = \text{GM} = a$); thus, AM being strictly greater is false. |
+| 50 | **B** | When $r = 1$, every term in the GP is equal to $a$, so the sum of $n$ terms is simply $na$. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following mathematical statements regarding **Q6. For what values of x, the ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q6. For what values of x, the ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that For three terms in G.P., x<sup>2</sup> = (−2/7)(−7/2) = 1. So x = ±1.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** What is the $n$-th term ($a_n$) of a Geometric Progression whose first term is $a$ and common ratio is $r$? *(Concept: nth Term of GP)*
+- **A)** $ar^n$
+- **B)** $ar^{n-1}$
+- **C)** $a + (n-1)d$
+- **D)** $\frac{a}{r^{n-1}}$
 
-**Q52.** Which of the following mathematical statements regarding **Q13. How many terms of the G.P...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q13. How many terms of the G.P...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that S<sub>n</sub> = 3(3<sup>n</sup> − 1)/(3 − 1) = 120, so 3<sup>n</sup> − 1 = 80, giving 3<sup>n</sup> = 81 = 3<sup>4</sup>
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** Assertion (A): The formula $S_\infty = \frac{a}{1 - r}$ can be used to find the sum of the infinite geometric series $1 + 2 + 4 + 8 + \dots$.
+Reason (R): An infinite geometric series has a finite sum only if the absolute value of its common ratio is strictly less than 1 ($|r| < 1$). *(Concept: Infinite GP Convergence Condition)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q53.** Which of the following mathematical statements regarding **Q20. Show that the products of...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q20. Show that the products of...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that The kth product is (ar<sup>k−1</sup>)(AR<sup>k−1</sup>) = aA(rR)<sup>k−1</sup>. This is a G.P. with first term aA and co
+**Q53.** For a given sequence where every term is equal to $7$ (i.e., $5, 5, 5, 5, 5$), what is the correct formula to find the sum of the first $n$ terms ($S_n$)? *(Concept: GP Sum Special Case)*
+- **A)** $\frac{a(r^n - 1)}{r - 1}$
+- **B)** $\frac{a}{1 - r}$
+- **C)** $na$
+- **D)** $ar^{n-1}$
 
-**Q54.** Which of the following mathematical statements regarding **Q27. Find the value of n so th...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q27. Find the value of n so th...)*
-- **A)** It states that Set (a<sup>n+1</sup>+b<sup>n+1</sup>)/(a<sup>n</sup>+b<sup>n</sup>) = √(ab). Cross-multiplying and simplifying gives a<s
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** Assertion (A): For any two positive real numbers $a$ and $b$, the Arithmetic Mean is always greater than or equal to their Geometric Mean ($\text{AM} \ge \text{GM}$).
+Reason (R): The inequality $\frac{a + b}{2} \ge \sqrt{ab}$ simplifies to $(\sqrt{a} - \sqrt{b})^2 \ge 0$, which is always true for all positive real numbers. *(Concept: AM-GM Inequality Proof/Reasoning)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q55.** Which of the following mathematical statements regarding **Q2. If the sum of three number...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q2. If the sum of three number...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Let the numbers be a−d, a, a+d. Sum: 3a = 24, so a = 8. Product: (8−d)(8)(8+d) = 440, so 64−d<sup>2</sup> = 55, giving d
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** What is the common ratio $r$ of the Geometric Progression $5, 25, 125, \dots$? *(Concept: Common Ratio Identification)*
+- **A)** $5$
+- **B)** $25$
+- **C)** $\frac{1}{5}$
+- **D)** $125$
 
-**Q56.** Which of the following mathematical statements regarding **Q9. The first term of a G.P. i...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q9. The first term of a G.P. i...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that a = 1, so a<sub>3</sub>+a<sub>5</sub> = r<sup>2</sup>+r<sup>4</sup> = 90. Let u = r<sup>2</sup>: u<sup>2</sup>+u−90 = 0,
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** Assertion (A): If the common ratio $r$ of a GP equals $1$, the standard sum formula $S_n = \frac{a(r^n - 1)}{r - 1}$ results in division by zero.
+Reason (R): Division by zero is mathematically undefined, which is why a separate formula ($S_n = na$) must be used when $r = 1$. *(Concept: Division by Zero Error)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q57.** Which of the following mathematical statements regarding **Q16. If a(1/b + 1/c), b(1/c + ...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q16. If a(1/b + 1/c), b(1/c + ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Add 1 to each term: a/b+a/c+1, b/c+b/a+1, c/a+c/b+1 are also in A.P. (adding a constant preserves an A.P.), i.e. (ab+ac+
+**Q57.** What is the exact sum of the infinite Geometric Progression $1, \frac{1}{2}, \frac{1}{4}, \frac{1}{8}, \dots$? *(Concept: Infinite GP Sum)*
+- **A)** $1$
+- **B)** $\frac{3}{2}$
+- **C)** $2$
+- **D)** $\infty$
 
-**Q58.** Which of the following mathematical statements regarding **Q21. Find the sum of the follo...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q21. Find the sum of the follo...)*
-- **A)** It states that 0.6 + 0.66 + 0.666 + …
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** Assertion (A): In the standard $n$-th term formula of a GP ($a_n = ar^{n-1}$), the exponent of the common ratio $r$ for the 10th term is $10$.
+Reason (R): The exponent of $r$ in any $n$-th term of a GP is always one less than the term index $n$. *(Concept: nth Term Exponent Master Check)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
-**Q59.** Which of the following mathematical statements regarding **Q27. A farmer buys a used trac...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Q27. A farmer buys a used trac...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Unpaid amount = Rs 6000, repaid as 12 installments of Rs 500. Interest is paid on 6000, 5500, 5000, …, 500 — an A.P. wit
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** What is the Geometric Mean (GM) of two positive numbers $4$ and $16$? *(Concept: Geometric Mean Computation)*
+- **A)** $10$
+- **B)** $8$
+- **C)** $4$
+- **D)** $16$
 
-**Q60.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 8 – Not...** in Chapter 8 — Class 11 Maths Chapter 8: Sequences and Series – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 8 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertbooks.org/wp-content/uploads/ncb-pdf
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** Assertion (A): A sequence $a_1, a_2, a_3, \dots, a_n$ is a Geometric Progression if the ratio of any term to its preceding term ($\frac{a_{k+1}}{a_k}$) is constant for all $k \ge 1$.
+Reason (R): A constant difference between consecutive terms defines an Arithmetic Progression (AP), whereas a constant ratio defines a Geometric Progression (GP). *(Concept: GP Definition Verification)*
+- **A)** Both (A) and (R) are true, and (R) is the correct explanation of (A).
+- **B)** Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+- **C)** (A) is true, but (R) is false.
+- **D)** (A) is false, but (R) is true.
 
+---
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | Q6. For what values of x, the ...: It states that For three terms in G.P., x<sup>2</sup> = (−2/7)(−7/2) = 1. So x = ±1.. |
-| 52 | **C** | Q13. How many terms of the G.P...: It states that S<sub>n</sub> = 3(3<sup>n</sup> − 1)/(3 − 1) = 120, so 3<sup>n</sup> − 1 = 80, giving. |
-| 53 | **D** | Q20. Show that the products of...: It states that The kth product is (ar<sup>k−1</sup>)(AR<sup>k−1</sup>) = aA(rR)<sup>k−1</sup>. This . |
-| 54 | **A** | Q27. Find the value of n so th...: It states that Set (a<sup>n+1</sup>+b<sup>n+1</sup>)/(a<sup>n</sup>+b<sup>n</sup>) = √(ab). Cross-mu. |
-| 55 | **B** | Q2. If the sum of three number...: It states that Let the numbers be a−d, a, a+d. Sum: 3a = 24, so a = 8. Product: (8−d)(8)(8+d) = 440,. |
-| 56 | **C** | Q9. The first term of a G.P. i...: It states that a = 1, so a<sub>3</sub>+a<sub>5</sub> = r<sup>2</sup>+r<sup>4</sup> = 90. Let u = r<s. |
-| 57 | **D** | Q16. If a(1/b + 1/c), b(1/c + ...: It states that Add 1 to each term: a/b+a/c+1, b/c+b/a+1, c/a+c/b+1 are also in A.P. (adding a consta. |
-| 58 | **A** | Q21. Find the sum of the follo...: It states that 0.6 + 0.66 + 0.666 + …. |
-| 59 | **B** | Q27. A farmer buys a used trac...: It states that Unpaid amount = Rs 6000, repaid as 12 installments of Rs 500. Interest is paid on 600. |
-| 60 | **C** | Class 11 Maths Chapter 8 – Not...: It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertb. |
+| 51 | **B** | The standard formula for the $n$-th term of a GP is $a_n = ar^{n-1}$. |
+| 52 | **D** | Assertion is false because $r = 2$ violates the condition $|r| < 1$, though Reason is true. |
+| 53 | **C** | When all terms are identical ($r = 1$), the sum of $n$ terms simplifies to $S_n = na$. |
+| 54 | **A** | Both statements are true and correctly linked via algebraic squaring properties. |
+| 55 | **A** | The common ratio is obtained by dividing any term by its preceding term ($\frac{25}{5} = 5$). |
+| 56 | **A** | Setting $r = 1$ in the denominator $(r - 1)$ yields zero, necessitating the special case $S_n = na$. |
+| 57 | **C** | Using $S_\infty = \frac{a}{1 - r}$ with $a = 1$ and $r = \frac{1}{2}$ yields $\frac{1}{1 - 1/2} = 2$. |
+| 58 | **D** | Assertion is false (the exponent for $a_{10}$ is $9$), while Reason is true. |
+| 59 | **B** | GM of $a$ and $b$ is $\sqrt{ab}$; thus $\sqrt{4 \times 16} = \sqrt{64} = 8$. |
+| 60 | **A** | Both statements correctly describe the fundamental properties distinguishing GP from AP. |
 
 ---

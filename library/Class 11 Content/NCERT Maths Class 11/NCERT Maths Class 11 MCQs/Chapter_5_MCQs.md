@@ -1,477 +1,491 @@
-# SANTOSH TECHWORKS — GANITA PRAKASH SERIES
-## Class 11 Mathematics (NCERT): Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download — 6-Session Rapid Revision MCQs
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 11 NCERT Maths Class 11: Chapter 5 — 6-Session Rapid Revision MCQs
 **Curriculum Coverage:** Complete Concept-by-Concept Exam Quiz (6 Sessions × 10 = 60 MCQs)
 
 | SUBJECT | GRADE / CLASS | CHAPTER | SESSIONS | TOTAL MCQs |
 | :--- | :--- | :--- | :---: | :---: |
-| Mathematics (NCERT) | Class 11 | Chapter 5 | 6 Sessions | 60 MCQs |
+| NCERT Maths Class 11 | Class 11 | Chapter 5 | 6 Sessions | 60 MCQs |
 
 ---
 
 ## Session 1: Core Concepts, Definitions & Key Terms (Q1–Q10)
 
-**Q1.** Which of the following mathematical statements regarding **Q2. Solve −12x &gt; 30, when (...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q2. Solve −12x &gt; 30, when (...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that x is an integer: The integers less than −2.5 are −3, −4, −5, …. Solution set = {…, −5, −4, −3}.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q1.** What is the defining characteristic of a linear inequality in one or two variables? *(Concept: Linear Inequality Definition)*
+- **A)** It involves quadratic expressions with an equality sign.
+- **B)** It involves linear expressions connected by inequality symbols.
+- **C)** It always represents a single point on the Cartesian plane.
+- **D)** It restricts variables to whole numbers only.
 
-**Q2.** Which of the following mathematical statements regarding **Q5. 4x + 3 &lt; 5x + 7 — 4x − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q5. 4x + 3 &lt; 5x + 7 — 4x − ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 4x − 5x < 7 − 3 ⇒ −x < 4 ⇒ x > −4 (dividing by −1 reverses the sign).
+**Q2.** Which of the following operations on both sides of an inequality reverses the inequality sign? *(Concept: Rules of Inequalities)*
+- **A)** Adding the same positive number
+- **B)** Subtracting the same negative number
+- **C)** Multiplying or dividing by the same positive number
+- **D)** Multiplying or dividing by the same negative number
 
-**Q3.** Which of the following mathematical statements regarding **Q8. 3(2 − x) ≥ 2(1 − x) — 6 − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q8. 3(2 − x) ≥ 2(1 − x) — 6 − ...)*
-- **A)** It states that Solution set = (−∞, 4].
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q3.** When solving $30x < 200$ for a natural number $x$, what is the maximum value $x$ can take? *(Concept: Solution in Natural Numbers)*
+- **A)** 5
+- **B)** 6
+- **C)** 6.67
+- **D)** 7
 
-**Q4.** Which of the following mathematical statements regarding **Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Multiplying throughout by 6 (LCM of 2 and 3): 3(3x/5 + 4) ≥ 2(x − 6) ⇒ 9x/5 + 12 ≥ 2x − 12.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q4.** What type of line is used to represent a strict inequality (such as $<$ or $>$) on a Cartesian plane? *(Concept: Graphical Line Representation)*
+- **A)** Solid line
+- **B)** Dashed line
+- **C)** Curved line
+- **D)** Thick shaded axis
 
-**Q5.** Which of the following mathematical statements regarding **Q15. x/4 &lt; (5x − 2)/3 − (7x...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q15. x/4 &lt; (5x − 2)/3 − (7x...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Multiplying throughout by 60 (LCM of 4, 3, 5): 15x < 20(5x − 2) − 12(7x − 3) ⇒ 15x < 100x − 40 − 84x + 36 ⇒ 15x < 16x − 
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q5.** Which type of interval corresponds to a non-strict inequality (such as $\le$ or $\ge$)? *(Concept: Interval Notation)*
+- **A)** Open interval $(a, b)$
+- **B)** Closed interval $[a, b]$
+- **C)** Infinite ray without endpoints
+- **D)** Singleton set
 
-**Q6.** Which of the following mathematical statements regarding **Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 5x − 3x ≥ −5 + 3 ⇒ 2x ≥ −2 ⇒ x ≥ −1.
+**Q6.** When applying the test point method to the inequality $ax + by < c$, which point is most commonly chosen as the test point? *(Concept: Test Point Method)*
+- **A)** $(1, 1)$
+- **B)** $(-1, -1)$
+- **C)** $(0, 0)$
+- **D)** $(a, b)$
 
-**Q7.** Which of the following mathematical statements regarding **Q20. x/2 ≥ (5x − 2)/3 − (7x − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q20. x/2 ≥ (5x − 2)/3 − (7x − ...)*
-- **A)** It states that Solution set = [−2/7, ∞). On the number line, this is shown by a dark circle at −2/7 with the line shaded to the right o
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q7.** A straight line given by the equation $ax + by = c$ divides the Cartesian plane into how many parts? *(Concept: Cartesian Plane Half-Planes)*
+- **A)** One single region
+- **B)** Two half-planes
+- **C)** Four quadrants
+- **D)** Infinitely many sectors
 
-**Q8.** Which of the following mathematical statements regarding **Q22. To receive Grade 'A' in a...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q22. To receive Grade 'A' in a...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Sunita must obtain at least 82 marks (and at most 100, the maximum possible) in the fifth examination to secure grade ‘A
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q8.** Solve the inequality $-12x > 30$ when $x$ is an integer ($\mathbb{Z}$). What is the resulting condition for $x$? *(Concept: Negative Number Division Rule)*
+- **A)** $x > -2.5$
+- **B)** $x < -2.5$
+- **C)** $x > 2.5$
+- **D)** $x < 2.5$
 
-**Q9.** Which of the following mathematical statements regarding **Q24. Find all pairs of consecu...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q24. Find all pairs of consecu...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that So 6 ≤ x < 10.5, and since x must be even, x = 6, 8, or 10.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q9.** Equal numbers may be added to or subtracted from both sides of an inequality: *(Concept: Addition/Subtraction Rule)*
+- **A)** Only if the numbers are positive.
+- **B)** Only if the numbers are negative.
+- **C)** Without changing the sign of inequality.
+- **D)** Which reverses the sign of inequality.
 
-**Q10.** Which of the following mathematical statements regarding **Q26. A man wants to cut three ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q26. A man wants to cut three ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Since the third piece must be at least 5 cm longer than the second: 2x ≥ (x + 3) + 5 ⇒ 2x ≥ x + 8 ⇒ x ≥ 8.
+**Q10.** What graphical feature is used for non-strict inequalities ($\le$ or $\ge$) when plotting on a Cartesian plane? *(Concept: Non-Strict Inequality Graphing)*
+- **A)** Dashed line
+- **B)** Solid line
+- **C)** Circle at the origin
+- **D)** Broken arrows
 
+---
 ### Session 1 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 1 | **C** | Q2. Solve −12x &gt; 30, when (...: It states that x is an integer: The integers less than −2.5 are −3, −4, −5, …. Solution set = {…, −5. |
-| 2 | **D** | Q5. 4x + 3 &lt; 5x + 7 — 4x − ...: It states that 4x − 5x < 7 − 3 ⇒ −x < 4 ⇒ x > −4 (dividing by −1 reverses the sign).. |
-| 3 | **A** | Q8. 3(2 − x) ≥ 2(1 − x) — 6 − ...: It states that Solution set = (−∞, 4].. |
-| 4 | **B** | Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...: It states that Multiplying throughout by 6 (LCM of 2 and 3): 3(3x/5 + 4) ≥ 2(x − 6) ⇒ 9x/5 + 12 ≥ 2x. |
-| 5 | **C** | Q15. x/4 &lt; (5x − 2)/3 − (7x...: It states that Multiplying throughout by 60 (LCM of 4, 3, 5): 15x < 20(5x − 2) − 12(7x − 3) ⇒ 15x < . |
-| 6 | **D** | Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...: It states that 5x − 3x ≥ −5 + 3 ⇒ 2x ≥ −2 ⇒ x ≥ −1.. |
-| 7 | **A** | Q20. x/2 ≥ (5x − 2)/3 − (7x − ...: It states that Solution set = [−2/7, ∞). On the number line, this is shown by a dark circle at −2/7 . |
-| 8 | **B** | Q22. To receive Grade 'A' in a...: It states that Sunita must obtain at least 82 marks (and at most 100, the maximum possible) in the f. |
-| 9 | **C** | Q24. Find all pairs of consecu...: It states that So 6 ≤ x < 10.5, and since x must be even, x = 6, 8, or 10.. |
-| 10 | **D** | Q26. A man wants to cut three ...: It states that Since the third piece must be at least 5 cm longer than the second: 2x ≥ (x + 3) + 5 . |
+| 1 | **B** | Linear inequalities consist of linear expressions connected by inequality symbols like $<, >, \le, \ge$. |
+| 2 | **D** | Multiplying or dividing both sides by a negative number reverses the inequality sign. |
+| 3 | **B** | $x < 6.67$ and $x \in \mathbb{N}$ means the maximum natural number value is 6. |
+| 4 | **B** | Strict inequalities ($<, >$) are always represented graphically using a dashed line. |
+| 5 | **B** | Non-strict inequalities ($\le, \ge$) include boundary points, represented by a closed interval $[a, b]$. |
+| 6 | **C** | The origin $(0, 0)$ is the standard and easiest test point for checking half-plane regions. |
+| 7 | **B** | A line $ax + by = c$ splits the Cartesian plane into two distinct half-planes. |
+| 8 | **B** | Dividing by $-12$ reverses $>$ to $<$, yielding $x < -30/12 \implies x < -2.5$. |
+| 9 | **C** | Adding or subtracting equal numbers preserves the inequality sign completely. |
+| 10 | **B** | Non-strict inequalities include the boundary line itself, indicated by drawing a solid line. |
 
 ---
 
 ## Session 2: Facts, Properties, Laws & Formulas (Q11–Q20)
 
-**Q11.** Which of the following mathematical statements regarding **Q4. −15 &lt; 3(x − 2)/5 ≤ 0 — ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q4. −15 &lt; 3(x − 2)/5 ≤ 0 — ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Multiplying throughout by 5: −75 < 3(x − 2) ≤ 0. Dividing throughout by 3: −25 < x − 2 ≤ 0. Adding 2 throughout: −23 < x
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q11.** What happens to the inequality sign when both sides of an inequality are multiplied or divided by the same positive number? *(Concept: Positive Number Operation Rule)*
+- **A)** The inequality sign reverses ($<$ becomes $>$, etc.)
+- **B)** The inequality sign remains unchanged
+- **C)** The inequality sign is replaced by an equality sign
+- **D)** The inequality becomes undefined
 
-**Q12.** Which of the following mathematical statements regarding **Q7. 5x + 1 &gt; −24, 5x − 1 &l...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q7. 5x + 1 &gt; −24, 5x − 1 &l...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that From the first inequality: 5x > −25 ⇒ x > −5.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q12.** According to the properties of inequalities, equal numbers may be: *(Concept: Addition/Subtraction Inequality Property)*
+- **A)** Only added to both sides
+- **B)** Only subtracted from both sides
+- **C)** Added to or subtracted from both sides without changing the inequality sign
+- **D)** Multiplied to both sides to change the sign
 
-**Q13.** Which of the following mathematical statements regarding **Q8. 2(x − 1) &lt; x + 5, 3(x +...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q8. 2(x − 1) &lt; x + 5, 3(x +...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that ![Number line - Misc Q8, -1 < x < 7](https://ncertbooks.org/wp-content/uploads/2026/09/ncb-diagram-4098-misc-q8-numberli
+**Q13.** Which of the following operations specifically requires reversing the inequality sign? *(Concept: Negative Number Multiplication/Division)*
+- **A)** Adding a negative number to both sides
+- **B)** Subtracting a negative number from both sides
+- **C)** Multiplying or dividing both sides by a negative number
+- **D)** Taking the reciprocal of both sides
 
-**Q14.** Which of the following mathematical statements regarding **Q10. 5(2x − 7) − 3(2x + 3) ≤ 0...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q10. 5(2x − 7) − 3(2x + 3) ≤ 0...)*
-- **A)** It states that Combining both: −7 ≤ x ≤ 11. Solution set = [−7, 11], shown on the number line as the bold region between −7 and 11 (bot
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q14.** In graphical solutions of linear inequalities in two variables, an expression involving a strict inequality ($<$ or $>$) is represented by: *(Concept: Strict Inequality Graphing)*
+- **A)** A solid line
+- **B)** A dashed line
+- **C)** A shaded curve
+- **D)** A point coordinate
 
-**Q15.** Which of the following mathematical statements regarding **Q12. A solution of 8% boric ac...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q12. A solution of 8% boric ac...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that From the left part: (4/100)(640 + x) < (8/100)(640) + (2/100)x. Multiplying throughout by 100: 4(640 + x) < 8(640) + 2x 
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q15.** Which interval type corresponds to a non-strict inequality such as $\le$ or $\ge$? *(Concept: Non-Strict Inequality Interval)*
+- **A)** Open interval $(a, b)$
+- **B)** Closed interval $[a, b]$
+- **C)** Infinite ray
+- **D)** Empty set
 
-**Q16.** Which of the following mathematical statements regarding **Q13. How many litres of water ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q13. How many litres of water ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that From the right part: 506.25 < (30/100)(1125 + x) ⇒ 1687.5 < 1125 + x ⇒ x > 562.5.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q16.** When applying the test point method to the inequality $ax + by < c$, what is the primary purpose of substituting the origin $(0, 0)$? *(Concept: Test Point Method Origin)*
+- **A)** To find the exact $x$-intercept of the line
+- **B)** To determine which of the two half-planes contains the solution set
+- **C)** To calculate the slope of the linear boundary
+- **D)** To prove the inequality has no solutions
 
-**Q17.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Rule 1 (Addition/Subtraction): Equal numbers may be added to or subtracted from both sides of an inequality without affe
+**Q17. Which of the following defines a linear inequality in one or two variables? *(Concept: Linear Inequality Expression)*
+- **A)** An equation containing polynomial terms of degree two or higher
+- **B)** An inequality involving linear expressions where variables have a maximum power of one
+- **C)** A rational function set equal to zero
+- **D)** A system of exponential curves
 
-**Q18.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertbooks.org/wp-content/uploads/ncb-pdf
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q18.** A straight line given by the equation $ax + by = c$ divides the Cartesian plane into how many distinct regions? *(Concept: Cartesian Plane Division)*
+- **A)** One single plane
+- **B)** Two half-planes
+- **C)** Four quadrants
+- **D)** Infinitely many sectors
 
-**Q19.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-7-bi
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q19.** If you solve $-12x > 30$ for an integer $x$, the rule of dividing by a negative number forces the solution to become: *(Concept: Negative Division Rule Application)*
+- **A)** $x > -2.5$
+- **B)** $x < -2.5$
+- **C)** $x \ge -2.5$
+- **D)** $x = -2.5$
 
-**Q20.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapter-14-proba
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q20.** What type of line representation is specified for non-strict inequalities ($\le$ or $\ge$) when plotting on a Cartesian plane? *(Concept: Non-Strict Line Representation)*
+- **A)** Dashed line
+- **B)** Solid line
+- **C)** Curved parabola
+- **D)** Dotted ray
+
+---
 
 ### Session 2 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 11 | **B** | Q4. −15 &lt; 3(x − 2)/5 ≤ 0 — ...: It states that Multiplying throughout by 5: −75 < 3(x − 2) ≤ 0. Dividing throughout by 3: −25 < x − . |
-| 12 | **C** | Q7. 5x + 1 &gt; −24, 5x − 1 &l...: It states that From the first inequality: 5x > −25 ⇒ x > −5.. |
-| 13 | **D** | Q8. 2(x − 1) &lt; x + 5, 3(x +...: It states that ![Number line - Misc Q8, -1 < x < 7](https://ncertbooks.org/wp-content/uploads/2026/0. |
-| 14 | **A** | Q10. 5(2x − 7) − 3(2x + 3) ≤ 0...: It states that Combining both: −7 ≤ x ≤ 11. Solution set = [−7, 11], shown on the number line as the. |
-| 15 | **B** | Q12. A solution of 8% boric ac...: It states that From the left part: (4/100)(640 + x) < (8/100)(640) + (2/100)x. Multiplying throughou. |
-| 16 | **C** | Q13. How many litres of water ...: It states that From the right part: 506.25 < (30/100)(1125 + x) ⇒ 1687.5 < 1125 + x ⇒ x > 562.5.. |
-| 17 | **D** | Class 11 Maths Chapter 5 – Not...: It states that Rule 1 (Addition/Subtraction): Equal numbers may be added to or subtracted from both . |
-| 18 | **A** | Class 11 Maths Chapter 5 – Not...: It states that 📄 Want this offline? Download the free PDF of this page.[Download PDF](https://ncertb. |
-| 19 | **B** | Class 11 Maths Chapter 5 – Not...: It states that [Chapter 7: Binomial Theorem – Free PDF Download](https://ncertbooks.org/ncert-soluti. |
-| 20 | **C** | Class 11 Maths Chapter 5 – Not...: It states that [Chapter 14: Probability – Free PDF Download](https://ncertbooks.org/ncert-solutions-. |
+| 11 | **B** | Both sides can be multiplied or divided by the same positive number without changing the inequality sign. |
+| 12 | **C** | Equal numbers may be added to or subtracted from both sides without changing the sign of inequality. |
+| 13 | **C** | Multiplying or dividing both sides of an inequality by a negative number reverses the inequality sign. |
+| 14 | **B** | Strict inequalities ($<, >$) are always represented graphically using a dashed line. |
+| 15 | **B** | Non-strict inequalities ($\le, \ge$) correspond to closed intervals $[a, b]$ and solid boundary lines. |
+| 16 | **B** | Substituting $(0,0)$ helps test if the origin lies in the true region to decide which half-plane to shade. |
+| 17 | **B** | A linear inequality is characterized by linear expressions where the degree of the variables is at most one. |
+| 18 | **B** | A straight line $ax + by = c$ splits the Cartesian plane into two distinct half-planes. |
+| 19 | **B** | Dividing by $-12$ reverses $>$ to $<$, resulting in $x < -30/12$ or $x < -2.5$. |
+| 20 | **B** | Non-strict inequalities ($\le$ or $\ge$) utilize a solid line to indicate that boundary points are included. |
 
 ---
 
 ## Session 3: Examples, Diagrams & Real-World Applications (Q21–Q30)
 
-**Q21.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org earns from qualifying purchases.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q21.** In the worked example for $30x < 200$, when $x$ is a natural number ($\mathbb{N}$), what is the upper bound value obtained for $x$ before selecting the discrete natural numbers? *(Concept: Natural Number Bound Example)*
+- **A)** $5.5$
+- **B)** $6.0$
+- **C)** $6.67$
+- **D)** $7.0$
 
-**Q22.** Which of the following mathematical statements regarding **Q1. Solve 24x &lt; 100, when (...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q1. Solve 24x &lt; 100, when (...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that x is a natural number: The natural numbers less than 25/6 are 1, 2, 3, 4. Solution set = {1, 2, 3, 4}.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q22.** When solving the inequality $30x < 200$ for $x \in \mathbb{N}$, which of the following represents the correct complete solution set? *(Concept: Natural Number Solution Set)*
+- **A)** $\{1, 2, 3, 4, 5, 6\}$
+- **B)** $\{0, 1, 2, 3, 4, 5, 6\}$
+- **C)** $\{1, 2, 3, 4, 5, 6, 7\}$
+- **D)** $\{\dots, -2, -1, 0, 1, 2, 3, 4, 5, 6\}$
 
-**Q23.** Which of the following mathematical statements regarding **Q3. Solve 5x − 3 &lt; 7, when ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q3. Solve 5x − 3 &lt; 7, when ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that x is an integer: Integers less than 2 are …, −2, −1, 0, 1. Solution set = {…, −2, −1, 0, 1}.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q23.** In the worked example solving $-12x > 30$ for an integer $x$, what is the intermediate decimal value obtained for $x$ after division? *(Concept: Integer Inequality Division Example)*
+- **A)** $x > -2.5$
+- **B)** $x < -2.5$
+- **C)** $x > 2.5$
+- **D)** $x < 2.5$
 
-**Q24.** Which of the following mathematical statements regarding **Q6. 3x − 7 &gt; 5x − 1 — 3x − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q6. 3x − 7 &gt; 5x − 1 — 3x − ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 3x − 5x > −1 + 7 ⇒ −2x > 6 ⇒ x < −3.
+**Q24.** When solving $-12x > 30$ for $x \in \mathbb{Z}$, which of the following represents the correct subset of integers satisfying the condition $x < -2.5$? *(Concept: Integer Solution Set Example)*
+- **A)** $\{-2, -1, 0, 1, 2, \dots\}$
+- **B)** $\{-3, -2, -1, 0\}$
+- **C)** $\{\dots, -5, -4, -3\}$
+- **D)** $\{\dots, -5, -4, -3, -2\}$
 
-**Q25.** Which of the following mathematical statements regarding **Q9. x + x/2 + x/3 &lt; 11 — Mu...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q9. x + x/2 + x/3 &lt; 11 — Mu...)*
-- **A)** It states that Solution set = (−∞, 6).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q25.** According to the chapter's graphical rules, which type of line must be drawn on the Cartesian plane for a strict inequality such as $ax + by < c$? *(Concept: Graphical Line Rule)*
+- **A)** Solid line
+- **B)** Dashed line
+- **C)** Thick curved line
+- **D)** Double parallel line
 
-**Q26.** Which of the following mathematical statements regarding **Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Solution set = (−∞, 120].
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q26.** When employing the test point method with the origin $(0,0)$ on an inequality of the form $ax + by < c$, what does a true resulting statement indicate about the half-plane? *(Concept: Test Point Verification)*
+- **A)** Shade the half-plane containing the origin.
+- **B)** Shade the half-plane not containing the origin.
+- **C)** Do not shade any region.
+- **D)** Shade the entire Cartesian plane.
 
-**Q27.** Which of the following mathematical statements regarding **Q16. (2x − 1)/3 ≥ (3x − 2)/4 −...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q16. (2x − 1)/3 ≥ (3x − 2)/4 −...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Multiplying throughout by 60 (LCM of 3, 4, 5): 20(2x − 1) ≥ 15(3x − 2) − 12(2 − x) ⇒ 40x − 20 ≥ 45x − 30 − 24 + 12x ⇒ 40
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q27.** Which interval type is explicitly paired with strict inequalities ($<, >$) in the chapter summary table? *(Concept: Strict Inequality Interval)*
+- **A)** Closed interval $[a, b]$
+- **B)** Open interval $(a, b)$
+- **C)** Semi-closed interval $[a, b)$
+- **D)** Infinite ray interval
 
-**Q28.** Which of the following mathematical statements regarding **Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that ![Number line - Ex 5.1 Q18, x >= -1](https://ncertbooks.org/wp-content/uploads/2026/09/ncb-diagram-4098-ex5-1-q18-number
+**Q28.** Which interval type is explicitly paired with slack or non-strict inequalities ($\le, \ge$) in the summary table? *(Concept: Non-Strict Inequality Interval)*
+- **A)** Open interval $(a, b)$
+- **B)** Closed interval $[a, b]$
+- **C)** Empty interval $\emptyset$
+- **D)** Real number line interval
 
-**Q29.** Which of the following mathematical statements regarding **Q21. Ravi obtained 70 and 75 m...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q21. Ravi obtained 70 and 75 m...)*
-- **A)** It states that Let x be the marks Ravi obtains in the third test. For the average of the three tests to be at least 60:
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q29.** A straight line given by $ax + by = c$ divides the Cartesian plane into how many geometric regions? *(Concept: Cartesian Plane Division)*
+- **A)** One single region
+- **B)** Two half-planes
+- **C)** Four quadrants
+- **D)** Infinitely many sectors
 
-**Q30.** Which of the following mathematical statements regarding **Q23. Find all pairs of consecu...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q23. Find all pairs of consecu...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that x + (x + 2) > 11 ⇒ 2x + 2 > 11 ⇒ x > 4.5.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q30.** What specific common exam mistake is highlighted regarding strict inequalities in graphical region problems? *(Concept: Common Exam Mistake Graphical)*
+- **A)** Forgetting to shade the origin
+- **B)** Drawing a solid line instead of a dashed line
+- **C)** Using the wrong test point
+- **D)** Reversing the coordinate axes
+
+---
 
 ### Session 3 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 21 | **A** | Recommended: Buy the Printed N...: It states that Price and availability may change on Amazon. As an Amazon Associate, ncertbooks.org e. |
-| 22 | **B** | Q1. Solve 24x &lt; 100, when (...: It states that x is a natural number: The natural numbers less than 25/6 are 1, 2, 3, 4. Solution se. |
-| 23 | **C** | Q3. Solve 5x − 3 &lt; 7, when ...: It states that x is an integer: Integers less than 2 are …, −2, −1, 0, 1. Solution set = {…, −2, −1,. |
-| 24 | **D** | Q6. 3x − 7 &gt; 5x − 1 — 3x − ...: It states that 3x − 5x > −1 + 7 ⇒ −2x > 6 ⇒ x < −3.. |
-| 25 | **A** | Q9. x + x/2 + x/3 &lt; 11 — Mu...: It states that Solution set = (−∞, 6).. |
-| 26 | **B** | Q12. (1/2)(3x/5 + 4) ≥ (1/3)(x...: It states that Solution set = (−∞, 120].. |
-| 27 | **C** | Q16. (2x − 1)/3 ≥ (3x − 2)/4 −...: It states that Multiplying throughout by 60 (LCM of 3, 4, 5): 20(2x − 1) ≥ 15(3x − 2) − 12(2 − x) ⇒ . |
-| 28 | **D** | Q18. 5x − 3 ≥ 3x − 5 — 5x − 3x...: It states that ![Number line - Ex 5.1 Q18, x >= -1](https://ncertbooks.org/wp-content/uploads/2026/0. |
-| 29 | **A** | Q21. Ravi obtained 70 and 75 m...: It states that Let x be the marks Ravi obtains in the third test. For the average of the three tests. |
-| 30 | **B** | Q23. Find all pairs of consecu...: It states that x + (x + 2) > 11 ⇒ 2x + 2 > 11 ⇒ x > 4.5.. |
+| 21 | **C** | Division yields $x < 200/30 = 6.67$. |
+| 22 | **A** | Natural numbers strictly less than $6.67$ are $\{1, 2, 3, 4, 5, 6\}$. |
+| 23 | **B** | Dividing by $-12$ reverses the sign, giving $x < -30/12 = -2.5$. |
+| 24 | **C** | Integers strictly less than $-2.5$ start from $-3$ downwards ($\{\dots, -5, -4, -3\}$). |
+| 25 | **B** | Strict inequalities ($<, >$) require a dashed line representation. |
+| 26 | **A** | A true statement upon substituting $(0,0)$ means you shade the half-plane containing the origin. |
+| 27 | **B** | Strict inequalities correspond to open intervals $(a, b)$. |
+| 28 | **B** | Slack or non-strict inequalities correspond to closed intervals $[a, b]$. |
+| 29 | **B** | A linear equation divides the Cartesian plane into two half-planes. |
+| 30 | **B** | A common error is drawing a solid line instead of a dashed line for strict inequalities. |
 
 ---
 
 ## Session 4: Numerical, Analytical & Step-by-Step Reasoning (Q31–Q40)
 
-**Q31.** Which of the following mathematical statements regarding **Q26. A man wants to cut three ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q26. A man wants to cut three ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Let x be the length of the shortest piece. The second piece = (x + 3) cm and the third piece = 2x cm.
+**Q31.** When solving the inequality $30x < 200$ for $x \in \mathbb{N}$, what intermediate decimal value bounds $x$? *(Concept: Natural Number Bound Analysis)*
+- **A)** $6.33$
+- **B)** $6.67$
+- **C)** $7.00$
+- **D)** $6.50$
 
-**Q32.** Which of the following mathematical statements regarding **Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...)*
-- **A)** It states that Simplifying: −3(2x − 4) = −6x + 12, so 6 ≤ −6x + 12 < 12. Subtracting 12 throughout: −6 ≤ −6x < 0.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q32.** In the algebraic solution of $-12x > 30$ for integers ($\mathbb{Z}$), what is the resulting upper bound fraction before selecting the integer subset? *(Concept: Negative Division Bound)*
+- **A)** $-\frac{5}{2}$
+- **B)** $-\frac{12}{5}$
+- **C)** $-\frac{3}{2}$
+- **D)** $-\frac{5}{6}$
 
-**Q33.** Which of the following mathematical statements regarding **Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Note that 4 − 3x/(−5) = 4 + 3x/5, so the inequality becomes −12 < 4 + 3x/5 ≤ 2. Subtracting 4 throughout: −16 < 3x/5 ≤ −
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q33.** Given the integer inequality solution $x < -2.5$ where $x \in \mathbb{Z}$, which of the following represents the correct set of maximum integer values satisfying this condition? *(Concept: Integer Subset Analysis)*
+- **A)** $\{-2, -1, 0, 1, 2\}$
+- **B)** $\{-3, -2, -1, \dots\}$
+- **C)** $\{\dots, -5, -4, -3\}$
+- **D)** $\{-2.5, -3, -4, -5\}$
 
-**Q34.** Which of the following mathematical statements regarding **Q7. 5x + 1 &gt; −24, 5x − 1 &l...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q7. 5x + 1 &gt; −24, 5x − 1 &l...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that Combining both: −5 < x < 5. Solution set = (−5, 5). On the number line, this is the region between −5 and 5 (both open c
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q34.** If a linear inequality in two variables is strict, such as $ax + by < c$, what is the exact geometrical feature representing the boundary on the Cartesian plane? *(Concept: Strict Inequality Boundary)*
+- **A)** Solid shaded ray
+- **B)** Dashed line
+- **C)** Solid line
+- **D)** Shaded parabola
 
-**Q35.** Which of the following mathematical statements regarding **Q9. 3x − 7 &gt; 2(x − 6), 6 − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q9. 3x − 7 &gt; 2(x − 6), 6 − ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that From the second inequality: 6 − x > 11 − 2x ⇒ x > 5.
+**Q35.** When testing the origin $(0, 0)$ for the inequality $ax + by < c$, what specific outcome dictates that the half-plane containing the origin must be shaded? *(Concept: Test Point Verification Rule)*
+- **A)** The resulting statement is false
+- **B)** The resulting statement is true
+- **C)** The coefficient of $x$ is positive
+- **D)** The line passes through the origin
 
-**Q36.** Which of the following mathematical statements regarding **Q11. A solution is to be kept ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q11. A solution is to be kept ...)*
-- **A)** It states that We are given 68 < F < 77. Substituting F = 9C/5 + 32:
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q36.** Which of the following intervals corresponds directly to a non-strict (slack) inequality such as $\le$ or $\ge$? *(Concept: Non-Strict Interval Mapping)*
+- **A)** Open interval $(a, b)$
+- **B)** Closed interval $[a, b]$
+- **C)** Infinite ray $(-\infty, \infty)$
+- **D)** Strict half-line
 
-**Q37.** Which of the following mathematical statements regarding **Q12. A solution of 8% boric ac...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q12. A solution of 8% boric ac...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Combining both: 320 < x < 1280.
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q37.** What specific operational rule is triggered when dividing both sides of the inequality $-12x > 30$ by $-12$? *(Concept: Negative Number Operation Rule)*
+- **A)** The inequality sign remains unchanged
+- **B)** The inequality sign is reversed
+- **C)** The inequality becomes an equation
+- **D)** Both sides are squared
 
-**Q38.** Which of the following mathematical statements regarding **Q13. How many litres of water ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q13. How many litres of water ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that More than 562.5 litres but less than 900 litres of water must be added.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q38.** When $x$ is a natural number ($\mathbb{N}$) and is bounded by $x < 6.67$, why is the number $7$ excluded from the solution set? *(Concept: Natural Number Domain Constraint)*
+- **A)** Because $7$ is greater than $6.67$ and violates the strict upper bound
+- **B)** Because natural numbers cannot exceed $5$
+- **C)** Because $7$ is a negative number
+- **D)** Because fractions are not allowed in $\mathbb{N}$
 
-**Q39.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that A value of the variable that makes an inequality a true statement is called a solution of that inequality, and the colle
+**Q39.** A straight line given by the equation $ax + by = c$ divides the Cartesian plane into how many distinct regions? *(Concept: Half-Plane Division Analysis)*
+- **A)** Exactly one region
+- **B)** Exactly two half-planes
+- **C)** Four quadrants
+- **D)** Infinitely many sectors
 
-**Q40.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It states that [Chapter 1: Sets (2026-27)](https://ncertbooks.org/ncert-solutions-class-11-maths-chapter-1-sets/)
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q40.** Which of the following represents a common exam mistake when graphing strict inequalities ($<, >$) on a Cartesian plane? *(Concept: Graphical Exam Error Analysis)*
+- **A)** Using a dashed line instead of a solid line
+- **B)** Drawing a solid line instead of a dashed line
+- **C)** Shading the origin side when false
+- **D)** Failing to label the axes
+
+---
 
 ### Session 4 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 31 | **D** | Q26. A man wants to cut three ...: It states that Let x be the length of the shortest piece. The second piece = (x + 3) cm and the thir. |
-| 32 | **A** | Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...: It states that Simplifying: −3(2x − 4) = −6x + 12, so 6 ≤ −6x + 12 < 12. Subtracting 12 throughout: . |
-| 33 | **B** | Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...: It states that Note that 4 − 3x/(−5) = 4 + 3x/5, so the inequality becomes −12 < 4 + 3x/5 ≤ 2. Subtr. |
-| 34 | **C** | Q7. 5x + 1 &gt; −24, 5x − 1 &l...: It states that Combining both: −5 < x < 5. Solution set = (−5, 5). On the number line, this is the r. |
-| 35 | **D** | Q9. 3x − 7 &gt; 2(x − 6), 6 − ...: It states that From the second inequality: 6 − x > 11 − 2x ⇒ x > 5.. |
-| 36 | **A** | Q11. A solution is to be kept ...: It states that We are given 68 < F < 77. Substituting F = 9C/5 + 32:. |
-| 37 | **B** | Q12. A solution of 8% boric ac...: It states that Combining both: 320 < x < 1280.. |
-| 38 | **C** | Q13. How many litres of water ...: It states that More than 562.5 litres but less than 900 litres of water must be added.. |
-| 39 | **D** | Class 11 Maths Chapter 5 – Not...: It states that A value of the variable that makes an inequality a true statement is called a solutio. |
-| 40 | **A** | Class 11 Maths Chapter 5 – Not...: It states that [Chapter 1: Sets (2026-27)](https://ncertbooks.org/ncert-solutions-class-11-maths-cha. |
+| 31 | **B** | Dividing $200$ by $30$ yields $6.67$, giving the strict upper bound for $x$. |
+| 32 | **A** | Simplifying $-\frac{30}{12}$ by dividing numerator and denominator by $6$ gives $-\frac{5}{2}$. |
+| 33 | **C** | The condition $x < -2.5$ for integers means all integers strictly less than $-2.5$, starting from $-3$ downwards ($\{\dots, -5, -4, -3\}$). |
+| 34 | **B** | Strict inequalities ($<, >$) are always represented graphically using a dashed line. |
+| 35 | **B** | If substituting $(0,0)$ produces a true statement, the half-plane containing the origin is shaded. |
+| 36 | **B** | Non-strict inequalities ($\le, \ge$) correspond to closed intervals denoted by square brackets $[a, b]$. |
+| 37 | **B** | Dividing or multiplying both sides by a negative number reverses the inequality sign ($> \to <$). |
+| 38 | **A** | Since $7 > 6.67$, it violates the upper bound condition $x < 6.67$ required for natural numbers. |
+| 39 | **B** | A linear equation $ax + by = c$ splits the Cartesian plane into exactly two half-planes. |
+| 40 | **B** | A frequent error is drawing a solid line instead of a dashed line for strict inequality graphs. |
 
 ---
 
 ## Session 5: Exam Traps: 'Which is INCORRECT?', Exceptions & Comparisons (Q41–Q50)
 
-**Q41.** Which of the following mathematical statements regarding **Class 11 Maths Chapter 5 – Not...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Class 11 Maths Chapter 5 – Not...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that [Chapter 12: Limits and Derivatives – Free PDF Download](https://ncertbooks.org/ncert-solutions-for-class-11-maths-chapt
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q41.** Which of the following statements regarding the operations on linear inequalities is **INCORRECT**? *(Concept: Inequality Operation Rules)*
+- **A)** Equal numbers may be added to both sides without changing the inequality sign.
+- **B)** Equal numbers may be subtracted from both sides without changing the inequality sign.
+- **C)** Multiplying both sides by a negative number preserves the original inequality sign.
+- **D)** Dividing both sides by the same positive number leaves the inequality sign unchanged.
 
-**Q42.** Which of the following mathematical statements regarding **Recommended: Buy the Printed N...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Recommended: Buy the Printed N...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Contains Amazon affiliate links.
+**Q42.** When graphing a linear inequality in two variables, which of the following statements contains an error regarding line representations? *(Concept: Graphical Line Traps)*
+- **A)** Strict inequalities ($<$ or $>$) must be represented using a dashed line.
+- **B)** Non-strict inequalities ($\le$ or $\ge$) must be represented using a solid line.
+- **C)** A strict inequality uses a solid line because the boundary points are included in the solution set.
+- **D)** A non-strict inequality uses a solid line to indicate that boundary points belong to the solution set.
 
-**Q43.** Which of the following mathematical statements regarding **General Concepts** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: General Concepts)*
-- **A)** It states that # NCERT Solutions for Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q43.** Consider the inequality $-12x > 30$ for an integer $x$. Which of the following statements represents a correct application versus a common error? *(Concept: Negative Division Trap)*
+- **A)** Dividing by $-12$ without reversing the sign yields $x > -2.5$.
+- **B)** Dividing by $-12$ and correctly reversing the sign yields $x < -2.5$.
+- **C)** Multiplying both sides by $-12$ keeps the inequality direction pointing right.
+- **D)** The integer solution set for $x > -2.5$ includes values like $-3, -4, -5$.
 
-**Q44.** Which of the following mathematical statements regarding **Q2. Solve −12x &gt; 30, when (...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q2. Solve −12x &gt; 30, when (...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that We have −12x > 30. Dividing both sides by −12 (a negative number reverses the inequality sign):
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q44. Which of the following statements is INCORRECT when solving $30x < 200$ for $x \in \mathbb{N}$? *(Concept: Natural Number Domain Trap)*
+- **A)** The algebraic upper bound obtained is $x < 6.67$.
+- **B)** The natural numbers satisfying the condition are $\{1, 2, 3, 4, 5, 6\}$.
+- **C)** The number $7$ is included in the solution set because $6.67$ rounds up to $7$.
+- **D)** Natural numbers are strictly positive integers starting from $1$.
 
-**Q45.** Which of the following mathematical statements regarding **Q4. Solve 3x + 8 &gt; 2, when ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q4. Solve 3x + 8 &gt; 2, when ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 3x + 8 > 2 ⇒ 3x > −6 ⇒ x > −2.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q45.** Which pairing of inequality type, line representation, and interval notation is **INCORRECT**? *(Concept: Summary Table Comparison)*
+- **A)** Strict Inequality $\leftrightarrow$ Dashed Line $\leftrightarrow$ Open Interval $(a, b)$
+- **B)** Non-strict Inequality $\leftrightarrow$ Solid Line $\leftrightarrow$ Closed Interval $[a, b]$
+- **C)** Strict Inequality $\leftrightarrow$ Solid Line $\leftrightarrow$ Open Interval $(a, b)$
+- **D)** Slack Inequality $\leftrightarrow$ Solid Line $\leftrightarrow$ Closed Interval $[a, b]$
 
-**Q46.** Which of the following mathematical statements regarding **Q7. 3(x − 1) ≤ 2(x − 3) — 3x −...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q7. 3(x − 1) ≤ 2(x − 3) — 3x −...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that 3x − 3 ≤ 2x − 6 ⇒ x ≤ −3.
+**Q46.** When applying the test point method to the inequality $ax + by < c$, which of the following statements describes an incorrect procedure or conclusion? *(Concept: Test Point Method Trap)*
+- **A)** The origin $(0, 0)$ is commonly chosen as the test point if it does not lie on the line.
+- **B)** Substituting $(0, 0)$ yields $0 < c$; if this statement is true, the half-plane containing the origin is shaded.
+- **C)** If the resulting statement is false, the half-plane containing the origin is shaded.
+- **D)** If the resulting statement is false, the opposite half-plane (not containing the origin) is shaded.
 
-**Q47.** Which of the following mathematical statements regarding **Q10. x/3 &gt; x/2 + 1 — Multip...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q10. x/3 &gt; x/2 + 1 — Multip...)*
-- **A)** It states that Solution set = (−∞, −6).
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q47.** Regarding the division of the Cartesian plane by a straight line $ax + by = c$, which statement is correct compared to potential misconceptions? *(Concept: Cartesian Plane Division Comparison)*
+- **A)** The line divides the Cartesian plane into three distinct regions.
+- **B)** The line divides the Cartesian plane into two half-planes.
+- **C)** The line itself constitutes one of the infinite half-planes.
+- **D)** A linear inequality in two variables represents only a single point on the plane.
 
-**Q48.** Which of the following mathematical statements regarding **Q13. 2(2x + 3) − 10 &lt; 6(x −...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q13. 2(2x + 3) − 10 &lt; 6(x −...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Solution set = (4, ∞).
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q48.** Which of the following represents the most frequent exam mistake highlighted in the chapter regarding negative multipliers? *(Concept: Exam Mistake Analysis)*
+- **A)** Forgetting to change the numerical value when multiplying by a positive scalar.
+- **B)** Forgetting to reverse the inequality sign when multiplying or dividing by a negative scalar.
+- **C)** Using a dashed line for non-strict inequalities.
+- **D)** Including zero in natural number solution sets.
 
-**Q49.** Which of the following mathematical statements regarding **Q17. 3x − 2 &lt; 2x + 1 — 3x −...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q17. 3x − 2 &lt; 2x + 1 — 3x −...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 3x − 2x < 1 + 2 ⇒ x < 3.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q49. Which of the following statements comparing strict and non-strict inequalities is INCORRECT? *(Concept: Strict vs Non-Strict Comparison)*
+- **A)** Strict inequalities use the symbols $<$ and $>$.
+- **B)** Non-strict inequalities use the symbols $\le$ and $\ge$.
+- **C)** Strict inequalities are graphed using a solid line.
+- **D)** Non-strict inequalities are graphed using a solid line.
 
-**Q50.** Which of the following mathematical statements regarding **Q19. 3(1 − x) &lt; 2(x + 4) — ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q19. 3(1 − x) &lt; 2(x + 4) — ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Solution set = (−1, ∞). On the number line, this is shown by an open circle at −1 with the line shaded to the right of −
+**Q50.** When solving $-12x > 30$ for $x \in \mathbb{Z}$, what is the correct identification of the integer subset compared to an incorrect interpretation? *(Concept: Integer Subset Comparison)*
+- **A)** The condition $x < -2.5$ yields the integer set $\{\dots, -5, -4, -3\}$.
+- **B)** The condition $x < -2.5$ yields the integer set $\{-2, -1, 0, 1, \dots\}$.
+- **C)** The intermediate value $-2.5$ is treated as an integer belonging to $\mathbb{Z}$.
+- **D)** Reversing the sign is optional when dealing with integer domains.
+
+---
 
 ### Session 5 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 41 | **C** | Class 11 Maths Chapter 5 – Not...: It states that [Chapter 12: Limits and Derivatives – Free PDF Download](https://ncertbooks.org/ncert. |
-| 42 | **D** | Recommended: Buy the Printed N...: It states that Contains Amazon affiliate links.. |
-| 43 | **A** | General Concepts: It states that # NCERT Solutions for Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Downlo. |
-| 44 | **B** | Q2. Solve −12x &gt; 30, when (...: It states that We have −12x > 30. Dividing both sides by −12 (a negative number reverses the inequal. |
-| 45 | **C** | Q4. Solve 3x + 8 &gt; 2, when ...: It states that 3x + 8 > 2 ⇒ 3x > −6 ⇒ x > −2.. |
-| 46 | **D** | Q7. 3(x − 1) ≤ 2(x − 3) — 3x −...: It states that 3x − 3 ≤ 2x − 6 ⇒ x ≤ −3.. |
-| 47 | **A** | Q10. x/3 &gt; x/2 + 1 — Multip...: It states that Solution set = (−∞, −6).. |
-| 48 | **B** | Q13. 2(2x + 3) − 10 &lt; 6(x −...: It states that Solution set = (4, ∞).. |
-| 49 | **C** | Q17. 3x − 2 &lt; 2x + 1 — 3x −...: It states that 3x − 2x < 1 + 2 ⇒ x < 3.. |
-| 50 | **D** | Q19. 3(1 − x) &lt; 2(x + 4) — ...: It states that Solution set = (−1, ∞). On the number line, this is shown by an open circle at −1 wit. |
+| 41 | **C** | Multiplying or dividing both sides by a negative number **reverses** the inequality sign, making statement C incorrect. |
+| 42 | **C** | Strict inequalities use a dashed line (not a solid line) because boundary points are **not** included. |
+| 43 | **B** | Dividing by $-12$ requires reversing the sign, yielding $x < -2.5$, making option B the correct rule application. |
+| 44 | **C** | Number $7$ is excluded because $7$ is not strictly less than $6.67$, making statement C incorrect. |
+| 45 | **C** | Strict inequalities use dashed lines, not solid lines, making pairing C incorrect. |
+| 46 | **C** | If the test point statement is false, you shade the *opposite* half-plane, not the one containing the origin. |
+| 47 | **B** | A straight line $ax + by = c$ always divides the Cartesian plane into exactly two half-planes. |
+| 48 | **B** | The primary exam trap emphasized is forgetting to reverse the inequality sign when operating with negative scalars. |
+| 49 | **C** | Strict inequalities use dashed lines, so statement C describes an incorrect graphical rule. |
+| 50 | **A** | The integers strictly less than $-2.5$ are $\{\dots, -5, -4, -3\}$, making option A correct. |
 
 ---
 
 ## Session 6: Mixed Rapid-Fire Master Revision & Assertion–Reason (Q51–Q60)
 
-**Q51.** Which of the following mathematical statements regarding **Q22. To receive Grade 'A' in a...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q22. To receive Grade 'A' in a...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Sunita must obtain at least 82 marks (and at most 100, the maximum possible) in the fifth examination to secure grade ‘A
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q51.** **Assertion (A):** Multiplying both sides of an inequality by a negative number reverses the direction of the inequality sign. 
+**Reason (R):** This rule ensures that the mathematical relationship between the two expressions remains valid under negative scaling. *(Concept: Assertion-Reason Rule of Negatives)*
+- **A)** Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).
+- **B)** Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+- **C)** Assertion (A) is true, but Reason (R) is false.
+- **D)** Assertion (A) is false, but Reason (R) is true.
 
-**Q52.** Which of the following mathematical statements regarding **Q24. Find all pairs of consecu...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q24. Find all pairs of consecu...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that So 6 ≤ x < 10.5, and since x must be even, x = 6, 8, or 10.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q52.** What type of line representation on the Cartesian plane is required when graphing a strict inequality such as $ax + by < c$? *(Concept: Strict Inequality Graphing)*
+- **A)** Solid line
+- **B)** Dashed line
+- **C)** Curved line
+- **D)** Thick shaded boundary without a line
 
-**Q53.** Which of the following mathematical statements regarding **Q26. A man wants to cut three ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q26. A man wants to cut three ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that Since the third piece must be at least 5 cm longer than the second: 2x ≥ (x + 3) + 5 ⇒ 2x ≥ x + 8 ⇒ x ≥ 8.
+**Q53.** **Assertion (A):** The solution set of $30x < 200$ when $x \in \mathbb{N}$ includes the number $7$. 
+**Reason (R):** The upper bound for $x$ is $6.67$, and since $x$ must be a natural number less than $6.67$, integers starting from $1$ up to $6$ are included. *(Concept: Natural Number Domain Trap)*
+- **A)** Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).
+- **B)** Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+- **C)** Assertion (A) is true, but Reason (R) is false.
+- **D)** Assertion (A) is false, but Reason (R) is true.
 
-**Q54.** Which of the following mathematical statements regarding **Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...)*
-- **A)** It states that Solution set = (0, 1].
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q54.** When solving $-12x > 30$ for $x \in \mathbb{Z}$, what intermediate decimal value bounds $x$ before selecting the integer subset? *(Concept: Integer Inequality Bound)*
+- **A)** $x > 2.5$
+- **B)** $x > -2.5$
+- **C)** $x < 2.5$
+- **D)** $x < -2.5$
 
-**Q55.** Which of the following mathematical statements regarding **Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Solution set = (−80/3, −10/3].
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q55.** Which of the following intervals corresponds directly to a non-strict (slack) inequality such as $\le$ or $\ge$? *(Concept: Non-Strict Interval Mapping)*
+- **A)** Open interval $(a, b)$
+- **B)** Closed interval $[a, b]$
+- **C)** Infinite open interval $(-\infty, \infty)$
+- **D)** Strict bounded range without endpoints
 
-**Q56.** Which of the following mathematical statements regarding **Q8. 2(x − 1) &lt; x + 5, 3(x +...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q8. 2(x − 1) &lt; x + 5, 3(x +...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that From the first inequality: 2x − 2 < x + 5 ⇒ x < 7.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q56.** **Assertion (A):** A straight line given by the equation $ax + by = c$ divides the Cartesian plane into two distinct half-planes. 
+**Reason (R):** Linear equations in two variables always partition a 2D plane into exactly two regions. *(Concept: Cartesian Plane Division Assertion)*
+- **A)** Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).
+- **B)** Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+- **C)** Assertion (A) is true, but Reason (R) is false.
+- **D)** Assertion (A) is false, but Reason (R) is true.
 
-**Q57.** Which of the following mathematical statements regarding **Q9. 3x − 7 &gt; 2(x − 6), 6 − ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q9. 3x − 7 &gt; 2(x − 6), 6 − ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It represents an inverse proportionality relationship where terms cancel out
-- **D)** It states that ![Number line - Misc Q9, x > 5](https://ncertbooks.org/wp-content/uploads/2026/09/ncb-diagram-4098-misc-q9-numberline.pn
+**Q57.** When applying the test point method to the inequality $ax + by < c$, what is the standard test point chosen if the line does not pass through the origin? *(Concept: Test Point Method Origin)*
+- **A)** $(1, 1)$
+- **B)** $(0, 0)$
+- **C)** $(-1, -1)$
+- **D)** $(0, 1)$
 
-**Q58.** Which of the following mathematical statements regarding **Q11. A solution is to be kept ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q11. A solution is to be kept ...)*
-- **A)** It states that The temperature must range between 20°C and 25°C.
-- **B)** It applies only when values are zero or undefined
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q58.** Which of the following represents a common exam mistake highlighted in the chapter regarding strict inequalities? *(Concept: Common Exam Mistake Graphical)*
+- **A)** Using a dashed line instead of a solid line for non-strict inequalities
+- **B)** Drawing a solid line instead of a dashed line for strict inequalities
+- **C)** Forgetting to shade the origin half-plane when it satisfies a greater-than inequality
+- **D)** Multiplying by positive numbers without changing signs
 
-**Q59.** Which of the following mathematical statements regarding **Q13. How many litres of water ...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q13. How many litres of water ...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It states that Let x litres of water be added. The amount of pure acid stays fixed at 45% of 1125 = 506.25 litres, and the total mixtur
-- **C)** It is an empirical approximation valid only under atmospheric vacuum
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q59.** **Assertion (A):** Equal numbers may be added to or subtracted from both sides of an inequality without changing the sign of inequality. 
+**Reason (R)** Addition and subtraction preserve the relative order of real numbers on the number line. *(Concept: Addition/Subtraction Assertion)*
+- **A)** Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).
+- **B)** Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+- **C)** Assertion (A) is true, but Reason (R) is false.
+- **D)** Assertion (A) is false, but Reason (R) is true.
 
-**Q60.** Which of the following mathematical statements regarding **Q14. IQ of a person is given b...** in Chapter 5 — Class 11 Maths Chapter 5: Linear Inequalities – Free PDF Download is correct? *(Concept: Q14. IQ of a person is given b...)*
-- **A)** It applies only when values are zero or undefined
-- **B)** It is an empirical approximation valid only under atmospheric vacuum
-- **C)** It states that 80 ≤ (MA/12) × 100 ≤ 140. Dividing throughout by 100: 0.8 ≤ MA/12 ≤ 1.4. Multiplying throughout by 12: 9.6 ≤ MA ≤ 16.8.
-- **D)** It represents an inverse proportionality relationship where terms cancel out
+**Q60.** What is the correct solution set when solving $-12x > 30$ for $x \in \mathbb{Z}$? *(Concept: Integer Solution Set Master)*
+- **A)** $\{1, 2, 3, \dots\}$
+- **B)** $\{\dots, -5, -4, -3\}$
+- **C)** $\{-2, -1, 0, 1, 2\}$
+- **D)** $\{\dots, -3, -2, -1, 0\}$
 
+---
 ### Session 6 — Answer Key & Quick Explanations
 | Q# | Answer | Quick Concept Revision |
 | :--- | :---: | :--- |
-| 51 | **B** | Q22. To receive Grade 'A' in a...: It states that Sunita must obtain at least 82 marks (and at most 100, the maximum possible) in the f. |
-| 52 | **C** | Q24. Find all pairs of consecu...: It states that So 6 ≤ x < 10.5, and since x must be even, x = 6, 8, or 10.. |
-| 53 | **D** | Q26. A man wants to cut three ...: It states that Since the third piece must be at least 5 cm longer than the second: 2x ≥ (x + 3) + 5 . |
-| 54 | **A** | Q2. 6 ≤ −3(2x − 4) &lt; 12 — S...: It states that Solution set = (0, 1].. |
-| 55 | **B** | Q5. −12 &lt; 4 − 3x/(−5) ≤ 2 —...: It states that Solution set = (−80/3, −10/3].. |
-| 56 | **C** | Q8. 2(x − 1) &lt; x + 5, 3(x +...: It states that From the first inequality: 2x − 2 < x + 5 ⇒ x < 7.. |
-| 57 | **D** | Q9. 3x − 7 &gt; 2(x − 6), 6 − ...: It states that ![Number line - Misc Q9, x > 5](https://ncertbooks.org/wp-content/uploads/2026/09/ncb. |
-| 58 | **A** | Q11. A solution is to be kept ...: It states that The temperature must range between 20°C and 25°C.. |
-| 59 | **B** | Q13. How many litres of water ...: It states that Let x litres of water be added. The amount of pure acid stays fixed at 45% of 1125 = . |
-| 60 | **C** | Q14. IQ of a person is given b...: It states that 80 ≤ (MA/12) × 100 ≤ 140. Dividing throughout by 100: 0.8 ≤ MA/12 ≤ 1.4. Multiplying . |
+| 51 | **A** | Both statements are true, and the rule of reversing signs under negative scaling directly supports the assertion. |
+| 52 | **B** | Strict inequalities ($<, >$) are always represented graphically using dashed lines. |
+| 53 | **D** | Assertion is false because $7 > 6.67$, so $7$ is excluded from the natural number solution set. |
+| 54 | **D** | Division by $-12$ reverses the inequality sign, yielding $x < -30/12 \implies x < -2.5$. |
+| 55 | **B** | Non-strict inequalities ($\le, \ge$) correspond to closed intervals denoted by $[a, b]$. |
+| 56 | **A** | A linear equation partitions the Cartesian plane into two distinct half-planes. |
+| 57 | **B** | The origin $(0, 0)$ is the most commonly used test point for simplicity. |
+| 58 | **B** | A frequent exam error is drawing a solid line instead of a dashed line for strict inequalities. |
+| 59 | **A** | Both statements are true, and order preservation explains why addition/subtraction does not alter inequality signs. |
+| 60 | **B** | Since $x < -2.5$ and $x$ is an integer, the valid integers are $\{\dots, -5, -4, -3\}$. |
 
 ---

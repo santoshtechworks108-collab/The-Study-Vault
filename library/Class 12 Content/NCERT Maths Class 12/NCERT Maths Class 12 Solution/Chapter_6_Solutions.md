@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): NCERT Solutions for Class 12 Mathematics Chapter 6: Applications of Derivatives – Free PDF Download
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 6 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-12-mathematics-chapter-6-applications-of-derivatives-free-pdf-download/ -->
 

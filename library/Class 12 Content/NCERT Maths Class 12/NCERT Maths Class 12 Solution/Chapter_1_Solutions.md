@@ -1,4 +1,13 @@
-# NCERT Solutions for Class 12 Mathematics Chapter 1: Relations and Functions – Free PDF Download
+# SANTOSH TECHWORKS — NCERT MATHEMATICS SERIES
+## Class 12 Mathematics (NCERT): NCERT Solutions for Class 12 Mathematics Chapter 1: Relations and Functions – Free PDF Download
+**Curriculum Coverage:** NCERT Class 12 Mathematics (NCERT) — Complete Solutions
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Mathematics (NCERT) | Class 12 | Chapter 1 | Complete Solutions |
+
+---
+
 
 <!-- source: https://ncertbooks.org/ncert-solutions-for-class-12-maths-chapter-1-relations-and-functions/ -->
 

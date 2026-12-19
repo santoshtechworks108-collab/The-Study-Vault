@@ -1,4 +1,13 @@
-# Revision Notes Class 10 Science Chapter 7 – How do Organisms Reproduce? & Extra Questions
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): Revision Notes Class 10 Science Chapter 7 – How do Organisms Reproduce? & Extra Questions
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 7 | Master Study Guide |
+
+---
+
 
 ## Part I: Core Revision Notes & Concept Summary
 

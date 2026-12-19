@@ -1,4 +1,13 @@
-# Class 10 Science Chapter 9 Revision Notes – Light: Reflection and Refraction & Extra Questions
+# SANTOSH TECHWORKS — SCIENCE CURIOSITY SERIES
+## Class 10 Science (Curiosity): Reflection and Refraction & Extra Questions
+**Curriculum Coverage:** NCERT Class 10 Science (Curiosity) — Master Study Guide
+
+| SUBJECT | GRADE / CLASS | CHAPTER | RESOURCE TYPE |
+| :--- | :--- | :--- | :--- |
+| Science (Curiosity) | Class 10 | Chapter 9 | Master Study Guide |
+
+---
+
 
 ## Part I: Core Revision Notes & Concept Summary
 
